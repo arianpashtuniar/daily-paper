@@ -1,0 +1,140 @@
+/* ==========================================================
+   The Daily — styles.
+   Colors are defined once here; dark mode just swaps them.
+   ========================================================== */
+
+:root {
+  --paper: #f7f4ee;
+  --ink: #1b1b1b;
+  --muted: #6b665e;
+  --rule: #d9d3c7;
+  --accent: #9c2b1f;      /* newspaper red for badges and links */
+  --card: #fffdf8;
+  --read: #8a857c;
+  --serif: Georgia, "Times New Roman", "Noto Serif", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Dark mode: follows the phone's setting unless you tap the ◐ button. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121212; --ink: #e9e6e0; --muted: #a29d94; --rule: #2e2c29;
+    --accent: #e0796b; --card: #1a1a1a; --read: #77736c;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #121212; --ink: #e9e6e0; --muted: #a29d94; --rule: #2e2c29;
+  --accent: #e0796b; --card: #1a1a1a; --read: #77736c;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  line-height: 1.45;
+  /* room for the bottom tab bar and the iPhone home indicator */
+  padding-bottom: calc(70px + env(safe-area-inset-bottom));
+}
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+
+/* ---------- Masthead ---------- */
+.masthead {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--paper);
+  padding: calc(10px + env(safe-area-inset-top)) 16px 8px;
+  border-bottom: 3px double var(--rule);
+}
+.masthead-row { display: flex; align-items: center; justify-content: space-between; }
+.title { margin: 0; font-size: 28px; font-weight: 700; letter-spacing: .5px; font-family: var(--serif); }
+.dateline { font-family: var(--sans); font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; }
+.icon-btn { background: none; border: 1px solid var(--rule); border-radius: 50%; width: 34px; height: 34px; cursor: pointer; }
+
+.progress { display: flex; align-items: center; gap: 10px; margin-top: 6px; font-family: var(--sans); font-size: 12px; color: var(--muted); }
+.progress-bar { flex: 1; height: 4px; background: var(--rule); border-radius: 2px; overflow: hidden; }
+#progress-fill { height: 100%; width: 0; background: var(--accent); transition: width .3s; }
+
+/* ---------- Content ---------- */
+main { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+
+.notice {
+  font-family: var(--sans); font-size: 13px; color: var(--muted);
+  border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px; margin: 14px 0;
+}
+
+.section-title {
+  font-family: var(--sans); font-size: 13px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 1.2px; color: var(--accent);
+  margin: 26px 0 4px; padding-bottom: 6px; border-bottom: 1px solid var(--ink);
+}
+.section-empty { font-family: var(--sans); font-size: 14px; color: var(--muted); padding: 12px 0; }
+
+/* ---------- One article ---------- */
+.item { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.item h3 { margin: 0 0 4px; font-size: 19px; line-height: 1.25; font-weight: 700; }
+.item h3 a { text-decoration: none; }
+.item h3 a:active { opacity: .6; }
+.meta { font-family: var(--sans); font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.meta .outlet { font-weight: 600; color: var(--ink); }
+.desc { margin: 4px 0 6px; font-size: 15.5px; }
+.compare { font-family: var(--sans); font-size: 13px; color: var(--muted); margin: 4px 0; }
+.compare a { color: var(--accent); margin-right: 10px; text-decoration: none; font-weight: 600; white-space: nowrap; }
+
+.badge {
+  display: inline-block; font-family: var(--sans); font-size: 10.5px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .5px; color: #fff; background: var(--accent);
+  padding: 2px 6px; border-radius: 3px; margin-bottom: 4px;
+}
+
+.actions { display: flex; gap: 8px; margin-top: 6px; }
+.actions button {
+  font-family: var(--sans); font-size: 12.5px; background: none; cursor: pointer;
+  border: 1px solid var(--rule); border-radius: 999px; padding: 5px 12px; min-height: 32px;
+}
+.actions button.on { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+/* Items you've read fade out a little and get a check mark. */
+.item.is-read h3, .item.is-read .desc { color: var(--read); }
+.item.is-read h3::before { content: "✓ "; color: var(--accent); }
+
+/* ---------- "You're caught up" ---------- */
+.caught-up { text-align: center; padding: 40px 10px 30px; }
+.caught-up .big { font-size: 40px; }
+.caught-up h2 { margin: 8px 0 4px; font-size: 24px; }
+.caught-up p { font-family: var(--sans); font-size: 14px; color: var(--muted); margin: 4px 0; }
+
+.footer-link { display: block; text-align: center; font-family: var(--sans); font-size: 13px; color: var(--muted); margin: 10px 0 24px; }
+
+/* ---------- Saved / Recap switcher ---------- */
+.seg { display: flex; gap: 6px; margin: 16px 0 4px; }
+.seg button { flex: 1; font-family: var(--sans); font-size: 14px; padding: 8px; border: 1px solid var(--rule); background: none; border-radius: 8px; cursor: pointer; }
+.seg button.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* ---------- Sources health table ---------- */
+.health { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 13px; margin-top: 10px; }
+.health td { padding: 7px 4px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.health .ok { color: #2e7d32; font-weight: 700; }
+.health .fail { color: var(--accent); font-weight: 700; }
+.health .err { color: var(--muted); font-size: 11.5px; word-break: break-word; }
+
+/* ---------- Bottom tab bar ---------- */
+.tabbar {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 5;
+  display: flex; background: var(--paper); border-top: 1px solid var(--rule);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.tabbar button {
+  flex: 1; background: none; border: 0; padding: 7px 2px 8px; cursor: pointer;
+  font-family: var(--sans); font-size: 10.5px; color: var(--muted);
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+}
+.tabbar button span { font-size: 19px; filter: grayscale(1); opacity: .7; }
+.tabbar button.active { color: var(--accent); font-weight: 700; }
+.tabbar button.active span { filter: none; opacity: 1; }
+
+@media (min-width: 700px) {
+  .item h3 { font-size: 21px; }
+}

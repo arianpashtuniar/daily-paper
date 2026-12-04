@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Daily</title>
+  <meta name="description" content="My personal daily newspaper">
+
+  <!-- Makes it installable: "Add to Home Screen" on iPhone, "Install" in Chrome -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="The Daily">
+  <link rel="icon" href="icons/icon-192.png">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-row">
+      <h1 class="title">The Daily</h1>
+      <button id="theme-btn" class="icon-btn" aria-label="Switch light or dark mode">◐</button>
+    </div>
+    <div id="dateline" class="dateline"></div>
+    <!-- Progress for the current tab: "5 of 28 read" -->
+    <div class="progress" aria-live="polite">
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+      <span id="progress-text"></span>
+    </div>
+  </header>
+
+  <!-- Each tab's content is drawn here by app.js -->
+  <main id="content"></main>
+
+  <nav class="tabbar" aria-label="Tabs">
+    <button data-tab="news" class="active"><span>📰</span>News</button>
+    <button data-tab="interesting"><span>💡</span>Interesting</button>
+    <button data-tab="know"><span>📈</span>Should Know</button>
+    <button data-tab="opps"><span>🎯</span>Opportunities</button>
+    <button data-tab="saved"><span>🔖</span>Saved</button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

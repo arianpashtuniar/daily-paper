@@ -1,0 +1,83 @@
+# This "workflow" is a robot that GitHub runs for free on its own computers.
+# It fetches all your feeds, saves the new edition, and publishes the website.
+#
+# GitHub's clock is in UTC, which shifts against Eastern time twice a year,
+# so we wake up a little more often than needed and the script itself checks
+# the Eastern time and decides what to do (see "auto" mode in scripts/build.py).
+# Note: GitHub sometimes starts scheduled runs 5–30 minutes late. That's normal.
+
+name: Update newspaper
+
+on:
+  schedule:
+    - cron: "2 10,11 * * *"          # 6 AM Eastern (one of these is 6 AM, winter or summer)
+    - cron: "7 12-23,0-3 * * *"      # hourly; the script only acts on even hours 8 AM–10 PM Eastern
+  workflow_dispatch:                 # adds a "Run workflow" button on GitHub
+    inputs:
+      mode:
+        description: "morning = new edition now, check = daytime check, auto = decide by the clock"
+        default: morning
+        type: choice
+        options: [morning, check, auto]
+  push:
+    branches: [main]                 # re-publish whenever you edit the code or sources
+
+permissions:
+  contents: write                    # to save the new edition into the repository
+  pages: write                       # to publish the website
+  id-token: write
+
+concurrency:                         # never run two updates at the same time
+  group: newspaper
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install helpers
+        run: pip install -r requirements.txt
+
+      - name: Build the edition
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then MODE=auto; fi
+          python scripts/build.py --mode "$MODE"
+
+      - name: Save new data into the repository (only if something changed)
+        id: save
+        run: |
+          git config user.name "newspaper-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data state
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing new to save."
+          else
+            git commit -m "Update edition $(TZ=America/New_York date '+%Y-%m-%d %H:%M') ET"
+            git pull --rebase origin main
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Prepare website
+        if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Publish website
+        id: deploy
+        if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/deploy-pages@v4

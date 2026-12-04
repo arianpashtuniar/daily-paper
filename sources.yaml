@@ -1,0 +1,173 @@
+# =====================================================================
+#  YOUR NEWSPAPER'S SOURCES  —  the one file you edit to change content
+# =====================================================================
+#
+#  How to edit (on github.com):
+#    1. Open this file in your repository and click the pencil icon (✏️).
+#    2. Make your change.  Keep the same indentation (spaces, not tabs).
+#    3. Click "Commit changes…" → "Commit changes".
+#  The next scheduled run (or a manual run) uses your new list.
+#
+#  Lines starting with "#" are notes and are ignored.
+# =====================================================================
+
+
+# ---------------------------------------------------------------------
+# BLOCKLIST — outlets that are never shown, anywhere in the app.
+# Matching checks the outlet's web address (domain) AND its name,
+# so "haaretz.com" also blocks "www.haaretz.com" and "Haaretz".
+# To block another outlet, add a new line:  - example.com
+# ---------------------------------------------------------------------
+blocklist:
+  - timesofisrael.com
+  - Times of Israel
+  - jpost.com
+  - Jerusalem Post
+  - haaretz.com
+  - Haaretz
+  - ynetnews.com
+  - ynet.co.il
+  - Ynet
+  - i24news.tv
+  - i24NEWS
+  - israelhayom.com
+  - Israel Hayom
+  - israelnationalnews.com
+  - Arutz Sheva
+  - jns.org
+  - JNS
+  - timesofisrael
+  - globes.co.il
+  - Globes
+  - maariv.co.il
+  - Maariv
+  - kan.org.il
+  - Channel 12 (Israel)
+  - mako.co.il
+  - N12
+
+
+# ---------------------------------------------------------------------
+# TRUST — outlets ranked higher when choosing and grouping stories.
+# 3 = wire services, 2 = major reputable outlets, 1 = everyone else
+# (anything not listed counts as 1).  Names are matched loosely.
+# ---------------------------------------------------------------------
+trust:
+  Associated Press: 3
+  AP News: 3
+  Reuters: 3
+  NPR: 2
+  BBC: 2
+  PBS: 2
+  The Guardian: 2
+  CBS News: 2
+  ABC News: 2
+  NBC News: 2
+  The New York Times: 2
+  The Washington Post: 2
+  The Wall Street Journal: 2
+  Bloomberg: 2
+  Al Jazeera: 2
+  NJ Spotlight News: 2
+  New Jersey Monitor: 2
+  NJ.com: 2
+  NorthJersey.com: 2
+
+
+# ---------------------------------------------------------------------
+# NEWS TAB
+#   count  = how many stories to show in that section
+#   feeds  = list of RSS feeds.  Each feed needs:
+#              name: the outlet name shown in the app
+#              url:  the RSS address
+# ---------------------------------------------------------------------
+news:
+  # How old (in hours) a story can be and still make the morning edition.
+  max_age_hours: 36
+
+  # During-the-day checks only add a story if at least this many
+  # DIFFERENT outlets are covering it ("major story").
+  major_story_outlets: 5
+  # ...and at most this many additions per check.
+  max_additions_per_check: 2
+
+  sections:
+    - id: world
+      title: World
+      count: 8
+      feeds:
+        - name: Google News — World (multi-outlet)
+          url: https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en
+        - name: AP News
+          url: https://news.google.com/rss/search?q=site:apnews.com+world+when:1d&hl=en-US&gl=US&ceid=US:en
+        - name: Reuters
+          url: https://news.google.com/rss/search?q=site:reuters.com+world+when:1d&hl=en-US&gl=US&ceid=US:en
+        - name: NPR
+          url: https://feeds.npr.org/1004/rss.xml
+        - name: BBC
+          url: https://feeds.bbci.co.uk/news/world/rss.xml
+        - name: The Guardian
+          url: https://www.theguardian.com/world/rss
+        - name: Al Jazeera
+          url: https://www.aljazeera.com/xml/rss/all.xml
+
+    - id: us
+      title: U.S.
+      count: 8
+      feeds:
+        - name: Google News — U.S. (multi-outlet)
+          url: https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en
+        - name: AP News
+          url: https://news.google.com/rss/search?q=site:apnews.com+us+news+when:1d&hl=en-US&gl=US&ceid=US:en
+        - name: Reuters
+          url: https://news.google.com/rss/search?q=site:reuters.com+us+when:1d&hl=en-US&gl=US&ceid=US:en
+        - name: NPR
+          url: https://feeds.npr.org/1003/rss.xml
+        - name: PBS
+          url: https://www.pbs.org/newshour/feeds/rss/headlines
+        - name: CBS News
+          url: https://www.cbsnews.com/latest/rss/us
+
+    - id: nj
+      title: New Jersey
+      count: 6
+      feeds:
+        - name: NJ Spotlight News
+          url: https://www.njspotlightnews.org/feed/
+        - name: New Jersey Monitor
+          url: https://newjerseymonitor.com/feed/
+        - name: NJ.com
+          url: https://www.nj.com/arc/outboundfeeds/rss/category/news/?outputType=xml
+        - name: NorthJersey.com
+          url: https://rssfeeds.northjersey.com/northjersey/home
+        - name: InsiderNJ
+          url: https://www.insidernj.com/feed/
+        - name: New Jersey 101.5
+          url: https://nj1015.com/feed/
+        - name: Google News — New Jersey
+          url: https://news.google.com/rss/search?q=%22New+Jersey%22+when:1d&hl=en-US&gl=US&ceid=US:en
+
+    - id: local
+      title: Local — Passaic County
+      count: 6
+      feeds:
+        - name: Google News — Woodland Park
+          url: https://news.google.com/rss/search?q=%22Woodland+Park%22+NJ+when:3d&hl=en-US&gl=US&ceid=US:en
+        - name: Google News — Passaic County
+          url: https://news.google.com/rss/search?q=%22Passaic+County%22+when:2d&hl=en-US&gl=US&ceid=US:en
+        - name: Google News — Paterson
+          url: https://news.google.com/rss/search?q=Paterson+NJ+when:2d&hl=en-US&gl=US&ceid=US:en
+        - name: Google News — Clifton
+          url: https://news.google.com/rss/search?q=Clifton+NJ+when:2d&hl=en-US&gl=US&ceid=US:en
+        - name: Google News — Wayne
+          url: https://news.google.com/rss/search?q=%22Wayne%22+NJ+township+when:3d&hl=en-US&gl=US&ceid=US:en
+        - name: Google News — Totowa / Little Falls
+          url: https://news.google.com/rss/search?q=Totowa+OR+%22Little+Falls%22+NJ+when:3d&hl=en-US&gl=US&ceid=US:en
+        - name: Patch — Wayne
+          url: https://patch.com/feeds/rss/new-jersey/wayne
+        - name: Patch — Little Falls
+          url: https://patch.com/feeds/rss/new-jersey/littlefalls
+        - name: TAPinto Paterson
+          url: https://www.tapinto.net/towns/paterson/articles.rss
+        - name: Daily Voice — Passaic County
+          url: https://dailyvoice.com/new-jersey/passaic/rss/

@@ -1,0 +1,322 @@
+/* ==========================================================
+   The Daily — app logic.
+
+   Everything you do (read, saved, thumbs) is stored on THIS device
+   in the browser's "localStorage". Nothing is sent anywhere.
+   ========================================================== */
+
+"use strict";
+
+// ---------- Saved state on this device ----------
+const STORE_KEY = "daily-paper-v1";
+const state = loadState();
+
+function loadState() {
+  try {
+    const s = JSON.parse(localStorage.getItem(STORE_KEY)) || {};
+    return { read: s.read || {}, saved: s.saved || {}, votes: s.votes || {} };
+  } catch (e) {
+    return { read: {}, saved: {}, votes: {} };
+  }
+}
+function saveState() {
+  localStorage.setItem(STORE_KEY, JSON.stringify(state));
+}
+
+// ---------- Tiny helpers ----------
+
+/** Build an HTML element. Text is always inserted safely (never as raw HTML). */
+function el(tag, attrs = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === "class") node.className = v;
+    else if (k.startsWith("on")) node.addEventListener(k.slice(2), v);
+    else node.setAttribute(k, v);
+  }
+  for (const c of children.flat()) {
+    if (c == null || c === false) continue;
+    node.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }
+  return node;
+}
+
+/** "Today" as YYYY-MM-DD in Eastern time (the paper's time zone). */
+function todayET() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+}
+
+/** "3h ago", "25m ago", or "Dec 3". */
+function timeLabel(iso) {
+  if (!iso) return "";
+  const then = new Date(iso);
+  const mins = Math.round((Date.now() - then) / 60000);
+  if (mins < 1) return "just now";
+  if (mins < 60) return `${mins}m ago`;
+  if (mins < 24 * 60) return `${Math.round(mins / 60)}h ago`;
+  return then.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+}
+
+async function getJSON(path) {
+  const res = await fetch(path, { cache: "no-cache" });
+  if (!res.ok) throw new Error(`${path}: ${res.status}`);
+  return res.json();
+}
+
+// ---------- Tabs ----------
+const content = document.getElementById("content");
+let currentTab = "news";
+let currentItems = [];   // items on the screen, for the progress bar
+
+const TABS = {
+  news: renderNews,
+  interesting: () => renderComingSoon("Interesting", "Videos and articles about how things work."),
+  know: () => renderComingSoon("Should Know", "Money basics, gold & silver, the Fed, and the calendar."),
+  opps: () => renderComingSoon("Opportunities", "Jobs, apprenticeships, free classes, events and new programs."),
+  saved: renderSaved,
+  sources: renderSources,
+};
+
+document.querySelectorAll(".tabbar button").forEach((btn) =>
+  btn.addEventListener("click", () => showTab(btn.dataset.tab))
+);
+
+function showTab(tab) {
+  currentTab = tab;
+  document.querySelectorAll(".tabbar button").forEach((b) =>
+    b.classList.toggle("active", b.dataset.tab === tab)
+  );
+  location.hash = tab;
+  window.scrollTo(0, 0);
+  currentItems = [];
+  updateProgress();
+  TABS[tab]();
+}
+
+// ---------- Progress bar ----------
+function updateProgress() {
+  const fill = document.getElementById("progress-fill");
+  const text = document.getElementById("progress-text");
+  const total = currentItems.length;
+  const done = currentItems.filter((i) => state.read[i.id]).length;
+  fill.style.width = total ? `${(done / total) * 100}%` : "0";
+  text.textContent = total ? `${done} of ${total} read` : "";
+  const end = document.getElementById("caught-up-count");
+  if (end) end.textContent = `You read ${done} of ${total} today.`;
+}
+
+// ---------- Read / Save ----------
+function markRead(item, tab) {
+  if (!state.read[item.id]) {
+    state.read[item.id] = {
+      at: new Date().toISOString(), day: todayET(), tab,
+      title: item.title, url: item.links[0].url, outlet: item.links[0].outlet,
+    };
+    saveState();
+  }
+  document.querySelectorAll(`[data-id="${item.id}"]`).forEach((n) => n.classList.add("is-read"));
+  updateProgress();
+}
+
+function toggleRead(item, tab, button) {
+  if (state.read[item.id]) {
+    delete state.read[item.id];
+    saveState();
+    document.querySelectorAll(`[data-id="${item.id}"]`).forEach((n) => n.classList.remove("is-read"));
+    updateProgress();
+  } else {
+    markRead(item, tab);
+  }
+  button.classList.toggle("on", !!state.read[item.id]);
+  button.textContent = state.read[item.id] ? "✓ Read" : "Mark read";
+}
+
+function toggleSave(item, tab, button) {
+  if (state.saved[item.id]) delete state.saved[item.id];
+  else state.saved[item.id] = { ...item, tab, savedAt: new Date().toISOString() };
+  saveState();
+  button.classList.toggle("on", !!state.saved[item.id]);
+  button.textContent = state.saved[item.id] ? "★ Saved" : "☆ Save";
+}
+
+// ---------- One article card ----------
+function articleCard(item, tab) {
+  const lead = item.links[0];
+  const others = item.links.slice(1);
+  const open = () => markRead(item, tab);
+
+  const readBtn = el("button", { class: state.read[item.id] ? "on" : "" },
+    state.read[item.id] ? "✓ Read" : "Mark read");
+  readBtn.addEventListener("click", () => toggleRead(item, tab, readBtn));
+
+  const saveBtn = el("button", { class: state.saved[item.id] ? "on" : "" },
+    state.saved[item.id] ? "★ Saved" : "☆ Save");
+  saveBtn.addEventListener("click", () => toggleSave(item, tab, saveBtn));
+
+  return el("article", { class: "item" + (state.read[item.id] ? " is-read" : ""), "data-id": item.id },
+    item.new ? el("span", { class: "badge" }, "New since this morning") : null,
+    el("h3", {}, el("a", { href: lead.url, target: "_blank", rel: "noopener", onclick: open }, item.title)),
+    el("div", { class: "meta" },
+      el("span", { class: "outlet" }, lead.outlet),
+      item.time ? ` · ${timeLabel(item.time)}` : "",
+      item.outlets > 1 ? ` · ${item.outlets} outlets covering` : ""
+    ),
+    item.desc ? el("p", { class: "desc" }, item.desc) : null,
+    others.length
+      ? el("div", { class: "compare" }, "Compare: ",
+          others.map((o) => el("a", { href: o.url, target: "_blank", rel: "noopener", onclick: open }, o.outlet)))
+      : null,
+    el("div", { class: "actions" }, saveBtn, readBtn)
+  );
+}
+
+function caughtUp(nextText) {
+  return el("div", { class: "caught-up" },
+    el("div", { class: "big" }, "☕"),
+    el("h2", {}, "You're caught up"),
+    el("p", { id: "caught-up-count" }),
+    el("p", {}, nextText)
+  );
+}
+
+// ---------- Tab 1: News ----------
+async function renderNews() {
+  content.replaceChildren(el("p", { class: "notice" }, "Loading today's edition…"));
+  let paper;
+  try {
+    paper = await getJSON("data/news.json");
+  } catch (e) {
+    content.replaceChildren(el("p", { class: "notice" },
+      "Couldn't load the news. If you're offline, reconnect and reopen the app."));
+    return;
+  }
+  if (currentTab !== "news") return;
+
+  const nodes = [];
+  if (paper.edition !== todayET()) {
+    nodes.push(el("p", { class: "notice" },
+      "This is the most recent edition. Today's arrives shortly after 6 AM Eastern."));
+  }
+  if (paper.updated && paper.updated !== paper.generated) {
+    nodes.push(el("p", { class: "notice" },
+      `Updated ${new Date(paper.updated).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })} with major new stories.`));
+  }
+
+  const items = [];
+  for (const section of paper.sections) {
+    nodes.push(el("h2", { class: "section-title" }, section.title));
+    if (!section.items.length) {
+      nodes.push(el("p", { class: "section-empty" }, "Nothing new here today."));
+    }
+    for (const item of section.items) {
+      nodes.push(articleCard(item, "news"));
+      items.push(item);
+    }
+  }
+  nodes.push(caughtUp("The next edition arrives tomorrow at 6 AM. Big breaking stories get added during the day."));
+  nodes.push(el("a", { class: "footer-link", href: "#sources", onclick: (e) => { e.preventDefault(); showTab("sources"); } },
+    "Sources & which feeds are working →"));
+
+  content.replaceChildren(...nodes);
+  currentItems = items;
+  updateProgress();
+}
+
+// ---------- Tabs not built yet ----------
+function renderComingSoon(name, what) {
+  content.replaceChildren(
+    el("h2", { class: "section-title" }, name),
+    el("p", { class: "notice" }, `${what} This tab is coming in the next build step.`)
+  );
+}
+
+// ---------- Saved & Recap ----------
+function renderSaved(view = "saved") {
+  const seg = el("div", { class: "seg" },
+    el("button", { class: view === "saved" ? "on" : "", onclick: () => renderSaved("saved") }, "Saved"),
+    el("button", { class: view === "recap" ? "on" : "", onclick: () => renderSaved("recap") }, "Today's recap")
+  );
+  const nodes = [seg];
+
+  if (view === "saved") {
+    const saved = Object.values(state.saved).sort((a, b) => b.savedAt.localeCompare(a.savedAt));
+    if (!saved.length) nodes.push(el("p", { class: "notice" }, "Nothing saved yet. Tap ☆ Save on any item."));
+    for (const item of saved) nodes.push(articleCard(item, item.tab));
+  } else {
+    const today = todayET();
+    const read = Object.values(state.read).filter((r) => r.day === today)
+      .sort((a, b) => a.at.localeCompare(b.at));
+    nodes.push(el("p", { class: "notice" },
+      read.length ? `You read ${read.length} item${read.length === 1 ? "" : "s"} today.`
+                  : "You haven't read anything yet today."));
+    for (const r of read) {
+      nodes.push(el("article", { class: "item" },
+        el("h3", {}, el("a", { href: r.url, target: "_blank", rel: "noopener" }, r.title)),
+        el("div", { class: "meta" },
+          el("span", { class: "outlet" }, r.outlet), ` · read at `,
+          new Date(r.at).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }))
+      ));
+    }
+  }
+  content.replaceChildren(...nodes);
+}
+
+// ---------- Sources health report ----------
+async function renderSources() {
+  content.replaceChildren(el("p", { class: "notice" }, "Loading…"));
+  let report;
+  try { report = await getJSON("data/sources.json"); }
+  catch (e) { content.replaceChildren(el("p", { class: "notice" }, "No source report yet.")); return; }
+
+  const ok = report.feeds.filter((f) => f.ok).length;
+  const rows = report.feeds.map((f) =>
+    el("tr", {},
+      el("td", { class: f.ok ? "ok" : "fail" }, f.ok ? "✓" : "✗"),
+      el("td", {},
+        el("div", {}, el("strong", {}, f.name), ` — ${f.section}`),
+        el("div", { class: "err" }, f.ok ? `${f.items} stories` : f.error))
+    ));
+  content.replaceChildren(
+    el("h2", { class: "section-title" }, "Sources"),
+    el("p", { class: "notice" },
+      `${ok} of ${report.feeds.length} feeds worked at the last morning run (${new Date(report.checked).toLocaleString("en-US")}). ` +
+      "Edit sources.yaml on GitHub to add or remove feeds."),
+    el("table", { class: "health" }, rows)
+  );
+}
+
+// ---------- Light / dark toggle ----------
+const themeBtn = document.getElementById("theme-btn");
+const savedTheme = localStorage.getItem("daily-paper-theme");
+if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+themeBtn.addEventListener("click", () => {
+  const isDark = document.documentElement.dataset.theme
+    ? document.documentElement.dataset.theme === "dark"
+    : matchMedia("(prefers-color-scheme: dark)").matches;
+  const next = isDark ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  localStorage.setItem("daily-paper-theme", next);
+});
+
+// ---------- Start ----------
+document.getElementById("dateline").textContent = new Date().toLocaleDateString("en-US",
+  { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+
+const startTab = location.hash.slice(1);
+showTab(TABS[startTab] ? startTab : "news");
+
+// Follow links like "#sources" (and the phone's back button).
+window.addEventListener("hashchange", () => {
+  const tab = location.hash.slice(1);
+  if (TABS[tab] && tab !== currentTab) showTab(tab);
+});
+
+// When you come back to the app later, refresh the current tab.
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && currentTab === "news") renderNews();
+});
+
+// Offline support (lets it open even with no signal).
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
