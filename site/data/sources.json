@@ -1,1 +1,305 @@
-{"checked": "2026-12-04T00:00-05:00", "feeds": []}
+{
+ "checked": "2026-12-04T18:41-05:00",
+ "feeds": [
+  {
+   "tab": "News",
+   "section": "World",
+   "name": "Google News — World (multi-outlet)",
+   "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 241,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "World",
+   "name": "AP News",
+   "url": "https://news.google.com/rss/search?q=site:apnews.com+world+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 100,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "World",
+   "name": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com+world+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 100,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "World",
+   "name": "NPR",
+   "url": "https://feeds.npr.org/1004/rss.xml",
+   "ok": true,
+   "items": 10,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "World",
+   "name": "BBC",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "ok": true,
+   "items": 37,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "World",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/world/rss",
+   "ok": true,
+   "items": 45,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "World",
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "ok": true,
+   "items": 25,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "U.S.",
+   "name": "Google News — U.S. (multi-outlet)",
+   "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 333,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "U.S.",
+   "name": "AP News",
+   "url": "https://news.google.com/rss/search?q=site:apnews.com+us+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 100,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "U.S.",
+   "name": "Reuters",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com+us+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 100,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "U.S.",
+   "name": "NPR",
+   "url": "https://feeds.npr.org/1003/rss.xml",
+   "ok": true,
+   "items": 10,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "U.S.",
+   "name": "PBS",
+   "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+   "ok": true,
+   "items": 20,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "U.S.",
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/latest/rss/us",
+   "ok": true,
+   "items": 30,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "New Jersey",
+   "name": "NJ Spotlight News",
+   "url": "https://www.njspotlightnews.org/feed/",
+   "ok": true,
+   "items": 10,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "New Jersey",
+   "name": "New Jersey Monitor",
+   "url": "https://newjerseymonitor.com/feed/",
+   "ok": true,
+   "items": 100,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "New Jersey",
+   "name": "NJ.com",
+   "url": "https://www.nj.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
+   "ok": true,
+   "items": 50,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "New Jersey",
+   "name": "NorthJersey.com",
+   "url": "https://rssfeeds.northjersey.com/northjersey/home",
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "New Jersey",
+   "name": "InsiderNJ",
+   "url": "https://www.insidernj.com/feed/",
+   "ok": true,
+   "items": 5,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "New Jersey",
+   "name": "New Jersey 101.5",
+   "url": "https://nj1015.com/feed/",
+   "ok": true,
+   "items": 35,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "New Jersey",
+   "name": "Google News — New Jersey",
+   "url": "https://news.google.com/rss/search?q=%22New+Jersey%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 100,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "Google News — Woodland Park",
+   "url": "https://news.google.com/rss/search?q=%22Woodland+Park%22+NJ+when:3d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 13,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "Google News — Passaic County",
+   "url": "https://news.google.com/rss/search?q=%22Passaic+County%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 10,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "Google News — Paterson",
+   "url": "https://news.google.com/rss/search?q=Paterson+NJ+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 31,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "Google News — Clifton",
+   "url": "https://news.google.com/rss/search?q=Clifton+NJ+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 34,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "Google News — Wayne",
+   "url": "https://news.google.com/rss/search?q=%22Wayne%22+NJ+township+when:3d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 21,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "Google News — Totowa / Little Falls",
+   "url": "https://news.google.com/rss/search?q=Totowa+OR+%22Little+Falls%22+NJ+when:3d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "items": 10,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "Patch — Wayne",
+   "url": "https://patch.com/feeds/rss/new-jersey/wayne",
+   "ok": true,
+   "items": 11,
+   "error": null,
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "Patch — Little Falls",
+   "url": "https://patch.com/feeds/rss/new-jersey/littlefalls",
+   "ok": false,
+   "items": 0,
+   "error": "Downloaded, but it contained no stories (not a working RSS feed)",
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "TAPinto Paterson",
+   "url": "https://www.tapinto.net/towns/paterson/articles.rss",
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 406: Not Acceptable",
+   "checked": "2026-12-04T18:41-05:00"
+  },
+  {
+   "tab": "News",
+   "section": "Local — Passaic County",
+   "name": "Daily Voice — Passaic County",
+   "url": "https://dailyvoice.com/new-jersey/passaic/rss/",
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "checked": "2026-12-04T18:41-05:00"
+  }
+ ]
+}
