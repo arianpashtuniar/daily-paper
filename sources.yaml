@@ -120,6 +120,9 @@ news:
     - Powerball
     - Mega Millions
     - NorthJersey Events
+    - Stock Price & Latest News
+    - Stock Price & News
+    - Stock Quote
 
   # How the extra options in a section work:
   #   must_mention:  a story only goes in this section if its headline or

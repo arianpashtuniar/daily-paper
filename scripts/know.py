@@ -98,8 +98,12 @@ def bls_numbers():
     data = json.loads(post(url, {"seriesid": ["CUUR0000SA0", "LNS14000000"]}))
     if data.get("status") != "REQUEST_SUCCEEDED":
         raise ValueError("; ".join(data.get("message", [])) or data.get("status"))
-    series = {x["seriesID"]: [d for d in x["data"] if d["period"].startswith("M") and d["period"] != "M13"]
-              for x in data["Results"]["series"]}
+    def usable(d):
+        try:
+            float(d["value"]); return d["period"].startswith("M") and d["period"] != "M13"
+        except ValueError:
+            return False                 # "-" = no data that month
+    series = {x["seriesID"]: [d for d in x["data"] if usable(d)] for x in data["Results"]["series"]}
     out = []
     cpi = series["CUUR0000SA0"]          # newest first
     latest = cpi[0]
@@ -137,7 +141,7 @@ def estimated_release_dates(today):
         first_friday = d + timedelta(days=(4 - d.weekday()) % 7)
         if first_friday.month == 1 and first_friday.day == 1:
             first_friday += timedelta(days=7)       # New Year's Day: it moves a week later
-        if first_friday >= today:
+        if first_friday > today:
             out.append(dict(date=first_friday.isoformat(), label="Jobs report",
                             note="Estimate: usually the first Friday of the month, 8:30 AM ET. Tap for the official date.",
                             url="https://www.bls.gov/schedule/news_release/empsit.htm"))
@@ -183,7 +187,12 @@ def next_fomc(today):
 # Headlines and Part A
 # ---------------------------------------------------------------------------
 
-def headlines(feeds, rules, state, health, section, count, max_age_days=3, must=None):
+PRICE_WORDS = ["price", "prices", "rally", "rallies", "falls", "fall", "rises", "rise", "ounce", "demand",
+               "market", "futures", "gain", "gains", "retreat", "retreats", "slips", "jumps", "drops", "high", "low",
+               "haven", "Fed", "dollar", "rate"]
+
+
+def headlines(feeds, rules, state, health, section, count, max_age_days=3, must=None, must_also=None):
     """Top grouped stories from some feeds, never repeating ones shown before."""
     articles = []
     for f in feeds:
@@ -193,6 +202,8 @@ def headlines(feeds, rules, state, health, section, count, max_age_days=3, must=
         articles.extend(items)
     if must:
         articles = [a for a in articles if build.mentions(a["title"], must)]
+    if must_also:
+        articles = [a for a in articles if build.mentions(a["title"], must_also)]
     stories = [s for s in (build.summarize_story(c, rules, timedelta(days=max_age_days))
                            for c in build.cluster(articles)) if s]
     picked = []
@@ -278,7 +289,7 @@ def build_know(config, rules, health):
         entry = dict(id=m["id"], name=m["name"], unit=m.get("unit", ""), price=summary)
         if m.get("headlines"):
             hl = headlines([dict(name=f"{m['name']} news (via Google News)", url=m["headlines"])],
-                           rules, state, health, m["name"], 3, must=[m["name"]])
+                           rules, state, health, m["name"], 3, must=[m["name"]], must_also=PRICE_WORDS)
             for s_ in hl:
                 state["urls"].update({u: today.isoformat() for u in s_["urls"]})
             shown += hl
