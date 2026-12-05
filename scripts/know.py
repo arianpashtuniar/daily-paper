@@ -289,7 +289,8 @@ def build_know(config, rules, health):
             record(health, "Prices", m["name"], f"gold-api.com {m['symbol']}", False, 0,
                    f"{type(exc).__name__}: {str(exc)[:100]}")
         summary = summarize_history(hist, today) if hist and hist[-1][0] == today.isoformat() else None
-        entry = dict(id=m["id"], name=m["name"], unit=m.get("unit", ""), price=summary)
+        entry = dict(id=m["id"], name=m["name"], unit=m.get("unit", ""), symbol=m["symbol"],
+                     price=summary, history=hist[-40:])   # history lets the app compute live changes
         if m.get("headlines"):
             hl = headlines([dict(name=f"{m['name']} news (via Google News)", url=m["headlines"])],
                            rules, state, health, m["name"], 3, must=[m["name"]], must_also=PRICE_WORDS)

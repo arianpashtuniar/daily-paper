@@ -179,3 +179,4 @@ main { max-width: 680px; margin: 0 auto; padding: 0 16px; }
 .cal li { display: flex; gap: 14px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
 .cal-date { min-width: 92px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .cal a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.tile-foot.live { color: var(--ink); }

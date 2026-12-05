@@ -82,6 +82,7 @@ document.querySelectorAll(".tabbar button").forEach((btn) =>
 );
 
 function showTab(tab) {
+  stopLive();
   currentTab = tab;
   document.querySelectorAll(".tabbar button").forEach((b) =>
     b.classList.toggle("active", b.dataset.tab === tab)
@@ -384,27 +385,94 @@ function sparkline(series, name) {
   return wrap;
 }
 
-/** Big price tile: label, value, today's and this week's change, chart, and a table view. */
+// ---------- Live prices ----------
+// gold-api.com is free, needs no key, and allows web pages to read it directly,
+// so prices are fetched live when you open Should Know and every minute after.
+// Changes are measured against the morning prices the robot records each day.
+const LIVE_URL = (sym) => `https://api.gold-api.com/price/${sym}`;
+const live = {};            // symbol -> { price, at }
+let liveTimer = null;
+
+/** Numbers for one metal, using the live price if we have one. */
+function metalView(m) {
+  const hist = (m.history || []).slice();
+  const today = todayET();
+  const lv = live[m.symbol];
+  let price, isLive = false, at = null;
+  if (lv) { price = lv.price; isLive = true; at = lv.at; }
+  else if (m.price) { price = m.price.price; }
+  else return null;
+  // Series for the chart: past mornings + today's (live) price as the last point.
+  const series = hist.filter((h) => h[0] !== today).concat([[today, price]]).slice(-30);
+  const before = hist.filter((h) => h[0] < today);
+  const yesterday = before.length ? before[before.length - 1] : null;
+  const weekAgoDate = new Date(Date.now() - 7 * 864e5).toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  const weekRows = before.filter((h) => h[0] <= weekAgoDate);
+  const weekAgo = weekRows.length ? weekRows[weekRows.length - 1] : null;
+  const change = (old) => old ? { abs: price - old[1], pct: (price / old[1] - 1) * 100 } : null;
+  return { price, isLive, at, series, day: change(yesterday), week: change(weekAgo) };
+}
+
+/** Big price tile: label, value, change since yesterday and this week, chart, and a table view. */
 function priceTile(m) {
-  const p = m.price;
-  if (!p) return el("p", { class: "notice" }, `${m.name} price unavailable this morning.`);
-  // The robot records one price per morning, so changes and the chart fill in over time.
-  const days = p.series.length;
-  return el("div", { class: "tile" },
+  const v = metalView(m);
+  if (!v) return el("p", { class: "notice", id: `tile-${m.id}` }, `${m.name} price unavailable right now.`);
+  const days = v.series.length;
+  const status = v.isLive
+    ? `● Live · updated ${new Date(v.at).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })} · gold-api.com`
+    : `Morning price (couldn't get a live price) · gold-api.com`;
+  return el("div", { class: "tile", id: `tile-${m.id}` },
     el("div", { class: "tile-label" }, `${m.name} · ${m.unit}`),
-    el("div", { class: "tile-value" }, money(p.price)),
+    el("div", { class: "tile-value" }, money(v.price)),
     el("div", { class: "tile-delta" },
-      el("span", {}, p.day_pct == null ? "Daily change starts tomorrow"
-        : `${pct(p.day_pct)} (${p.day >= 0 ? "+" : "−"}${money(Math.abs(p.day), p.price)}) since yesterday`),
-      el("span", {}, p.week_pct == null ? "" : `${pct(p.week_pct)} this week`)),
-    days >= 3 ? sparkline(p.series, m.name)
+      el("span", {}, v.day ? `${pct(v.day.pct)} (${v.day.abs >= 0 ? "+" : "−"}${money(Math.abs(v.day.abs), v.price)}) since yesterday morning`
+                           : "Daily change starts tomorrow"),
+      el("span", {}, v.week ? `${pct(v.week.pct)} this week` : "")),
+    days >= 3 ? sparkline(v.series, m.name)
       : el("div", { class: "tile-foot" }, "The 30-day chart fills in as each morning's price is recorded."),
-    el("div", { class: "tile-foot" }, `${days >= 3 ? `Last ${days} mornings · ` : ""}recorded ${new Date(p.asof + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" })} · ${p.source}`),
-    el("details", { class: "tile-table" }, el("summary", {}, "Show the numbers"),
-      el("table", { class: "health" }, p.series.slice().reverse().map(([d, v]) =>
-        el("tr", {}, el("td", {}, shortDate(d)), el("td", {}, money(v))))))
+    el("div", { class: `tile-foot${v.isLive ? " live" : ""}` }, status),
+    days >= 2 ? el("details", { class: "tile-table" }, el("summary", {}, "Show the numbers"),
+      el("table", { class: "health" }, v.series.slice().reverse().map(([d, p]) =>
+        el("tr", {}, el("td", {}, shortDate(d)), el("td", {}, money(p)))))) : null
   );
 }
+
+function otherMetalsTable(metals) {
+  return el("table", { class: "quotes", id: "other-metals" }, metals.map((m) => {
+    const v = metalView(m);
+    return el("tr", {}, el("td", {}, m.name, el("span", { class: "unit" }, ` ${m.unit}`)),
+      el("td", { class: "num" }, v ? money(v.price) : "—"),
+      el("td", { class: "num" }, v && v.day ? pct(v.day.pct) : "—"));
+  }));
+}
+
+/** Fetch live prices, then redraw just the price tiles and the metals table. */
+async function refreshLive(d) {
+  await Promise.all(d.metals.map(async (m) => {
+    try {
+      const r = await fetch(LIVE_URL(m.symbol), { cache: "no-store" });
+      if (!r.ok) return;
+      const j = await r.json();
+      if (typeof j.price === "number") live[m.symbol] = { price: j.price, at: Date.now() };
+    } catch (e) { /* offline: keep the morning price */ }
+  }));
+  if (currentTab !== "know") return;
+  for (const m of d.metals) {
+    const old = document.getElementById(`tile-${m.id}`);
+    if (old) old.replaceWith(priceTile(m));
+  }
+  const table = document.getElementById("other-metals");
+  if (table) table.replaceWith(otherMetalsTable(d.metals.filter((m) => !["gold", "silver"].includes(m.id))));
+}
+
+function startLive(d) {
+  stopLive();
+  refreshLive(d);
+  liveTimer = setInterval(() => {
+    if (currentTab === "know" && document.visibilityState === "visible") refreshLive(d);
+  }, 60000);
+}
+function stopLive() { if (liveTimer) clearInterval(liveTimer); liveTimer = null; }
 
 async function renderKnow() {
   content.replaceChildren(el("p", { class: "notice" }, "Loading…"));
@@ -445,11 +513,8 @@ async function renderKnow() {
   }
 
   nodes.push(el("h2", { class: "section-title" }, "Other metals & minerals"));
-  const others = d.metals.filter((m) => !["gold", "silver"].includes(m.id) && m.price);
-  if (others.length) nodes.push(el("table", { class: "quotes" }, others.map((m) =>
-    el("tr", {}, el("td", {}, m.name, el("span", { class: "unit" }, ` ${m.unit}`)),
-      el("td", { class: "num" }, money(m.price.price)),
-      el("td", { class: "num" }, m.price.day_pct == null ? "—" : pct(m.price.day_pct))))));
+  const others = d.metals.filter((m) => !["gold", "silver"].includes(m.id));
+  if (others.length) nodes.push(otherMetalsTable(others));
   addItems(d.other_metals_headlines);
 
   nodes.push(el("h2", { class: "section-title" }, "Economy & the Fed"));
@@ -478,10 +543,11 @@ async function renderKnow() {
       el("td", { class: "num" }, ix.is_yield ? `${ix.day > 0 ? "▲" : ix.day < 0 ? "▼" : "■"} ${Math.abs(ix.day).toFixed(2)} pts` : pct(ix.day_pct))))));
   addItems(d.markets_headlines);
 
-  nodes.push(caughtUp("Prices and headlines refresh tomorrow at 6 AM."));
+  nodes.push(caughtUp("Prices update live while you're here. New headlines tomorrow at 6 AM."));
   content.replaceChildren(...nodes);
   currentItems = items;
   updateProgress();
+  startLive(d);
 }
 
 // ---------- Tabs not built yet ----------
@@ -576,6 +642,7 @@ window.addEventListener("hashchange", () => {
 // When you come back to the app later, refresh the current tab.
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "visible" && currentTab === "news") renderNews();
+  if (document.visibilityState === "visible" && currentTab === "know") renderKnow();
 });
 
 // Offline support (lets it open even with no signal).
