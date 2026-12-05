@@ -98,6 +98,7 @@ table.res tr.me td{background:#fff3b0}
 .keys{font-size:13px;background:rgba(12,34,84,.35);border-radius:12px;padding:8px 14px;line-height:1.6;margin-top:10px;text-align:center}
 @media (max-height:520px){table.res td,table.res th{padding:3px 10px;font-size:13px}h2{font-size:22px;margin-bottom:4px}.btn{padding:9px 16px;font-size:15px;min-width:120px}.card{padding:8px 10px}.card small{font-size:11px}}
 #sResults.podium{background:none !important;align-items:flex-end}
+@media (max-height:520px){#sCar{align-items:flex-start;justify-content:safe center}#sCar h2{margin:0 0 2px}#carStrip .chip{width:32px;height:32px}#carStrip{gap:5px;margin:3px 0}#sCar h2,#sCar .row{align-self:flex-start}#carStrip{max-width:60vw;flex-wrap:wrap;justify-content:flex-start}#carInfo{min-width:0;width:min(330px,46vw);padding:8px 12px}}
 #sResults.podium table.res{min-width:0;width:min(380px,46vw)}
 #sResults.podium .row{max-width:min(420px,48vw)}
 #loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;background:#7cc0f5;z-index:60}
@@ -141,6 +142,7 @@ table.res tr.me td{background:#fff3b0}
   <div class="row"><button class="btn" data-go="mode">Play</button></div>
   <div class="row" style="margin-top:6px">
     <button class="btn small" id="optQuality">Graphics: High</button>
+    <button class="btn small" id="optClass">Speed: Gale</button>
     <button class="btn small" id="optGas">Auto-gas: Off</button>
   </div>
   <div class="keys" id="keysHelp">Drive: WASD / Arrows &nbsp;·&nbsp; Drift: Shift or Space &nbsp;·&nbsp; Item: E &nbsp;·&nbsp; Item backward: Q &nbsp;·&nbsp; Pause: P / Esc</div>
@@ -606,7 +608,7 @@ class Path {
   pad(s, d, w = 5, len = 8) { this.pads.push({ s, d, w, len }); return this; }
   ring(s, d = 0, h = 3) { this.rings.push({ s, d, h }); return this; }
   crystals(s, n = 4, spread = 0.75) { this.crystalRows.push({ s, n, spread }); return this; }
-  gust(s0, s1, dir, str = 13, speed = 18) { this.gusts.push({ s0, s1, dir, str, speed, phase: Math.random() * 100 }); return this; }
+  gust(s0, s1, dir, str = 8, speed = 12) { this.gusts.push({ s0, s1, dir, str, speed, phase: Math.random() * 100 }); return this; }
   platforms(s0, s1, count, amp, period) { this.platZones.push({ s0, s1, count, amp, period, list: [] }); return this; }
   railsOff(s0, s1, side = 0) { this.noRail.push({ s0, s1, side }); return this; } // side -1 left, 1 right, 0 both
   stick(s0, s1) { this.sticks.push({ s0, s1 }); return this; }
@@ -750,8 +752,8 @@ const TRACKS = [
       M.ramp(S(2, -30), 10, 0, 22, 2.2, 12).ring(S(2, -8), 0, 6);
       M.crystals(S(1, 10)).crystals(S(4, 0)).crystals(S(7, 0)).crystals(S(9, 15)).crystals(S(12, 20));
       // the big jump over the cloud gap
-      M.pad(S(8, -52), -6).pad(S(8, -52), 6).pad(S(8, -52), 0);
-      M.ramp(S(8, -14), 14, 0, 22, 3.6, 17).gap(S(8, 0.5), 28).ring(S(8, 14), 0, 7.5);
+      M.pad(S(8, -36), -6).pad(S(8, -36), 6).pad(S(8, -36), 0);
+      M.ramp(S(8, -14), 14, 0, 22, 3.6, 19).gap(S(8, 0.5), 28).ring(S(8, 14), 0, 7.5);
       M.ring(S(6, 0), -4, 3).ring(S(10, 30), 0, 3).ring(S(14, 0), 0, 3);
       M.railsOff(S(12, 10), S(13, 25), -1);
       M.pad(S(16, 5), 0);
@@ -796,7 +798,7 @@ const TRACKS = [
       M.pad(S(2), -3).pad(S(6), 3).pad(S(14), 0).pad(S(26), 0).pad(S(31, 20), -5).pad(S(31, 20), 5);
       M.crystals(S(3)).crystals(S(10)).crystals(S(16)).crystals(S(23)).crystals(S(28)).crystals(S(36, -5));
       M.ring(S(5), 0, 3).ring(S(13), 0, 3).ring(S(18), 0, 3).ring(S(22), 0, 3);
-      M.gust(S(7), S(12), -1, 12, 16).gust(S(15), S(21), -1, 14, -20).gust(S(31), S(33, -15), 1, 12, 22);
+      M.gust(S(7), S(12), -1, 7, 11).gust(S(15), S(21), -1, 8, -13).gust(S(31), S(33, -15), 1, 7, 14);
       M.railsOff(S(15), S(17, 10), -1);
       M.railsOff(S(33), S(34, 20), 0);
       M.ramp(S(4, -14), 10, 0, 15, 2, 11).ring(S(4, 6), 0, 6);
@@ -840,7 +842,7 @@ const TRACKS = [
       M.railsOff(S(25, 10), S(26, 10), -1);
       // risky rail-less shortcut across the big banked turn
       const B = makeBranch(M, S(17, 0), S(21, 6), 1, 0, -6, { w: 9, rails: false, chord: 0.75, name: 'shortcut' });
-      B.pad(B.L * 0.2, 0, 4).ramp(B.L * 0.48, 8, 0, 9, 2.2, 13).gap(B.L * 0.48 + 8.5, 14).ring(B.L * 0.48 + 15, 0, 6);
+      B.pad(B.L * 0.2, 0, 4).ramp(B.L * 0.48, 8, 0, 9, 2.2, 14).gap(B.L * 0.48 + 8.5, 14).ring(B.L * 0.48 + 15, 0, 6);
       // split path: floating platforms that rise and fall (faster with pads) vs the safe straight
       const A = makeBranch(M, S(21, -4), S(23, 4), -1, 25, 0, { w: 14, name: 'platforms' });
       A.platforms(A.L * 0.3, A.L * 0.72, 5, 1.5, 3.2);
@@ -1301,15 +1303,19 @@ function buildCarModel(def) {
 // ============================================================
 //  Car physics (track space or arena plane)
 // ============================================================
-const G = 38;
+const G = 27;
+const CLASSES = [{ id: 'breeze', name: 'Breeze', mul: 0.86, ai: 0.8 }, { id: 'gale', name: 'Gale', mul: 1, ai: 0.86 }, { id: 'storm', name: 'Storm', mul: 1.15, ai: 0.92 }];
+const curClass = () => CLASSES.find(c => c.id === settings.cc) || CLASSES[1];
 const ITEM_IDS = ['bolt', 'comet', 'mine', 'gust', 'well', 'hail', 'flare', 'jet', 'shield'];
 class Car {
   constructor(def, idx, isPlayer) {
     this.def = def; this.idx = idx; this.isPlayer = isPlayer;
     const st = def.stats;
-    this.maxV = 44 + st.speed * 2.6;
-    this.acc = 15 + st.accel * 5.5;
-    this.turn = 1.55 + st.handling * 0.17;
+    const cm = curClass().mul;
+    this.maxV = (28 + st.speed * 1.7) * cm;
+    this.acc = (11 + st.accel * 2.4) * (0.6 + 0.4 * cm);
+    this.turn = 1.3 + st.handling * 0.14;
+    this.draftT = 0;
     this.weight = 0.7 + st.weight * 0.15;
     this.obj = new THREE.Group();
     this.model = buildCarModel(def);
@@ -1425,10 +1431,11 @@ class Car {
     const stick = this.mode === 'track' && this.path.stickF[this.path.sIdx(this.s)];
     if (stick && !isNaN(gh)) { this.h = gh; this.vh = 0; this.air = false; this.airT = 0; return true; }
     if (!this.air) {
-      if (isNaN(gh)) { this.air = true; this.airT = 0; this.vh = Math.max(0, this.vhGround); this.trick.done = false; }
-      else if (gh < this.h - 0.45) {
+      if (isNaN(gh) || gh < this.h - 0.45) {
         this.air = true; this.airT = 0; this.trick.done = false;
-        this.vh = Math.max(this.vhGround, this.onRamp ? this.onRamp.power * (0.75 + 0.25 * clamp(this.v / this.maxV, 0, 1)) : 0);
+        let rr = this.onRamp;
+        if (!rr && this.mode === 'track' && this.h > 0.8) for (const r of this.path.ramps) if (this.s >= r.s0 && this.s <= r.s1 + 3) { rr = r; break; }
+        this.vh = Math.max(isNaN(gh) ? 0 : this.vhGround, this.vhGround, rr && this.v > 0 ? rr.power * (0.75 + 0.25 * clamp(this.v / this.maxV, 0, 1)) : 0);
         this.onRamp = null;
       } else if (gh > this.h + 1.9) {
         oldPos(); this.v *= -0.25; return true;
@@ -1760,7 +1767,7 @@ class Race {
           _v1.copy(c.pos).sub(car.pos);
           if (_v1.length() > 22) continue;
           let side = Math.sign(_v1.dot(car.right)); if (!side) side = Math.random() < 0.5 ? -1 : 1;
-          this.hit(c, 'push', car, null, _v2.copy(car.right).multiplyScalar(side * 34 / c.weight).addScaledVector(car.fwd, 4));
+          this.hit(c, 'push', car, null, _v2.copy(car.right).multiplyScalar(side * 24 / c.weight).addScaledVector(car.fwd, 4));
         }
         break;
       }
@@ -2007,7 +2014,7 @@ class AIDriver {
     this.driftHold -= dt;
     P.frame(car.s + la * 0.5, _af2);
     const kNear = _af2.k;
-    if (!car.drift.on && Math.abs(kMax) > 0.018 && Math.abs(kNear) > 0.01 && Math.sign(kNear) === Math.sign(kMax) && car.v > 30 && Math.random() < dt * 3 * this.skill) { inp.drift = true; inp.steer = Math.sign(kMax); this.driftHold = 0.4; this.driftBad = 0; }
+    if (!car.drift.on && Math.abs(kMax) > 0.018 && Math.abs(kNear) > 0.01 && Math.sign(kNear) === Math.sign(kMax) && car.v > car.maxV * 0.6 && Math.random() < dt * 3 * this.skill) { inp.drift = true; inp.steer = Math.sign(kMax); this.driftHold = 0.4; this.driftBad = 0; }
     else if (car.drift.on) {
       const dir = car.drift.dir, base = car.turn * clamp(car.v / 20, 0.1, 1);
       const wrong = yawNeed * dir < 0.45 * base;
@@ -2079,6 +2086,8 @@ class AIDriver {
   }
 }
 const _af = mkFrame(), _af2 = mkFrame();
+const _slA = new THREE.Vector3(), _slB = new THREE.Vector3();
+const recKey = () => '_v2_' + curClass().id;
 
 // ============================================================
 //  Input
@@ -2215,7 +2224,7 @@ const game = {
   buildTrackScreen() {
     const list = $('trackList'); list.innerHTML = '';
     TRACKS.forEach((t, i) => {
-      const best = store.get('best_' + t.id, null), rush = store.get('rush_' + t.id, null);
+      const best = store.get('best_' + t.id + recKey(), null), rush = store.get('rush_' + t.id + recKey(), null);
       const c = document.createElement('div'); c.className = 'card';
       let extra = '';
       if (this.mode === 'rush') extra = rush ? `Best rush: ${(rush / 1000).toFixed(2)} km` : 'No rush record yet';
@@ -2244,7 +2253,7 @@ const game = {
   startRace() {
     this.cleanup();
     this.show(null);
-    showroom.visible = false;
+    showroom.visible = false; if (camera.view && camera.view.enabled) camera.clearViewOffset();
     const mode = this.mode, arena = mode === 'battle';
     const solo = mode === 'tt' || mode === 'rush';
     const def = TRACKS[this.trackIdx];
@@ -2264,7 +2273,7 @@ const game = {
       others.forEach((ci, k) => cars.push(new Car(CARS[ci], k + 1, false)));
     }
     for (const c of cars) scene.add(c.obj);
-    this.ais = cars.filter(c => !c.isPlayer).map((c, k) => new AIDriver(c, 0.86 + (k / 6) * 0.14 * (Math.random() * 0.5 + 0.5)));
+    this.ais = cars.filter(c => !c.isPlayer).map((c, k) => new AIDriver(c, curClass().ai + (k / 6) * 0.14 * (Math.random() * 0.5 + 0.5)));
     this.autopilot = new AIDriver(player, 1);
     const race = new Race({ mode, track, cars, player, laps: mode === 'rush' ? Infinity : 3 });
     this.race = race; this.player = player;
@@ -2284,7 +2293,7 @@ const game = {
     // time trial ghost
     this.ghost = null; this.ghostRec = [];
     if (mode === 'tt') {
-      const g = store.get('ghost_' + def.id, null);
+      const g = store.get('ghost_' + def.id + recKey(), null);
       if (g && g.frames && g.frames.length > 14) {
         this.ghost = g;
         const m = buildCarModel(CARS[g.car] || CARS[0]);
@@ -2364,6 +2373,27 @@ const game = {
   sub(t, dur = 1.5) { $('hSub').textContent = t; this.subT = dur; },
   shake(a) { cam.shake = Math.max(cam.shake, a); },
   hitFlash() { const f = $('hitflash'); f.style.transition = 'none'; f.style.opacity = 1; requestAnimationFrame(() => { f.style.transition = 'opacity .5s'; f.style.opacity = 0; }); },
+  slipstream(dt) {
+    const race = this.race;
+    if (race.mode === 'battle' || race.mode === 'tt') return;
+    for (const c of race.cars) {
+      if (c.mode !== 'track' || c.air || c.falling || c.respawnT > 0 || c.finished || c.v < c.maxV * 0.55 || c.boostT > 0.2) { c.draftT = Math.max(0, c.draftT - dt * 2); continue; }
+      let near = null;
+      for (const o of race.cars) {
+        if (o === c || o.path !== c.path || o.falling || o.respawnT > 0) continue;
+        const gap = o.dist - c.dist;
+        if (gap > 2.5 && gap < 17 && Math.abs(o.d - c.d) < 2.3) { near = o; break; }
+      }
+      if (!near) { c.draftT = Math.max(0, c.draftT - dt * 1.5); continue; }
+      c.draftT += dt;
+      if (c.isPlayer && Math.random() < 0.7) {
+        _slA.copy(c.pos).addScaledVector(c.fwd, rand(3, 9)).addScaledVector(c.right, rand(-2.2, 2.2)).addScaledVector(c.up, rand(0.4, 2.2));
+        _slB.copy(c.fwd).multiplyScalar(-30);
+        particles.spawn(_slA, _slB, 0xeaf6ff, 0.35, 0.22, 0);
+      }
+      if (c.draftT > 1.2) { c.draftT = 0; c.boostT = Math.max(c.boostT, 1.1); if (c.isPlayer) this.sub('SLIPSTREAM!', 0.9); }
+    }
+  },
   flashBoost(level, text) { this.sub(text || ['', 'BOOST!', 'SUPER BOOST!', 'ULTRA BOOST!'][level] || 'BOOST!', 0.8); },
   togglePause() {
     if (this.state === 'paused') { this.state = this.prevState; this.show(null); }
@@ -2421,6 +2451,7 @@ const game = {
     this.pickups(dt);
     this.progress(dt);
     if (P.mode === 'track' && !P.falling) { const gs = P.path.gustAt(P.s + 25, race.time); if (gs && !this.gustWarn) this.sub(gs * 1 > 0 ? 'GUST  ⇢' : '⇠  GUST', 1.0); this.gustWarn = !!gs; }
+    this.slipstream(dt);
     race.updateProjs(dt);
     this.track.update(dt, race.time);
     this.updateGhost(dt);
@@ -2520,13 +2551,13 @@ const game = {
   },
   onPlayerLap(lt) {
     const race = this.race, def = TRACKS[this.trackIdx];
-    const best = store.get('best_' + def.id, null);
-    if (!best || lt < best) { store.set('best_' + def.id, lt); if (best) this.sub('NEW BEST LAP ' + fmtTime(lt), 2); }
+    const best = store.get('best_' + def.id + recKey(), null);
+    if (!best || lt < best) { store.set('best_' + def.id + recKey(), lt); if (best) this.sub('NEW BEST LAP ' + fmtTime(lt), 2); }
     if (race.mode === 'tt') {
-      const g = store.get('ghost_' + def.id, null);
+      const g = store.get('ghost_' + def.id + recKey(), null);
       if ((!g || lt < g.time) && this.ghostRec.length > 14) {
         const data = { time: lt, car: this.carIdx, frames: this.ghostRec };
-        store.set('ghost_' + def.id, data);
+        store.set('ghost_' + def.id + recKey(), data);
         if (!this.ghost) { this.ghost = data; const m = buildCarModel(CARS[this.carIdx]); m.traverse(o => { if (o.material) { o.material = o.material.clone(); o.material.transparent = true; o.material.opacity = 0.35; o.material.depthWrite = false; } }); this.ghostMesh = m; scene.add(m); }
         else this.ghost = data;
       }
@@ -2572,7 +2603,7 @@ const game = {
       cam.look.lerp(c.pos, 1 - Math.exp(-8 * dt));
       if (c.respawnT > 0) { _v1.copy(c.pos).addScaledVector(c.fwd, -9).addScaledVector(c.up, 4); cam.pos.lerp(_v1, 1 - Math.exp(-4 * dt)); cam.up.lerp(c.up, 1 - Math.exp(-4 * dt)).normalize(); }
     }
-    const fov = 68 + ratio * 13 + (c.boostT > 0 ? 7 : 0);
+    const fov = 68 + ratio * 10 + (c.boostT > 0 ? 7 : 0);
     cam.fov = damp(cam.fov, fov, 4, dt);
     camera.position.copy(cam.pos);
     if (cam.shake > 0) { camera.position.x += rand(-1, 1) * cam.shake; camera.position.y += rand(-1, 1) * cam.shake; camera.position.z += rand(-1, 1) * cam.shake; cam.shake = Math.max(0, cam.shake - dt * 1.8); }
@@ -2587,6 +2618,8 @@ const game = {
     camera.position.set(Math.cos(cam.orbit) * r, y, Math.sin(cam.orbit) * r);
     camera.up.set(0, 1, 0);
     camera.lookAt(0, pod ? 4.5 : 2.2, 0);
+    const shift = $('sCar').classList.contains('on') && innerHeight <= 520;
+    if (shift) { const vw = innerWidth, vh = innerHeight; if (!camera.view || !camera.view.enabled || camera.view.fullWidth !== vw || camera.view.fullHeight !== vh) camera.setViewOffset(vw, vh, -vw * 0.24, 0, vw, vh); } else if (camera.view && camera.view.enabled) camera.clearViewOffset();
     if (camera.fov !== 55) { camera.fov = 55; camera.updateProjectionMatrix(); }
     showCar.rotation.y += dt * 0.6;
     if (podiumGroup.visible) podiumGroup.children.forEach(o => { if (o.userData.spin) o.rotation.y += dt * 0.8; });
@@ -2595,7 +2628,7 @@ const game = {
   },
   speedLines(ratio, boost) {
     const W = fxCtx.canvas.width, H = fxCtx.canvas.height;
-    const amt = clamp((ratio - 0.78) * 3.5, 0, 1) + (boost ? 0.6 : 0);
+    const amt = clamp((ratio - 0.92) * 6, 0, 0.5) + (boost ? 0.6 : 0);
     if (amt <= 0.01) { if (fxDirty) { fxCtx.clearRect(0, 0, W, H); fxDirty = false; } return; }
     fxCtx.clearRect(0, 0, W, H); fxDirty = true;
     const cx = W / 2, cy = H * 0.45, R = Math.hypot(W, H) / 2;
@@ -2670,7 +2703,7 @@ const game = {
       html = `<table class="res"><tr><th>#</th><th>Car</th><th>Status</th></tr>` + rows.map(c => `<tr class="${c.isPlayer ? 'me' : ''}"><td>${c.place}</td><td>${sw(c)}${c.def.name}${c.isPlayer ? ' (you)' : ''}</td><td>${c.out ? 'out at ' + fmtTime(c.outTime).slice(0, -4) : c.orbs + ' orb' + (c.orbs === 1 ? '' : 's') + ' left'}</td></tr>`).join('') + '</table>';
       btns.push(['Fight again', () => this.startRace()], ['Main menu', () => this.goto('title')]);
     } else if (mode === 'rush') {
-      const km = Math.max(0, P.dist) / 1000, key = 'rush_' + TRACKS[this.trackIdx].id, best = store.get(key, 0);
+      const km = Math.max(0, P.dist) / 1000, key = 'rush_' + TRACKS[this.trackIdx].id + recKey(), best = store.get(key, 0);
       if (P.dist > best) store.set(key, P.dist);
       title = 'Boost Rush over';
       html = `<table class="res"><tr><th>Distance</th><th>Rings</th><th>Top multiplier</th><th>Record</th></tr><tr class="me"><td>${km.toFixed(2)} km</td><td>${race.rings}</td><td>x${P.rushMul.toFixed(2)}</td><td>${(Math.max(best, P.dist) / 1000).toFixed(2)} km${P.dist > best ? ' (new!)' : ''}</td></tr></table>`;
@@ -2706,7 +2739,7 @@ const game = {
     const standings = CARS.map(c => ({ c, pts: this.gp.pts.get(c.id) || 0 })).sort((a, b) => b.pts - a.pts);
     this.cleanup();
     this.state = 'podium';
-    showroom.visible = false;
+    showroom.visible = false; if (camera.view && camera.view.enabled) camera.clearViewOffset();
     scene.add(podiumGroup); podiumGroup.visible = true;
     const heights = [3.2, 2.2, 1.4], xs = [0, -6.5, 6.5];
     const padMat = new THREE.MeshLambertMaterial({ color: 0xffffff, emissive: 0x8899cc, emissiveIntensity: 0.35, flatShading: true });
@@ -2730,10 +2763,12 @@ const game = {
 //  Menu wiring
 // ============================================================
 function refreshOpts() {
+  $('optClass').textContent = 'Speed: ' + curClass().name;
   $('optQuality').textContent = 'Graphics: ' + (settings.quality === 'high' ? 'High' : 'Fast');
   $('optGas').textContent = 'Auto-gas: ' + (settings.autoGas ? 'On' : 'Off');
 }
 $('optQuality').onclick = () => { settings.quality = settings.quality === 'high' ? 'low' : 'high'; store.set('settings', settings); refreshOpts(); applyQuality(); };
+$('optClass').onclick = () => { const i = CLASSES.indexOf(curClass()); settings.cc = CLASSES[(i + 1) % CLASSES.length].id; store.set('settings', settings); refreshOpts(); };
 $('optGas').onclick = () => { settings.autoGas = !settings.autoGas; store.set('settings', settings); refreshOpts(); };
 for (const b of document.querySelectorAll('[data-go]')) b.onclick = () => {
   if (b.dataset.go === 'mode' && isTouch) { try { document.documentElement.requestFullscreen && document.documentElement.requestFullscreen().then(() => screen.orientation && screen.orientation.lock && screen.orientation.lock('landscape').catch(() => { })).catch(() => { }); } catch (e) { } }
