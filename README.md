@@ -13,6 +13,7 @@ A free GitHub "robot" (GitHub Actions) collects the news on a schedule.
 | `site/` | The app itself (what you see on your phone) |
 | `site/data/` | Today's edition, written by the robot. Don't edit by hand |
 | `state/history.json` | Everything already shown, so nothing repeats |
+| `site/sky-kart/index.html` | *Cumulus Cup*, a separate sky kart-racing game (one self-contained file, Three.js from a CDN). Served at `/sky-kart/` on the Pages site |
 
 ## Common tasks
 - **Add or remove a feed / block an outlet:** open `sources.yaml` on GitHub → pencil icon ✏️ → edit → **Commit changes**.
