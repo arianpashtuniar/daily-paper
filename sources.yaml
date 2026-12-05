@@ -396,7 +396,8 @@ opportunities:
   skip_titles: [.xlsx, .pdf, .docx, .doc, Scope of Services, RFP, RFQ, NOFO, Request for, Notice of,
                 Bid, Bids, Minutes, Agenda, Resolution, Ordinance, Events for, PRESIDENT ELECT, Board meeting,
                 John Wayne, Sample, Form, Cycle, Timeline, enforcement, crackdown, Democrat, Republican,
-                candidate, campaign for, Launches Senate, Launches Congressional, Launches Campaign]
+                candidate, campaign for, Launches Senate, Launches Congressional, Launches Campaign,
+                Approve, Approves, Approved, Secure, Secures, Dashboard, Award to, Awards, Shared Service]
 
   # Local sections (jobs, events, classes) only trust these outlets for town names,
   # because Clifton, Wayne, Little Falls etc. also exist in other states.
