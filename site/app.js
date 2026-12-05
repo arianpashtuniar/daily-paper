@@ -71,7 +71,7 @@ let currentItems = [];   // items on the screen, for the progress bar
 const TABS = {
   news: renderNews,
   interesting: renderInteresting,
-  know: () => renderComingSoon("Should Know", "Money basics, gold & silver, the Fed, and the calendar."),
+  know: renderKnow,
   opps: () => renderComingSoon("Opportunities", "Jobs, apprenticeships, free classes, events and new programs."),
   saved: renderSaved,
   sources: renderSources,
@@ -320,6 +320,160 @@ async function renderNews() {
   nodes.push(el("a", { class: "footer-link", href: "#sources", onclick: (e) => { e.preventDefault(); showTab("sources"); } },
     "Sources & which feeds are working →"));
 
+  content.replaceChildren(...nodes);
+  currentItems = items;
+  updateProgress();
+}
+
+// ---------- Tab 3: Should Know ----------
+
+/** $2,650.40 (or $4.512 for cheap things like copper). */
+function money(v, scale = v) {
+  return "$" + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: scale < 10 ? 3 : 2 });
+}
+/** "▲ 0.47%" / "▼ 1.20%" — the arrow carries direction, so it never relies on color. */
+function pct(v) {
+  return `${v > 0 ? "▲" : v < 0 ? "▼" : "■"} ${Math.abs(v).toFixed(2)}%`;
+}
+function shortDate(iso) {
+  return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+}
+
+/**
+ * 30-day price line. One series, so no legend (the tile's title names it).
+ * Muted line, today's point in the accent color. Touch or hover anywhere on it
+ * to see that day's date and price.
+ */
+function sparkline(series, name) {
+  const W = 320, H = 70, PAD = 6;
+  const vals = series.map((p) => p[1]);
+  const lo = Math.min(...vals), hi = Math.max(...vals);
+  const x = (i) => PAD + (i * (W - 2 * PAD)) / (series.length - 1);
+  const y = (v) => H - PAD - ((v - lo) / (hi - lo || 1)) * (H - 2 * PAD);
+  const NS = "http://www.w3.org/2000/svg";
+  const svgEl = (tag, attrs) => {
+    const n = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    return n;
+  };
+  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, class: "spark", role: "img",
+    "aria-label": `${name} price, last ${series.length} trading days, from ${money(vals[0])} to ${money(vals[vals.length - 1])}` });
+  svg.append(svgEl("polyline", { points: series.map((p, i) => `${x(i)},${y(p[1])}`).join(" "), class: "spark-line" }));
+  const last = series.length - 1;
+  svg.append(svgEl("circle", { cx: x(last), cy: y(vals[last]), r: 4, class: "spark-now" }));
+  // Hover / touch layer
+  const guide = svgEl("line", { y1: 0, y2: H, class: "spark-guide", visibility: "hidden" });
+  const dot = svgEl("circle", { r: 4, class: "spark-hover", visibility: "hidden" });
+  svg.append(guide, dot);
+  const tip = el("div", { class: "spark-tip", hidden: true });
+  const wrap = el("div", { class: "spark-wrap" }, svg, tip);
+  const show = (evt) => {
+    const box = svg.getBoundingClientRect();
+    const px = ((evt.clientX - box.left) / box.width) * W;
+    const i = Math.max(0, Math.min(last, Math.round(((px - PAD) / (W - 2 * PAD)) * last)));
+    guide.setAttribute("x1", x(i)); guide.setAttribute("x2", x(i)); guide.setAttribute("visibility", "visible");
+    dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(vals[i])); dot.setAttribute("visibility", "visible");
+    tip.textContent = `${shortDate(series[i][0])} · ${money(vals[i])}`;
+    tip.hidden = false;
+    tip.style.left = `${Math.min(Math.max((x(i) / W) * 100, 15), 85)}%`;
+  };
+  const hide = () => { guide.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); tip.hidden = true; };
+  svg.addEventListener("pointermove", show);
+  svg.addEventListener("pointerdown", show);
+  svg.addEventListener("pointerleave", hide);
+  return wrap;
+}
+
+/** Big price tile: label, value, today's and this week's change, chart, and a table view. */
+function priceTile(m) {
+  const p = m.price;
+  if (!p) return el("p", { class: "notice" }, `${m.name} price unavailable this morning.`);
+  return el("div", { class: "tile" },
+    el("div", { class: "tile-label" }, `${m.name} · ${m.unit}`),
+    el("div", { class: "tile-value" }, money(p.price)),
+    el("div", { class: "tile-delta" },
+      el("span", {}, `${pct(p.day_pct)} (${p.day >= 0 ? "+" : "−"}${money(Math.abs(p.day), p.price)}) today`),
+      el("span", {}, `${pct(p.week_pct)} this week`)),
+    sparkline(p.series, m.name),
+    el("div", { class: "tile-foot" }, `Last 30 trading days · as of ${shortDate(p.asof)} · ${p.source}`),
+    el("details", { class: "tile-table" }, el("summary", {}, "Show the numbers"),
+      el("table", { class: "health" }, p.series.slice().reverse().map(([d, v]) =>
+        el("tr", {}, el("td", {}, shortDate(d)), el("td", {}, money(v))))))
+  );
+}
+
+async function renderKnow() {
+  content.replaceChildren(el("p", { class: "notice" }, "Loading…"));
+  let d;
+  try { d = await getJSON("data/know.json"); }
+  catch (e) { content.replaceChildren(el("p", { class: "notice" }, "Should Know arrives with the 6 AM edition.")); return; }
+  if (currentTab !== "know") return;
+
+  const items = [];
+  const nodes = [];
+  const addItems = (list, opts = {}) => {
+    if (!list || !list.length) { nodes.push(el("p", { class: "section-empty" }, "No new headlines today.")); return; }
+    for (const it of list) {
+      const c = articleCard(it, "know");
+      if (opts.topic && it.topic) c.prepend(el("div", { class: "topic" }, it.topic));
+      nodes.push(c); items.push(it);
+    }
+  };
+
+  if (d.edition !== todayET()) nodes.push(el("p", { class: "notice" }, "This is the most recent edition. Today's arrives after 6 AM."));
+
+  // Part A
+  nodes.push(el("h2", { class: "section-title" }, "Good to know"));
+  addItems(d.general, { topic: true });
+
+  // Part B
+  nodes.push(el("h2", { class: "section-title big" }, "Money & Markets"));
+  nodes.push(el("p", { class: "disclaimer" },
+    "ⓘ Information only — not financial advice. Nothing here suggests buying or selling anything."));
+
+  const metal = (id) => d.metals.find((m) => m.id === id);
+  for (const id of ["gold", "silver"]) {
+    const m = metal(id);
+    if (!m) continue;
+    nodes.push(el("h2", { class: "section-title" }, m.name));
+    nodes.push(priceTile(m));
+    addItems(m.headlines);
+  }
+
+  nodes.push(el("h2", { class: "section-title" }, "Other metals & minerals"));
+  const others = d.metals.filter((m) => !["gold", "silver"].includes(m.id) && m.price);
+  if (others.length) nodes.push(el("table", { class: "quotes" }, others.map((m) =>
+    el("tr", {}, el("td", {}, m.name, el("span", { class: "unit" }, ` ${m.unit}`)),
+      el("td", { class: "num" }, money(m.price.price)),
+      el("td", { class: "num" }, pct(m.price.day_pct))))));
+  addItems(d.other_metals_headlines);
+
+  nodes.push(el("h2", { class: "section-title" }, "Economy & the Fed"));
+  if (d.economy_numbers.length) nodes.push(el("div", { class: "kpis" }, d.economy_numbers.map((n) =>
+    el("div", { class: "kpi" },
+      el("div", { class: "tile-label" }, n.name),
+      el("div", { class: "kpi-value" }, `${n.value}${n.suffix}`),
+      el("div", { class: "tile-foot" }, `as of ${new Date(n.asof + "T12:00:00").toLocaleDateString("en-US", { month: "short", year: "numeric" })}`)))));
+  addItems(d.economy_headlines);
+
+  nodes.push(el("h2", { class: "section-title" }, "Upcoming calendar"));
+  nodes.push(el("ul", { class: "cal" }, d.calendar.map((c) =>
+    el("li", {},
+      el("div", { class: "cal-date" }, c.date === todayET() ? "Today" : c.date
+        ? new Date(c.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })
+        : "—"),
+      el("div", {}, el("a", { href: c.url, target: "_blank", rel: "noopener" }, c.label),
+        el("div", { class: "tile-foot" }, c.note))))));
+
+  nodes.push(el("h2", { class: "section-title" }, "Broader markets"));
+  nodes.push(el("p", { class: "section-empty" }, "Brief context: yesterday's close and daily move."));
+  if (d.indices.length) nodes.push(el("table", { class: "quotes" }, d.indices.map((ix) =>
+    el("tr", {}, el("td", {}, ix.name),
+      el("td", { class: "num" }, ix.is_yield ? `${ix.price.toFixed(2)}%`
+        : ix.price.toLocaleString("en-US", { maximumFractionDigits: 0 })),
+      el("td", { class: "num" }, ix.is_yield ? `${ix.day >= 0 ? "▲" : "▼"} ${Math.abs(ix.day).toFixed(2)} pts` : pct(ix.day_pct))))));
+
+  nodes.push(caughtUp("Prices and headlines refresh tomorrow at 6 AM."));
   content.replaceChildren(...nodes);
   currentItems = items;
   updateProgress();

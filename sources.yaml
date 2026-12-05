@@ -289,3 +289,108 @@ interesting:
       url: https://knowablemagazine.org/rss
     - name: Hackaday
       url: https://hackaday.com/blog/feed/
+
+
+# ---------------------------------------------------------------------
+# SHOULD KNOW TAB
+# Part A: one item per topic (about 5 a day), newest one you haven't seen.
+# Part B: Money & Markets. Prices come from free public data (no key).
+# This tab is information only — never financial advice.
+# ---------------------------------------------------------------------
+should_know:
+  general:
+    - topic: Money basics
+      feeds:
+        - name: NerdWallet
+          url: https://www.nerdwallet.com/blog/feed/
+        - name: CFPB
+          url: https://www.consumerfinance.gov/about-us/blog/feed/
+    - topic: Taxes
+      feeds:
+        - name: IRS (via Google News)
+          url: https://news.google.com/rss/search?q=site:irs.gov+when:14d&hl=en-US&gl=US&ceid=US:en
+        - name: Tax news (via Google News)
+          url: https://news.google.com/rss/search?q=(%22tax+refund%22+OR+%22tax+filing%22+OR+%22tax+credit%22+OR+IRS)+when:3d&hl=en-US&gl=US&ceid=US:en
+    - topic: Consumer rights
+      feeds:
+        - name: FTC Consumer Alerts
+          url: https://consumer.ftc.gov/consumer-alerts/feed
+        - name: CFPB Newsroom
+          url: https://www.consumerfinance.gov/about-us/newsroom/feed/
+        - name: NJ Consumer Affairs (via Google News)
+          url: https://news.google.com/rss/search?q=%22Division+of+Consumer+Affairs%22+%22New+Jersey%22+when:14d&hl=en-US&gl=US&ceid=US:en
+    - topic: AI developments
+      feeds:
+        - name: MIT Technology Review
+          url: https://www.technologyreview.com/topic/artificial-intelligence/feed
+        - name: Ars Technica AI
+          url: https://arstechnica.com/ai/feed/
+    - topic: NJ laws that affect you
+      feeds:
+        - name: New Jersey Monitor
+          url: https://newjerseymonitor.com/feed/
+        - name: NJ laws (via Google News)
+          url: https://news.google.com/rss/search?q=%22New+Jersey%22+(law+OR+bill+OR+%22signed%22)+(students+OR+%22minimum+wage%22+OR+tenants+OR+renters+OR+%22young+adults%22+OR+drivers+OR+college+OR+workers)+when:7d&hl=en-US&gl=US&ceid=US:en
+      # Only keep NJ Monitor stories that are about laws/rules:
+      must_mention: [law, bill, signed, rule, regulation, legislation, Assembly, Senate, budget, minimum wage, tuition, tenant, renters, license]
+
+  # Prices: Yahoo Finance's free public chart data (no key).
+  # Gold/silver/platinum/copper use the futures price, which tracks spot closely.
+  metals:
+    - id: gold
+      name: Gold
+      symbol: GC=F
+      unit: per troy ounce
+      headlines: https://news.google.com/rss/search?q=%22gold+prices%22+OR+%22gold+price%22+when:2d&hl=en-US&gl=US&ceid=US:en
+    - id: silver
+      name: Silver
+      symbol: SI=F
+      unit: per troy ounce
+      headlines: https://news.google.com/rss/search?q=%22silver+prices%22+OR+%22silver+price%22+when:3d&hl=en-US&gl=US&ceid=US:en
+    - id: platinum
+      name: Platinum
+      symbol: PL=F
+      unit: per troy ounce
+    - id: copper
+      name: Copper
+      symbol: HG=F
+      unit: per pound
+
+  other_metals_headlines:
+    - name: Metals & minerals (via Google News)
+      url: https://news.google.com/rss/search?q=(platinum+OR+copper+OR+lithium+OR+palladium+OR+%22rare+earth%22+OR+nickel)+(price+OR+prices+OR+supply+OR+mine)+when:3d&hl=en-US&gl=US&ceid=US:en
+    - name: MINING.COM
+      url: https://www.mining.com/feed/
+
+  economy_headlines:
+    - name: Economy & the Fed (via Google News)
+      url: https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+%22interest+rates%22+OR+inflation+OR+%22jobs+report%22+OR+CPI)+(site:apnews.com+OR+site:reuters.com+OR+site:cnbc.com+OR+site:npr.org)+when:2d&hl=en-US&gl=US&ceid=US:en
+    - name: Federal Reserve press releases
+      url: https://www.federalreserve.gov/feeds/press_all.xml
+
+  # Key numbers from FRED (St. Louis Fed), free, no key.
+  economy_numbers:
+    - id: DFEDTARU
+      name: Fed interest rate (upper target)
+      kind: level
+      suffix: "%"
+    - id: CPIAUCSL
+      name: Inflation (prices vs. a year ago)
+      kind: yoy
+      suffix: "%"
+    - id: UNRATE
+      name: Unemployment rate
+      kind: level
+      suffix: "%"
+
+  # Broader markets: brief context only.
+  indices:
+    - name: S&P 500
+      symbol: ^GSPC
+    - name: Dow
+      symbol: ^DJI
+    - name: Nasdaq
+      symbol: ^IXIC
+    - name: 10-year Treasury yield
+      symbol: ^TNX
+      is_yield: true

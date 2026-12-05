@@ -3,7 +3,7 @@
    newest version of the app and the news; the saved copy is only used
    when there's no connection.
    Bump VERSION whenever app files change. */
-const VERSION = "v3";
+const VERSION = "v4";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest",
                "icons/icon-192.png", "icons/apple-touch-icon.png"];
 

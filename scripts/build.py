@@ -497,6 +497,11 @@ def build_morning(config, rules):
         interesting.build_interesting(config, rules, health)
     except Exception as exc:
         print(f"!! Interesting tab failed: {exc!r}")
+    import know
+    try:
+        know.build_know(config, rules, health)
+    except Exception as exc:
+        print(f"!! Should Know tab failed: {exc!r}")
 
     save_json(HEALTH_FILE, dict(checked=now_eastern().isoformat(timespec="minutes"), feeds=health))
     total = sum(len(v) for v in picked.values())
