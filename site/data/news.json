@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-04",
  "generated": "2026-12-04T20:11-05:00",
- "updated": "2026-12-04T20:11-05:00",
+ "updated": "2026-12-04T20:13-05:00",
  "sections": [
   {
    "id": "world",
@@ -181,6 +181,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "ce706a28d5b9",
+     "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+     "desc": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+     "time": "2026-12-05T00:20:47+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlZlZlBEREtaa2tua0h6QzFDYndZcVVVcHl3NThMLU9wSlZobHZEZ0NKSWp4ZkFSVk5mMlNWanVhOGNndlFYel9SbFBCT084MlJjTktVamVRbUdYbFY3YWpzR1BaREdFcklfWDM5bklGZllneWVIVmdJcnpIRXBhblh4THhwS1RBV0dQS3N5ZXBQQQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRERwRHRDZnlyTUtHMjlCT3B0YjNxaktUQW1Ua2o3dktKazZzMjk5bEx4clc5Y0lmUjdKdGFCbFlCTU9KZXhkZ21Yei1WYktabmRvU0hoU1hnM2ctcU1WRktfMXhIUkZ4YWlzOVp3Q2pUaVN2VFB3SEhuRlF2T0h1RFhKSFlUYkhiakIyS1g0bHJOcFdpQnlOeWpKajBKeXJkbjVYWnhZcmJsWHJ5cEpaeXJfa1hQeHJBalFMbmFlOXhrcHNydEhLMA?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:13-05:00"
+    },
+    {
+     "id": "358b169f8e0d",
+     "title": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat",
+     "desc": "",
+     "time": "2026-12-04T18:29:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalk1WUdSQ0FQTFlhN1VVaUlKVFB1dnkzaFB0UDZBT0daQkI5bGdUTnFqaVJid3c0S216ZFk1STdldUVkYkRBUVhKVmZ4cUk4SV9JQjJCdDN6VDVINTJJdHJWRTdQYTVoZEh0TVVpNFB5ZEZvVUlieUhIUnRsdFRDTk5xaERRb3Z6SnRFVmJsMVdBdlFRNWd5YUNaUDlSRk9y?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1VEcjRpYmZxWTE1aF9pQzVRUzJ5UXdFaGhIUVJncXRsWXpNMzl5RjB1bk94RUhKcUFCcXM2SGZxUkJNSWpfdzZEUVN2Q1ItWHlQYVlZQnA5b3BFbTRLT3ZiR3ljUnZTSGN5dmFGVmRYOE9ONVUxa19FVXF1Mzd5ZHdiUlpKQlhIT0EtVmtobDVRRV91MEVYbi1zdnBwSHc?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:13-05:00"
+    },
     {
      "id": "6bf00eed27ed",
      "title": "Army still mum on details as survivors gather for the execution of Fort Hood shooter Nidal Hasan",
