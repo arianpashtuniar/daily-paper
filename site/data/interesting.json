@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:16-05:00",
+ "generated": "2026-12-04T21:54-05:00",
  "has_key": true,
  "items": [
   {
@@ -49,15 +49,15 @@
    ]
   },
   {
-   "id": "a-977b13d55e77",
+   "id": "a-9c0527ec314e",
    "type": "article",
-   "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
-   "desc": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation.",
-   "time": "2026-12-04T14:00:01+00:00",
+   "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
+   "desc": "Elder - now Saint - Sophrony Sakharov founded the Monastery of St John the Baptist in Essex in the 1950s.",
+   "time": "2026-12-04T21:00:00+00:00",
    "links": [
     {
-     "outlet": "IEEE Spectrum",
-     "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+     "outlet": "Atlas Obscura",
+     "url": "https://www.atlasobscura.com/places/crypt-of-st-sophrony"
     }
    ]
   },
@@ -107,15 +107,15 @@
    ]
   },
   {
-   "id": "a-9c0527ec314e",
+   "id": "a-eb1f819a9930",
    "type": "article",
-   "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
-   "desc": "Elder - now Saint - Sophrony Sakharov founded the Monastery of St John the Baptist in Essex in the 1950s.",
-   "time": "2026-12-04T21:00:00+00:00",
+   "title": "When defects in cilia lead to disease",
+   "desc": "The tiny thread-like structures do key jobs in kidneys, lungs, heart valves and more — and are implicated in a growing number of disorders",
+   "time": "2026-12-02T00:00:02+00:00",
    "links": [
     {
-     "outlet": "Atlas Obscura",
-     "url": "https://www.atlasobscura.com/places/crypt-of-st-sophrony"
+     "outlet": "Knowable Magazine",
+     "url": "https://knowablemagazine.org/content/article/health-disease/2026/role-of-cilia-in-health-and-disease"
     }
    ]
   },
@@ -165,15 +165,15 @@
    ]
   },
   {
-   "id": "a-b7281faf2b13",
+   "id": "a-977b13d55e77",
    "type": "article",
-   "title": "A Better Spice",
-   "desc": "The daddy of all circuit analysis software is SPICE, which has its origins in research performed at the University of California, Berkeley, in the early 1970s.",
-   "time": "2026-12-05T00:00:06+00:00",
+   "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+   "desc": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation.",
+   "time": "2026-12-04T14:00:01+00:00",
    "links": [
     {
-     "outlet": "Hackaday",
-     "url": "https://hackaday.com/2026/12/04/a-better-spice/"
+     "outlet": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security"
     }
    ]
   },

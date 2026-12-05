@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:17-05:00",
+ "generated": "2026-12-04T21:54-05:00",
  "general": [
   {
    "id": "25ad2970073c",
@@ -17,15 +17,23 @@
    "topic": "Money basics"
   },
   {
-   "id": "f838739843bc",
-   "title": "Instructions for Form 1099-NEC. - IRS",
+   "id": "78e996c96af9",
+   "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
    "desc": "",
-   "time": "2026-12-05T01:27:32+00:00",
-   "outlets": 1,
+   "time": "2026-12-05T02:44:59+00:00",
+   "outlets": 44,
    "links": [
     {
      "outlet": "IRS (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iN0RCQXFUcHNnM0RaQnNLNk1UcWxPZUdMWHp0VUZ4RWlGS05BQWphdDJYNk1VWUlhQVVBVXRDa0FLU1ZYREk3c2dPY3Y?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDhjSWhCWmtnZ1UtWlhKWWo1ajhJSDlJODZXWHEtV3pISjJ5TlN1cy1qLTI0ZTA2WjlVR1dMV1JRTkJGV1N2VjhCOWpBQU5MV3hIOVkwY2p4SXA4VGdla0pSUWJjUU9UbU93akNuU25fMlduUUFXWTBJQ1J2dUQybmxSaXh2bmlSM3BIMXZoVUdfTk9xQ1hWYmJRWQ?oc=5"
+    },
+    {
+     "outlet": "Time Magazine",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdTlvNWhLc0xsc0hVRWhGeHVlbU1HVjQzZjl0dVVUNzM4QjdiLTJHeEYxaDMxQU9GOGprcVZlNXlDbzJUUENEOXV6WjI4WDlRcU1hbFhVNkNsYm1Odmh2bHlJSTRnU0tSWFNCMzhrTjVOaVR6ZGpXdXVTemY1YUoxdDdSS2RZTHpwejI3VGZ0VQ?oc=5"
+    },
+    {
+     "outlet": "Journal of Accountancy",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTZnbE9JUEdwYkRKOEFWMWt6VGQ5QmxEeWxsbUN2WGNOU3daUVhFakYtQzN5NFdKVEFIc05icGEzMjUwWkZSelhlaFVWQ1M1WnJaY0RTNDJwaWwtVHh5aFNELUI0NS1tTTlkSTZGTWRKZkRMWDNTMy1OMHpseXJuZnVyUjJNcGpuZUZRWTNWLVBIc3c4dW5JbFRaNTJqc2xHbzduTEpiOHFxUHI1SnBNVHBBTnlCX1QxLUl6Rw?oc=5"
     }
    ],
    "topic": "Taxes"
@@ -123,19 +131,6 @@
      ]
     },
     {
-     "id": "b111722e70eb",
-     "title": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand",
-     "desc": "",
-     "time": "2026-12-04T21:28:22+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlhtZnlXS19YdWdwMUVqMzl6RXB2RGVyQU5XN19CVzdwZDR6TWlPRGFoUHBEbTBhVDhNRk52cmFNbjlXeHZHQmNEMTJYZ3M3aUFSNU92dWlrSXo1ZFJoYTJhSmZUbWxEVzJ6VGZfNjlRTldJZzViSEVfNzJlUE4yOUwwQ05DUDJaNzVTd0I0cDF2emJjSVI5Q3F5MjNtYWxpbmRtbDkzRUhTY3Uwd1VWXzJR?oc=5"
-      }
-     ]
-    },
-    {
      "id": "71a8b7cf82f4",
      "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
      "desc": "",
@@ -145,6 +140,19 @@
       {
        "outlet": "Reuters",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "3989b5b21812",
+     "title": "EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say",
+     "desc": "",
+     "time": "2026-12-03T07:41:33+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHdVQ19PREV2WUUyNlR2TTBfM3hWbXhMTTNoSXRyMUJZNkJJMUdqd0Q5OHpiV1dGQ2xSWFVpVWpMaExpajFxZ3c3eGV4aHU4ZlBNYVdwMGJzNG1reE1oSnhoXy1OX0hvRmU2NTRCcTVxUW9pb3l3UDczeEZQUjhlVTY0dFhjUmZVVlVMVFVOVHBVLXg1ZW9pdWNCcXpfMHdxYkpnN3RKTmI2ZGRqRFNRbEtUSDcxN1BFVVdsS2FtUFpTWjQ?oc=5"
       }
      ]
     }
@@ -275,44 +283,23 @@
  ],
  "other_metals_headlines": [
   {
-   "id": "5cce176d7cec",
-   "title": "BHP and Lundin Approve $8.7 Billion Copper Mine in Argentina",
+   "id": "78f2f5247734",
+   "title": "Lundin, BHP green light US$8.7 billion copper mine",
    "desc": "Rising development costs have pushed up Vicuña’s initial price tag by 23%, with first production expected in late 2030.",
    "time": "2026-12-03T13:44:59+00:00",
    "outlets": 5,
    "links": [
     {
-     "outlet": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXpZd0hOcDk4Z3JwSHZVTzFsMlQzaEh1WGZHTE4yeEFIYVVxS0hlVmcxVmdiVjRlbkdqQ1RHX2NlZ2t4cDc2Y1ZNbC1ZeS02aXdHdDNpZWVlWmNPal9vZHVZZkUtVUFselJ1ajdrOE9YVFJmUjFtdlR3YWNQUi1VaUQtM2dDVHRFc0hackl5RFhURVVFd1F0TmVfaXQ3OExYSTVfcWZJUXhvNHBMQzJ1b2hjQQ?oc=5"
+     "outlet": "Resource World Magazine",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWlRSElycmtkNEQtQ2pSbldtUzh5T0FiS0pQdm1MLXppVndlTDlfcWZsLU95Ml9PZXlBZ015UkFWZlR3WUxUQjRyNDdCV1BaX0dlTHl2WGxJYWVzMjJxR2VyY0lISjlYVXpCTjBMcWRucVpIR05hYWhHWmJRaURfaQ?oc=5"
     },
     {
      "outlet": "Buenos Aires Times",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1JxV0I5VVNMMUg3bUpjTk8zeEFLY3dlM29tNFJ2RnFGX0N0b3Brd0c2dUZPZUtzbVR4R1RKdVgxRHdwY0tyeVNjM2NWaXhjWmJlRUxodFBPWmtLdWh3TmhCODI4dnJCWHpLczY2YXh0ZVlVQldIRnk2ZlN5cGhGYUxrM3Q0a3JFWFdFZjNweTdyZzNOalhlcUZ1Q1RSaFZSdGUtZtIBqgFBVV95cUxOSzRVMXhJRmpQdDZzX3lWUkpWUl8yRGZzS1hJdzFvMGUwVWx1U2tDMWxPV01GSER6QUhiMUE3RUVaLWc0WThJTGM5SFVhQ2RMa0F4VkZHbHR4N3RiMHJ3dDdiNUtET0QzZDNWVm84NFRwRVMtUFFKQklpZHVSazg4amxVTW5QWFBVTWVCR0hZdTJwRlJCN0wzLWUyUXp6blJiZTZiTDVyX0w1dw?oc=5"
     },
     {
-     "outlet": "Resource World Magazine",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWlRSElycmtkNEQtQ2pSbldtUzh5T0FiS0pQdm1MLXppVndlTDlfcWZsLU95Ml9PZXlBZ015UkFWZlR3WUxUQjRyNDdCV1BaX0dlTHl2WGxJYWVzMjJxR2VyY0lISjlYVXpCTjBMcWRucVpIR05hYWhHWmJRaURfaQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "928031db4a77",
-   "title": "Barrick Reports Attack at Pakistan’s Reko Diq Copper Mine",
-   "desc": "",
-   "time": "2026-12-05T01:52:30+00:00",
-   "outlets": 3,
-   "links": [
-    {
-     "outlet": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTV1U2lxLXdPM1A0VE54X19Ca0FEczM4YWNfZ2g5ejdaSjVELUI1WE9zZ2NNRERyQmJHbWlUdk9TNUx3V2I3MGJHbzBZMzU1b3VrT1BWYTB1b2VXOGltOTZXYjFXVVJhaVRLZk9uSVk0RFB0a2JEaGM0c3c5ajk3WFJYTGJCYlBwMGNpSG5yNWt0aHh2UDExNWs5alJ0VkdNNDJyRFFMV0hkSUU0VU5uLTkwRkdtQzBKOEdxVGF6R3NId2s?oc=5"
-    },
-    {
-     "outlet": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVNNNXFrSEV3ZGlIWk5LUG9pWEZpZllkMFU1Um0xVlVXVFhJV0d2SlpHUVhTZDUzaFVSQ0x2cUh2UUx5dllqeDljRmpBaTlITHk1WTB6anFHSERqZkx5ckU2RDFEVDBqSU9URW1lMUVRUXdBSG1EenI1WHBZOTFndzh3UlE3YnA3R1AzZmhB?oc=5"
-    },
-    {
-     "outlet": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1paY3B6QVhmcDV2emNKS1l3QUlsQWVYckF2SGJST25YNU5TUWlvWEhsR0FtWXduYnh3eU1KRnZaZmsxRDR4MUlSUkFmeTlOWGFLNnBDSHFWNkhtZEJSMnR5bVVGTDRfby1QRlF5SmJlbjJpVTFxeXM3MDBveUhfTFpTLXgtQldTLXJpOE5hWm1OYlZQOVY1c1E4dG13LXhN?oc=5"
+     "outlet": "Crude Oil Prices Today | OilPrice.com",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjJYdmNDT2R4WWhPejZ4TEVSeURLam13MUEyazZOZGpsYURiNDAwX1NGbXcxSGpKTHZ2UGI5dTA2aFVJUzA1bmt0ZnYzWjUxLTlOTXRPMWlvUFpvQmc2TnBoY2t1YkxGLVl3bGlDZ2kyUGxDSWpCQkZjM3JFdU5td2E4alFDWHZ3cmlZcmdPVmZBZEdUWUZ6TWQ1OFdvd9IBowFBVV95cUxPcU9DWWZVMng1WU9IRnJ6NzVRRU5RUXFJUXhvdlVnc0VJNWpEUnl2R21JQzhhb0duQ1dkcHd3eHV2UUI3TTY2YnlJLXExYTJJMExDdnNqWG1PUk5FdmNVWFc0eHJjcmNiSkJhMkR5dkFnY1o1R0FyS2NtTGVtX0J1NElCaHhkX3hRNTlaZVl2SjlkVHNmYUo1dW0tQ25vMVZOamtr?oc=5"
     }
    ]
   },
@@ -320,20 +307,25 @@
    "id": "421efea11621",
    "title": "Why BHP is investing in copper smelting as the West retreats",
    "desc": "",
-   "time": "2026-12-03T23:43:05+00:00",
+   "time": "2026-12-03T23:07:09+00:00",
    "outlets": 3,
    "links": [
     {
      "outlet": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFB6VUxwTFJIMkRjQXl4Y2Z5SDJteF9wUGRZM1NNOGU2bW9GMkxkcGFuWFVNX2w4ckVyMGpoUjBEVGhzcWRQZE1xd0J4WUlFa1NXWUVEbDBGTi1GSjA2cGpzaFFyV0lvWUhKWmZqM0JZOE1BQlRMSGw5eFZ1UWRUSENvVkRXcWtUNy1YOFVzNVo2REJsT2d6U1lrZUdvVU5vMHIzcFlVSDY?oc=5"
-    },
+    }
+   ]
+  },
+  {
+   "id": "a0bad5c4dcd5",
+   "title": "Militants attack Barrick Mining’s Reko Diq project in Pakistan",
+   "desc": "",
+   "time": "2026-12-05T01:52:30+00:00",
+   "outlets": 3,
+   "links": [
     {
-     "outlet": "Centre Daily Times",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzUVFfUFktcHNtYm8xa3JHTnVSa25fSGl6Q0ZjS0dHa3N6dHh1VC1XcWVRTnZwam5WNV94a0U5Y04tUFl4bm1jbEVsMy1kZTh2WE9LVkVPQUdIMkx1eFlRTEF2LWc4QklzWE1nWnNwcXM?oc=5"
-    },
-    {
-     "outlet": "Bellingham Herald",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zYmJsZHhlTjdmN0JZVW9aN3NRYlZuZUsxUmhYTWNqZWo4MGI5LVJlcXplYWpWa3ZORHRCTE9JbkJIY1FOQWlueHp3OV9SMldPd1VsR0VVRHJuTVV5NVVBZ09SRVd2eV9VZlBzcjBZdjhpLWh1dy1n?oc=5"
+     "outlet": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVNNNXFrSEV3ZGlIWk5LUG9pWEZpZllkMFU1Um0xVlVXVFhJV0d2SlpHUVhTZDUzaFVSQ0x2cUh2UUx5dllqeDljRmpBaTlITHk1WTB6anFHSERqZkx5ckU2RDFEVDBqSU9URW1lMUVRUXdBSG1EenI1WHBZOTFndzh3UlE3YnA3R1AzZmhB?oc=5"
     }
    ]
   }
@@ -387,15 +379,15 @@
    ]
   },
   {
-   "id": "aa587524362d",
-   "title": "Dollar drops after jobs report but set for weekly gain",
+   "id": "a52c57abf718",
+   "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines",
    "desc": "",
-   "time": "2026-12-04T19:50:01+00:00",
+   "time": "2026-12-04T21:47:00+00:00",
    "outlets": 1,
    "links": [
     {
-     "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5"
+     "outlet": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5"
     }
    ]
   }
@@ -419,19 +411,15 @@
    ]
   },
   {
-   "id": "8457b7dc7567",
-   "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+   "id": "acf0b26e379e",
+   "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
    "desc": "",
-   "time": "2026-12-04T09:13:38+00:00",
-   "outlets": 2,
+   "time": "2026-12-05T02:34:00+00:00",
+   "outlets": 1,
    "links": [
     {
-     "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5"
-    },
-    {
-     "outlet": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5"
+     "outlet": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmZJQ1NvQTdYUWdoZklxVXJaTUhpWkM1RDlOZ25rUlNQTzFCdjdMOGxETDVDN2o1bUV6aGtTcHpUZmZXTUJ6WHRScDFUVnhjZnFjelpJSTFDUnktMlZ0a1RuWGpYTDBrZmI2Y0xFcVUxZ0FHX29jV19sS0V2dy1pSVdqc0NDU3NwZ2F5VV9jYnZkN0N0MjFJY3FoUFdHbV9o?oc=5"
     }
    ]
   }

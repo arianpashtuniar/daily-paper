@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:17-05:00",
+ "generated": "2026-12-04T21:55-05:00",
  "sections": [
   {
    "id": "programs",
@@ -95,21 +95,6 @@
      ],
      "deadline": null,
      "new_week": false
-    },
-    {
-     "id": "1531441f41fb",
-     "title": "Passaic County Clerk Announces Refreshed Veteran ID Card Program",
-     "desc": "",
-     "time": "2026-11-10T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Passaic County, NJ",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UTkVTaHUtZUl0cHNmRUwtRldBbzQ1aXZVRUpOM0VFYUJsZmxvcWRlNktYMm1NdWlDNE9Famo0Qm1JamNoQ3Z3YlNGVjZ0VUo2NlFmYTREcGpNbmZ5VXBheHNTc05jVEh1dVlSbmJuZUJvWGds?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
     }
    ]
   },
@@ -136,7 +121,7 @@
      "id": "431faf052dde",
      "title": "Rutgers study reports employment and earnings gains for apprentices in nontraditional areas in N.J.",
      "desc": "",
-     "time": "2026-11-17T18:00:04+00:00",
+     "time": "2026-11-17T08:00:00+00:00",
      "outlets": 1,
      "links": [
       {
