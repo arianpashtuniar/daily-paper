@@ -250,7 +250,8 @@ def pick_articles(cfg, state, rules, health, checked):
                     continue
                 if published and datetime.now(timezone.utc) - published > timedelta(days=10):
                     continue
-                if rules.is_blocked(feed["name"], link) or build.mentions(title, rules.skip):
+                if rules.is_blocked(feed["name"], link) or rules.is_paywalled(feed["name"], link) \
+                        or build.mentions(title, rules.skip):
                     continue
                 items.append(dict(title=title, url=link, outlet=feed["name"], time=published,
                                   desc=build.first_sentence(e.get("summary") or e.get("description", ""))))

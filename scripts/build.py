@@ -170,6 +170,7 @@ class Rules:
         self.block = [str(b).lower().strip() for b in config.get("blocklist", [])]
         self.skip = config.get("news", {}).get("skip_keywords", []) or []
         self.trust = {k.lower(): v for k, v in (config.get("trust") or {}).items()}
+        self.paywall = [str(b).lower().strip() for b in config.get("paywalled", [])]
 
     def is_blocked(self, outlet, *urls):
         name = (outlet or "").lower()
@@ -177,6 +178,18 @@ class Rules:
         for rule in self.block:
             if "." in rule:  # looks like a web address
                 if any(d == rule or d.endswith("." + rule) for d in domains):
+                    return True
+            elif rule and rule in name:
+                return True
+        return False
+
+    def is_paywalled(self, outlet, url=""):
+        """True for outlets that usually lock articles behind a subscription."""
+        name = (outlet or "").lower()
+        domain = domain_of(url) if url else ""
+        for rule in self.paywall:
+            if "." in rule:
+                if domain == rule or domain.endswith("." + rule) or name == rule:
                     return True
             elif rule and rule in name:
                 return True
@@ -368,8 +381,13 @@ def summarize_story(story, rules, max_age):
     for a in sorted(arts, key=lambda a: -rules.trust_of(a["outlet"])):
         by_outlet.setdefault(a["outlet"].lower(), a)
     ranked = list(by_outlet.values())
-    lead = ranked[0]
-    desc = next((a["desc"] for a in ranked if a["desc"]), "")
+    # Paywalled outlets still count toward "how many outlets covered this", but
+    # we only link to ones you can read for free. No free link -> skip the story.
+    free = [a for a in ranked if not rules.is_paywalled(a["outlet"], a["url"])]
+    if not free:
+        return None
+    lead = free[0]
+    desc = next((a["desc"] for a in free if a["desc"]), "")
 
     # Which section does the story belong in?  The one most of its articles came from.
     sections = [a["section"] for a in arts]
@@ -390,7 +408,7 @@ def summarize_story(story, rules, max_age):
         relevant={a["relevant"] for a in arts if a["relevant"]},
         text=" ".join(a["title"] + " " + a["desc"] for a in arts),
         outlets=outlets,
-        links=[dict(outlet=a["outlet"], url=a["url"]) for a in ranked[:3]],
+        links=[dict(outlet=a["outlet"], url=a["url"]) for a in free[:3]],
         urls=[a["url"] for a in arts],
         words=story["words"],
         score=round(score, 2),

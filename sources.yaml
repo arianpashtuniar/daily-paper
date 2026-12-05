@@ -48,6 +48,72 @@ blocklist:
 
 
 # ---------------------------------------------------------------------
+# PAYWALLED — outlets that usually lock articles behind a subscription.
+# Their stories still count when judging how big a story is, but the app
+# only links to free outlets. A story with ONLY paywalled links is skipped.
+# Add or remove names/web addresses here (names are matched loosely).
+# ---------------------------------------------------------------------
+paywalled:
+  - The New York Times
+  - nytimes.com
+  - The Washington Post
+  - washingtonpost.com
+  - Wall Street Journal
+  - wsj.com
+  - Bloomberg
+  - bloomberg.com
+  - Barron's
+  - barrons.com
+  - Financial Times
+  - ft.com
+  - The Economist
+  - economist.com
+  - The Atlantic
+  - The New Yorker
+  - Business Insider
+  - businessinsider.com
+  - Seeking Alpha
+  - seekingalpha.com
+  - MarketWatch
+  - marketwatch.com
+  - Investor's Business Daily
+  - The Athletic
+  - WIRED
+  - wired.com
+  - Foreign Policy
+  - Foreign Affairs
+  - The Information
+  - Los Angeles Times
+  - Boston Globe
+  - Chicago Tribune
+  - Philadelphia Inquirer
+  - inquirer.com
+  - Newsday
+  - Star Tribune
+  - Miami Herald
+  - Centre Daily Times
+  - Bellingham Herald
+  - Sacramento Bee
+  - Kansas City Star
+  - Charlotte Observer
+  - The Telegraph
+  - South China Morning Post
+  - Nikkei
+  - NJBIZ
+  - njbiz.com
+  - NorthJersey
+  - northjersey.com
+  - Bergen Record
+  - The Record
+  - Asbury Park Press
+  - app.com
+  - Courier News
+  - Home News Tribune
+  - Daily Record
+  - Popular Mechanics
+
+
+# ---------------------------------------------------------------------
 # TRUST — outlets ranked higher when choosing and grouping stories.
 # 3 = wire services, 2 = major reputable outlets, 1 = everyone else
 # (anything not listed counts as 1).  Names are matched loosely.
@@ -282,8 +348,6 @@ interesting:
   article_feeds:
     - name: Atlas Obscura
       url: https://www.atlasobscura.com/feeds/latest
-    - name: Popular Mechanics
-      url: https://www.popularmechanics.com/rss/all.xml/
     - name: Smithsonian Magazine
       url: https://www.smithsonianmag.com/rss/innovation/
     - name: IEEE Spectrum
