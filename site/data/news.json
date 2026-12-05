@@ -1,12 +1,33 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T19:52-05:00",
- "updated": "2026-12-04T19:52-05:00",
+ "generated": "2026-12-04T19:55-05:00",
+ "updated": "2026-12-04T19:55-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "47800f0650dd",
+     "title": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake",
+     "desc": "Russia formally complained Friday to Britain and France about what Moscow claimed was a transcript of a conversation between the two countries' leaders about prolonging the war in Ukraine.",
+     "time": "2026-12-04T19:41:36+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnptQ1BxTUVlVGxzaUxNa0NhY0pnVk5wT2t0UUY1VndxakdWZkh3bTdGN0Z5clQzN2hMRlJEZ0VKNjVfZTVveG50bF9XVF9HQnc0dWo0NE5za3dCcV9CNXgwZ0lRX25iOXBvTERnSFUyOXNFZUxXT3NqNUs3bzZlU0llMHlnS1h4c1lPSmFtQ1BnMU0tNGYtaW15djNJWTFSZ1ktMGEyeEtYOE52cHBKZQ?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQcmNYSjZSTUs5VjBIRUV2eE9CN2lKdWFPTmNmUlVGTllEZjVKc0tPemlZZUF1UERxa1BuS3lGd29Kd3NMUVVsUG5MQlA4cmFfY3FyTk9PSG1Ed2JHUzhySjFual9WUUpVbUFUTkhoS0lzVk1GaTVWbkJHblNfa0pjRUItNGRFX3BLTEp2QXpIQTlJZWg5WWhKdFJ2YVJaZ3dLb0poNFRzYTB1RHVfTFVtV21LbjV3OUpnbjY3X0t1dEZzaUNsQks0S284Wi13UUFhR1VETEhENVUxbnM1WHllNmhmbWQ0bVJvMmN0eFdOc2FQTFM4U0IzeUp6WFRnV0tfNW50Ni1zYVBLcWdQZlhyd2dyd0tqLUVoeXhmVmE5NC15TU9aYUE?oc=5"
+      }
+     ]
+    },
     {
      "id": "c546d61f2cd2",
      "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
@@ -134,27 +155,6 @@
      ]
     },
     {
-     "id": "22d41b4a8ba9",
-     "title": "UK and French leaders slam 'disinformation' as Russia says 'call' shows they want war",
-     "desc": "",
-     "time": "2026-12-04T17:18:15+00:00",
-     "outlets": 5,
-     "links": [
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSC11SnA3M2U5NENwdGxMVTdCdkIwZmpldjh3MmdoMEZFRGllcFZnZ2U4SW5wN2JfdXJhX2J6V3BWZTJidDdheTRfTDlaU1BhLUJyd1dFdXFmNDQ5S2xBREs1aVdkanVqNlp6V1RWc2V4S0Q2M0hrb0p2TDdrVmxhQjhVa2RWUUxnR2JQRXpHRVN2Umx0c29hblI2VUpweWlCa1hRakFIRjRhSmdETUtnOXV3SWpVVEZ6RU5VeQ?oc=5"
-      },
-      {
-       "outlet": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YQXdsc1FyVjBNUFAzaGtSM3NSZjRJdXNveWxIYy1oQ1pMTGExalVRWFF1ejIySlV0amlVR2tkY0pFak92NmNIRUZ5THM0WE5YUklJc2Q2TUVsOVE?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUE3WjFZNU5OY05fSHpiLThkWm82UHhPZS1CTVE5VUFoYTBkdHBhSGtldW0tVnpFbkdhN3RwLXFBVnRhWm1TYXQ3dVdTQXVBT1pXVjhRNThVRXZ2VjNRem9ZNFRxV2MxcDQwV19qUHdKN2VxRmV2dUZzLWtsN2x1UVpsSUEyRU9CTWxqQzR0QU5YVDg?oc=5"
-      }
-     ]
-    },
-    {
      "id": "f7161bcd1d69",
      "title": "Rubio says Russia not serious about Ukraine peace deal, sources say",
      "desc": "",
@@ -186,7 +186,7 @@
      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
      "desc": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
      "time": "2026-12-05T00:25:00+00:00",
-     "outlets": 11,
+     "outlets": 10,
      "links": [
       {
        "outlet": "AP News",
@@ -207,7 +207,7 @@
      "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
      "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
      "time": "2026-12-04T22:26:29+00:00",
-     "outlets": 9,
+     "outlets": 8,
      "links": [
       {
        "outlet": "AP News",
@@ -245,6 +245,27 @@
      ]
     },
     {
+     "id": "4d2ab9434997",
+     "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
+     "desc": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
+     "time": "2026-12-05T00:21:19+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWxmNkJkTkpHRlY3Y0pIUXp4ZHVsYzJFdnprSE16WHlfQjlxVnNCQi1hVEJMWF92UEUzbWJhZEtSaXRKMGhGN1hRVV9oejBsYmlxbGs0czlPaEIwRF8tclZPbHAyMGRKYVdFQ0dHUGg0aG9Da1NxcFZobTlpbkdsN2ktTktsd0VaakhfSQ?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/"
+      }
+     ]
+    },
+    {
      "id": "b9d3dc2f2e56",
      "title": "Washington state judge halts voter-approved ban on transgender girls in girls school sports",
      "desc": "",
@@ -266,23 +287,23 @@
      ]
     },
     {
-     "id": "4d2ab9434997",
-     "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
-     "desc": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
-     "time": "2026-12-05T00:21:19+00:00",
+     "id": "ca0a55b8e9e3",
+     "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+     "desc": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane.",
+     "time": "2026-12-05T00:11:00+00:00",
      "outlets": 6,
      "links": [
       {
        "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWxmNkJkTkpHRlY3Y0pIUXp4ZHVsYzJFdnprSE16WHlfQjlxVnNCQi1hVEJMWF92UEUzbWJhZEtSaXRKMGhGN1hRVV9oejBsYmlxbGs0czlPaEIwRF8tclZPbHAyMGRKYVdFQ0dHUGg0aG9Da1NxcFZobTlpbkdsN2ktTktsd0VaakhfSQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5"
       },
       {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82bG9uOUxaS2d2X3ZhXzg0RHA1Q21qUUg3cjhJaDRfX2RsSGZ0YmhZYWk4WTJYbDYzWHFoTG1Pd0R1QWNodDI2c0tCc1prekd4WWZ5RjdHeV9DX0NkZjIxaUQ1aVY?oc=5"
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZOdXQwUmRYN21WZy10bG5rOFhhU3Y3aXZfX1FTUHRFcm83WUpVc1oxSzEwWmgyemxhVjFCZGtvUGw0WFd5ZGxvNjBfNjlMT0NuTzBJdjhJbXBjbzRUMmExNmE5QnVMSk11RklpSUx4WWs1ZzVBbkVmbnM4NjBPYUY3eUJoSjFQSlVjT09Ed1NoMUI3?oc=5"
       },
       {
        "outlet": "PBS",
-       "url": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition"
+       "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says"
       }
      ]
     },
@@ -327,27 +348,6 @@
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObnlDWXZLbGNPWlFvTG9LUk5TZTVPbE1lRVNJbjc5SEM2TGVKQmJ5TUJySHhoNXI5MVR3czRhdzNRYmJMaDVLWjNnU1kwdVVPUmRqR0V4cG11bDlGWXk3T3V0cnFtZ1o2TjY5Qld0bDVQZFAzaEFPMnpuZWQybnlnaG1nSmNjaUhvdEJvY3B3?oc=5"
       }
      ]
-    },
-    {
-     "id": "874ea107a8d3",
-     "title": "Brazil’s Supreme Court reviews law that would reduce ex-president Bolsonaro's 27-year sentence",
-     "desc": "",
-     "time": "2026-12-04T15:05:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2JxRDM2SFNtU1N2a2VfVWl5QmF3cGFrQzZFNTJzcVJuMHlsZXRXSHA3SVNlTjFDS1lwMGlKQnNKUm1WTjZvNGgyclIzWWdmSDdNamdiamJ2QWtjTm5wbTRORFExRTRTOXBhWVdnOUJWV2w3ZEQ0LURwdFhsRmJVMHMtWG9QRFQ3YlpMaFpQaW02Vk92UkU5cExDVjFkLXhVSzJsbQ?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXcxeVBTVVdVY2QzNWNzT05WOURfSjVaekszTjl2MUpUa0FFVGp4ZXdCaV9fam5uU2R0eVR5RndPbW9ubkQ1TjBwOUtmUTA1anQwVFVIZlFyN0NjaE1oeFdidkhJWm4waDI4a193R1FHT0ExUkVQYkkzTHZ6M0ktOHBhek4zREtjR1ZBNg?oc=5"
-      },
-      {
-       "outlet": "Oregon Public Broadcasting - OPB",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5"
-      }
-     ]
     }
    ]
   },
@@ -367,12 +367,12 @@
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU01sTW02VmhWdUhqMUlHUHVzZ01EY2FMbWlOTHZBZklBNWw2emtaUnJvNVFUbzliYWQyNlhxRVd0MXRybDFxMW83M3BzeDZtV2JuTWVONEw3U2FzYnM3N2JiVFlILUYyWkdnSk9LcnZESXI5LXBxRmdiQ2cwb3FKa0otWllfVG1wajBqSXQ2YVlrcGZzdmdsU1hMRHZUM3JDQ05BRUlkWQ?oc=5"
       },
       {
-       "outlet": "NBC News",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTktyRmtmV21zRllNWEk2c3dpWVNJSlZ5YWpuTFZjaDBjNTE2VHRFcGZNT0lmbVE1NWxBeE85eVAyY21QWWlKXzRRZ0VhT0hJTUxoc0M5YUhJRVNRMUtMVmhsczhJcHEwQ0NTX084bEVaSFo1RmlrRjgwZFhYU1gzbHlMeWZadVZNMTJyZGV2TVBzS3ZqVTllcVpDUjBDWWtVS20tYnVJOXNwSTVKY1JCVm44enhodw?oc=5"
-      },
-      {
        "outlet": "CBS News",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWl5djlxMzQ3cjI3TlRSVzZzN25IcEVnckoxRWZBMnVnSmZ1WWc0YXpQVjlCSm5KVXUwYUtiUDhmRE1vQzdzXzRJY1NTbHFRSHUyWm96cURESGx5SzJkWEgwb1lXZXRuaWZjaklzX2o0REdKSjFnN1hpNmYxanBZbHhOMUIxdw?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGt5c1JMNElVRFVHOS04d0ZHX2x1YkxpaHlsZTc3ekx0a3U5T0drYlVqZ3FRNUpuVWF2bC1NV2k2Y0htNW5fa29lXzZMRWF1bHIwRzJ0STQzSFhVcXZ1eDN5Z0dvbFIxdUliU1B2ZVAwLTFKLTZja2NoZjB0Qk5rQ1ZGV0VpWk80dWU2RGt5NlUxWGhOTjBxUG9CWDFTZUFCMmJyYXE1OURRVlRG?oc=5"
       }
      ]
     },
@@ -519,19 +519,6 @@
      ]
     },
     {
-     "id": "5892725181da",
-     "title": "Things To Do in Woodland Park, NJ",
-     "desc": "",
-     "time": "2026-12-04T22:10:50+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Bergen Record",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNUF6aklEbktOeHpHMHcwR1k2SmlET21ieEVWTkpMUVNzcFRuRGpRdkRSSzhvRUQ5VTdnMnNZYTF2UzZRT2FKZDNPa1lSck90eFVxRHBKdWtmRHNCd3Z6aVM3LWxRUFVmT2ZuMzB3bkxEcmJRRE10S0U4SnU3QkljTlg0cDhkekw3YWZLUnF1WFd6M0pCTjN0Ng?oc=5"
-      }
-     ]
-    },
-    {
      "id": "9945d9a81be2",
      "title": "Bomb Threats Prompt Police Response At Several Paterson High Schools",
      "desc": "",
@@ -554,6 +541,19 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOXk1NTlaeFMydGlvcWZ4bWxDa1U4bEZSYWdVQ1ZMMHZwaXAwblNObm9MMlhkdVNKNW5MdDNTOWRwYjduVXRPc0padDFOLXVwbl9BamRsR0xOUnNGc1c0RlFBbHRJYkp0SklVcVRkUVZOY2RkVE9Tc2l5TWRqVnlDNVBRQTF2aU1oX2syUG5IX3l1SWE1YkhOSENLX2pPdm1Jc3U1NXl5em1VT1hOOGtCN0Y0ZDF0R1puMVFjYkNNVDRxUjhBOGVuN2poNEdiVlU?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "692e55d0d116",
+     "title": "122 Rowland Ave Unit 2, Clifton, NJ 07012",
+     "desc": "",
+     "time": "2026-12-04T19:14:53+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "Realtor.com",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3FKdGlRYTZsalpQaURaQ3VHam1CWTJQNVpJQ0tZdllsZE00cGl0enJ4UnJCYzlkZjhWbnpuVlZGN3AtOWFEMVVpRjVNQ2w0R09DcWNGS3BtOVFUSUVRaHl4U0ZzWXBRTkhwWll4VkhWWnJrSWdnVE1Uem1Sb1JNMXFMeU1oU2NJNXQ2OWxVbTI?oc=5"
       }
      ]
     }
