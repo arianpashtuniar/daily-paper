@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T20:35-05:00",
- "updated": "2026-12-04T20:35-05:00",
+ "generated": "2026-12-04T20:39-05:00",
+ "updated": "2026-12-04T20:39-05:00",
  "sections": [
   {
    "id": "world",
@@ -134,27 +134,6 @@
      ]
     },
     {
-     "id": "3976c6900fa5",
-     "title": "France, U.K. call Russia's claim of annexation discussion a \"crude attempt at disinformation\"",
-     "desc": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-     "time": "2026-12-04T20:31:41+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUzRRc2xzNmhPcU5Wd283cTEtb1c2NDMxd2d6OGwyVjJfU0txeVRJRzZpMGhFSVE4U1VZSDNKQVpadFcwd0hlbVpPUC1tQWdtNHpTRWt3cC1OTksxamsxeDRDSTUxMHU0cXd5SWh2YTNMa2s0U2VCcUhfYUc?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUE3WjFZNU5OY05fSHpiLThkWm82UHhPZS1CTVE5VUFoYTBkdHBhSGtldW0tVnpFbkdhN3RwLXFBVnRhWm1TYXQ3dVdTQXVBT1pXVjhRNThVRXZ2VjNRem9ZNFRxV2MxcDQwV19qUHdKN2VxRmV2dUZzLWtsN2x1UVpsSUEyRU9CTWxqQzR0QU5YVDg?oc=5"
-      },
-      {
-       "outlet": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
      "id": "2c8e264b0469",
      "title": "Militants take hostages at Barrick mining project in Pakistan",
      "desc": "",
@@ -172,6 +151,27 @@
       {
        "outlet": "The New York Times",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "47800f0650dd",
+     "title": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake",
+     "desc": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+     "time": "2026-12-04T19:41:36+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnptQ1BxTUVlVGxzaUxNa0NhY0pnVk5wT2t0UUY1VndxakdWZkh3bTdGN0Z5clQzN2hMRlJEZ0VKNjVfZTVveG50bF9XVF9HQnc0dWo0NE5za3dCcV9CNXgwZ0lRX25iOXBvTERnSFUyOXNFZUxXT3NqNUs3bzZlU0llMHlnS1h4c1lPSmFtQ1BnMU0tNGYtaW15djNJWTFSZ1ktMGEyeEtYOE52cHBKZQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -207,7 +207,7 @@
      "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
      "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
      "time": "2026-12-04T22:26:29+00:00",
-     "outlets": 8,
+     "outlets": 9,
      "links": [
       {
        "outlet": "AP News",
@@ -245,8 +245,8 @@
      ]
     },
     {
-     "id": "4d2ab9434997",
-     "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
+     "id": "1ba53534ce07",
+     "title": "San Antonio police say an ICE officer shot someone",
      "desc": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
      "time": "2026-12-05T01:03:00+00:00",
      "outlets": 7,
@@ -266,32 +266,11 @@
      ]
     },
     {
-     "id": "ca0a55b8e9e3",
-     "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
-     "desc": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane.",
-     "time": "2026-12-05T00:38:00+00:00",
-     "outlets": 7,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5"
-      },
-      {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA?oc=5"
-      }
-     ]
-    },
-    {
      "id": "b9d3dc2f2e56",
      "title": "Washington state judge halts voter-approved ban on transgender girls in girls school sports",
      "desc": "",
      "time": "2026-12-04T19:16:00+00:00",
-     "outlets": 6,
+     "outlets": 7,
      "links": [
       {
        "outlet": "AP News",
@@ -304,6 +283,48 @@
       {
        "outlet": "The New York Times",
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGtyMlExVzlvdmUxbjNDSFFqNEU0SFU0N2s1MFBjVVRFSmdCWVJKUFpXVjM0UW82WFh3bk1KYVZ5TWs4ZTVmel9zZUhoUFpmdjJGTkFKS0wyWl9HYUdWOWRFRENiYWpnT1otMFVoNmxzdElBZTFqZEJzb095WjBad2JrY201T25uaExhM0NjVjFIaHJpMllCdQ?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "8d343bf993f8",
+     "title": "Trump vows to intervene in removal of John Wayne’s name from Orange county airport",
+     "desc": "Actor’s brash politics and racist views clashed with a more diverse region, but removal has galvanized Republicans in resistance Donald Trump has vowed to intervene in Orange county’s decision this week to strip the…",
+     "time": "2026-12-04T23:06:21+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY2x1Q0hTdEVFUFZocmw5Rk5VeG5ldGdMd0pDMDh5a2RvSmdEcEx1c0hZX05pOWlhMDJFd0I1dldBeG5OY2pSa1FDMHlULVFFNTRieVhSYXk5dGFSNWFCWnNzZ21LX3Z5aGpQR0VDdkx2TEtEVXhtWVh3eUUwY2RqMGVvVks1ZVVqUmI5MURDd0JfbjFLN3c?oc=5"
+      },
+      {
+       "outlet": "Deadline",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTlXeE5sMnNDUXhEbGJsSjRiMU5hSk0tQlZVTE1ldlJxNGV3U0h6ZDNORjladUtsdGtkaW5MMVhsWW1QeTRyY1ltZGc0cGpaLUUyU0Zkb3h2RVExTXJfek9HWTVWU3lPOS1NV204NDZIMVE1TmNIYVRJN0JpZFFwbnR3LXM5TWNS?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "ca0a55b8e9e3",
+     "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+     "desc": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane.",
+     "time": "2026-12-05T00:38:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA?oc=5"
       }
      ]
     },
@@ -327,27 +348,6 @@
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5"
       }
      ]
-    },
-    {
-     "id": "874ea107a8d3",
-     "title": "Brazil’s Supreme Court reviews law that would reduce ex-president Bolsonaro's 27-year sentence",
-     "desc": "",
-     "time": "2026-12-04T15:05:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2JxRDM2SFNtU1N2a2VfVWl5QmF3cGFrQzZFNTJzcVJuMHlsZXRXSHA3SVNlTjFDS1lwMGlKQnNKUm1WTjZvNGgyclIzWWdmSDdNamdiamJ2QWtjTm5wbTRORFExRTRTOXBhWVdnOUJWV2w3ZEQ0LURwdFhsRmJVMHMtWG9QRFQ3YlpMaFpQaW02Vk92UkU5cExDVjFkLXhVSzJsbQ?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXcxeVBTVVdVY2QzNWNzT05WOURfSjVaekszTjl2MUpUa0FFVGp4ZXdCaV9fam5uU2R0eVR5RndPbW9ubkQ1TjBwOUtmUTA1anQwVFVIZlFyN0NjaE1oeFdidkhJWm4waDI4a193R1FHT0ExUkVQYkkzTHZ6M0ktOHBhek4zREtjR1ZBNg?oc=5"
-      },
-      {
-       "outlet": "Oregon Public Broadcasting - OPB",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5"
-      }
-     ]
     }
    ]
   },
@@ -367,12 +367,12 @@
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU01sTW02VmhWdUhqMUlHUHVzZ01EY2FMbWlOTHZBZklBNWw2emtaUnJvNVFUbzliYWQyNlhxRVd0MXRybDFxMW83M3BzeDZtV2JuTWVONEw3U2FzYnM3N2JiVFlILUYyWkdnSk9LcnZESXI5LXBxRmdiQ2cwb3FKa0otWllfVG1wajBqSXQ2YVlrcGZzdmdsU1hMRHZUM3JDQ05BRUlkWQ?oc=5"
       },
       {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWl5djlxMzQ3cjI3TlRSVzZzN25IcEVnckoxRWZBMnVnSmZ1WWc0YXpQVjlCSm5KVXUwYUtiUDhmRE1vQzdzXzRJY1NTbHFRSHUyWm96cURESGx5SzJkWEgwb1lXZXRuaWZjaklzX2o0REdKSjFnN1hpNmYxanBZbHhOMUIxdw?oc=5"
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTktyRmtmV21zRllNWEk2c3dpWVNJSlZ5YWpuTFZjaDBjNTE2VHRFcGZNT0lmbVE1NWxBeE85eVAyY21QWWlKXzRRZ0VhT0hJTUxoc0M5YUhJRVNRMUtMVmhsczhJcHEwQ0NTX084bEVaSFo1RmlrRjgwZFhYU1gzbHlMeWZadVZNMTJyZGV2TVBzS3ZqVTllcVpDUjBDWWtVS20tYnVJOXNwSTVKY1JCVm44enhodw?oc=5"
       },
       {
-       "outlet": "PBS",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGt5c1JMNElVRFVHOS04d0ZHX2x1YkxpaHlsZTc3ekx0a3U5T0drYlVqZ3FRNUpuVWF2bC1NV2k2Y0htNW5fa29lXzZMRWF1bHIwRzJ0STQzSFhVcXZ1eDN5Z0dvbFIxdUliU1B2ZVAwLTFKLTZja2NoZjB0Qk5rQ1ZGV0VpWk80dWU2RGt5NlUxWGhOTjBxUG9CWDFTZUFCMmJyYXE1OURRVlRG?oc=5"
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWl5djlxMzQ3cjI3TlRSVzZzN25IcEVnckoxRWZBMnVnSmZ1WWc0YXpQVjlCSm5KVXUwYUtiUDhmRE1vQzdzXzRJY1NTbHFRSHUyWm96cURESGx5SzJkWEgwb1lXZXRuaWZjaklzX2o0REdKSjFnN1hpNmYxanBZbHhOMUIxdw?oc=5"
       }
      ]
     },
@@ -502,19 +502,6 @@
      ]
     },
     {
-     "id": "5892725181da",
-     "title": "Things To Do in Woodland Park, NJ",
-     "desc": "",
-     "time": "2026-12-04T23:35:33+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Bergen Record",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1dsWEMxT0Joa2FwQUlrN0pwR19tUGp0RnBzVFZwUEdTSTBqN1FfYk5uY25WRWE4dnhyNjFvUE1HV1RTaExpZ0FpcWNBRTdUcjBwMEMwMG5BS3FiU25LS1NOT0FzTVNOTEUzb1N3bW5OSUp3em9XTi1JLU95a2t2RlVEekN2YVZkRW9yVTNlbU04UQ?oc=5"
-      }
-     ]
-    },
-    {
      "id": "4daa32eba9d9",
      "title": "Woodland Park Welcomes Holiday Season With Holiday Market, Annual Christmas Tree Lighting",
      "desc": "",
@@ -550,6 +537,19 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHQ1WjdfMWM2SldqSFI2a1NzYVJ1QWt1ZlJISlVRYjRCajN6Q3BlNjE5VXBnUE1rTUZvNG1oY0I2WWFFTVF4WnNoU0o5dy12eXh0bVVxLUZUT1dsOF94V2M5S0cyUkJmaHVMeUlOSjFVR09mckNwYVloV002aGJTRi1DY3ZfSWhZTmZBenNXeEFwTHhrVERkdUxWNFlabXhLTGJRTEJFeWJGWkhhNHRPZXhpcXpIendUSmhqLVBHN3l4WXdsRjZGZkhyNTBlVUl4eEtQYnJVbU50REpUR3dzTmZENjd1dzlBYmgyZU12QjNGUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "d5f997efb256",
+     "title": "Paterson’s T.J. Hill Named Passaic County Athletic Director of the Year",
+     "desc": "",
+     "time": "2026-12-04T20:31:08+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOXk1NTlaeFMydGlvcWZ4bWxDa1U4bEZSYWdVQ1ZMMHZwaXAwblNObm9MMlhkdVNKNW5MdDNTOWRwYjduVXRPc0padDFOLXVwbl9BamRsR0xOUnNGc1c0RlFBbHRJYkp0SklVcVRkUVZOY2RkVE9Tc2l5TWRqVnlDNVBRQTF2aU1oX2syUG5IX3l1SWE1YkhOSENLX2pPdm1Jc3U1NXl5em1VT1hOOGtCN0Y0ZDF0R1puMVFjYkNNVDRxUjhBOGVuN2poNEdiVlU?oc=5"
       }
      ]
     }
