@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-05",
  "generated": "2026-12-05T06:43-05:00",
- "updated": "2026-12-05T08:03-05:00",
+ "updated": "2026-12-05T10:49-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "23be26f4ec19",
+     "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+     "desc": "",
+     "time": "2026-12-05T12:04:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fTm9WaE1BdWdldGRWTFpJdlhiVnhjWlUxNDN5SE45a2xMSmtkVDloX295cnJZWDhOWWhzaVFQMDVNS3JpTDhPWFJkQ2NCX1lSQjdCQm1Wbk03ekE?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkdnSWl2SWFHeHpza01EUlBidEg5bVdvUkxSYUV1bWtvd2tMVDdZbzJ2a2tFWUF6VUdQWGxYMzZIdENXcEZiUmZ3LXVuNDNBNGtDb3VlYUhyQUVJNG85QWV0UDB3Vk5nSVNteFBSNmZ0czlzQVVZWkIyaUlMcVpTSm54eFBYNm1LTmpRb0FMYUc3czZoYmZRX0xWSjA0TURKSURUM1ByZ2FaUGxSZ1hoeTZOT2QyUWtRNmk0ZG9vZzRWZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T10:49-05:00"
+    },
     {
      "id": "efd80d89b13c",
      "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
@@ -204,6 +227,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "031c2bdd2c49",
+     "title": "Mangione asks US judge for no more than 25-year sentence for CEO killing",
+     "desc": "",
+     "time": "2026-12-05T14:57:37+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjEtVFhsV2JTYkdDcmhmSllKdmtwMzRXTWh6WWs5MWV0ckV3V0kwRURKOHRoaWFTSlFkZnZweVMyMW91cnJLSHdYa0pGeGdveVU3M004dE5sSGpKY0k3ZW1Bei1WVHFHZXMzLWdjcFhxbnhJTDc1clhGYlNWc2x0cHZzZmN0M3pmSWdCOG4xbzBpZ3l6aUlxNWpFWWdvWlpRQ3NzZWZMeXlXUms2V0JiMTlUNElYMmJSUjhsaDByOA?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc055clZnR2p0dkNCZVRzdEExNHdNQ012QWFDdFI3MnNSekt0SEk3eV92VUh4U2RzQnRNQkdncVJleFJhNFZWQjVpS2VNamRkUUdGWktmNU11Zl9rY2FPUEt3MjFSRG1HUENISk41bktQcE9URGJVMzV6MnBTX0xNb0RsRTVscnlYTWtFb1IyZ0xTMUU1QnkxWmIyRGlLd1FTVzJHRWhsUnkyR0o1WWs5eldmR1lrZEdF?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lN21qajJwd1FhalF5ZWswMC1TSGF0cTB3cWNQeU1xQ3ZhaUo1dlc3alNjYmd4Y2JMdlVrOUhRVmRfd3hpRFRYcmZVeTlKVlRnVHljOHdlNHJrSEhKcUVJMl9IZWwyN3RSd1R6YmZlR0FnbUc2UnJ4d3dn?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T10:49-05:00"
+    },
     {
      "id": "5d0373274d72",
      "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
