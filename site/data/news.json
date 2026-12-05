@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-04",
  "generated": "2026-12-04T21:54-05:00",
- "updated": "2026-12-04T21:54-05:00",
+ "updated": "2026-12-04T22:02-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "0afb1bca75f1",
+     "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
+     "desc": "",
+     "time": "2026-12-05T00:01:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tdjlYOEJ1Q2RQd3lSNzBfakk1TnJ0eUpxQnd0WXJuREFwNEEyQmlCbTlSY2EteDRocHpYUWlLc2kwUDF6WEx6S1N3Q09SWWMwdU5vTmVGMTEzdDRWSzJkczJnNnlBZDhZbnpLTllOVnJLS1pCM0dHWUlB?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVjZ2WXphbDdRaVB2N19nZEpTbUVuR3lhTjdaN1dUSDFwUWxwTkRudWFJUHZHLWd2Wk5oWGV4TDhHMXotSFk2a0o2SldnejlLRFc5NFJyc3FfSlJtUDJmSVhNXy1MZzA1b0Iya3BqcGtYcXpmYWNVenFFbHA4TjdMcU5ZMnJKRndaNDV2MWJqSkNpcWtlRkJEOHdtSTR1NzBiYkROM3dOaFhpUkVDLUpQb2NkUmlUWXdpUlF4MlVZYmlWVElfQzU4Qk82dFhVeVRhTHlLTnJpcHc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T22:02-05:00"
+    },
     {
      "id": "72cb93f2a78d",
      "title": "German military chief says Russian missile incursion into Poland was a 'clear signal' to the West",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "212333cc416e",
+     "title": "Washington judge blocks voter-approved ban on transgender girls in school sports",
+     "desc": "",
+     "time": "2026-12-04T19:16:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNllsWTJuMjdvVE9nSnpqZmhrbFZDZWpXMnlXajhEckdYcGhSOUViWTFBSjJ2Z1dSLS1ONklLa1BoRm1oT1F0Y0ltUV9KM3pFOEdQdHFDREJzY3NjVXRMQ3U2c3hCeWNOTFVpX0dGMjBZZDV6UnBsclJwZnhmY09fOHlrVTN1dWhvQThKdmFGXzZwM2dNaEZLZXlxWUItc0JTeklqTlpaY2UxaGZGMnJ2Z2t1OFhIY2ZFbnpBUm83cm9pa041Umc?oc=5"
+      },
+      {
+       "outlet": "KUOW",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUJ6WmtsT21IU3FydFJmbGo4S0hSYlNVY0ZKckY5blh5UGNwTHo2X1E2TkNSdnZ3ODYzYVJyX0pDNFl5NXpWd3AteXoxRTRFU3o5NVYtV3hNZzRMZzEwM2x2N0JEMUlrcGpWSGozQkc4bmhRRWZMMTJFbGM4R25Yal9OWS0wRUhhbGNyZlFiaWp5SDJPbTZ6M1lCTEhfbEk?oc=5"
+      },
+      {
+       "outlet": "KING5.com",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc0pPQUNibUFCWGgzRUNVTi1LazBXUHpkeThPWGlyTDZHbW9kSlAzcENjT1BoNmVrZXFSZF9zSkttSnRINXRUelZZS19iVE4yS2VBZkVTUGsxY0ZZN3FpUHBYTy10NWV3bFpWV2RCS2FJOWRnUmRkVmVrd2ZXSE02WHE0WlQ3czNYamNKaXRFZEdIOTBfaW5UMGVyX1dLQmVPUWtETG1sSEpYMGVVT1h0VE9oTTBDQXV2TFRoQ3NTa01PSThjNzctWHJWREFLOFFwYWc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T22:02-05:00"
+    },
     {
      "id": "940b6e91a36c",
      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
