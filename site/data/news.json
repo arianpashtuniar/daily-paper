@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-04",
  "generated": "2026-12-04T20:11-05:00",
- "updated": "2026-12-04T20:13-05:00",
+ "updated": "2026-12-04T20:16-05:00",
  "sections": [
   {
    "id": "world",
@@ -181,6 +181,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "f8a706331ba4",
+     "title": "Nvidia CEO Jensen Huang faces bipartisan scrutiny at Senate hearing, in photos",
+     "desc": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+     "time": "2026-12-04T23:51:40+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcUI2OW5DWHlidXg0OXBoejNRNXBCMHVUdndkY3ZsOEY4X2dVNExXZzVyVTV2RnZBMzJiVndsYWxIX0FFLV9ucWx2TXRyQXkycFB3YXlzYUZHd2owU2xtSldWWmdaTDRLY0FfUVBvb0JkMkVqZC1HZnliS25RZXJYOU00TkdLVmlUYWF4djMyOWJVbHFEZ3pBTFdKY2tjbU9IWnp6OVNKa2lHWUtZYjhVOXRRenFQNUJNaUphZGd5d2lQdHR4V2oxeW9hSDUtamUybG1B?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:16-05:00"
+    },
+    {
+     "id": "ca0a55b8e9e3",
+     "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+     "desc": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane.",
+     "time": "2026-12-05T00:11:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZOdXQwUmRYN21WZy10bG5rOFhhU3Y3aXZfX1FTUHRFcm83WUpVc1oxSzEwWmgyemxhVjFCZGtvUGw0WFd5ZGxvNjBfNjlMT0NuTzBJdjhJbXBjbzRUMmExNmE5QnVMSk11RklpSUx4WWs1ZzVBbkVmbnM4NjBPYUY3eUJoSjFQSlVjT09Ed1NoMUI3?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:16-05:00"
+    },
     {
      "id": "ce706a28d5b9",
      "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
