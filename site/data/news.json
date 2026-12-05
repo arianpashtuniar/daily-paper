@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-05",
  "generated": "2026-12-05T06:43-05:00",
- "updated": "2026-12-05T06:43-05:00",
+ "updated": "2026-12-05T08:03-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "efd80d89b13c",
+     "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+     "desc": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+     "time": "2026-12-05T11:19:20+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3hvNzJrTjBhUXhTQ1cxN1Z2UjNpblZnTlBSRVYzaTRjR3FxdkZYVWdkRkd2YWVGN3lEQ01YV2FCMURDQ0ZzWjlBUlZOZ2FmUENqbWstby1pb3h6TVgxeTdNcmJHaGZXNnJTYTl6T2c0WnlLWER4aFZFZWdPOXA4XzBucVN5T2huSW9wczRuXzJRZUNmY004?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEVyWXRUakU1TWczN2FyMW9kNmxFMGdadWtfZnEtTzlwanh6TnNoRDByYUlrSDBPTW5mX2JRTElkUFRXTDQwSk9QQ3hKazFZZ1RLQmZGMElvb1M3Nnl2czdvVmhqLVV3LU55N1NHNVhydWlpX2NNNkFuQ1R0ZzdxT0J0UXBJRHdIamJJQ0Z1ZTJXb3hZSHRkdmtNSVJPdjhYN0FrNWk2TE1iSWVZanZNMnNYaE9MbzVhTHc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T08:03-05:00"
+    },
     {
      "id": "cf3bf9562791",
      "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "5d0373274d72",
+     "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+     "desc": "",
+     "time": "2026-12-05T01:05:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlNJZTdLR3BXbVI0S2RVZ0ZyNldlNE5jNlBPd2VkX3J3VHV2X2xOTDBPWGFPc3BoSGdLbXNyeE5Bd2E2ZHVrdXRiYkZPLU1lRTh4TVZZWDU3Z0tvbkhDdW9EV2xfTmdVZG9FcTlQdUFpS1ZHUktMbkdhRzkzcjN0S0t2a3lkMDB2MkpXNjRoV3FrcFNVVVRubE1OMThia0cwZk1zRUpMb0tBaE0ySWc?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUnpwc1o0TGpVZkZyTkg5THo2aXg2SXNmZ2pNa0dQVUxmN3pxczA0bkttTzJTM2tXTWk3bW8zRXM3Ull1QUpJb0FRMlZWQjkwOXRjY1hBYThWMlJIT1ZNZVVmTkM3RFR3Vm5Ga3FBbTlkREJxYXFMNkNGeWppVVhjbGg3V0k3LVpWVFFBbktIVkNEeVFnUXFiY0FUanNEZ2ZqbVQyRmpiUjR4em1aVG51VFo3bmpvcjRqMkVkdWx1V0ZHSkxR?oc=5"
+      },
+      {
+       "outlet": "Newsweek",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlJ3UE42d1gtU0Y1MGttSjhvZXFZOWZ2dld0OXBkMDRwNkNQMExDWms2MU5OeEMzd1lmeE5WLVB3SjhEZC0wcXVIYXI2TXpTSThhMGN4b1JLclBIcWRXVWpWMURpSVBfUEZ1Y0FOVVdZR0VYMnpqbGlmQlRqZGhBUjdKenhobXNqNmNFOTQ1dk9LUG42d1loRU5ocHdyY0ZTVU04?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T08:03-05:00"
+    },
     {
      "id": "c092f11a46ec",
      "title": "ICE officer shoots a man near a San Antonio strip mall",
