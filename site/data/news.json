@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-05",
  "generated": "2026-12-05T06:43-05:00",
- "updated": "2026-12-05T12:51-05:00",
+ "updated": "2026-12-05T14:58-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "4e8c03930d1e",
+     "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+     "desc": "",
+     "time": "2026-12-05T17:20:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ja2hiVHlSUnI4a1N0QlhxUU0xNkJULU1pZnRLTTFCaE01TkNUT2pjbFFuTUxaZERUZFR1eFIzUXBNdGZQblpnRmZDTjdKQTZ2a2RNMm02eU5uYXM?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T14:58-05:00"
+    },
     {
      "id": "2a091e4593aa",
      "title": "Incumbent Barrow seeks third term as Gambia votes for president",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "b66c9cb773f5",
+     "title": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered",
+     "desc": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+     "time": "2026-12-05T15:55:50+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYmRpYk1UMG9tLTBzZDU1M29jTGR5SGdrVTJWQmN4SkhEVTZ6Vm43RlJESERPQS1xZTdjYlhFX2lxOWRBR3YwdUtWRUVId1pMazFYRE5JNXpBYWZ1Y2pDX0pfOHdOM1p5cmwwUmRwSzJ3ODI0ZEVIZlViZFFNUGhKNGNHVjdKZzlENkJHNXdnN0h2cUlOUUhRXzlwdzEwZDQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRU1Kdm5yTDljX3N2LURsZ244TkRjNE0yTmZGNnJiTktfR1JtMFJtU2FqTWNybG9tdEt1SWhsbV9KX2xCUlhLWVgtTjNIcnozUWhqTlFMVXlDTGdfZlg0dzRNeWF4eVVOQ1Bnbm9ub1d5VldVWTdfc05CZjFPZFh4NDliWUJISVdlLXBfMEltaVA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T14:58-05:00"
+    },
     {
      "id": "780b2cdd342b",
      "title": "Man and his 81-year-old mother fatally mauled by 3 large dogs at Virginia home, authorities say",
