@@ -119,6 +119,7 @@ news:
     - Pick-6
     - Powerball
     - Mega Millions
+    - NorthJersey Events
 
   # How the extra options in a section work:
   #   must_mention:  a story only goes in this section if its headline or
@@ -168,9 +169,10 @@ news:
       title: New Jersey
       count: 6
       must_mention: [New Jersey, N.J., NJ, Jersey City, Newark, Trenton, Paterson, Camden,
-                     Elizabeth, Hoboken, Atlantic City, Garden State, Sherrill, NJ Transit,
-                     Turnpike, Parkway, Bergen, Essex, Hudson, Morris, Middlesex, Monmouth,
-                     Ocean County, Union County, Passaic, Princeton, Rutgers]
+                     Hoboken, Atlantic City, Garden State, Sherrill, NJ Transit,
+                     New Jersey Turnpike, NJ Turnpike, Bergen County, Essex County, Hudson County,
+                     Morris County, Middlesex County, Monmouth County, Ocean County, Union County,
+                     Passaic, Princeton, Rutgers]
       feeds:
         - name: NJ Spotlight News
           url: https://www.njspotlightnews.org/feed/
@@ -194,7 +196,10 @@ news:
     - id: local
       title: Local — Passaic County
       count: 6
-      must_mention: [Woodland Park, Little Falls, Totowa, Wayne, Paterson, Clifton, Passaic,
+      # (Wayne is written as phrases because plain "Wayne" matched "John Wayne".)
+      must_mention: [Woodland Park, Little Falls, Totowa, Paterson, Clifton, Passaic,
+                     Wayne Township, "Wayne, NJ", "Wayne, N.J.", in Wayne, Wayne police,
+                     Wayne council, Wayne Hills, Wayne Valley, Willowbrook,
                      Haledon, North Haledon, Prospect Park, Hawthorne, Pompton Lakes,
                      Bloomingdale, Ringwood, Wanaque, West Milford, Garret Mountain, PCCC]
       feeds:
@@ -212,7 +217,6 @@ news:
           url: https://news.google.com/rss/search?q=Totowa+OR+%22Little+Falls%22+NJ+when:3d&hl=en-US&gl=US&ceid=US:en
         - name: Patch — Wayne
           url: https://patch.com/feeds/rss/new-jersey/wayne
-          always_relevant: true
         # These three sites' own feeds failed (empty / 406 / 404), so we search them via Google News.
         - name: Patch — Little Falls, Totowa, Woodland Park (via Google News)
           url: https://news.google.com/rss/search?q=site:patch.com+(%22Little+Falls%22+OR+Totowa+OR+%22Woodland+Park%22)+when:7d&hl=en-US&gl=US&ceid=US:en
