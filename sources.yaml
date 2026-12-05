@@ -245,7 +245,7 @@ interesting:
 
   channels:
     - name: Insider Business
-      handle: InsiderBusiness
+      handle: ""   # @handle lookup failed; this ID is confirmed working via its feed
       id: UCcyq283he07B7_KUX07mmtA
     - name: Real Engineering
       handle: RealEngineering
