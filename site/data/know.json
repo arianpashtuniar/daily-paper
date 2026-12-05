@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T20:47-05:00",
+ "generated": "2026-12-04T20:49-05:00",
  "general": [
   {
    "id": "25ad2970073c",
@@ -17,23 +17,15 @@
    "topic": "Money basics"
   },
   {
-   "id": "78e996c96af9",
-   "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
+   "id": "adbaea04cfd2",
+   "title": "O - IRS",
    "desc": "",
-   "time": "2026-12-05T00:40:18+00:00",
-   "outlets": 41,
+   "time": "2026-12-05T00:50:24+00:00",
+   "outlets": 1,
    "links": [
     {
      "outlet": "IRS (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDhjSWhCWmtnZ1UtWlhKWWo1ajhJSDlJODZXWHEtV3pISjJ5TlN1cy1qLTI0ZTA2WjlVR1dMV1JRTkJGV1N2VjhCOWpBQU5MV3hIOVkwY2p4SXA4VGdla0pSUWJjUU9UbU93akNuU25fMlduUUFXWTBJQ1J2dUQybmxSaXh2bmlSM3BIMXZoVUdfTk9xQ1hWYmJRWQ?oc=5"
-    },
-    {
-     "outlet": "Time Magazine",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdTlvNWhLc0xsc0hVRWhGeHVlbU1HVjQzZjl0dVVUNzM4QjdiLTJHeEYxaDMxQU9GOGprcVZlNXlDbzJUUENEOXV6WjI4WDlRcU1hbFhVNkNsYm1Odmh2bHlJSTRnU0tSWFNCMzhrTjVOaVR6ZGpXdXVTemY1YUoxdDdSS2RZTHpwejI3VGZ0VQ?oc=5"
-    },
-    {
-     "outlet": "Journal of Accountancy",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTZnbE9JUEdwYkRKOEFWMWt6VGQ5QmxEeWxsbUN2WGNOU3daUVhFakYtQzN5NFdKVEFIc05icGEzMjUwWkZSelhlaFVWQ1M1WnJaY0RTNDJwaWwtVHh5aFNELUI0NS1tTTlkSTZGTWRKZkRMWDNTMy1OMHpseXJuZnVyUjJNcGpuZUZRWTNWLVBIc3c4dW5JbFRaNTJqc2xHbzduTEpiOHFxUHI1SnBNVHBBTnlCX1QxLUl6Rw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BcTA1MFJvU0NHSHVaWVhFYTVrTXRJVzMtV29aQVVNWjBGajBRWTBpbGVHTDZfM2YySmZjLTZJTHd3dw?oc=5"
     }
    ],
    "topic": "Taxes"
@@ -287,12 +279,12 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTV1U2lxLXdPM1A0VE54X19Ca0FEczM4YWNfZ2g5ejdaSjVELUI1WE9zZ2NNRERyQmJHbWlUdk9TNUx3V2I3MGJHbzBZMzU1b3VrT1BWYTB1b2VXOGltOTZXYjFXVVJhaVRLZk9uSVk0RFB0a2JEaGM0c3c5ajk3WFJYTGJCYlBwMGNpSG5yNWt0aHh2UDExNWs5alJ0VkdNNDJyRFFMV0hkSUU0VU5uLTkwRkdtQzBKOEdxVGF6R3NId2s?oc=5"
     },
     {
-     "outlet": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1paY3B6QVhmcDV2emNKS1l3QUlsQWVYckF2SGJST25YNU5TUWlvWEhsR0FtWXduYnh3eU1KRnZaZmsxRDR4MUlSUkFmeTlOWGFLNnBDSHFWNkhtZEJSMnR5bVVGTDRfby1QRlF5SmJlbjJpVTFxeXM3MDBveUhfTFpTLXgtQldTLXJpOE5hWm1OYlZQOVY1c1E4dG13LXhN?oc=5"
-    },
-    {
      "outlet": "Mining.com",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVNNNXFrSEV3ZGlIWk5LUG9pWEZpZllkMFU1Um0xVlVXVFhJV0d2SlpHUVhTZDUzaFVSQ0x2cUh2UUx5dllqeDljRmpBaTlITHk1WTB6anFHSERqZkx5ckU2RDFEVDBqSU9URW1lMUVRUXdBSG1EenI1WHBZOTFndzh3UlE3YnA3R1AzZmhB?oc=5"
+    },
+    {
+     "outlet": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1paY3B6QVhmcDV2emNKS1l3QUlsQWVYckF2SGJST25YNU5TUWlvWEhsR0FtWXduYnh3eU1KRnZaZmsxRDR4MUlSUkFmeTlOWGFLNnBDSHFWNkhtZEJSMnR5bVVGTDRfby1QRlF5SmJlbjJpVTFxeXM3MDBveUhfTFpTLXgtQldTLXJpOE5hWm1OYlZQOVY1c1E4dG13LXhN?oc=5"
     }
    ]
   },
@@ -422,6 +414,18 @@
    "value": "3.75–4.00",
    "suffix": "%",
    "asof": "2026-12-03"
+  },
+  {
+   "name": "Inflation (prices vs. a year ago)",
+   "value": 3.7,
+   "suffix": "%",
+   "asof": "2026-09-01"
+  },
+  {
+   "name": "Unemployment rate",
+   "value": 4.0,
+   "suffix": "%",
+   "asof": "2026-11-01"
   }
  ],
  "calendar": [

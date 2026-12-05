@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T20:47-05:00",
- "updated": "2026-12-04T20:47-05:00",
+ "generated": "2026-12-04T20:49-05:00",
+ "updated": "2026-12-04T20:49-05:00",
  "sections": [
   {
    "id": "world",
@@ -224,8 +224,8 @@
      ]
     },
     {
-     "id": "4d2ab9434997",
-     "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
+     "id": "1ba53534ce07",
+     "title": "San Antonio police say an ICE officer shot someone",
      "desc": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
      "time": "2026-12-05T01:03:00+00:00",
      "outlets": 7,
@@ -398,16 +398,33 @@
      ]
     },
     {
-     "id": "cbb3007b8f5b",
-     "title": "New Jersey Devils Gritsyuk is ARSENIC to Senators, Devils pace and goaltending EXCELS, Trivia Friday",
+     "id": "b8f31781848e",
+     "title": "Rain tonight and Sunday night in New Jersey",
      "desc": "",
-     "time": "2026-12-04T17:47:45+00:00",
+     "time": "2026-12-04T18:22:30+00:00",
      "outlets": 3,
      "links": [
       {
-       "outlet": "newswest9.com",
-       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOY3lvZVNUTDFCVl9lOThuWjc5T3RCd0NpdVpyUDlGc1NDTTdTTlVuR0tNdW10MnIwMWprbmhTY0JMaW5YVTFsdWVZNEVPQmNwa2pzMUJyVEh2NWthTnp0WUsteEpjNGdLTXhwRnZJck9EZnJkTHBoS2hOZ3hVWFNXOXR6aDE5R3E0TFd1RGJDTW5fUko0TU85blVRVmhnU2gwcWYtNTlBeEgyM1J0OGx0T21jbUY5U0pqdVNHWE4xTFF6ZVVHZVl6aUYxTjVmRjZNWGVIYlpkVmZzOWtGU3h5QkV5LXUwVWc3WS1IbGJYcUcxT2tEd1JVb0hYR2wtRzFscGNnMmNjZlBCaDAySnpUaWtsQUlaTVBpQy0zTjY4WTZVdk9BaDl0LVpjQjJwcW5vdHJiUHpOVQ?oc=5"
+       "outlet": "News12 | New Jersey",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWFCU0F2S2RyajdXalVtTXdPSVhOaGVqTFVDRTJLYW1Cd0FfY1Bfcmo4ZW5qZG9Fci1iQVl1bzdLQ21PVndFS0JScWpxSkdHeXZEQnp2cW9Tb01qcHM4THdQTndIVEFTUUl4NUl4R3l2MWJUWXMzY0E3QU9zdm14Zmd3d1R5ZnhmbkMxTXNiQmxSMEc1Vmg2bHN1VVZNeUk3MUE?oc=5"
       },
+      {
+       "outlet": "News12 | Brooklyn",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGdJSkFhWHlNekNseE5veE85Y1pBVWlBZFhTVFd1R2NMdzJON2Q5Mlg1SjdNYWRYYVk3RUJrV2ZDSE1qb0JQQnd2bGE0VElLSWVzR0xjZV9OMmNsdzRiLUFTMVVsMDJaYk95SUE1VjlqQ2J2ZE1LWlhlRi1yVDNnZGJySUVnMjN5RXpyajUwYVVYSk5PeEU3TnUzZWg1d3Rr?oc=5"
+      },
+      {
+       "outlet": "News12 | Bronx",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNG14a2hHcDFYWW5nd1ZkNDc0R1AzVk1PWjVTci1iT2VydFhGZ2ZjTFpKQUtPVU1DQVloMWEzWk1OTGJmZXBWX1NCSE5GZTlyT2hXT0VteXpXX0s3cTRiS1VMRkNGUHpCZHhoZjJ1YXFwZy1rT3h5Tm9QTXVnSEp4aHpyX3B2NnJLRG5LcjdTenpzUjdUam5kc3FublI?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "cbb3007b8f5b",
+     "title": "New Jersey Devils Gritsyuk is ARSENIC to Senators, Devils pace and goaltending EXCELS, Trivia Friday",
+     "desc": "",
+     "time": "2026-12-04T17:35:00+00:00",
+     "outlets": 3,
+     "links": [
       {
        "outlet": "KREM",
        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNOFJ5clFJdVBTc2d4RUhtWkJ0VGxkMlRuNWJmdjBvb0JIR1hzdUlPbGVxVnhBMm9iRE9wTi1UZjhOWk5vZkJ2XzFQQzFLQXlsaFFRZDkxVkZzZDRUQktjN2llNWY4VVFpVWpCR1NwR3F1djMyTkVTbXZZc292Wk10WUFFVUhBaEh1VFBKbjBvdmRCSmNQRWxqNGs1bXBTcjh0T1dqWXVHTFZXc0ZIRGVpNWNPR3A3dGd6THFPSjRiSXVtaTdHUmExV0NUbU52ejVIcWNPX3ZVN2FfMEFYOGRtaGU5UFppdENEb1BpUHZLOUphQmdRZ0thM3JzbFc0dlhoSWZiUVQ3WFRCMmMzWU1LT0VGSkJwWTJjNC1pYW1hNi14MGlFRmZKOXJhUEFTQmZq?oc=5"
@@ -415,6 +432,10 @@
       {
        "outlet": "WUSA9",
        "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONnpKLVcwbjFSeE1Ub1N6SmU2Y3VFSm0waTlZUFFNVUp1S01MX2N2V0FWTzRkbVBPUkZfN2p1bWNxYmlKRkR6emdtRmFVdzJXV3BsWG53clFwcWE4SEl0OWQtMXJtWXRhcV9zTE4tMVR0RWptajR6UXdEWnk5dGZ6NVJmOFdVMlRzdDNUb1ZBTWJYMHVrMF8xazVHZXpoWWw1cUFqellZYnRmNVZOM0hiYktaaTh1Uk1seHZiZVZSMWZPZkZJTF9sLXl4aWN0ZEVzU2xhWEdRZmpZMVJRWVVmdHhGaE5OSzRURk5QeXgzcWlVV0IwZ1FYWXpTTURlNnBBbnJIUk9HajAwZFh6Mkg3SGJwdFpjWXlsTmlGcTZ3VE5DOFVGTUZDWkZMYXlYdS1kU0E?oc=5"
+      },
+      {
+       "outlet": "11Alive.com",
+       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPaVVvVy1majdOem9JM3hTSFRUSmEyekJ0aTZrb01GU3pmenJWelk3VElTaFZYUFV0anlkOTBLeF9qOEF4OTJzajE3WEVVbVVVWkNxbi12YUNORlMzdVFvMVVyMFNYOWFFd3E1eGVNQWZCYzJleEE5eWp2bzhxYVlPeFRlZVY2VWlKQnFlTnVDZWFaQ3cybExqYlRxN2ctSGRaOTQ3aU1wRkxpOXdKSHlqNDNqQ3FYTlE4NW12R2FaRFg3WGFQUkpEa3h6TW9NU2hhWC14bkFkeEt6SXNialJDU1lCczE2Y3phMWhZNmlld0RiYllucU0xcnF4YVJLbThFdEhrdkVWaVlFMFpfcURjSGpFRTlPdWJ1MTZ5cE5hY01mdVNxN2VuZ19nWG1iRmlTekZIeA?oc=5"
       }
      ]
     },
@@ -449,19 +470,6 @@
       {
        "outlet": "Insider NJ",
        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR0ltVkxhNGtDVHJ0LW5TYkRzdGlEdFZXREN0Ukd5NGpZVHpHdE0wVi1XcDVCRm1vVVRqOF9FNlRENDAzLTF4T2h3aXZLSGd0RFZJN0hkR2Z5SHY5SmMydFlHMXI2SkFoNXhkQ2RkaGJOOVZ1T09YeVkzMjlfbXNrNFpCQzdBYWllRmZuM3JpZ0xUSU5fbkJ2TFV5MzdLeUVVQi1zTEJKQjhWQXRlTnIzY1hBTXpfWnpXM1B2b0lYRmR1emJZVlVIQnp0RjVRbjc2RHRPZUhtV0NNTUxfODlhQmtZbFZvQQ?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "ec1a8d57889f",
-     "title": "This New Jersey teen created an ice cream-themed board game",
-     "desc": "",
-     "time": "2026-12-05T00:06:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVNnbjBoQTJUY2dyTmh6cGx0ZDRmamFPZ1JfbkNLVVNQVm5GRXRUM183cV9yVmZGWXA2elNFT1NxdDQxdWN3dDNKOWx2M1RFRmttRWxCTDJSd1JXcVM4ZVFyRUNUS1lid1J0bHRwcWE2WFNFZWpjMk9oeWxSTEpIdTlkOXpaTkZZSEZ1Z255Vk94aW0wN0FSZkhoc1pGcThPeFpwdTNB?oc=5"
       }
      ]
     }
@@ -502,19 +510,6 @@
      ]
     },
     {
-     "id": "5892725181da",
-     "title": "Things To Do in Woodland Park, NJ",
-     "desc": "",
-     "time": "2026-12-04T23:35:33+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Bergen Record",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1dsWEMxT0Joa2FwQUlrN0pwR19tUGp0RnBzVFZwUEdTSTBqN1FfYk5uY25WRWE4dnhyNjFvUE1HV1RTaExpZ0FpcWNBRTdUcjBwMEMwMG5BS3FiU25LS1NOT0FzTVNOTEUzb1N3bW5OSUp3em9XTi1JLU95a2t2RlVEekN2YVZkRW9yVTNlbU04UQ?oc=5"
-      }
-     ]
-    },
-    {
      "id": "4daa32eba9d9",
      "title": "Woodland Park Welcomes Holiday Season With Holiday Market, Annual Christmas Tree Lighting",
      "desc": "",
@@ -550,6 +545,19 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHQ1WjdfMWM2SldqSFI2a1NzYVJ1QWt1ZlJISlVRYjRCajN6Q3BlNjE5VXBnUE1rTUZvNG1oY0I2WWFFTVF4WnNoU0o5dy12eXh0bVVxLUZUT1dsOF94V2M5S0cyUkJmaHVMeUlOSjFVR09mckNwYVloV002aGJTRi1DY3ZfSWhZTmZBenNXeEFwTHhrVERkdUxWNFlabXhLTGJRTEJFeWJGWkhhNHRPZXhpcXpIendUSmhqLVBHN3l4WXdsRjZGZkhyNTBlVUl4eEtQYnJVbU50REpUR3dzTmZENjd1dzlBYmgyZU12QjNGUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "d5f997efb256",
+     "title": "Paterson’s T.J. Hill Named Passaic County Athletic Director of the Year",
+     "desc": "",
+     "time": "2026-12-04T20:31:08+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOXk1NTlaeFMydGlvcWZ4bWxDa1U4bEZSYWdVQ1ZMMHZwaXAwblNObm9MMlhkdVNKNW5MdDNTOWRwYjduVXRPc0padDFOLXVwbl9BamRsR0xOUnNGc1c0RlFBbHRJYkp0SklVcVRkUVZOY2RkVE9Tc2l5TWRqVnlDNVBRQTF2aU1oX2syUG5IX3l1SWE1YkhOSENLX2pPdm1Jc3U1NXl5em1VT1hOOGtCN0Y0ZDF0R1puMVFjYkNNVDRxUjhBOGVuN2poNEdiVlU?oc=5"
       }
      ]
     }
