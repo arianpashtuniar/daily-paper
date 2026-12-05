@@ -236,9 +236,10 @@ scene.fog = new THREE.Fog(SKY_FOG, 260, 1500);
 const camera = new THREE.PerspectiveCamera(70, 1, 0.5, 4000);
 let composer = null, bloomPass = null;
 
+let resScale = 1;
 function applyQuality() {
   const hi = settings.quality === 'high';
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, hi ? 2 : 1.25));
+  renderer.setPixelRatio(Math.max(0.5, Math.min(window.devicePixelRatio || 1, hi ? 2 : 1.25) * resScale));
   if (hi && !composer) {
     composer = new EffectComposer(renderer);
     composer.addPass(new RenderPass(scene, camera));
@@ -719,7 +720,7 @@ function makeBranch(main, a, b, side, lat, up, opts = {}) {
   }
   const br = new Path(cps, false, Object.assign({}, opts, { rails: true }));
   br.rails = true;
-  if (opts.rails === false) br.railsOff(br.L * 0.25, br.L * 0.72, 0);
+  if (opts.rails === false) br.railsOff(br.L * 0.25, br.L * (opts.rlEnd || 0.72), 0);
   br.risky = opts.rails === false;
   br.isBranch = true; br.parent = main; br.a = a; br.b = b; br.span = span; br.side = side;
   br.name = opts.name || 'branch';
@@ -841,7 +842,7 @@ const TRACKS = [
       M.ramp(S(24, -4), 10, 0, W, 2.5, 14).ring(S(24, 18), 0, 8);
       M.railsOff(S(25, 10), S(26, 10), -1);
       // risky rail-less shortcut across the big banked turn
-      const B = makeBranch(M, S(17, 0), S(21, 6), 1, 0, -6, { w: 9, rails: false, chord: 0.75, name: 'shortcut' });
+      const B = makeBranch(M, S(17, 0), S(21, 6), 1, 0, -6, { w: 9, rails: false, chord: 0.75, rlEnd: 0.56, name: 'shortcut' });
       B.pad(B.L * 0.2, 0, 4).ramp(B.L * 0.48, 8, 0, 9, 2.2, 14).gap(B.L * 0.48 + 8.5, 14).ring(B.L * 0.48 + 15, 0, 6);
       // split path: floating platforms that rise and fall (faster with pads) vs the safe straight
       const A = makeBranch(M, S(21, -4), S(23, 4), -1, 25, 0, { w: 14, name: 'platforms' });
@@ -2001,7 +2002,8 @@ class AIDriver {
       inp.steer = clamp(((yawNeed / (dir * base)) - 1) / 0.5, -1, 1) * dir;
     } else inp.steer = clamp(yawNeed / (car.turn * spdF), -1, 1);
     // speed management: brake early enough for the sharpest bend ahead
-    const cap = car.turn * (car.drift.on ? 1.4 : 1.0) * 0.9;
+    const open = !P.railL[P.sIdx(car.s + 8)] || !P.railR[P.sIdx(car.s + 8)] || !P.railL[P.sIdx(car.s + 20)] || !P.railR[P.sIdx(car.s + 20)];
+    const cap = car.turn * (car.drift.on ? 1.4 : 1.0) * (open ? 0.72 : 0.9);
     inp.brake = 0; inp.throttle = 1;
     for (let x = 4; x < 12 + car.v * 1.1; x += 6) {
       P.frame(car.s + x, _af2);
@@ -2800,7 +2802,23 @@ function loop(now) {
   sky.position.copy(camera.position);
   sunGroup.position.copy(camera.position).addScaledVector(sunDir, 2400);
   particles.mat.uniforms.scale.value = renderer.domElement.height / (2 * Math.tan(camera.fov * Math.PI / 360));
-  if (composer && settings.quality === 'high') composer.render(); else renderer.render(scene, camera);
+  if (composer && settings.quality === 'high' && !autoNoBloom) composer.render(); else renderer.render(scene, camera);
+  adaptRes(now);
+}
+// adaptive resolution: keeps the frame rate up on slower phones by rendering fewer pixels
+let perfAcc = 0, perfN = 0, perfT0 = 0, autoNoBloom = false;
+function adaptRes(now) {
+  if (game.state !== 'race' || document.hidden) { perfAcc = perfN = 0; perfT0 = now; return; }
+  const ft = now - (adaptRes.last || now); adaptRes.last = now;
+  if (ft <= 0 || ft > 200) return;
+  perfAcc += ft; perfN++;
+  if (now - perfT0 < 2000) return;
+  const avg = perfAcc / perfN; perfAcc = perfN = 0; perfT0 = now;
+  let next = resScale;
+  if (avg > 21) next = Math.max(0.55, resScale - 0.15);
+  else if (avg < 15 && resScale < 1) next = Math.min(1, resScale + 0.1);
+  if (avg > 24 && resScale <= 0.56 && settings.quality === 'high') autoNoBloom = true;
+  if (next !== resScale) { resScale = next; applyQuality(); }
 }
 applyQuality(); refreshOpts();
 game.buildModeScreen();
