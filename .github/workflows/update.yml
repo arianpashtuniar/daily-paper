@@ -52,6 +52,9 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Build the edition
+        env:
+          # Optional free key for video lengths + older videos. Empty if you haven't added it.
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           MODE="${{ github.event.inputs.mode }}"
           if [ -z "$MODE" ]; then MODE=auto; fi

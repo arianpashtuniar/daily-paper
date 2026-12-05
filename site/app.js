@@ -70,7 +70,7 @@ let currentItems = [];   // items on the screen, for the progress bar
 
 const TABS = {
   news: renderNews,
-  interesting: () => renderComingSoon("Interesting", "Videos and articles about how things work."),
+  interesting: renderInteresting,
   know: () => renderComingSoon("Should Know", "Money basics, gold & silver, the Fed, and the calendar."),
   opps: () => renderComingSoon("Opportunities", "Jobs, apprenticeships, free classes, events and new programs."),
   saved: renderSaved,
@@ -170,6 +170,109 @@ function articleCard(item, tab) {
   );
 }
 
+// ---------- Thumbs up / down ----------
+// Stored on this device with the channel/outlet, so later we can see which
+// sources you like and drop the ones you don't.
+function vote(item, value, upBtn, downBtn) {
+  const current = state.votes[item.id] && state.votes[item.id].v;
+  if (current === value) delete state.votes[item.id];          // tap again to undo
+  else state.votes[item.id] = { v: value, source: item.links[0].outlet, title: item.title,
+                                type: item.type || "article", at: new Date().toISOString() };
+  saveState();
+  const now = state.votes[item.id] && state.votes[item.id].v;
+  upBtn.classList.toggle("on", now === 1);
+  downBtn.classList.toggle("on", now === -1);
+  const box = document.getElementById("ratings");
+  if (box) box.replaceWith(ratingsSummary());   // keep "Your ratings" up to date
+}
+
+function thumbButtons(item) {
+  const v = state.votes[item.id] && state.votes[item.id].v;
+  const up = el("button", { class: v === 1 ? "on" : "", "aria-label": "Thumbs up" }, "👍");
+  const down = el("button", { class: v === -1 ? "on" : "", "aria-label": "Thumbs down" }, "👎");
+  up.addEventListener("click", () => vote(item, 1, up, down));
+  down.addEventListener("click", () => vote(item, -1, up, down));
+  return [up, down];
+}
+
+/** 754 seconds -> "12:34" */
+function lengthLabel(sec) {
+  if (!sec) return "";
+  const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+  const mm = h ? String(m).padStart(2, "0") : m;
+  return (h ? h + ":" : "") + mm + ":" + String(s).padStart(2, "0");
+}
+
+function videoCard(item, tab) {
+  const link = item.links[0];
+  const open = () => markRead(item, tab);
+  const saveBtn = el("button", { class: state.saved[item.id] ? "on" : "" },
+    state.saved[item.id] ? "★ Saved" : "☆ Save");
+  saveBtn.addEventListener("click", () => toggleSave(item, tab, saveBtn));
+  const readBtn = el("button", { class: state.read[item.id] ? "on" : "" },
+    state.read[item.id] ? "✓ Watched" : "Mark watched");
+  readBtn.addEventListener("click", () => {
+    toggleRead(item, tab, readBtn);
+    readBtn.textContent = state.read[item.id] ? "✓ Watched" : "Mark watched";
+  });
+
+  return el("article", { class: "item video" + (state.read[item.id] ? " is-read" : ""), "data-id": item.id },
+    el("a", { class: "thumb", href: link.url, target: "_blank", rel: "noopener", onclick: open },
+      el("img", { src: item.thumb, alt: "", loading: "lazy", width: 320, height: 180 }),
+      item.duration ? el("span", { class: "duration" }, lengthLabel(item.duration)) : null,
+      el("span", { class: "play" }, "▶")
+    ),
+    el("h3", {}, el("a", { href: link.url, target: "_blank", rel: "noopener", onclick: open }, item.title)),
+    el("div", { class: "meta" },
+      el("span", { class: "outlet" }, link.outlet),
+      item.duration ? ` · ${lengthLabel(item.duration)}` : "",
+      item.time ? ` · ${timeLabel(item.time)}` : ""),
+    el("div", { class: "actions" }, saveBtn, readBtn, ...(tab === "interesting" ? thumbButtons(item) : []))
+  );
+}
+
+/** Pick the right card for any item (used by Saved too). */
+function card(item, tab) {
+  return item.type === "video" ? videoCard(item, tab) : articleCard(item, tab);
+}
+
+// ---------- Tab 2: Interesting ----------
+async function renderInteresting() {
+  content.replaceChildren(el("p", { class: "notice" }, "Loading…"));
+  let data;
+  try { data = await getJSON("data/interesting.json"); }
+  catch (e) {
+    content.replaceChildren(el("p", { class: "notice" }, "Today's Interesting picks arrive with the 6 AM edition."));
+    return;
+  }
+  if (currentTab !== "interesting") return;
+  const nodes = [el("h2", { class: "section-title" }, "Interesting")];
+  if (data.edition !== todayET()) {
+    nodes.push(el("p", { class: "notice" }, "These are the most recent picks. New ones arrive after 6 AM."));
+  }
+  for (const item of data.items) nodes.push(card(item, "interesting"));
+  nodes.push(caughtUp("New videos and articles arrive tomorrow at 6 AM."));
+  nodes.push(ratingsSummary());
+  content.replaceChildren(...nodes);
+  currentItems = data.items;
+  updateProgress();
+}
+
+/** "Your ratings": 👍/👎 totals per channel/outlet, to decide what to keep. */
+function ratingsSummary() {
+  const by = {};
+  for (const v of Object.values(state.votes)) {
+    const r = (by[v.source] = by[v.source] || { up: 0, down: 0 });
+    v.v === 1 ? r.up++ : r.down++;
+  }
+  const rows = Object.entries(by).sort((a, b) => (b[1].up - b[1].down) - (a[1].up - a[1].down));
+  if (!rows.length) return el("p", { class: "footer-link", id: "ratings" }, "Use 👍 / 👎 to rate items; your ratings by channel will appear here.");
+  return el("div", { id: "ratings" },
+    el("h2", { class: "section-title" }, "Your ratings by source"),
+    el("table", { class: "health" }, rows.map(([src, r]) =>
+      el("tr", {}, el("td", {}, src), el("td", {}, `👍 ${r.up}`), el("td", {}, `👎 ${r.down}`)))));
+}
+
 function caughtUp(nextText) {
   return el("div", { class: "caught-up" },
     el("div", { class: "big" }, "☕"),
@@ -241,7 +344,7 @@ function renderSaved(view = "saved") {
   if (view === "saved") {
     const saved = Object.values(state.saved).sort((a, b) => b.savedAt.localeCompare(a.savedAt));
     if (!saved.length) nodes.push(el("p", { class: "notice" }, "Nothing saved yet. Tap ☆ Save on any item."));
-    for (const item of saved) nodes.push(articleCard(item, item.tab));
+    for (const item of saved) nodes.push(card(item, item.tab));
   } else {
     const today = todayET();
     const read = Object.values(state.read).filter((r) => r.day === today)
@@ -273,8 +376,8 @@ async function renderSources() {
     el("tr", {},
       el("td", { class: f.ok ? "ok" : "fail" }, f.ok ? "✓" : "✗"),
       el("td", {},
-        el("div", {}, el("strong", {}, f.name), ` — ${f.section}`),
-        el("div", { class: "err" }, f.ok ? `${f.items} stories` : f.error))
+        el("div", {}, el("strong", {}, f.name), ` — ${f.tab && f.tab !== "News" ? f.tab + " · " : ""}${f.section}`),
+        el("div", { class: "err" }, f.ok ? `${f.items} items${f.note ? " · " + f.note : ""}${f.error ? " · " + f.error : ""}` : f.error))
     ));
   content.replaceChildren(
     el("h2", { class: "section-title" }, "Sources"),

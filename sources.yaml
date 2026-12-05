@@ -224,3 +224,68 @@ news:
           url: https://news.google.com/rss/search?q=site:tapinto.net+(Paterson+OR+Clifton+OR+Wayne+OR+%22Little+Falls%22+OR+Totowa+OR+%22Woodland+Park%22)+when:7d&hl=en-US&gl=US&ceid=US:en
         - name: Daily Voice — Passaic County (via Google News)
           url: https://news.google.com/rss/search?q=site:dailyvoice.com+%22Passaic+County%22+when:7d&hl=en-US&gl=US&ceid=US:en
+
+
+# ---------------------------------------------------------------------
+# INTERESTING TAB — videos and articles about how things work.
+#
+# YouTube channels: "handle" is the @name in the channel's web address
+# (youtube.com/@veritasium). "id" is the channel's permanent ID; if it's
+# wrong or missing, the robot looks it up from the handle and the Sources
+# page shows the ID it found.
+#
+# To add a channel: copy a 3-line block and change the name and handle.
+# ---------------------------------------------------------------------
+interesting:
+  videos_per_day: 12
+  articles_per_day: 3
+  max_per_channel: 2        # so one channel can't take over the day
+  newest_share: 0.5         # about half recent uploads, half older videos
+  skip_shorts: true
+
+  channels:
+    - name: Insider Business
+      handle: InsiderBusiness
+      id: UCcyq283he07B7_KUX07mmtA
+    - name: Real Engineering
+      handle: RealEngineering
+      id: UCR1IuLEqb6UEA_zQ81kwXfg
+    - name: Wendover Productions
+      handle: Wendoverproductions
+      id: UC9RM-iSvTu1uPJb8X5yp3EQ
+    - name: Half as Interesting
+      handle: halfasinteresting
+      id: UCuCkxoKLYO_EQ2GeFtbM_bw
+    - name: Practical Engineering
+      handle: PracticalEngineeringChannel
+      id: UCMOqf8ab-42UUQIdVoKwjlQ
+    - name: Mentour Pilot
+      handle: MentourPilot
+      id: UCwpHKudUkP5tNgmMdexB3ow
+    - name: Mustard
+      handle: MustardChannel
+      id: ""
+    - name: Veritasium
+      handle: veritasium
+      id: UCHnyfMqiRRG1u-2MsSQLbXA
+    - name: Smarter Every Day
+      handle: smartereveryday
+      id: UC6107grRI4m0o2-emgoDnAA
+    - name: Cleo Abram
+      handle: CleoAbram
+      id: UC415bOPUcGSamy543abLmRA
+
+  # Article feeds in the same "how does that work?" spirit.
+  article_feeds:
+    - name: Atlas Obscura
+      url: https://www.atlasobscura.com/feeds/latest
+    - name: Popular Mechanics
+      url: https://www.popularmechanics.com/rss/all.xml/
+    - name: Smithsonian Magazine
+      url: https://www.smithsonianmag.com/rss/innovation/
+    - name: IEEE Spectrum
+      url: https://spectrum.ieee.org/feeds/feed.rss
+    - name: Knowable Magazine
+      url: https://knowablemagazine.org/rss
+    - name: Hackaday
+      url: https://hackaday.com/blog/feed/

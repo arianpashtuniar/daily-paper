@@ -3,7 +3,7 @@
    - The news data always tries the internet first, and falls back to
      the last copy if you're offline.
    Bump VERSION whenever app files change so phones pick up the update. */
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest",
                "icons/icon-192.png", "icons/apple-touch-icon.png"];
 
