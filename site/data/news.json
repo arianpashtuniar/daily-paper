@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-04",
  "generated": "2026-12-04T20:22-05:00",
- "updated": "2026-12-04T20:22-05:00",
+ "updated": "2026-12-04T20:26-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "3976c6900fa5",
+     "title": "France, U.K. call Russia's claim of annexation discussion a \"crude attempt at disinformation\"",
+     "desc": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+     "time": "2026-12-04T20:31:41+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUzRRc2xzNmhPcU5Wd283cTEtb1c2NDMxd2d6OGwyVjJfU0txeVRJRzZpMGhFSVE4U1VZSDNKQVpadFcwd0hlbVpPUC1tQWdtNHpTRWt3cC1OTksxamsxeDRDSTUxMHU0cXd5SWh2YTNMa2s0U2VCcUhfYUc?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUE3WjFZNU5OY05fSHpiLThkWm82UHhPZS1CTVE5VUFoYTBkdHBhSGtldW0tVnpFbkdhN3RwLXFBVnRhWm1TYXQ3dVdTQXVBT1pXVjhRNThVRXZ2VjNRem9ZNFRxV2MxcDQwV19qUHdKN2VxRmV2dUZzLWtsN2x1UVpsSUEyRU9CTWxqQzR0QU5YVDg?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:26-05:00"
+    },
     {
      "id": "b4c424149540",
      "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "b9d3dc2f2e56",
+     "title": "Washington state judge halts voter-approved ban on transgender girls in girls school sports",
+     "desc": "",
+     "time": "2026-12-04T19:16:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGdaOElpWHZHbWdfcDhTeEU4cFllTUl6ZHdBTWJUNzdIZVJ5MVhnVDZ2M1ZNTGJqOWp4Snk3ZF9sNXdqRFpKT0d6YmNoVFF1TXJDQUpwV0lqanphU1E2Zlh4OU9xc0hIRjdsOS1ydmZ6Y2M1S3dnQ1hpLVFWRUhnZnV0NVJ1VTVPYkZhWEI5R3NjUktnMTJRQmtPQU5BQ3Nqa1J1ejM0UGE0enZQSnc?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNllsWTJuMjdvVE9nSnpqZmhrbFZDZWpXMnlXajhEckdYcGhSOUViWTFBSjJ2Z1dSLS1ONklLa1BoRm1oT1F0Y0ltUV9KM3pFOEdQdHFDREJzY3NjVXRMQ3U2c3hCeWNOTFVpX0dGMjBZZDV6UnBsclJwZnhmY09fOHlrVTN1dWhvQThKdmFGXzZwM2dNaEZLZXlxWUItc0JTeklqTlpaY2UxaGZGMnJ2Z2t1OFhIY2ZFbnpBUm83cm9pa041Umc?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGtyMlExVzlvdmUxbjNDSFFqNEU0SFU0N2s1MFBjVVRFSmdCWVJKUFpXVjM0UW82WFh3bk1KYVZ5TWs4ZTVmel9zZUhoUFpmdjJGTkFKS0wyWl9HYUdWOWRFRENiYWpnT1otMFVoNmxzdElBZTFqZEJzb095WjBad2JrY201T25uaExhM0NjVjFIaHJpMllCdQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:26-05:00"
+    },
     {
      "id": "6bf00eed27ed",
      "title": "Army still mum on details as survivors gather for the execution of Fort Hood shooter Nidal Hasan",
