@@ -1,12 +1,54 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T19:48-05:00",
- "updated": "2026-12-04T19:48-05:00",
+ "generated": "2026-12-04T19:52-05:00",
+ "updated": "2026-12-04T19:52-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "c546d61f2cd2",
+     "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+     "desc": "Five workers were killed in a blast at Russia’s main nuclear research center in Sarov.",
+     "time": "2026-12-04T18:55:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "ec437ff76528",
+     "title": "King Charles and tech giants set out principles for human-centred AI",
+     "desc": "",
+     "time": "2026-12-04T15:58:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXFQR1dNdWlrQThYS0ZsSGdKMGd6UnJFVGRRaENHQWNMNkJQY3MwTGp3OHpWQThKR1kyaTd3Tl9iZXd0WnZaV3Z2RkpoOHdEZTR2dDM2YjNIS1ZMME5QbEhFTjB0eWR1b0EyWVN2MFU0VVV5QUNCcXJWeGhGTjZhMjFRdWY1VU1lNXdVZzNCNA?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cWVNQ3dKRmxHeUMyTWdkNjdlWnhUV2hEZ3NLNlEzZUNSUE9yNk54bU1XYXRFbGV4LS13UHlKMEZ5UGJfRTdIdGl4N1h6clBDaTRrWUpsZnQ3LTQ?oc=5"
+      }
+     ]
+    },
     {
      "id": "784fb1689e91",
      "title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage",
@@ -50,23 +92,23 @@
      ]
     },
     {
-     "id": "c546d61f2cd2",
-     "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+     "id": "3b550fd4b253",
+     "title": "Russia expands military sites near Finland as tensions with Europe mount",
      "desc": "",
-     "time": "2026-12-04T18:55:00+00:00",
+     "time": "2026-12-04T19:17:00+00:00",
      "outlets": 5,
      "links": [
       {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5"
-      },
-      {
        "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXp6dEY2VFpVQUVJOThBUlNhMjA3MTN2YVdTQ1EwRzNsX3YzcDl4Rl8zNm9rVmktSGJOa1QzSHM3OWIweUpDbzNSa0lnXzMtWExTUUhSUHdPbExWMzgwUkxZcS1zeWo3bHJ6MWVVNVM2NDJPeE8zbGZuWVNKNzl5WHZYYVdPak8wVEUycG9EcVowdjVzNVNuY3Z0bVpDSFg0Y3dQT2wwWC11bUtyUWwtYVROTlI1Njh3OEVyRTBOTkF3Wl85czJINElGM2M?oc=5"
       },
       {
-       "outlet": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5"
+       "outlet": "Meduza",
+       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQRTR2U2N0RVNYbHlybmhzczBrY3RGTURtV1ZTbldRVF9aTmt6N1JTcDRGaVZ3M2FtZ1NsVldObHpBMlhIV21oVW82WklmanZZZVJwUmNKa2dQSW9RMks3bHNwZl9QV2ZvaXhCVWlOdXI5YTR0Wng1VVN4bzA2ekNVWnJ4U3lHV1VnVEVVcGhidGZ4ZzBiWVp6aHBzN1k3LU1GZWs0Y0Z3c0dqRUl5Wmk2YkdsYkxLQmM3anlmLWxNcjZvY0doNGJ2cjB2U1l3Z1ZHZlZrNnRMR3BvQVpWS0tpSVRKLS1XR1lkYUNlbng4XzF6MlBoRnFiYm5STTM0NVVjOV8zeWxhd3B1dlBkNGFyUEFlQUJMVFR2Zi1QejlIbWI0ZXpEWGk2akgtSUxoZHNHZXpMVTA4Z1R1anY3TXVnbnhnSGlyOUpnbGJTTHJhZkYyWDDSAdgCQVVfeXFMTnZNMGEwbGlZdmJLMG5aajVtTV9wanRSN0kxSzh4SWN5T1lxUnlEc0ppa0lmdzJBTXBGMWI4TktjMmlYai16d29oREpnOE9Oc0ctSmNSck5LMzJ3N21DSS1xMFFTaE1iUzgxdENfbkNxNml0LThpZXdsUnRWQW5PNjVKZFBHMVNYRGNSNGlrWTJVbkhONFloME1JS3FBSTNTcTYtZUgwNl96YWxNTElPcmRWR0VKYkI4cldFN2FLNFVROXJtQm1TUUIzR09iUWUxdUZXVmhzU0ttcV9XZG9UdmxPRWd4LW8yMUdPR2pVanp2dXVwZ0F4Y2NVbVFXcmZscHE0RmkwWUV2aDJCN0kwTzFrYS1qOWVaVnNvNzJLU0NXYVlyS0tnb2pfSVJzcS1zWEtCWkFxXzkyVndjWWM0dEtqQ09WRzJkX3R0bkgtYUpzTEwzUUVheGs?oc=5"
+      },
+      {
+       "outlet": "Українська правда",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JaTduZU1pZ0RYTVFyZWRNSXVuckZuXzhTVDF2Yk9DMFlkUnR6VlVKdzljMGIxcjItWGNUOUx2N09GcVJOZVA0TU85VXUwQ2EzYmg0NHRKaTUzd1pTQU5vVjZnZGLSAXBBVV95cUxQRmh5d3NmY1pBb0lFNW5qRi1nN2Nrc2hrVldtRHM2eHJDT2ZLZ1lkYnBZV1JVbXZNRnBhWW5VcVk2U1FVRHJILXpUejR1OUdSWGFmUHljcUJDYkFIbFdiRHczRzB6SVNZdVhTdHNFaE9S?oc=5"
       }
      ]
     },
@@ -92,6 +134,27 @@
      ]
     },
     {
+     "id": "22d41b4a8ba9",
+     "title": "UK and French leaders slam 'disinformation' as Russia says 'call' shows they want war",
+     "desc": "",
+     "time": "2026-12-04T17:18:15+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSC11SnA3M2U5NENwdGxMVTdCdkIwZmpldjh3MmdoMEZFRGllcFZnZ2U4SW5wN2JfdXJhX2J6V3BWZTJidDdheTRfTDlaU1BhLUJyd1dFdXFmNDQ5S2xBREs1aVdkanVqNlp6V1RWc2V4S0Q2M0hrb0p2TDdrVmxhQjhVa2RWUUxnR2JQRXpHRVN2Umx0c29hblI2VUpweWlCa1hRakFIRjRhSmdETUtnOXV3SWpVVEZ6RU5VeQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YQXdsc1FyVjBNUFAzaGtSM3NSZjRJdXNveWxIYy1oQ1pMTGExalVRWFF1ejIySlV0amlVR2tkY0pFak92NmNIRUZ5THM0WE5YUklJc2Q2TUVsOVE?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUE3WjFZNU5OY05fSHpiLThkWm82UHhPZS1CTVE5VUFoYTBkdHBhSGtldW0tVnpFbkdhN3RwLXFBVnRhWm1TYXQ3dVdTQXVBT1pXVjhRNThVRXZ2VjNRem9ZNFRxV2MxcDQwV19qUHdKN2VxRmV2dUZzLWtsN2x1UVpsSUEyRU9CTWxqQzR0QU5YVDg?oc=5"
+      }
+     ]
+    },
+    {
      "id": "f7161bcd1d69",
      "title": "Rubio says Russia not serious about Ukraine peace deal, sources say",
      "desc": "",
@@ -111,69 +174,6 @@
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENDamtKUFdUbkZNd0hLZmNWVVIyelNoZXlNSktnZEQyLU5XUHFSUXo1RkN4YXBqWk52THB6blhwel9zZWdWN2lwTS1yREUwLWpaSnRxRHd5dTZsYzB3NXlGNEFxU1ZSazRaQmtmaVV1bUtoOHVBSG5Gdll4clpRbVpyYXk3TEVM?oc=5"
       }
      ]
-    },
-    {
-     "id": "f29fb093f8d2",
-     "title": "Ethiopia's Prime Minister Abiy to become president following constitutional changes",
-     "desc": "",
-     "time": "2026-12-04T16:51:00+00:00",
-     "outlets": 5,
-     "links": [
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNktEMi1fUExqdzZ1RGRnYTc0M05laWxSODJNSll2U05MdmcyTDhsY1plai03NFljbHN2cWxNRWNva0NQMEhIQVUybGZfS1lrZ3cxNm1DclJyMHZtZXZjQ2Y4N3VvZ2swQ3dHYnBuOHhKQVd0Nk9zdlFQelVqUV9FVG9JeldVYXlqemVKTE1tYllHa2Fib2Nud2ZsNHlUcjVObFFUOUZkQllZOElaOS1ENy1jaXM3NGY2cnpzeEpsT1lhS1FqZDM4?oc=5"
-      },
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQUQzd1hhS3V5dGtibzJDdWpmTzU3WjI1WkF1RENiS1I4T2tVbWx2djgtemx0UEtWMnNNdmVDRFlXazhXbTh6TjVnQzlTd2l1WnRqcjdaWnFkMWtsSWNaNHZXbU9ybU1VandNVnNYcW1TZlVoWVN3RU05aWg3V2g0bzI2STRGVDg1R2daazRqRmtLa1dvWnZTX2RnN2NzUURLYVVRMmtjWlJBX0hWcHAyVGM2WEdYUkRP?oc=5"
-      },
-      {
-       "outlet": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NGhsVHFnM2JENGd6b3BjM3RJMnJtMTZOc1ZDV0w4TXZGUlA3LXJ6RjdXM3V0anp5LUo3N0dvTUJKcHVRbkNwQkhuOVBmOGJZbWluNUZqaHZ2cVk?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "b4612b3bfe28",
-     "title": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows",
-     "desc": "",
-     "time": "2026-12-04T15:32:16+00:00",
-     "outlets": 5,
-     "links": [
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5"
-      },
-      {
-       "outlet": "France 24",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXQ5aEtLdzU3dXpTNFJQMXBNTHZUQUtheDFMM2I2VENneDJsU2J4V01KeWotRUxmeDBHSlZpYVEwcTFQWndLZ1ZjbVZjTzVKSVZrZTJTZFR4NGdwaEJrZHpOMUhCbElnZXJzbTkwZzhtZHNmcThnUFBybjZrVXRnMzcycWVCSF9xUFpBNVNrT0UxWVBCYkY5TkRuOThQS3NqamRUX2VMbEFzNFY1dWY2aWl4RjdiNmJiTnphRUM0RDhUYUlrRGtPOGFBRXl0bUR2ZDhJ?oc=5"
-      },
-      {
-       "outlet": "The Telegraph",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1hLTHRVWmtpcWhuR0RCRmVaYkZJODRRN3F2VGM5ZmNudzlIUWlKZ0tyM01uVDZhN3ZZWjRKSGZ6cHB6cEtvY1hROFBNUldiZHhjTWZfZXdFQlBxMWN5bUROdlJxdlZSWjZPZlJsRXRJSWdmS3B0SHA1Zm5LOVBJV2w0VlNkdFFUSG1jNE5KZ2s4ZGM?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "10371b7b0b51",
-     "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
-     "desc": "",
-     "time": "2026-12-04T14:23:00+00:00",
-     "outlets": 5,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkx4eEZWVG5rNThNSEpqeTdwWEw2YWNVdkl5RTJ6a1RvZzM4bkhkaVk0NV9CV0ZoSUF5czA1Zk9ack81UzdMVnpFZTRvRDR3WWVNMzJuX3kydDltY1M2aEUtc0FJNnpIOV8wblhsZWxTajVobFZFb0lFOFFnazhRY0JBX2dlZDl3WG5WNzdQSTdYczVkbklfTDA2SQ?oc=5"
-      },
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONk9RakYwcUNZdXdYMlVKUmhiVV9WWnBxelVYX09qYllrRkFwcGZLZVh4LXJEZG04TnBPcmg2SGNLX2xnSUxuQ2IxYmpKLXNSMWQza3plOEN0dUZ5TGM5RGpwanBGWTF1X2VfY0QzOTRSQXZkRWpJTXBpSG50YzlFNmdZenE2WmRZQWlIbzZEZk4ycDA5c3NUTzI2ejZSMzRLc0pfSw?oc=5"
-      },
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONGpOa3pKZlhUeW1tVW1pc3N6eWY4WFd2LUhidTVjQ3Vvd2pHdm1WUGJkeWY5WFVmUEFpazlVTzFYUVN0MHFDOE52dWpuMDBva2lsNGlqb2poX1RROEpSN0dHNzhfcXotVEtaelhGdkJYYUU4MVlZUE9uYlRtU2FTb21RX09JUDhhU2Q1NENSMHNWSlB6dUtSS0drN2l2OVltVTY5VG5wYmtNS0owUFHSAbMBQVVfeXFMT1R0M3FsSVVvb2RaMTBibGNfY2lUdnlDMlRVQTJiRGNqNnlwdDY5bC1oTk54M3g3c3lZcVkzYmZaalplV1lLWGJXalR1UVpxRU9YSjlOamlGWHJ5Y1RYNDFMYnNVenBzSl9FdFpIM1dVYmlIbGF5amN5TE9YUVlMYWowcE1KR19OYUQ0dGptWU5zdHlPUWY4MXozVlJSMk9YX0I4LWxraTBvZHFxajNCbV93WTA?oc=5"
-      }
-     ]
     }
    ]
   },
@@ -184,21 +184,63 @@
     {
      "id": "940b6e91a36c",
      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-     "desc": "The court handed down the decision less than 24 hours before Hasan, who also wounded more than 30 people in an attack on fellow soldiers who were preparing to deploy, was set to die Saturday in the U.S. military's first…",
+     "desc": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
      "time": "2026-12-05T00:25:00+00:00",
-     "outlets": 7,
+     "outlets": 11,
      "links": [
       {
        "outlet": "AP News",
        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5"
       },
       {
-       "outlet": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHZEWlNIbW9NM0VnZ0pjNUkyRW00Vi16MkRrbWlUYWEzTFRLdnRtemJpT2NYTjNqdVY3a2lCMnZ6UnB5M3dSMkJ4ZW54TG5YMGVxSkxsZEZLZUI0SlQzYXpLZlBGOXctT0JBblpITWR5V1NFZUdDNC1tQmNBQnZDeV9abE9JcHl1Vnl4SXhIRk4tUUkzbVVEczZn?oc=5"
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5"
       },
       {
        "outlet": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRFktdkVmWjVTcVRqcE9nWkVjRnlORmJDNGdzbnN4UUFkMFBSQTFqdDRWdzk2VnRLeG8waWh2Wld1c3dsVEx4TWMtWFVuYVFETVNWQjZmWUxtaWM?oc=5"
+       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "cf1e12e7808a",
+     "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
+     "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+     "time": "2026-12-04T22:26:29+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "eb113ee3bc46",
+     "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+     "desc": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+     "time": "2026-12-04T20:55:52+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHUyRy1LUUJ1bENyd2hfYi1RSFFFeUhfRFNneVNGRGZZRmNCVmRvRHdzbVo2RkFZa1ZzNzNQNnJoT0J0UEswX0hWWTI2QmloWTBZZ1JMR3cyXzl6aDh2MEN2QVZfNS1wcG0yRTVlOEtneTRfT3k5YU9lelFpS1NpSV9mdVdaTGVsa3ZrN1QwVEc?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeC1aQ0tVLVFBMldtYTNMcGR3dUUyLXI1V2ZlcjhOVHRIVFVlQnpuMVgtNjJaOTYtYUtxMUZ0ZTg0S0F6RDR0SHdld0g1MVBJX2E5YWkxX3RVLUd2eXFPR1FNT2pzb1R5MjdjdUQ5WkZ0OFg4OW9pUFd2RjViOFNyYmxuZFUwaEVUMXpJY0JZUEZqczhmSVlz?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss"
       }
      ]
     },
@@ -224,31 +266,10 @@
      ]
     },
     {
-     "id": "19662beef692",
-     "title": "F-16 goes down near Iran, pilot rescued by drone boat, WSJ reports",
-     "desc": "",
-     "time": "2026-12-04T23:12:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5"
-      },
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Gb0x0X2h4ZG82dzBtM1IzamJHWUViNGhVeFdpejVtM2gxQjlOYlpaQTBZSHNBSDB5cU9teWpyaFlibXBBaXpUSHJvWDZyNWJodnpDMmxhS1VpWDJnWERLQmtYczV1NUg5elBMMTJB?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA?oc=5"
-      }
-     ]
-    },
-    {
      "id": "4d2ab9434997",
      "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
      "desc": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
-     "time": "2026-12-04T23:09:16+00:00",
+     "time": "2026-12-05T00:21:19+00:00",
      "outlets": 6,
      "links": [
       {
@@ -262,6 +283,27 @@
       {
        "outlet": "PBS",
        "url": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition"
+      }
+     ]
+    },
+    {
+     "id": "358b169f8e0d",
+     "title": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat",
+     "desc": "",
+     "time": "2026-12-04T18:29:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalk1WUdSQ0FQTFlhN1VVaUlKVFB1dnkzaFB0UDZBT0daQkI5bGdUTnFqaVJid3c0S216ZFk1STdldUVkYkRBUVhKVmZ4cUk4SV9JQjJCdDN6VDVINTJJdHJWRTdQYTVoZEh0TVVpNFB5ZEZvVUlieUhIUnRsdFRDTk5xaERRb3Z6SnRFVmJsMVdBdlFRNWd5YUNaUDlSRk9y?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1VEcjRpYmZxWTE1aF9pQzVRUzJ5UXdFaGhIUVJncXRsWXpNMzl5RjB1bk94RUhKcUFCcXM2SGZxUkJNSWpfdzZEUVN2Q1ItWHlQYVlZQnA5b3BFbTRLT3ZiR3ljUnZTSGN5dmFGVmRYOE9ONVUxa19FVXF1Mzd5ZHdiUlpKQlhIT0EtVmtobDVRRV91MEVYbi1zdnBwSHc?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5"
       }
      ]
     },
@@ -287,65 +329,23 @@
      ]
     },
     {
-     "id": "d99445fc1c61",
-     "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+     "id": "874ea107a8d3",
+     "title": "Brazil’s Supreme Court reviews law that would reduce ex-president Bolsonaro's 27-year sentence",
      "desc": "",
-     "time": "2026-12-04T13:33:16+00:00",
+     "time": "2026-12-04T15:05:00+00:00",
      "outlets": 6,
      "links": [
       {
        "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFlkb3g4andDQUFZUFJENUdieThGWkJOMzVFYncwYV9PdjRfQmEwTHAyS08xcjc0eWEwcDRFWktjdEpnd1NsLUdmend6SzBvZi1RZ3dtdWVJTVo2QThDYnRTTWs4Mzl0dE5GLVNjeVVkaHBhTnl5aFhTaDdtOU9SMlVESlRwZUFzNWpmV2ZhUzJ4a2lxUlNCTQ?oc=5"
-      },
-      {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODhwdkVBeEI4MFpiS3dtNFp6aUdoNzlhQVphcVZ6anNSdERKa3Flc215Xzh5X0hwYkd0YVZKcS1Vc2JNcl8ydVFsRFVRenIxLVY5dUJrZTNGZTlJYVFZZUdkaVc2ckFxcXFDSXVvM2g1X1F3Z0hqVVRwMWtKYmFJZlNQckhLMmRrQ09oVkVGaUtqN0N0ekR6cnYwMVJMcVpHMUo1TFFUMWI2cm5N?oc=5"
-      },
-      {
-       "outlet": "CNN",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDBfazJPd3J1amMwSFI5a3h6cFNkRmF5c2hsWDJ3ZFlWdWtvQndhZlM1UF9aUTR4R3JUSXJ6UDZYSVZjUkJaZDdDREQwUjRPSDctcElMeWNSVjQ1eWQtcTF1VlV2QUpnRE1UakRkVTU2OTVDZ1puZnM5a0RuMGhTaGYtYXFMdmFyYnJ1Nk5YR0I2WmdteG5FMHdBUW5rbjEy?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "a040fdf96d89",
-     "title": "North Carolina father and sons accused of luring and illegally killing dozens of black bears",
-     "desc": "A father and two sons are accused of luring black bears with sweets and illegally killing about 35 animals in North Carolina, prosecutors say.",
-     "time": "2026-12-04T16:00:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "NBC News",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcjMtTGZYNGdRZVJQemhXUy1JZUo4OVlzd2NMM0NmMVZaWHpQT1Z1VzdaUXlJZExSeGtSU3pqaVRVNlJiUElreGthZVNoTGxXUmpZbGxqZU5OajhOTHlPN1lmeTc1SFBVeEZLNjVBMzgzdUFsY3U4eW1oRHdqQlVPTGZYU0RmVThRZGVKOUxCeE1OeVV4RUxZWUlZYTF3RGlZdTR2QXZlZEcweXZRWE5wMlE3a1FxLW9VOWc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2JxRDM2SFNtU1N2a2VfVWl5QmF3cGFrQzZFNTJzcVJuMHlsZXRXSHA3SVNlTjFDS1lwMGlKQnNKUm1WTjZvNGgyclIzWWdmSDdNamdiamJ2QWtjTm5wbTRORFExRTRTOXBhWVdnOUJWV2w3ZEQ0LURwdFhsRmJVMHMtWG9QRFQ3YlpMaFpQaW02Vk92UkU5cExDVjFkLXhVSzJsbQ?oc=5"
       },
       {
        "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUJCQ0g1YTEzckVyNTRTYWM1MnduNXlKaHNEbnM0MWhmRGd5VlA0NmFwSmZ3OUU1b3o4NHlFRzRubHdzeEdaNldPTUNvbGNhN2V3MGVHUFdTSXNNb3h0aFJUSWVXQV8tNXBBOVQxczNoQXNHNG9rT3ZHcVlUYUpRMWRySGRMUQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXcxeVBTVVdVY2QzNWNzT05WOURfSjVaekszTjl2MUpUa0FFVGp4ZXdCaV9fam5uU2R0eVR5RndPbW9ubkQ1TjBwOUtmUTA1anQwVFVIZlFyN0NjaE1oeFdidkhJWm4waDI4a193R1FHT0ExUkVQYkkzTHZ6M0ktOHBhek4zREtjR1ZBNg?oc=5"
       },
       {
-       "outlet": "The Washington Post",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmNkUTBoQnl6SGZMSUdPX29wb085aHdVZWV5OW8zQ25IRkIzcU5DdzROazYzZ3hnX3JSbk1wT09ITldXWVZMRngtTUdEOTQ4bXVqUEZJSWZ1N2ViZU5pbVZyVlg0emlEZ2FsMk45ZGZNR1ppdXNYdTBLTTlDbjVzRzJIYmZ0TkxFWkdQR21PTGlzT1pIMGZBQmQ4NGF4TEJBUUg2Z09sWV9yRnBqa19keWZIY2s?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "ce93d9b2b05f",
-     "title": "Aviation groups call lawmakers to avoid third US partial government shutdown",
-     "desc": "",
-     "time": "2026-12-04T18:37:32+00:00",
-     "outlets": 5,
-     "links": [
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjkzaW56ZUZ2dHplSnFVQnloTi1xRG9DVmE2TVZKeUtwbkRqMmFnVFR1bXRjVG5sbnExLU04VUdvazJvQ3g2YmwwVXAzb2w2YXJ2bzIxX05IajR0d1dMdHJoNnRvUnIyb3VSNXhuYk5HTlNILXNHQXl0T1RmU1J1U3Rad0hhTnh0dUFNbHh4QlJxOFZURFFHX2VDWHdUZllzMUw3NzBoVy02VlkyWnZjWlNR?oc=5"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMlFpWXV6cHZ0LXc1V0pTMFh5QllEd0o1RjY4S0lVb2pKaktVRWN1N0swNEVBeDdmaXgwVWY3VFljSUZKR1ZibUZaQllnY2g4eHN0MEs4R1NRT1NrYnBoY1BGRm5QMzVQOGo2OVNsUzBQSDMweThJclhYUdIBgAFBVV95cUxPVmRzWVRaX2IzaXBHQ24zSEVxU1BDckdRWTByaHQyU0lic2tkNEdsa1hqY0xhSEQxaGJ6d3o5ZHpoWlBGaVlONjdpcVkwQ2RaX0s2Yks2UFFFNmFXMWdRLWhQQjVWVEVSSXhPM1RMNHN5UFIxZ0NwVnp5NDh4UDZRVw?oc=5"
-      },
-      {
-       "outlet": "WCVB",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZUJBTy1KOS12bF90cTl1OWhBdmVQWXdnaTlTOTFaWFhoWjRSRDBFQ3o2M1F1ZFdIdzJGZHFMcjFmYThhVEw3X2FXMV91bGc5TW1tUWxqRXBFWTNaUE5feDJtT2ZjTG5lMm5sOXpFTWh1WFpCaXpzbVpOc0w3eG56M1RObEQyN0hHYUd3dzlscnlON0x5?oc=5"
+       "outlet": "Oregon Public Broadcasting - OPB",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5"
       }
      ]
     }
@@ -356,23 +356,23 @@
    "title": "New Jersey",
    "items": [
     {
-     "id": "e7065824fb71",
-     "title": "Princeton student detained by ICE at Reagan Airport released from custody after judge's order",
-     "desc": "",
+     "id": "65651c0f2620",
+     "title": "Chinese neuroscience researcher from Princeton University is released from ICE detention",
+     "desc": "Princeton University in NJ (Photo by Roxana Crusemire on Unsplash)",
      "time": "2026-12-04T22:03:26+00:00",
-     "outlets": 5,
+     "outlets": 7,
      "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU01sTW02VmhWdUhqMUlHUHVzZ01EY2FMbWlOTHZBZklBNWw2emtaUnJvNVFUbzliYWQyNlhxRVd0MXRybDFxMW83M3BzeDZtV2JuTWVONEw3U2FzYnM3N2JiVFlILUYyWkdnSk9LcnZESXI5LXBxRmdiQ2cwb3FKa0otWllfVG1wajBqSXQ2YVlrcGZzdmdsU1hMRHZUM3JDQ05BRUlkWQ?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTktyRmtmV21zRllNWEk2c3dpWVNJSlZ5YWpuTFZjaDBjNTE2VHRFcGZNT0lmbVE1NWxBeE85eVAyY21QWWlKXzRRZ0VhT0hJTUxoc0M5YUhJRVNRMUtMVmhsczhJcHEwQ0NTX084bEVaSFo1RmlrRjgwZFhYU1gzbHlMeWZadVZNMTJyZGV2TVBzS3ZqVTllcVpDUjBDWWtVS20tYnVJOXNwSTVKY1JCVm44enhodw?oc=5"
+      },
       {
        "outlet": "CBS News",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWl5djlxMzQ3cjI3TlRSVzZzN25IcEVnckoxRWZBMnVnSmZ1WWc0YXpQVjlCSm5KVXUwYUtiUDhmRE1vQzdzXzRJY1NTbHFRSHUyWm96cURESGx5SzJkWEgwb1lXZXRuaWZjaklzX2o0REdKSjFnN1hpNmYxanBZbHhOMUIxdw?oc=5"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0Mzcnc3QndCSS1zVkxfcUZLbDVKYlR1bmVBVXh2WVJzYXM1bWExdXJBYmdzZXhfTFdBZkVUXzlCUlNzeUxBQWQtZm9ZV05UN1AtaHRsZzhtSTc0VHRJRWJJLTdIQ1dZOFhScUowTHlWUFU2X0VSbHBhcDE4TW9HVWllM1ZlbF9uNEtFQk5ZX3A?oc=5"
-      },
-      {
-       "outlet": "ABC7 New York",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXhoNG1wYTVueFJoZEdmNHp1VU1LUTFmNnhJUHRkT2pUMUZYN1R2UmNHdjVyN05BeS02TG4wRm5MNlQwOFJlWmxXX1oxUmpFVDZaZG5KdE02SW5PNnV1SFE5Y19Pa3ZZc1I1VWMxZmJ6U3F3bV9nakVuenlPVUFLVWY2N21iQlhZM1R4dlZlbF9xWllu0gGaAUFVX3lxTE9JbHNxMjdhOWNveHdza2s1TGtIYm1SWFR0SjdZdHRZOHQ4NHd1U0gtOGpIODctYm5YcWJpS2VINzZlTG5IMzVoYU9iRkFSZVVnX2VTWUtaeldLOXVkLUNyRHpuZWVOV0JhVS1zN0dkQlJMZFBHWDNJLThMcWVIcTJsaHVFTnBtcThERnhVY2stYmlKVGNpQXMyRGc?oc=5"
       }
      ]
     },
@@ -398,23 +398,6 @@
      ]
     },
     {
-     "id": "65651c0f2620",
-     "title": "Chinese neuroscience researcher from Princeton University is released from ICE detention",
-     "desc": "U.S.",
-     "time": "2026-12-04T19:20:17+00:00",
-     "outlets": 2,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU01sTW02VmhWdUhqMUlHUHVzZ01EY2FMbWlOTHZBZklBNWw2emtaUnJvNVFUbzliYWQyNlhxRVd0MXRybDFxMW83M3BzeDZtV2JuTWVONEw3U2FzYnM3N2JiVFlILUYyWkdnSk9LcnZESXI5LXBxRmdiQ2cwb3FKa0otWllfVG1wajBqSXQ2YVlrcGZzdmdsU1hMRHZUM3JDQ05BRUlkWQ?oc=5"
-      },
-      {
-       "outlet": "PBS",
-       "url": "https://www.pbs.org/newshour/nation/chinese-neuroscience-researcher-at-princeton-released-from-ice-detention"
-      }
-     ]
-    },
-    {
      "id": "cbb3007b8f5b",
      "title": "New Jersey Devils Gritsyuk is ARSENIC to Senators, Devils pace and goaltending EXCELS, Trivia Friday",
      "desc": "",
@@ -436,6 +419,40 @@
      ]
     },
     {
+     "id": "342e77e13b95",
+     "title": "NJ panel cements closure of Jersey City hospital, provides path to reopening",
+     "desc": "The March closure of Heights University Hospital in Jersey City was formally approved by a state advisory board on Thursday.",
+     "time": "2026-12-04T19:12:41+00:00",
+     "outlets": 2,
+     "links": [
+      {
+       "outlet": "New Jersey Monitor",
+       "url": "https://newjerseymonitor.com/2026/12/03/jersey-city-hospital-closed/"
+      },
+      {
+       "outlet": "NJBIZ",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUR2h4ZUNPUGRtNlBKVnloTHBfa0c1dGxpdHg1OWRSdzdMQjlFMTltZlpWN3VHNHdDOWdHMW1TZTZ5VWREZEJvWVg3SUthbVhvY2JpdDdxVW1FQk4xMEhaSmJ2VTV2cTNMN1lienVxcEhaV2Zl?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "2f74f4a290d3",
+     "title": "Feds approve aid for Atlantic, Cape May and Monmouth counties hit by September storms",
+     "desc": "",
+     "time": "2026-12-05T00:11:15+00:00",
+     "outlets": 2,
+     "links": [
+      {
+       "outlet": "New Jersey Globe",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDdiMUkwWkxaT0s2NnlrcEpORXJ4dzl1X0ppVnAyZHBrc1hBcGJBeWpxazc4NEpzQi1yWXVlcEZHUHNwQjFNOFdyeEJ1YU1fWXRFdHhRSTNMNkJaVVk0VnlZM0N1dnpBR0IyLXFWbzlKSk56SkUxSlJvSEY2QmxXWFR3M3BEcmJsYVNDTFpvemVNMEoxcmZjd09tYjc0bFV5RjhuMTRyLVNHR3ZvSURkeFdqSUxNTFpXUWIydw?oc=5"
+      },
+      {
+       "outlet": "Insider NJ",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR0ltVkxhNGtDVHJ0LW5TYkRzdGlEdFZXREN0Ukd5NGpZVHpHdE0wVi1XcDVCRm1vVVRqOF9FNlRENDAzLTF4T2h3aXZLSGd0RFZJN0hkR2Z5SHY5SmMydFlHMXI2SkFoNXhkQ2RkaGJOOVZ1T09YeVkzMjlfbXNrNFpCQzdBYWllRmZuM3JpZ0xUSU5fbkJ2TFV5MzdLeUVVQi1zTEJKQjhWQXRlTnIzY1hBTXpfWnpXM1B2b0lYRmR1emJZVlVIQnp0RjVRbjc2RHRPZUhtV0NNTUxfODlhQmtZbFZvQQ?oc=5"
+      }
+     ]
+    },
+    {
      "id": "ec1a8d57889f",
      "title": "This New Jersey teen created an ice cream-themed board game",
      "desc": "",
@@ -447,19 +464,6 @@
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVNnbjBoQTJUY2dyTmh6cGx0ZDRmamFPZ1JfbkNLVVNQVm5GRXRUM183cV9yVmZGWXA2elNFT1NxdDQxdWN3dDNKOWx2M1RFRmttRWxCTDJSd1JXcVM4ZVFyRUNUS1lid1J0bHRwcWE2WFNFZWpjMk9oeWxSTEpIdTlkOXpaTkZZSEZ1Z255Vk94aW0wN0FSZkhoc1pGcThPeFpwdTNB?oc=5"
       }
      ]
-    },
-    {
-     "id": "38785f851463",
-     "title": "Heartbreaking diagnosis for N.J. firefighter’s daughter brings entire department together",
-     "desc": "A GoFundMe page created for by fellow Newark firefighters had raised more than $30,000 in two days",
-     "time": "2026-12-04T23:46:05+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NJ.com",
-       "url": "https://www.nj.com/essex/2026/12/heartbreaking-diagnosis-for-nj-firefighters-daughter-brings-entire-department-together.html"
-      }
-     ]
     }
    ]
   },
@@ -467,6 +471,23 @@
    "id": "local",
    "title": "Local — Passaic County",
    "items": [
+    {
+     "id": "5d9b4a73e285",
+     "title": "Trumps light the National Christmas Tree, celebrating a Washington holiday tradition",
+     "desc": "",
+     "time": "2026-12-04T22:48:24+00:00",
+     "outlets": 2,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLVVfUDRRRWRzcnlsX0xieDlXOE5XQ2FZQS1TcDFKSHN2WTZjbEw5ZFhLUFN2enotRjJ4V2sybFFQRWdlT1lwbGdJczUzM1dsYWFqZ2VScHJNSzluOVl6VU10bjZ1b1NZeHRWNmZta1BZWmkyN2FjV01OczktVUlSWGlwSWFHX3otQS1XdVQ4Nk9uY00?oc=5"
+      },
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHQ1WjdfMWM2SldqSFI2a1NzYVJ1QWt1ZlJISlVRYjRCajN6Q3BlNjE5VXBnUE1rTUZvNG1oY0I2WWFFTVF4WnNoU0o5dy12eXh0bVVxLUZUT1dsOF94V2M5S0cyUkJmaHVMeUlOSjFVR09mckNwYVloV002aGJTRi1DY3ZfSWhZTmZBenNXeEFwTHhrVERkdUxWNFlabXhLTGJRTEJFeWJGWkhhNHRPZXhpcXpIendUSmhqLVBHN3l4WXdsRjZGZkhyNTBlVUl4eEtQYnJVbU50REpUR3dzTmZENjd1dzlBYmgyZU12QjNGUQ?oc=5"
+      }
+     ]
+    },
     {
      "id": "2b6bc29e981a",
      "title": "Runaway Goat Spurs Push To Restrict Animal Slaughter In Wayne",
@@ -498,15 +519,15 @@
      ]
     },
     {
-     "id": "4daa32eba9d9",
-     "title": "Woodland Park Welcomes Holiday Season With Holiday Market, Annual Christmas Tree Lighting",
+     "id": "5892725181da",
+     "title": "Things To Do in Woodland Park, NJ",
      "desc": "",
-     "time": "2026-12-04T22:48:24+00:00",
+     "time": "2026-12-04T22:10:50+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVjhxU1dtYjhRb2RmVVNpbk5uM09pTmJ4M09ZVkRidkJUTmZsbWNXdlhIQzFreDVvNVk2aERnT1VSYjlwdHluS0VKU3E0aTMwN2pwZWtOZXM5a1ZOUGczZHB5VHNNeHlrbk8wUmFoZmxmMFhUblU0b08xWTY4dVh6cV9ERnJfV3ZTWXBaWE56RUk3TDFhbHJpMnItdUJERzBacDVQWENSTEJfczJtZHJVN1J4dXdFY0YyaG1tMmlRcWJSZnBVdXNXX095OTN6RVRkOXItRGN2V2w3ZUNzeHhmOWg2V3lBLWNvSzIwaHVESHlwT1lBQk9Z?oc=5"
+       "outlet": "Bergen Record",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNUF6aklEbktOeHpHMHcwR1k2SmlET21ieEVWTkpMUVNzcFRuRGpRdkRSSzhvRUQ5VTdnMnNZYTF2UzZRT2FKZDNPa1lSck90eFVxRHBKdWtmRHNCd3Z6aVM3LWxRUFVmT2ZuMzB3bkxEcmJRRE10S0U4SnU3QkljTlg0cDhkekw3YWZLUnF1WFd6M0pCTjN0Ng?oc=5"
       }
      ]
     },
@@ -520,19 +541,6 @@
       {
        "outlet": "News12 | New Jersey",
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3NEaEU5WkVFQ1VDQ1Jwd25ZRFVGVEdLOU5EWVY5S00yLWR5RDhOeE84M2lyLXNXaGk5Qy1NM1VpRVQ2S1hyaHNxQ200MlY0SFRpUlczSmItcUJzbTdiQlF3ZVhLcXJuUEs4TFlfMDdWZWhqS2FWQzhvSkhncnJZUTlKRzN6LVVvNk9peVlHRGNWa0RJbkJzclZsWnR1LTNabHZnZWVWdHJ3Q0pCY082cjk3UzhCWGRCTlkzVHdhT1F2T215bk4xQUFKcw?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "986086f72eb6",
-     "title": "Christmas Officially Begins in Wayne with the Annual Town Tree Lighting Celebration",
-     "desc": "",
-     "time": "2026-12-04T20:53:32+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHQ1WjdfMWM2SldqSFI2a1NzYVJ1QWt1ZlJISlVRYjRCajN6Q3BlNjE5VXBnUE1rTUZvNG1oY0I2WWFFTVF4WnNoU0o5dy12eXh0bVVxLUZUT1dsOF94V2M5S0cyUkJmaHVMeUlOSjFVR09mckNwYVloV002aGJTRi1DY3ZfSWhZTmZBenNXeEFwTHhrVERkdUxWNFlabXhLTGJRTEJFeWJGWkhhNHRPZXhpcXpIendUSmhqLVBHN3l4WXdsRjZGZkhyNTBlVUl4eEtQYnJVbU50REpUR3dzTmZENjd1dzlBYmgyZU12QjNGUQ?oc=5"
       }
      ]
     },
