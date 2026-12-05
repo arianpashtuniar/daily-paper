@@ -180,3 +180,9 @@ main { max-width: 680px; margin: 0 auto; padding: 0 16px; }
 .cal-date { min-width: 92px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .cal a { color: var(--ink); font-weight: 600; text-decoration: none; }
 .tile-foot.live { color: var(--ink); }
+
+/* ---------- Opportunities tab ---------- */
+.tags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 4px; }
+.tags .badge { margin-bottom: 0; }
+.deadline { font-family: var(--sans); font-size: 12px; font-weight: 600; padding: 2px 7px; border-radius: 3px; border: 1px solid var(--rule); }
+.deadline.soon { border-color: var(--accent); color: var(--accent); }

@@ -72,7 +72,7 @@ const TABS = {
   news: renderNews,
   interesting: renderInteresting,
   know: renderKnow,
-  opps: () => renderComingSoon("Opportunities", "Jobs, apprenticeships, free classes, events and new programs."),
+  opps: renderOpps,
   saved: renderSaved,
   sources: renderSources,
 };
@@ -548,6 +548,50 @@ async function renderKnow() {
   currentItems = items;
   updateProgress();
   startLive(d);
+}
+
+// ---------- Tab 4: Opportunities ----------
+
+/** "Deadline Jan 15 · 11 days left" — shown only when the source states a deadline. */
+function deadlineBadge(iso) {
+  const days = Math.round((new Date(iso + "T12:00:00") - new Date(todayET() + "T12:00:00")) / 864e5);
+  const when = new Date(iso + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+  const left = days === 0 ? "today!" : days === 1 ? "tomorrow" : `${days} days left`;
+  return el("span", { class: "deadline" + (days <= 7 ? " soon" : "") }, `⏰ Deadline ${when} · ${left}`);
+}
+
+async function renderOpps() {
+  content.replaceChildren(el("p", { class: "notice" }, "Loading…"));
+  let d;
+  try { d = await getJSON("data/opps.json"); }
+  catch (e) { content.replaceChildren(el("p", { class: "notice" }, "Opportunities arrive with the 6 AM edition.")); return; }
+  if (currentTab !== "opps") return;
+
+  const nodes = [], items = [];
+  if (d.edition !== todayET()) nodes.push(el("p", { class: "notice" }, "This is the most recent list. Today's arrives after 6 AM."));
+  nodes.push(el("p", { class: "disclaimer" },
+    "Deadlines are shown when the source states one — always confirm details on the official page."));
+  for (const sec of d.sections) {
+    nodes.push(el("h2", { class: "section-title" }, sec.title));
+    if (!sec.items.length) { nodes.push(el("p", { class: "section-empty" }, "Nothing new here right now.")); continue; }
+    for (const it of sec.items) {
+      const c = articleCard(it, "opps");
+      const tags = [];
+      if (it.new_week) tags.push(el("span", { class: "badge" }, "New this week"));
+      if (it.deadline) tags.push(deadlineBadge(it.deadline));
+      if (tags.length) c.prepend(el("div", { class: "tags" }, tags));
+      nodes.push(c); items.push(it);
+    }
+  }
+  nodes.push(caughtUp("The list refreshes every morning at 6 AM."));
+  nodes.push(el("h2", { class: "section-title" }, "Check these directly"));
+  nodes.push(el("p", { class: "section-empty" },
+    "These don't offer a free feed the robot can read, so here are one-tap links."));
+  nodes.push(el("ul", { class: "cal" }, d.quick_links.map((q) =>
+    el("li", {}, el("a", { href: q.url, target: "_blank", rel: "noopener" }, q.title + " ↗")))));
+  content.replaceChildren(...nodes);
+  currentItems = items;
+  updateProgress();
 }
 
 // ---------- Tabs not built yet ----------

@@ -280,7 +280,7 @@ def articles_from_feed(feed_cfg, parsed, section_id, rules):
                 for r_title, r_url, r_outlet in related:
                     if rules.is_blocked(r_outlet, r_url) or mentions(r_title, rules.skip):
                         continue
-                    out.append(dict(title=r_title, url=r_url, outlet=r_outlet, desc="",
+                    out.append(dict(title=r_title, url=r_url, outlet=r_outlet, desc="", text="",
                                     time=published, section=section_id, group=group, relevant=None))
                 continue
         else:
@@ -292,7 +292,10 @@ def articles_from_feed(feed_cfg, parsed, section_id, rules):
             continue
         if mentions(title, rules.skip):
             continue
-        out.append(dict(title=title, url=link, outlet=outlet, desc=description,
+        # Full text (when the feed includes it) is used to spot deadlines.
+        content = entry.get("content") or []
+        full = strip_html((content[0].get("value") if content else "") or entry.get("summary", ""))[:4000]
+        out.append(dict(title=title, url=link, outlet=outlet, desc=description, text="" if is_google else full,
                         time=published, section=section_id, group=None,
                         # Feeds marked always_relevant count as on-topic for their section
                         # even if the headline doesn't name a place.
@@ -502,6 +505,11 @@ def build_morning(config, rules):
         know.build_know(config, rules, health)
     except Exception as exc:
         print(f"!! Should Know tab failed: {exc!r}")
+    import opps
+    try:
+        opps.build_opps(config, rules, health)
+    except Exception as exc:
+        print(f"!! Opportunities tab failed: {exc!r}")
 
     save_json(HEALTH_FILE, dict(checked=now_eastern().isoformat(timespec="minutes"), feeds=health))
     total = sum(len(v) for v in picked.values())

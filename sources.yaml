@@ -378,3 +378,98 @@ should_know:
   markets_headlines:
     - name: Markets (via Google News)
       url: https://news.google.com/rss/search?q=(%22stock+market%22+OR+%22Wall+Street%22+OR+%22S%26P+500%22+OR+Dow)+(site:apnews.com+OR+site:reuters.com+OR+site:cnbc.com)+when:1d&hl=en-US&gl=US&ceid=US:en
+
+
+# ---------------------------------------------------------------------
+# OPPORTUNITIES TAB
+# Items stay listed until they're older than max_age_days or their
+# deadline passes. Newest programs come first; anything published in
+# the last 7 days is tagged "New this week". Deadlines are shown when
+# the source states one in its text.
+# ---------------------------------------------------------------------
+opportunities:
+  sections:
+    - id: programs
+      title: New programs — NJ & Passaic County
+      count: 8
+      max_age_days: 30
+      # Only keep stories that are about a program people can use:
+      must_mention: [program, programs, grant, grants, applications, apply, now accepting, launch, launches,
+                     launched, initiative, pilot, enroll, enrollment, scholarship, scholarships, funding,
+                     assistance, rebate, rebates, voucher, stipend, waitlist, lottery, free, relief, sign up, registration]
+      feeds:
+        - name: Governor's office (via Google News)
+          url: https://news.google.com/rss/search?q=site%3Anj.gov%2Fgovernor+when%3A14d&hl=en-US&gl=US&ceid=US:en
+        - name: NJ state agencies (via Google News)
+          url: https://news.google.com/rss/search?q=site%3Anj.gov+%28program+OR+grant+OR+%22applications%22+OR+%22now+accepting%22+OR+launches+OR+enroll+OR+scholarship+OR+training%29+when%3A14d&hl=en-US&gl=US&ceid=US:en
+        - name: NJ Dept. of Labor (via Google News)
+          url: https://news.google.com/rss/search?q=site%3Anj.gov%2Flabor+when%3A30d&hl=en-US&gl=US&ceid=US:en
+        - name: NJEDA
+          url: https://www.njeda.gov/feed/
+        - name: Passaic County government (via Google News)
+          url: https://news.google.com/rss/search?q=site%3Apassaiccountynj.org+when%3A30d&hl=en-US&gl=US&ceid=US:en
+        - name: NJ programs for young adults (via Google News)
+          url: https://news.google.com/rss/search?q=%22New+Jersey%22+%28%22young+adults%22+OR+%22high+school+graduates%22+OR+students+OR+%2218+to+24%22%29+%28program+OR+paid+OR+stipend+OR+applications+OR+deadline%29+when%3A14d&hl=en-US&gl=US&ceid=US:en
+
+    - id: apprenticeships
+      title: Apprenticeships & job training
+      count: 5
+      max_age_days: 30
+      must_mention: [apprenticeship, apprenticeships, apprentice, training, pre-apprenticeship, workforce, trades, career]
+      feeds:
+        - name: NJ apprenticeships (via Google News)
+          url: https://news.google.com/rss/search?q=%22New+Jersey%22+apprenticeship+%28program+OR+applications+OR+registered%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
+        - name: NJ job training (via Google News)
+          url: https://news.google.com/rss/search?q=%22New+Jersey%22+%28%22job+training%22+OR+%22workforce+training%22+OR+%22free+training%22+OR+%22career+training%22%29+%28program+OR+applications+OR+enroll%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
+
+    - id: classes
+      title: Free classes & workshops
+      count: 5
+      max_age_days: 21
+      feeds:
+        - name: Local free classes & workshops (via Google News)
+          url: https://news.google.com/rss/search?q=%28%22free+workshop%22+OR+%22free+class%22+OR+%22free+classes%22+OR+%22free+training%22+OR+%22free+course%22%29+%28%22Passaic+County%22+OR+Paterson+OR+Wayne+OR+Clifton+OR+%22Little+Falls%22+OR+%22Woodland+Park%22+OR+Totowa%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
+        - name: Passaic County Community College (via Google News)
+          url: https://news.google.com/rss/search?q=%22Passaic+County+Community+College%22+OR+site%3Apccc.edu+when%3A21d&hl=en-US&gl=US&ceid=US:en
+
+    - id: jobs
+      title: Jobs & job fairs
+      count: 4
+      max_age_days: 21
+      feeds:
+        - name: Local job fairs & hiring (via Google News)
+          url: https://news.google.com/rss/search?q=%28%22job+fair%22+OR+%22career+fair%22+OR+%22hiring+event%22+OR+%22now+hiring%22+OR+%22hiring%22%29+%28%22Passaic+County%22+OR+Paterson+OR+Wayne+OR+Clifton+OR+%22Little+Falls%22+OR+%22Woodland+Park%22+OR+Totowa%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
+
+    - id: events
+      title: Local events & networking
+      count: 5
+      max_age_days: 7
+      must_mention: [Woodland Park, Little Falls, Totowa, Wayne, Paterson, Clifton, Passaic, Haledon, Hawthorne]
+      feeds:
+        - name: Local events (via Google News)
+          url: https://news.google.com/rss/search?q=%28%22Woodland+Park%22+OR+%22Little+Falls%22+OR+Totowa+OR+Wayne+OR+Clifton+OR+Paterson%29+NJ+%28event+OR+festival+OR+%22this+weekend%22+OR+library+OR+networking%29+when%3A7d&hl=en-US&gl=US&ceid=US:en
+        - name: Patch — Wayne
+          url: https://patch.com/feeds/rss/new-jersey/wayne
+
+  # Sites with no free feed (or that block automated readers): one-tap links.
+  quick_links:
+    - title: Eventbrite — events near Woodland Park
+      url: https://www.eventbrite.com/d/nj--woodland-park/events/
+    - title: Meetup — groups & events near Woodland Park
+      url: https://www.meetup.com/find/?location=us--nj--Woodland%20Park&source=EVENTS
+    - title: Passaic County government
+      url: https://www.passaiccountynj.org/
+    - title: Passaic County Community College
+      url: https://www.pccc.edu/
+    - title: Little Falls Public Library
+      url: https://www.littlefallslibrary.org/
+    - title: Wayne Public Library
+      url: https://www.waynepubliclibrary.org/
+    - title: Clifton Public Library
+      url: https://www.cliftonpl.org/
+    - title: Paterson Free Public Library
+      url: https://www.patersonpl.org/
+    - title: NJ Career Services (jobs & training)
+      url: https://www.nj.gov/labor/career-services/
+    - title: Apprenticeship job finder (U.S. Dept. of Labor)
+      url: https://www.apprenticeship.gov/apprenticeship-job-finder
