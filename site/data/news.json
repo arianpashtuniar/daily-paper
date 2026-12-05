@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-05",
  "generated": "2026-12-05T06:43-05:00",
- "updated": "2026-12-05T10:49-05:00",
+ "updated": "2026-12-05T12:51-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "2a091e4593aa",
+     "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+     "desc": "",
+     "time": "2026-12-05T17:04:52+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2JwNUlOWXhJWlcwaE50U01Yc3hvU2F1cHY4MjkwVXU5N1AyeS1nRElTbElKRHJTMkxqazFRV3BMcW5ZVG9vLXVWZlE3Q282cUV4OVZ1UVF5VHNncVhhb0dURTN4dFdXTkFJcFBUaDU5VVdQUVlydS1TVVhWQmRUUDJnMWs3dTgyczZsWnJUMWs4RWJHZUNqaFhTZ0xScm1C0gGmAUFVX3lxTE9NTjZWSDZNajZOcktWYzBseDdfWU9Pa2VjMGJrclYzQUl1RFlZYXd0a200Yl9CWFE1MldXQWROVThoRjhjRmFrZDV3YnRXcEYwdC1fWHhuaUgtbFdBdUwyN3ctdDFLNlJBTmlYR1Z6UEJ5V1piQURMMHNuVU9tRWR5MVlwV09BZWFpcUJlZWcwVDZ6TzhSNTJLZThRbUNvUktnckY3d3c?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T12:51-05:00"
+    },
     {
      "id": "23be26f4ec19",
      "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "780b2cdd342b",
+     "title": "Man and his 81-year-old mother fatally mauled by 3 large dogs at Virginia home, authorities say",
+     "desc": "",
+     "time": "2026-12-05T07:15:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXBrZE5UUFVpdXlxS3NtWXB3bFV5TkZRbnl6cnNVbEJFR0h2MXlsRnlCM1VJTW14dmFNNW1nN0NzWUxqeXB2Q3NEUVNGRzd5VXRXbThYS2ZteFA5THZQbnJBTWN4VzNtN2NPSjRSMkhhOFRoMnl0c1l2S2xNWFlkVlpBNThjb2J0ZXhEelVLZ1laaUlWQkd2VXF2cVJ0c0pjSFItWWY1VlltQQ?oc=5"
+      },
+      {
+       "outlet": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnV3cENRTXo3WElZMm9qM0o5QkFHR2dkcjdRN3VOczNKSF9JWGlTc1dZYUN3REpoSjM2UmxabFNaOW5lX3lTWmsyaXBTOVdyWXZSekJwSXVLVW52c2NyUk9ZUWIwU0lfd0lpU2I3cndxY2E0S092ZVlpc2tSNUdzMlhkeWVXY0lRck9vX2p6SEJzWWJncmIwb3JZV0l5NU1aNEdhczJfUDJIcm9nazkyLUVBNy12SHNUbVcyZHlB?oc=5"
+      },
+      {
+       "outlet": "The Independent",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzMyX3Q1c2pzempsSG1qdUxnTGUtdUFsb09TRFRpLVBGN3FsZ1IyRXN1Y01DaDJoVkdVX0kyOHhaV2JkVnBNTFRhcVBucVRIUXZlNFEwenNSci14LWxvelV2Q3QtdkhvYjVhTGd2TUphMjZvVExiNC1iU0Vib1Q0Y3cyZmlCazVoaVBEa0N1M1NpMFVoaTVWRU5B?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T12:51-05:00"
+    },
     {
      "id": "031c2bdd2c49",
      "title": "Mangione asks US judge for no more than 25-year sentence for CEO killing",
