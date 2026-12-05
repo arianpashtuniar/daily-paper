@@ -1,9 +1,9 @@
-/* Service worker: lets the app open offline and load fast.
-   - The app itself (HTML/CSS/JS/icons) comes from the cache first.
-   - The news data always tries the internet first, and falls back to
-     the last copy if you're offline.
-   Bump VERSION whenever app files change so phones pick up the update. */
-const VERSION = "v2";
+/* Service worker: lets the app open when you're offline.
+   Everything is "network first": when you're online you always get the
+   newest version of the app and the news; the saved copy is only used
+   when there's no connection.
+   Bump VERSION whenever app files change. */
+const VERSION = "v3";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest",
                "icons/icon-192.png", "icons/apple-touch-icon.png"];
 
@@ -20,23 +20,11 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
-
-  if (url.pathname.includes("/data/")) {
-    // Network first for fresh news; cached copy when offline.
-    e.respondWith(fetch(e.request).then((res) => {
+  e.respondWith(
+    fetch(e.request, { cache: "no-cache" }).then((res) => {
       const copy = res.clone();
       caches.open(VERSION).then((c) => c.put(e.request, copy));
       return res;
-    }).catch(() => caches.match(e.request)));
-  } else {
-    // Cache first for the app itself, refreshed in the background.
-    e.respondWith(caches.match(e.request).then((hit) => {
-      const net = fetch(e.request).then((res) => {
-        const copy = res.clone();
-        caches.open(VERSION).then((c) => c.put(e.request, copy));
-        return res;
-      }).catch(() => hit);
-      return hit || net;
-    }));
-  }
+    }).catch(() => caches.match(e.request, { ignoreSearch: true }))
+  );
 });
