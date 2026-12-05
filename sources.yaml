@@ -91,6 +91,42 @@ news:
   # ...and at most this many additions per check.
   max_additions_per_check: 2
 
+  # Headlines containing any of these words/phrases are skipped everywhere
+  # in the News tab (mostly high-school sports scores and livestream pages).
+  # Delete a line if you DO want those stories.
+  skip_keywords:
+    - Results and recaps
+    - Watch Live
+    - NFHS
+    - Varsity
+    - box score
+    - boys basketball
+    - girls basketball
+    - ice hockey
+    - wrestling
+    - lacrosse
+    - stat leaders
+    - rebounds leaders
+    - scoring leaders
+    - sectional
+    - NJSIAA
+    - Top 20
+    - obituary
+    - obituaries
+    - horoscope
+    - lottery results
+    - Pick-3
+    - Pick-6
+    - Powerball
+    - Mega Millions
+
+  # How the extra options in a section work:
+  #   must_mention:  a story only goes in this section if its headline or
+  #                  description names one of these places. This keeps
+  #                  national news out of NJ and sports/other towns out of Local.
+  #   always_relevant: true  (on a feed) = trust everything from that feed
+  #                  for its section, even if no place is named.
+
   sections:
     - id: world
       title: World
@@ -131,17 +167,25 @@ news:
     - id: nj
       title: New Jersey
       count: 6
+      must_mention: [New Jersey, N.J., NJ, Jersey City, Newark, Trenton, Paterson, Camden,
+                     Elizabeth, Hoboken, Atlantic City, Garden State, Sherrill, NJ Transit,
+                     Turnpike, Parkway, Bergen, Essex, Hudson, Morris, Middlesex, Monmouth,
+                     Ocean County, Union County, Passaic, Princeton, Rutgers]
       feeds:
         - name: NJ Spotlight News
           url: https://www.njspotlightnews.org/feed/
+          always_relevant: true
         - name: New Jersey Monitor
           url: https://newjerseymonitor.com/feed/
+          always_relevant: true
         - name: NJ.com
           url: https://www.nj.com/arc/outboundfeeds/rss/category/news/?outputType=xml
-        - name: NorthJersey.com
-          url: https://rssfeeds.northjersey.com/northjersey/home
+        # NorthJersey.com no longer offers RSS (404), so we find it through Google News.
+        - name: NorthJersey.com (via Google News)
+          url: https://news.google.com/rss/search?q=site:northjersey.com+when:1d&hl=en-US&gl=US&ceid=US:en
         - name: InsiderNJ
           url: https://www.insidernj.com/feed/
+          always_relevant: true
         - name: New Jersey 101.5
           url: https://nj1015.com/feed/
         - name: Google News — New Jersey
@@ -150,6 +194,9 @@ news:
     - id: local
       title: Local — Passaic County
       count: 6
+      must_mention: [Woodland Park, Little Falls, Totowa, Wayne, Paterson, Clifton, Passaic,
+                     Haledon, North Haledon, Prospect Park, Hawthorne, Pompton Lakes,
+                     Bloomingdale, Ringwood, Wanaque, West Milford, Garret Mountain, PCCC]
       feeds:
         - name: Google News — Woodland Park
           url: https://news.google.com/rss/search?q=%22Woodland+Park%22+NJ+when:3d&hl=en-US&gl=US&ceid=US:en
@@ -165,9 +212,11 @@ news:
           url: https://news.google.com/rss/search?q=Totowa+OR+%22Little+Falls%22+NJ+when:3d&hl=en-US&gl=US&ceid=US:en
         - name: Patch — Wayne
           url: https://patch.com/feeds/rss/new-jersey/wayne
-        - name: Patch — Little Falls
-          url: https://patch.com/feeds/rss/new-jersey/littlefalls
-        - name: TAPinto Paterson
-          url: https://www.tapinto.net/towns/paterson/articles.rss
-        - name: Daily Voice — Passaic County
-          url: https://dailyvoice.com/new-jersey/passaic/rss/
+          always_relevant: true
+        # These three sites' own feeds failed (empty / 406 / 404), so we search them via Google News.
+        - name: Patch — Little Falls, Totowa, Woodland Park (via Google News)
+          url: https://news.google.com/rss/search?q=site:patch.com+(%22Little+Falls%22+OR+Totowa+OR+%22Woodland+Park%22)+when:7d&hl=en-US&gl=US&ceid=US:en
+        - name: TAPinto — Passaic County towns (via Google News)
+          url: https://news.google.com/rss/search?q=site:tapinto.net+(Paterson+OR+Clifton+OR+Wayne+OR+%22Little+Falls%22+OR+Totowa+OR+%22Woodland+Park%22)+when:7d&hl=en-US&gl=US&ceid=US:en
+        - name: Daily Voice — Passaic County (via Google News)
+          url: https://news.google.com/rss/search?q=site:dailyvoice.com+%22Passaic+County%22+when:7d&hl=en-US&gl=US&ceid=US:en

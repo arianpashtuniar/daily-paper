@@ -25,6 +25,8 @@ import json
 import re
 import socket
 import sys
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -127,9 +129,18 @@ def make_id(text):
 # Blocklist and trust
 # ---------------------------------------------------------------------------
 
+def mentions(text, keywords):
+    """True if `text` contains any keyword as a whole word/phrase (ignores capitals)."""
+    for kw in keywords:
+        if re.search(r"(?<![A-Za-z])" + re.escape(str(kw)) + r"(?![A-Za-z])", text, flags=re.I):
+            return True
+    return False
+
+
 class Rules:
     def __init__(self, config):
         self.block = [str(b).lower().strip() for b in config.get("blocklist", [])]
+        self.skip = config.get("news", {}).get("skip_keywords", []) or []
         self.trust = {k.lower(): v for k, v in (config.get("trust") or {}).items()}
 
     def is_blocked(self, outlet, *urls):
@@ -156,14 +167,32 @@ class Rules:
 # Fetching feeds
 # ---------------------------------------------------------------------------
 
+HEADERS = {
+    "User-Agent": USER_AGENT,
+    "Accept": "application/rss+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5",
+}
+GOOGLE_PAUSE = 3  # seconds between Google News requests, so Google doesn't block us
+
+
 def fetch_feed(url):
     """Download one feed. Returns (parsed_feed, error_message)."""
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-        with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT) as resp:
-            body = resp.read()
-    except Exception as exc:  # network errors, 404s, timeouts...
-        return None, f"{type(exc).__name__}: {exc}"[:200]
+    if "news.google.com" in url:
+        time.sleep(GOOGLE_PAUSE)
+    body = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT) as resp:
+                body = resp.read()
+            break
+        except urllib.error.HTTPError as exc:
+            # 429 = "too many requests": wait a bit and try again.
+            if exc.code == 429 and attempt < 2:
+                time.sleep(20 * (attempt + 1))
+                continue
+            return None, f"HTTPError: {exc}"[:200]
+        except Exception as exc:  # network errors, timeouts...
+            return None, f"{type(exc).__name__}: {exc}"[:200]
     parsed = feedparser.parse(body)
     if not parsed.entries:
         return None, "Downloaded, but it contained no stories (not a working RSS feed)"
@@ -221,10 +250,10 @@ def articles_from_feed(feed_cfg, parsed, section_id, rules):
             group = make_id(link)  # everything listed together is one story
             if related:
                 for r_title, r_url, r_outlet in related:
-                    if rules.is_blocked(r_outlet, r_url):
+                    if rules.is_blocked(r_outlet, r_url) or mentions(r_title, rules.skip):
                         continue
                     out.append(dict(title=r_title, url=r_url, outlet=r_outlet, desc="",
-                                    time=published, section=section_id, group=group))
+                                    time=published, section=section_id, group=group, relevant=None))
                 continue
         else:
             description = first_sentence(entry.get("summary") or entry.get("description", ""))
@@ -233,8 +262,13 @@ def articles_from_feed(feed_cfg, parsed, section_id, rules):
 
         if rules.is_blocked(outlet, link, source_url):
             continue
+        if mentions(title, rules.skip):
+            continue
         out.append(dict(title=title, url=link, outlet=outlet, desc=description,
-                        time=published, section=section_id, group=None))
+                        time=published, section=section_id, group=None,
+                        # Feeds marked always_relevant count as on-topic for their section
+                        # even if the headline doesn't name a place.
+                        relevant=section_id if feed_cfg.get("always_relevant") else None))
     return out
 
 
@@ -322,6 +356,8 @@ def summarize_story(story, rules, max_age):
         time=newest.isoformat() if newest else None,
         section=section,
         sections=set(sections),
+        relevant={a["relevant"] for a in arts if a["relevant"]},
+        text=" ".join(a["title"] + " " + a["desc"] for a in arts),
         outlets=outlets,
         links=[dict(outlet=a["outlet"], url=a["url"]) for a in ranked[:3]],
         urls=[a["url"] for a in arts],
@@ -384,6 +420,9 @@ def build_morning(config, rules):
 
     hist = load_history()
     prune_history(hist, today)
+    # If today's edition is being rebuilt (e.g. a manual run), forget today's picks first.
+    hist["urls"] = {u: d for u, d in hist["urls"].items() if d != today.isoformat()}
+    hist["titles"] = [t for t in hist["titles"] if t[0] != today.isoformat()]
 
     # Pick stories section by section. Local first, so a Paterson story
     # lands in Local rather than New Jersey; then display in the normal order.
@@ -392,7 +431,14 @@ def build_morning(config, rules):
     used = []
     for sid in reversed(order):
         sec_cfg = next(s for s in news_cfg["sections"] if s["id"] == sid)
-        candidates = sorted((s for s in stories if sid in s["sections"]), key=lambda s: -s["score"])
+        must = sec_cfg.get("must_mention")
+        if must:
+            # e.g. Local: the story must name a Passaic County town (or come from a
+            # feed marked always_relevant), no matter which feed found it.
+            pool = [s for s in stories if sid in s["relevant"] or mentions(s["text"], must)]
+        else:
+            pool = [s for s in stories if s["section"] == sid]
+        candidates = sorted(pool, key=lambda s: -s["score"])
         for item in candidates:
             if len(picked[sid]) >= sec_cfg["count"]:
                 break
