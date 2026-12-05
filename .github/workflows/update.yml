@@ -41,6 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main         # always start from the newest copy (a queued run could otherwise use an old one)
           fetch-depth: 50   # enough history to see which files a push changed
 
       - uses: actions/setup-python@v5
@@ -83,7 +84,8 @@ jobs:
             echo "Nothing new to save."
           else
             git commit -m "Update edition $(TZ=America/New_York date '+%Y-%m-%d %H:%M') ET"
-            git pull --rebase origin main
+            # If another run saved in the meantime, keep this run's fresh data.
+            git pull --rebase -X theirs origin main
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
