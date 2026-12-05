@@ -106,8 +106,11 @@ def bls_numbers():
     series = {x["seriesID"]: [d for d in x["data"] if usable(d)] for x in data["Results"]["series"]}
     out = []
     cpi = series["CUUR0000SA0"]          # newest first
-    latest = cpi[0]
-    year_ago = next(d for d in cpi if d["period"] == latest["period"] and int(d["year"]) == int(latest["year"]) - 1)
+    # Use the newest month whose same month a year earlier also has data
+    # (some months are missing, e.g. a government shutdown can skip one).
+    by_month = {(int(d["year"]), d["period"]): d for d in cpi}
+    latest, year_ago = next((d, by_month[(int(d["year"]) - 1, d["period"])]) for d in cpi
+                            if (int(d["year"]) - 1, d["period"]) in by_month)
     out.append(dict(name="Inflation (prices vs. a year ago)",
                     value=round((float(latest["value"]) / float(year_ago["value"]) - 1) * 100, 1),
                     suffix="%", asof=f"{latest['year']}-{latest['period'][1:]}-01"))
