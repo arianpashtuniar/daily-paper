@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-04",
  "generated": "2026-12-04T20:11-05:00",
- "updated": "2026-12-04T20:16-05:00",
+ "updated": "2026-12-04T20:20-05:00",
  "sections": [
   {
    "id": "world",
@@ -181,6 +181,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "a040fdf96d89",
+     "title": "North Carolina father and sons accused of luring and illegally killing dozens of black bears",
+     "desc": "A father and two sons are accused of luring black bears with sweets and illegally killing about 35 animals in North Carolina, prosecutors say.",
+     "time": "2026-12-04T16:00:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcjMtTGZYNGdRZVJQemhXUy1JZUo4OVlzd2NMM0NmMVZaWHpQT1Z1VzdaUXlJZExSeGtSU3pqaVRVNlJiUElreGthZVNoTGxXUmpZbGxqZU5OajhOTHlPN1lmeTc1SFBVeEZLNjVBMzgzdUFsY3U4eW1oRHdqQlVPTGZYU0RmVThRZGVKOUxCeE1OeVV4RUxZWUlZYTF3RGlZdTR2QXZlZEcweXZRWE5wMlE3a1FxLW9VOWc?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUJCQ0g1YTEzckVyNTRTYWM1MnduNXlKaHNEbnM0MWhmRGd5VlA0NmFwSmZ3OUU1b3o4NHlFRzRubHdzeEdaNldPTUNvbGNhN2V3MGVHUFdTSXNNb3h0aFJUSWVXQV8tNXBBOVQxczNoQXNHNG9rT3ZHcVlUYUpRMWRySGRMUQ?oc=5"
+      },
+      {
+       "outlet": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmNkUTBoQnl6SGZMSUdPX29wb085aHdVZWV5OW8zQ25IRkIzcU5DdzROazYzZ3hnX3JSbk1wT09ITldXWVZMRngtTUdEOTQ4bXVqUEZJSWZ1N2ViZU5pbVZyVlg0emlEZ2FsMk45ZGZNR1ppdXNYdTBLTTlDbjVzRzJIYmZ0TkxFWkdQR21PTGlzT1pIMGZBQmQ4NGF4TEJBUUg2Z09sWV9yRnBqa19keWZIY2s?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:20-05:00"
+    },
+    {
+     "id": "78ae8e1e2ba3",
+     "title": "What to know about the world's largest wildlife crossing in Los Angeles County",
+     "desc": "The world’s largest wildlife crossing has opened over a California freeway.",
+     "time": "2026-12-04T16:30:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2hjSE41ZjhuN0g2VE03emxwazBUZ3FCMUJNM0VOMzQ2MFZsNU1LX3VtN0h1UjBuTE9aNmdQTldmYjJ1VENhTWJKV1BCSFp5R3JXY1JXNmVyRUU1Vkd4U1h0T3FuMmtWbDgyc01tVFhZeDI5bjZBRnVVMEs3SHdaaFZaTUpQSHJDUU1TQ2xkNW04WTIyNndMRdIBngFBVV95cUxQcXBVYThhWFhqUTNXVDRaTVBrNFRHSXdQWTk3MUpzSlY3UmZyVTRrS2NvWnJJSjBoRGZGcDlaYmtlVmZDVWJzOUpac0VoVzdSX0c0aFdzUGxneXpKNHlaWVZwU3U0TVk2RkxYWnVVT1VCZXpKbjB6WHZTUnBFVVNqYkJMeTVoOUJSUVZFQXBGZU9EdXpObHFpOWp6a0RmUQ?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Nbnp5bUJSM2dLNEgyU3lhVk9jNm9UbzUwRjNGR1pkMDFMZlZtRlh3b3QtX0pRWWNBYm9vQklVbnZSYjBfd2lZdE9SUWROV0Z1S2lRaFpOVDJLcEZBUHFQNHR0bm41NE4yUDIxazNDdkJ0MnYxOHNCZUhTQUw?oc=5"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/114-million-wildlife-bridge-just-opened-over-a-freeway-are-animals-using-it.html"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:20-05:00"
+    },
     {
      "id": "f8a706331ba4",
      "title": "Nvidia CEO Jensen Huang faces bipartisan scrutiny at Senate hearing, in photos",
