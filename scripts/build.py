@@ -100,20 +100,48 @@ def first_sentence(text, limit=220):
     return sentence
 
 
+def stem(word):
+    """Crude word ending trimmer, so 'released' and 'release' count as the same word."""
+    for ending in ("'s", "ing", "ed", "es", "s", "e"):
+        if word.endswith(ending) and len(word) - len(ending) >= 4:
+            return word[: -len(ending)]
+    return word
+
+
 def words(title):
-    """The meaningful words in a headline, used to spot the same story twice."""
-    tokens = re.findall(r"[a-z0-9']+", title.lower())
-    return {t.strip("'") for t in tokens if len(t) > 2 and t not in STOPWORDS}
+    """
+    The meaningful words in a headline, used to spot the same story twice.
+    Names (capitalized words in the middle of a normal headline, like
+    'Princeton' or 'ICE') are also stored with a '^' in front, because two
+    headlines sharing several names are usually the same story.
+    """
+    raw = re.findall(r"[A-Za-z0-9']+", title)
+    result = {stem(t.lower().strip("'")) for t in raw
+              if len(t) > 2 and t.lower() not in STOPWORDS}
+    # Skip name-detection for Headlines Written Like This (every word capitalized).
+    capitalized = [t for t in raw[1:] if t[0].isupper()]
+    if raw and len(capitalized) <= 0.5 * len(raw[1:]):
+        result |= {"^" + stem(t.lower()) for t in capitalized
+                   if len(t) > 2 and t.lower() not in STOPWORDS}
+    return result
 
 
 def same_story(words_a, words_b):
     """True if two headlines are probably about the same story."""
-    if not words_a or not words_b:
+    plain_a = {w for w in words_a if not w.startswith("^")}
+    plain_b = {w for w in words_b if not w.startswith("^")}
+    if not plain_a or not plain_b:
         return False
-    shared = len(words_a & words_b)
-    jaccard = shared / len(words_a | words_b)
-    overlap = shared / min(len(words_a), len(words_b))
-    return jaccard >= 0.4 or (overlap >= 0.75 and min(len(words_a), len(words_b)) >= 4)
+    shared = len(plain_a & plain_b)
+    jaccard = shared / len(plain_a | plain_b)
+    overlap = shared / min(len(plain_a), len(plain_b))
+    if jaccard >= 0.4 or (overlap >= 0.75 and min(len(plain_a), len(plain_b)) >= 4):
+        return True
+    # Different wording, same story: 3+ shared words, including 2+ shared names.
+    # A shared word counts as a name if it's capitalized in EITHER headline.
+    names = {w[1:] for w in (words_a | words_b) if w.startswith("^")}
+    shared_names = len((plain_a & plain_b) & names)
+    return shared >= 3 and shared_names >= 2 and jaccard >= 0.2
 
 
 def domain_of(url):
