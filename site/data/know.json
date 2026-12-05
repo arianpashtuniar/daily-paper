@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:13-05:00",
+ "generated": "2026-12-04T21:17-05:00",
  "general": [
   {
    "id": "25ad2970073c",
@@ -17,15 +17,15 @@
    "topic": "Money basics"
   },
   {
-   "id": "57f7c65a7077",
-   "title": "Schedule 8812 - IRS",
+   "id": "f838739843bc",
+   "title": "Instructions for Form 1099-NEC. - IRS",
    "desc": "",
-   "time": "2026-12-05T00:50:06+00:00",
+   "time": "2026-12-05T01:27:32+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "IRS (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB0M1RsckZVVWZKSU9HZWZhYWRWZ0NDU01lNXUxSk0wa3dJdXF4dE5WVHlQWHZ6b1VlWlF3cExmOFM?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iN0RCQXFUcHNnM0RaQnNLNk1UcWxPZUdMWHp0VUZ4RWlGS05BQWphdDJYNk1VWUlhQVVBVXRDa0FLU1ZYREk3c2dPY3Y?oc=5"
     }
    ],
    "topic": "Taxes"
@@ -286,12 +286,12 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXpZd0hOcDk4Z3JwSHZVTzFsMlQzaEh1WGZHTE4yeEFIYVVxS0hlVmcxVmdiVjRlbkdqQ1RHX2NlZ2t4cDc2Y1ZNbC1ZeS02aXdHdDNpZWVlWmNPal9vZHVZZkUtVUFselJ1ajdrOE9YVFJmUjFtdlR3YWNQUi1VaUQtM2dDVHRFc0hackl5RFhURVVFd1F0TmVfaXQ3OExYSTVfcWZJUXhvNHBMQzJ1b2hjQQ?oc=5"
     },
     {
-     "outlet": "Resource World Magazine",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWlRSElycmtkNEQtQ2pSbldtUzh5T0FiS0pQdm1MLXppVndlTDlfcWZsLU95Ml9PZXlBZ015UkFWZlR3WUxUQjRyNDdCV1BaX0dlTHl2WGxJYWVzMjJxR2VyY0lISjlYVXpCTjBMcWRucVpIR05hYWhHWmJRaURfaQ?oc=5"
-    },
-    {
      "outlet": "Buenos Aires Times",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1JxV0I5VVNMMUg3bUpjTk8zeEFLY3dlM29tNFJ2RnFGX0N0b3Brd0c2dUZPZUtzbVR4R1RKdVgxRHdwY0tyeVNjM2NWaXhjWmJlRUxodFBPWmtLdWh3TmhCODI4dnJCWHpLczY2YXh0ZVlVQldIRnk2ZlN5cGhGYUxrM3Q0a3JFWFdFZjNweTdyZzNOalhlcUZ1Q1RSaFZSdGUtZtIBqgFBVV95cUxOSzRVMXhJRmpQdDZzX3lWUkpWUl8yRGZzS1hJdzFvMGUwVWx1U2tDMWxPV01GSER6QUhiMUE3RUVaLWc0WThJTGM5SFVhQ2RMa0F4VkZHbHR4N3RiMHJ3dDdiNUtET0QzZDNWVm84NFRwRVMtUFFKQklpZHVSazg4amxVTW5QWFBVTWVCR0hZdTJwRlJCN0wzLWUyUXp6blJiZTZiTDVyX0w1dw?oc=5"
+    },
+    {
+     "outlet": "Resource World Magazine",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWlRSElycmtkNEQtQ2pSbldtUzh5T0FiS0pQdm1MLXppVndlTDlfcWZsLU95Ml9PZXlBZ015UkFWZlR3WUxUQjRyNDdCV1BaX0dlTHl2WGxJYWVzMjJxR2VyY0lISjlYVXpCTjBMcWRucVpIR05hYWhHWmJRaURfaQ?oc=5"
     }
    ]
   },
@@ -328,12 +328,12 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFB6VUxwTFJIMkRjQXl4Y2Z5SDJteF9wUGRZM1NNOGU2bW9GMkxkcGFuWFVNX2w4ckVyMGpoUjBEVGhzcWRQZE1xd0J4WUlFa1NXWUVEbDBGTi1GSjA2cGpzaFFyV0lvWUhKWmZqM0JZOE1BQlRMSGw5eFZ1UWRUSENvVkRXcWtUNy1YOFVzNVo2REJsT2d6U1lrZUdvVU5vMHIzcFlVSDY?oc=5"
     },
     {
-     "outlet": "Bellingham Herald",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zYmJsZHhlTjdmN0JZVW9aN3NRYlZuZUsxUmhYTWNqZWo4MGI5LVJlcXplYWpWa3ZORHRCTE9JbkJIY1FOQWlueHp3OV9SMldPd1VsR0VVRHJuTVV5NVVBZ09SRVd2eV9VZlBzcjBZdjhpLWh1dy1n?oc=5"
-    },
-    {
      "outlet": "Centre Daily Times",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzUVFfUFktcHNtYm8xa3JHTnVSa25fSGl6Q0ZjS0dHa3N6dHh1VC1XcWVRTnZwam5WNV94a0U5Y04tUFl4bm1jbEVsMy1kZTh2WE9LVkVPQUdIMkx1eFlRTEF2LWc4QklzWE1nWnNwcXM?oc=5"
+    },
+    {
+     "outlet": "Bellingham Herald",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zYmJsZHhlTjdmN0JZVW9aN3NRYlZuZUsxUmhYTWNqZWo4MGI5LVJlcXplYWpWa3ZORHRCTE9JbkJIY1FOQWlueHp3OV9SMldPd1VsR0VVRHJuTVV5NVVBZ09SRVd2eV9VZlBzcjBZdjhpLWh1dy1n?oc=5"
     }
    ]
   }
@@ -405,7 +405,7 @@
    "id": "ffd211518b14",
    "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
    "desc": "",
-   "time": "2026-12-05T00:02:43+00:00",
+   "time": "2026-12-04T21:53:00+00:00",
    "outlets": 2,
    "links": [
     {

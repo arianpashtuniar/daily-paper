@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:13-05:00",
- "updated": "2026-12-04T21:13-05:00",
+ "generated": "2026-12-04T21:16-05:00",
+ "updated": "2026-12-04T21:16-05:00",
  "sections": [
   {
    "id": "world",
@@ -25,6 +25,27 @@
       {
        "outlet": "cwibc.co.id",
        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5UHM4STBlTmYzOVg1QnowNEliR0JFZlgwb09lNnpkWHdYcjVPSUhMbkg5Sk11T0dfVjYtYm53S05VN0JFTW0tSVFtWFpIRGJRTnNacU0wb2R5bldHTkVpNTNoeHVib0E?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "b4c424149540",
+     "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
+     "desc": "",
+     "time": "2026-12-04T20:17:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGhBM3BreGxvbERyZmpFUVhWWVc1R08tVm43S29yemh4SXg1RzNGU1NXbDBTQ0ZjNWRYcHAycUM2Z3VQeC1uS1BlaW0yelphb0hRSE5SWHd2ZkxhZ29uOTYxdWtRcW1Od2ZISU5DVUt1bklVVDEtbHFMZXg4cWRjVA?oc=5"
+      },
+      {
+       "outlet": "Barron's",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWxvMnF2UDlxUzlhbFFpY3JNVVdoS1hyQUlJVzRMX01weTZfNzJuby11R1kyOHVONlRvdDNKNE1VdUlaUnhGX0g0LVNhaWd6Vy12UDFxYVQ0LXd4eHFqMjZJVDU4WHJzU01na3NtQmtjbks2eWpNcm80MF83RFZsd3lUM2xoMml0Z0ZDM1h6VnhmREF1?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORktxYk5fYkQ3aE8xRy10OVo4MmdWeUNnX2g1NHhxQ1ZnY29HS0hydG5NeDFlT2hqd05rRWNQU3A3bnZwWFM0TmdNckVFelVWNHJTc2JHZFdCbTlQTVFIa3N6WW5ndDhNU3V5eGVXbHlPbXFrR2RjRlRJMUl2YUxWMnEtRzdlaFJX0gGOAUFVX3lxTE5qb1d6NTNDUWowZk92YTQtakRyODFYeVdIX1pBRVFjaGNtSk5Xa0dVMGZQTDJPZVVZUUo2N3hOZjZjbEhRbXJybmpCY0VjQ2RZU0otODk3OWRsX1czY1h1aGwycG9BdWpEeUx1YWRadktQOHAyUlh1cGloeW1wUUNabXNEUVNrcHM5M1FBdVE?oc=5"
       }
      ]
     },
@@ -153,27 +174,6 @@
        "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
       }
      ]
-    },
-    {
-     "id": "f7cb016582fb",
-     "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-     "desc": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu The Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up…",
-     "time": "2026-12-04T20:21:51+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY00zbHo2T0Y2ckFaMl9ncUZEU01Yc0oweFgxcmVoUkZMTk1xZ1JGQy1nb3FlYXVnSWVzLVByRUc4MzQ1a29qX0xUbmJIa09QS19aNVdFanU0eFVKenJlM0tQVWd2VXJidDd2LUc4aFBxeExJY3l0dFZZV2Z2NUFQblJKTFgxUzFLTk5PLUt1Wmd6ejJVd2I2NUlWUFlQd1REcmxWMHNXdTFucXF1eUoyMUZsdjQ?oc=5"
-      },
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeGhWNzU4aEdSbmV0SUFjbldDVlZHanA5dXpTQmpYeGlwUGhMbU5OQ0VEWXFfUGpXa183QnJzcmoxRlVMbm1zZ2l1QWtyd3FZQ2JiSEJWMk1YNTYwNTRDVTdWdmtPMXZlNjEwaWVFbC1NX3piQWxDOEx4OEhWRl9zUENjNnNIdDhPQmhNU2h4bGw1cHJlTDJLeEE5ODhIc2paM0lSaVZXZFhxYnEzLVHSAbMBQVVfeXFMTl9hbEtXbkQ1VTRrejhIZ1ZYOEpHZVpZU1ZFNmlGeG5fVHZ2amUzYVlqLWt4TTdJeFJiNS1OdTlQd1I4SGRRYThPckhKbVpXTmZtVzFpRHZiX0ZWbV8xeE5Lb05QLXAxcmFiSnJTV0l0MlA0ZW1fZkJzMkF1NnYySXduSUh4NDlXZjhXRl92TkJLOTRlYzhYdzdKc0hQeVBQTkl2TTVQeWhMRzJoV2pFakRjSGs?oc=5"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
-      }
-     ]
     }
    ]
   },
@@ -203,32 +203,11 @@
      ]
     },
     {
-     "id": "cf1e12e7808a",
-     "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
-     "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-     "time": "2026-12-04T22:26:29+00:00",
-     "outlets": 9,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5"
-      },
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5"
-      },
-      {
-       "outlet": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
      "id": "eb113ee3bc46",
      "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
      "desc": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
      "time": "2026-12-04T20:55:52+00:00",
-     "outlets": 8,
+     "outlets": 9,
      "links": [
       {
        "outlet": "AP News",
@@ -245,8 +224,8 @@
      ]
     },
     {
-     "id": "4d2ab9434997",
-     "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
+     "id": "c092f11a46ec",
+     "title": "ICE officer shoots a man near a San Antonio strip mall",
      "desc": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
      "time": "2026-12-05T01:03:00+00:00",
      "outlets": 7,
@@ -287,6 +266,27 @@
      ]
     },
     {
+     "id": "ee9c2287e106",
+     "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+     "desc": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad…",
+     "time": "2026-12-04T23:50:29+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWVGTTZ3Q3puQXQzWWFVTms3UTJ4bnh6VVlMRGRpSC0xODZnT1RRRTZIRGs0Ykx6R1NqS3A3RlJZLXoxMTVoeTlOR3NwNHR3MHVnZHFCYUdsRjhFSFhrR1hhdzhyYm9CcVFIMnlkTGRqSmd4SmdEbDBuWkJfZXFnR3FjRE1zZzhLM0NIUGVpQm5FUnJUUENOcg?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXFBdUYzRXBnZ2VKOHJvSFcxdlBDN1FVWFFDX2c2M3lyRkNIV1dwNmNvblQ3Xy1NXzFpOEJmNFdEODA5bHdNRmVMeVVXQmJrczdSaldHLW52QzV6U3VrbHptd1E1N09JVlpBMjJ0ZDF2Sy1TVy0zZDZBVnBiNnY3b08yUXVPTkNKUzNmNTMzNEpwdw?oc=5"
+      },
+      {
+       "outlet": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUG9zSllQaGVUTkJydVlMWTNkS21tMGp0aXNYS3dBd1AxZXlNbFBzUW1MYzNiMExrYmhXVmlWeWFJZk1xZnlmWDhONTV2bXNJYUdrTnlKZjAzbHRFUWM5YjVVenFwclhpZkhuTk1KUEM2MU9ua1EtWjVyRjA0amF2aWJJN0R6b1dySzBCS051RGthaDFpcVR2WnRHd0o1RHJ6eGp4QWxfVWphaE5NTGVYS3JBbGs3TjNQWmdkdFZB?oc=5"
+      }
+     ]
+    },
+    {
      "id": "ca0a55b8e9e3",
      "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
      "desc": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane.",
@@ -308,6 +308,27 @@
      ]
     },
     {
+     "id": "3db79369a10e",
+     "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
+     "desc": "President calls actor ‘amazing man’ days after airport in southern California voted to drop name over racist remarks Donald Trump signed an executive order renaming a national forest and a mountain peak in California…",
+     "time": "2026-12-05T01:37:51+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY2x1Q0hTdEVFUFZocmw5Rk5VeG5ldGdMd0pDMDh5a2RvSmdEcEx1c0hZX05pOWlhMDJFd0I1dldBeG5OY2pSa1FDMHlULVFFNTRieVhSYXk5dGFSNWFCWnNzZ21LX3Z5aGpQR0VDdkx2TEtEVXhtWVh3eUUwY2RqMGVvVks1ZVVqUmI5MURDd0JfbjFLN3c?oc=5"
+      },
+      {
+       "outlet": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjM2SXVtNmp3Z0pINEJxdFpxRUhZdkw0am13a0JNcmtYZmxYUE1TR21KLUpEZlJ0WXczdVNrSXF0enhnZFUwa1VJS0JEV1lkOVdfRlBEd3lYVUxGQUJKUXpnMTdLSnY2aEVZWG5EakVyTVAzLUluR0dsZTJSa1Q5ZWVFUDU4ZlVGenpOWXV4dUZuNFdyT3I4UV83NkhQWnRhRFVqOWswc25GUDlLOHY2VHJnTDNEenB4SWk4?oc=5"
+      }
+     ]
+    },
+    {
      "id": "d99445fc1c61",
      "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
      "desc": "",
@@ -325,27 +346,6 @@
       {
        "outlet": "CNN",
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDBfazJPd3J1amMwSFI5a3h6cFNkRmF5c2hsWDJ3ZFlWdWtvQndhZlM1UF9aUTR4R3JUSXJ6UDZYSVZjUkJaZDdDREQwUjRPSDctcElMeWNSVjQ1eWQtcTF1VlV2QUpnRE1UakRkVTU2OTVDZ1puZnM5a0RuMGhTaGYtYXFMdmFyYnJ1Nk5YR0I2WmdteG5FMHdBUW5rbjEy?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "ce706a28d5b9",
-     "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-     "desc": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-     "time": "2026-12-05T00:20:47+00:00",
-     "outlets": 5,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlZlZlBEREtaa2tua0h6QzFDYndZcVVVcHl3NThMLU9wSlZobHZEZ0NKSWp4ZkFSVk5mMlNWanVhOGNndlFYel9SbFBCT084MlJjTktVamVRbUdYbFY3YWpzR1BaREdFcklfWDM5bklGZllneWVIVmdJcnpIRXBhblh4THhwS1RBV0dQS3N5ZXBQQQ?oc=5"
-      },
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRERwRHRDZnlyTUtHMjlCT3B0YjNxaktUQW1Ua2o3dktKazZzMjk5bEx4clc5Y0lmUjdKdGFCbFlCTU9KZXhkZ21Yei1WYktabmRvU0hoU1hnM2ctcU1WRktfMXhIUkZ4YWlzOVp3Q2pUaVN2VFB3SEhuRlF2T0h1RFhKSFlUYkhiakIyS1g0bHJOcFdpQnlOeWpKajBKeXJkbjVYWnhZcmJsWHJ5cEpaeXJfa1hQeHJBalFMbmFlOXhrcHNydEhLMA?oc=5"
-      },
-      {
-       "outlet": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -398,27 +398,6 @@
      ]
     },
     {
-     "id": "cbb3007b8f5b",
-     "title": "New Jersey Devils Gritsyuk is ARSENIC to Senators, Devils pace and goaltending EXCELS, Trivia Friday",
-     "desc": "",
-     "time": "2026-12-04T17:47:45+00:00",
-     "outlets": 3,
-     "links": [
-      {
-       "outlet": "newswest9.com",
-       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOY3lvZVNUTDFCVl9lOThuWjc5T3RCd0NpdVpyUDlGc1NDTTdTTlVuR0tNdW10MnIwMWprbmhTY0JMaW5YVTFsdWVZNEVPQmNwa2pzMUJyVEh2NWthTnp0WUsteEpjNGdLTXhwRnZJck9EZnJkTHBoS2hOZ3hVWFNXOXR6aDE5R3E0TFd1RGJDTW5fUko0TU85blVRVmhnU2gwcWYtNTlBeEgyM1J0OGx0T21jbUY5U0pqdVNHWE4xTFF6ZVVHZVl6aUYxTjVmRjZNWGVIYlpkVmZzOWtGU3h5QkV5LXUwVWc3WS1IbGJYcUcxT2tEd1JVb0hYR2wtRzFscGNnMmNjZlBCaDAySnpUaWtsQUlaTVBpQy0zTjY4WTZVdk9BaDl0LVpjQjJwcW5vdHJiUHpOVQ?oc=5"
-      },
-      {
-       "outlet": "KREM",
-       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNOFJ5clFJdVBTc2d4RUhtWkJ0VGxkMlRuNWJmdjBvb0JIR1hzdUlPbGVxVnhBMm9iRE9wTi1UZjhOWk5vZkJ2XzFQQzFLQXlsaFFRZDkxVkZzZDRUQktjN2llNWY4VVFpVWpCR1NwR3F1djMyTkVTbXZZc292Wk10WUFFVUhBaEh1VFBKbjBvdmRCSmNQRWxqNGs1bXBTcjh0T1dqWXVHTFZXc0ZIRGVpNWNPR3A3dGd6THFPSjRiSXVtaTdHUmExV0NUbU52ejVIcWNPX3ZVN2FfMEFYOGRtaGU5UFppdENEb1BpUHZLOUphQmdRZ0thM3JzbFc0dlhoSWZiUVQ3WFRCMmMzWU1LT0VGSkJwWTJjNC1pYW1hNi14MGlFRmZKOXJhUEFTQmZq?oc=5"
-      },
-      {
-       "outlet": "WUSA9",
-       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONnpKLVcwbjFSeE1Ub1N6SmU2Y3VFSm0waTlZUFFNVUp1S01MX2N2V0FWTzRkbVBPUkZfN2p1bWNxYmlKRkR6emdtRmFVdzJXV3BsWG53clFwcWE4SEl0OWQtMXJtWXRhcV9zTE4tMVR0RWptajR6UXdEWnk5dGZ6NVJmOFdVMlRzdDNUb1ZBTWJYMHVrMF8xazVHZXpoWWw1cUFqellZYnRmNVZOM0hiYktaaTh1Uk1seHZiZVZSMWZPZkZJTF9sLXl4aWN0ZEVzU2xhWEdRZmpZMVJRWVVmdHhGaE5OSzRURk5QeXgzcWlVV0IwZ1FYWXpTTURlNnBBbnJIUk9HajAwZFh6Mkg3SGJwdFpjWXlsTmlGcTZ3VE5DOFVGTUZDWkZMYXlYdS1kU0E?oc=5"
-      }
-     ]
-    },
-    {
      "id": "342e77e13b95",
      "title": "NJ panel cements closure of Jersey City hospital, provides path to reopening",
      "desc": "The March closure of Heights University Hospital in Jersey City was formally approved by a state advisory board on Thursday.",
@@ -462,6 +441,19 @@
       {
        "outlet": "CBS News",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVNnbjBoQTJUY2dyTmh6cGx0ZDRmamFPZ1JfbkNLVVNQVm5GRXRUM183cV9yVmZGWXA2elNFT1NxdDQxdWN3dDNKOWx2M1RFRmttRWxCTDJSd1JXcVM4ZVFyRUNUS1lid1J0bHRwcWE2WFNFZWpjMk9oeWxSTEpIdTlkOXpaTkZZSEZ1Z255Vk94aW0wN0FSZkhoc1pGcThPeFpwdTNB?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "38785f851463",
+     "title": "Heartbreaking diagnosis for N.J. firefighter’s daughter brings entire department together",
+     "desc": "A GoFundMe page created for by fellow Newark firefighters had raised more than $30,000 in two days",
+     "time": "2026-12-04T23:46:05+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/essex/2026/12/heartbreaking-diagnosis-for-nj-firefighters-daughter-brings-entire-department-together.html"
       }
      ]
     }
