@@ -66,8 +66,11 @@ def build_opps(config, rules, health):
             health.append(dict(tab="Opportunities", section=sec["title"], name=f["name"], url=f["url"],
                                ok=parsed is not None, items=len(items), error=error, checked=checked))
             articles.extend(items)
-        if sec.get("must_mention"):
-            articles = [a for a in articles if build.mentions(a["title"] + " " + a["desc"], sec["must_mention"])]
+        skip = cfg.get("skip_titles", [])
+        articles = [a for a in articles if not any(w.lower() in a["title"].lower() for w in skip)]
+        for key in ("must_mention", "must_mention_place"):        # a story must match both lists
+            if sec.get(key):
+                articles = [a for a in articles if build.mentions(a["title"] + " " + a["desc"], sec[key])]
 
         candidates = []
         for c in build.cluster(articles):

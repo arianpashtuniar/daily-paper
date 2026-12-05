@@ -383,39 +383,48 @@ should_know:
 # ---------------------------------------------------------------------
 # OPPORTUNITIES TAB
 # Items stay listed until they're older than max_age_days or their
-# deadline passes. Newest programs come first; anything published in
-# the last 7 days is tagged "New this week". Deadlines are shown when
-# the source states one in its text.
+# deadline passes. Newest come first; anything published in the last
+# 7 days is tagged "New this week". Deadlines are shown when the source
+# states one in its text (we never guess).
+#
+# Each section can filter with TWO lists — a story must match both:
+#   must_mention:        what kind of thing it is (program, class, job...)
+#   must_mention_place:  where it is (New Jersey / Passaic County)
 # ---------------------------------------------------------------------
 opportunities:
+  # Titles with any of these are skipped (government paperwork, not opportunities).
+  skip_titles: [.xlsx, .pdf, .docx, .doc, Scope of Services, RFP, RFQ, NOFO, Request for, Notice of,
+                Bid, Bids, Minutes, Agenda, Resolution, Ordinance, Events for, PRESIDENT ELECT, Board meeting,
+                John Wayne, Sample, Form, Cycle, Timeline]
+
   sections:
     - id: programs
       title: New programs — NJ & Passaic County
       count: 8
       max_age_days: 30
-      # Only keep stories that are about a program people can use:
       must_mention: [program, programs, grant, grants, applications, apply, now accepting, launch, launches,
                      launched, initiative, pilot, enroll, enrollment, scholarship, scholarships, funding,
                      assistance, rebate, rebates, voucher, stipend, waitlist, lottery, free, relief, sign up, registration]
+      must_mention_place: [New Jersey, NJ, N.J., statewide, Governor, Sherrill, Garden State, NJEDA, Woodland Park, Little Falls, Totowa, Paterson, Clifton, Passaic, Haledon, Hawthorne, "Wayne, NJ", Wayne Township, in Wayne, PCCC]
       feeds:
         - name: Governor's office (via Google News)
           url: https://news.google.com/rss/search?q=site%3Anj.gov%2Fgovernor+when%3A14d&hl=en-US&gl=US&ceid=US:en
-        - name: NJ state agencies (via Google News)
-          url: https://news.google.com/rss/search?q=site%3Anj.gov+%28program+OR+grant+OR+%22applications%22+OR+%22now+accepting%22+OR+launches+OR+enroll+OR+scholarship+OR+training%29+when%3A14d&hl=en-US&gl=US&ceid=US:en
-        - name: NJ Dept. of Labor (via Google News)
-          url: https://news.google.com/rss/search?q=site%3Anj.gov%2Flabor+when%3A30d&hl=en-US&gl=US&ceid=US:en
+        - name: NJ Dept. of Labor press releases (via Google News)
+          url: https://news.google.com/rss/search?q=site%3Anj.gov%2Flabor%2Flwdhome%2Fpress+when%3A30d&hl=en-US&gl=US&ceid=US:en
         - name: NJEDA
           url: https://www.njeda.gov/feed/
+        - name: New NJ programs in the news (via Google News)
+          url: https://news.google.com/rss/search?q=%22New+Jersey%22+%28%22new+program%22+OR+%22now+accepting+applications%22+OR+%22applications+open%22+OR+%22launches%22+OR+%22pilot+program%22%29+%28residents+OR+students+OR+%22young+adults%22+OR+workers+OR+families%29+when%3A14d&hl=en-US&gl=US&ceid=US:en
         - name: Passaic County government (via Google News)
           url: https://news.google.com/rss/search?q=site%3Apassaiccountynj.org+when%3A30d&hl=en-US&gl=US&ceid=US:en
-        - name: NJ programs for young adults (via Google News)
-          url: https://news.google.com/rss/search?q=%22New+Jersey%22+%28%22young+adults%22+OR+%22high+school+graduates%22+OR+students+OR+%2218+to+24%22%29+%28program+OR+paid+OR+stipend+OR+applications+OR+deadline%29+when%3A14d&hl=en-US&gl=US&ceid=US:en
 
     - id: apprenticeships
       title: Apprenticeships & job training
       count: 5
       max_age_days: 30
-      must_mention: [apprenticeship, apprenticeships, apprentice, training, pre-apprenticeship, workforce, trades, career]
+      must_mention: [apprenticeship, apprenticeships, apprentice, apprentices, pre-apprenticeship, job training,
+                     workforce training, career training, training program, workforce development, trades program]
+      must_mention_place: [New Jersey, NJ, N.J., statewide, Governor, Sherrill, Garden State, NJEDA, Woodland Park, Little Falls, Totowa, Paterson, Clifton, Passaic, Haledon, Hawthorne, "Wayne, NJ", Wayne Township, in Wayne, PCCC]
       feeds:
         - name: NJ apprenticeships (via Google News)
           url: https://news.google.com/rss/search?q=%22New+Jersey%22+apprenticeship+%28program+OR+applications+OR+registered%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
@@ -426,9 +435,12 @@ opportunities:
       title: Free classes & workshops
       count: 5
       max_age_days: 21
+      must_mention: [free, class, classes, course, courses, workshop, workshops, training, seminar, info session,
+                     open house, prep, lessons, certification, enroll, registration]
+      must_mention_place: [New Jersey, NJ, N.J., statewide, Governor, Sherrill, Garden State, NJEDA, Woodland Park, Little Falls, Totowa, Paterson, Clifton, Passaic, Haledon, Hawthorne, "Wayne, NJ", Wayne Township, in Wayne, PCCC]
       feeds:
         - name: Local free classes & workshops (via Google News)
-          url: https://news.google.com/rss/search?q=%28%22free+workshop%22+OR+%22free+class%22+OR+%22free+classes%22+OR+%22free+training%22+OR+%22free+course%22%29+%28%22Passaic+County%22+OR+Paterson+OR+Wayne+OR+Clifton+OR+%22Little+Falls%22+OR+%22Woodland+Park%22+OR+Totowa%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
+          url: https://news.google.com/rss/search?q=%28%22free+workshop%22+OR+%22free+class%22+OR+%22free+classes%22+OR+%22free+training%22+OR+%22free+course%22%29+%28%22Passaic+County%22+OR+Paterson+OR+%22Wayne+NJ%22+OR+%22Wayne+Township%22+OR+Clifton+OR+%22Little+Falls%22+OR+%22Woodland+Park%22+OR+Totowa%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
         - name: Passaic County Community College (via Google News)
           url: https://news.google.com/rss/search?q=%22Passaic+County+Community+College%22+OR+site%3Apccc.edu+when%3A21d&hl=en-US&gl=US&ceid=US:en
 
@@ -436,20 +448,22 @@ opportunities:
       title: Jobs & job fairs
       count: 4
       max_age_days: 21
+      must_mention: [job fair, career fair, hiring event, now hiring, hiring, job openings, jobs, positions, recruiting, internship, internships]
+      must_mention_place: [Woodland Park, Little Falls, Totowa, Paterson, Clifton, Passaic, Haledon, Hawthorne, Prospect Park, Pompton Lakes, Bloomingdale, Ringwood, Wanaque, West Milford, "Wayne, NJ", "Wayne, N.J.", Wayne Township, in Wayne, Wayne police, Wayne council, Wayne library, PCCC]
       feeds:
         - name: Local job fairs & hiring (via Google News)
-          url: https://news.google.com/rss/search?q=%28%22job+fair%22+OR+%22career+fair%22+OR+%22hiring+event%22+OR+%22now+hiring%22+OR+%22hiring%22%29+%28%22Passaic+County%22+OR+Paterson+OR+Wayne+OR+Clifton+OR+%22Little+Falls%22+OR+%22Woodland+Park%22+OR+Totowa%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
+          url: https://news.google.com/rss/search?q=%28%22job+fair%22+OR+%22career+fair%22+OR+%22hiring+event%22+OR+%22now+hiring%22+OR+internship%29+%28%22Passaic+County%22+OR+Paterson+OR+%22Wayne+NJ%22+OR+%22Wayne+Township%22+OR+Clifton+OR+%22Little+Falls%22+OR+%22Woodland+Park%22+OR+Totowa%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
 
     - id: events
       title: Local events & networking
       count: 5
       max_age_days: 7
-      must_mention: [Woodland Park, Little Falls, Totowa, Wayne, Paterson, Clifton, Passaic, Haledon, Hawthorne]
+      must_mention: [event, events, festival, celebration, celebrates, lighting, parade, fair, concert, market,
+                     drive, show, night, holiday, networking, expo, open house, fundraiser, tournament, cleanup, walk, run]
+      must_mention_place: [Woodland Park, Little Falls, Totowa, Paterson, Clifton, Passaic, Haledon, Hawthorne, Prospect Park, Pompton Lakes, Bloomingdale, Ringwood, Wanaque, West Milford, "Wayne, NJ", "Wayne, N.J.", Wayne Township, in Wayne, Wayne police, Wayne council, Wayne library, PCCC]
       feeds:
         - name: Local events (via Google News)
-          url: https://news.google.com/rss/search?q=%28%22Woodland+Park%22+OR+%22Little+Falls%22+OR+Totowa+OR+Wayne+OR+Clifton+OR+Paterson%29+NJ+%28event+OR+festival+OR+%22this+weekend%22+OR+library+OR+networking%29+when%3A7d&hl=en-US&gl=US&ceid=US:en
-        - name: Patch — Wayne
-          url: https://patch.com/feeds/rss/new-jersey/wayne
+          url: https://news.google.com/rss/search?q=%28%22Woodland+Park%22+OR+%22Little+Falls%22+OR+Totowa+OR+%22Wayne+NJ%22+OR+Clifton+OR+Paterson%29+%28event+OR+festival+OR+%22this+weekend%22+OR+library+OR+networking+OR+celebration%29+when%3A7d&hl=en-US&gl=US&ceid=US:en
 
   # Sites with no free feed (or that block automated readers): one-tap links.
   quick_links:
