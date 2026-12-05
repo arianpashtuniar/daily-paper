@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-04",
  "generated": "2026-12-04T20:49-05:00",
- "updated": "2026-12-04T20:49-05:00",
+ "updated": "2026-12-04T20:55-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "b4c424149540",
+     "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
+     "desc": "",
+     "time": "2026-12-04T20:17:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGhBM3BreGxvbERyZmpFUVhWWVc1R08tVm43S29yemh4SXg1RzNGU1NXbDBTQ0ZjNWRYcHAycUM2Z3VQeC1uS1BlaW0yelphb0hRSE5SWHd2ZkxhZ29uOTYxdWtRcW1Od2ZISU5DVUt1bklVVDEtbHFMZXg4cWRjVA?oc=5"
+      },
+      {
+       "outlet": "Barron's",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWxvMnF2UDlxUzlhbFFpY3JNVVdoS1hyQUlJVzRMX01weTZfNzJuby11R1kyOHVONlRvdDNKNE1VdUlaUnhGX0g0LVNhaWd6Vy12UDFxYVQ0LXd4eHFqMjZJVDU4WHJzU01na3NtQmtjbks2eWpNcm80MF83RFZsd3lUM2xoMml0Z0ZDM1h6VnhmREF1?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORktxYk5fYkQ3aE8xRy10OVo4MmdWeUNnX2g1NHhxQ1ZnY29HS0hydG5NeDFlT2hqd05rRWNQU3A3bnZwWFM0TmdNckVFelVWNHJTc2JHZFdCbTlQTVFIa3N6WW5ndDhNU3V5eGVXbHlPbXFrR2RjRlRJMUl2YUxWMnEtRzdlaFJX0gGOAUFVX3lxTE5qb1d6NTNDUWowZk92YTQtakRyODFYeVdIX1pBRVFjaGNtSk5Xa0dVMGZQTDJPZVVZUUo2N3hOZjZjbEhRbXJybmpCY0VjQ2RZU0otODk3OWRsX1czY1h1aGwycG9BdWpEeUx1YWRadktQOHAyUlh1cGloeW1wUUNabXNEUVNrcHM5M1FBdVE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:55-05:00"
+    },
     {
      "id": "72cb93f2a78d",
      "title": "German military chief says Russian missile incursion into Poland was a 'clear signal' to the West",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "8aa0311af8c1",
+     "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+     "desc": "",
+     "time": "2026-12-05T00:49:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEhTdXJiVFdJX2h6bzZBOU5VUVV5cHhLT0JKYXM1ZzlTbDIwYm0xbDByWkRmMkQtVnFjRVktaEdMSE5IeGVzZ3k3UVV6Sjd3enFKYUUzNkl3bk5pX3Y0eDFsSV8wazA4YjJMdHphdGJYMDhHTjlDU2xsOEh6MGM0d0dudXJsRC02NDNGTGc4dnVvRGNoTldsYm9xYw?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3l4V1J5cUNLWHNuSVBJaXNIMVNJOFhrUEtqVjh4UFNhckFLeEtiaHpTakkzVEZPbzhFVXRhbl9rSzRJODFzdGJISm1CeURYZ1ZQQXBnTUFqUWdzb2R1TmhibXcxTXRmdHRtdVYwSVk1bWE0MEY5X1ZyRHREXzJCTk53bEJqd0pFdFNsaWo5RHJTa2w2bXAzNTlQM18?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yQWg2cmppeUxNNGNyX0F6ck5ubkQyV09ROXMzZmExNk1GaTJIQlhRMzJmOGk4RklkaWdZZVRNWm83S2pLaG9XQ0swQkhySldxVU9wRjhpb0xzWG9icXpfOC1TZWRMQ1E2c3J3TERQM0U4M3loM0Rrc3E1ellXdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-04T20:55-05:00"
+    },
     {
      "id": "6bf00eed27ed",
      "title": "Army still mum on details as survivors gather for the execution of Fort Hood shooter Nidal Hasan",
