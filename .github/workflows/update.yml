@@ -84,9 +84,14 @@ jobs:
             echo "Nothing new to save."
           else
             git commit -m "Update edition $(TZ=America/New_York date '+%Y-%m-%d %H:%M') ET"
-            # If another run saved in the meantime, keep this run's fresh data.
-            git pull --rebase -X theirs origin main
-            git push
+            # If something else was saved at the same moment, catch up and try again
+            # (keeping this run's fresh data). Up to 5 tries.
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase -X theirs origin main && git push && break
+              echo "Save clashed with another change (try $attempt); retrying…"
+              sleep $((attempt * 5))
+              if [ "$attempt" = 5 ]; then exit 1; fi
+            done
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
