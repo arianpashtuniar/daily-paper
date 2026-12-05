@@ -56,7 +56,7 @@ def build_opps(config, rules, health):
     state = build.load_json(STATE_FILE, {})
     seen = state.setdefault("first_seen", {})        # item id -> first date we saw it
 
-    used_words, sections_out = [], []
+    used_words, picks, cands = [], {}, {}
     for sec in cfg["sections"]:
         max_age = timedelta(days=sec.get("max_age_days", 30))
         articles = []
@@ -71,6 +71,11 @@ def build_opps(config, rules, health):
         for key in ("must_mention", "must_mention_place"):        # a story must match both lists
             if sec.get(key):
                 articles = [a for a in articles if build.mentions(a["title"] + " " + a["desc"], sec[key])]
+        if sec.get("local_only"):
+            outlets = [x.lower() for x in cfg.get("local_outlets", [])]
+            articles = [a for a in articles
+                        if any(x in a["outlet"].lower() for x in outlets)
+                        or build.mentions(a["title"] + " " + a["desc"], ["NJ", "N.J.", "New Jersey", "Passaic County"])]
 
         candidates = []
         for c in build.cluster(articles):
@@ -91,17 +96,24 @@ def build_opps(config, rules, health):
         # Order: new this week first, then soonest deadline, then newest.
         candidates.sort(key=lambda s: (not s["new_week"], s["deadline"] or date.max,
                                        -(datetime.fromisoformat(s["time"]).timestamp() if s["time"] else 0)))
+        cands[sec["id"]] = candidates
+
+    # Pick the specific sections first (events, jobs, classes, apprenticeships), then
+    # programs, so e.g. a free class lands in "Free classes" rather than "New programs".
+    # They're still shown in the order of sources.yaml.
+    for sec in reversed(cfg["sections"]):
         picked = []
-        for s in candidates:
+        for s in cands[sec["id"]]:
             if len(picked) >= sec["count"]:
                 break
             if any(build.same_story(s["words"], w) for w in used_words):
-                continue                                # already in an earlier section
+                continue                                # already in another section
             picked.append(s)
             used_words.append(s["words"])
-        sections_out.append(dict(id=sec["id"], title=sec["title"], items=[
-            {**build.public(s), "deadline": s["deadline"].isoformat() if s["deadline"] else None,
-             "new_week": s["new_week"]} for s in picked]))
+        picks[sec["id"]] = picked
+    sections_out = [dict(id=sec["id"], title=sec["title"], items=[
+        {**build.public(s), "deadline": s["deadline"].isoformat() if s["deadline"] else None,
+         "new_week": s["new_week"]} for s in picks[sec["id"]]]) for sec in cfg["sections"]]
 
     cutoff = (today - timedelta(days=90)).isoformat()
     state["first_seen"] = {k: v for k, v in seen.items() if v >= cutoff}

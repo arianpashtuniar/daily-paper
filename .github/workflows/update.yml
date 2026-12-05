@@ -104,4 +104,13 @@ jobs:
       - name: Publish website
         id: deploy
         if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
+        continue-on-error: true          # GitHub Pages sometimes says "try again later"…
         uses: actions/deploy-pages@v4
+
+      - name: Wait, then retry publishing
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - name: Publish website (second try)
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4    # …so we try once more

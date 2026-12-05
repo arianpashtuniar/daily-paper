@@ -395,7 +395,15 @@ opportunities:
   # Titles with any of these are skipped (government paperwork, not opportunities).
   skip_titles: [.xlsx, .pdf, .docx, .doc, Scope of Services, RFP, RFQ, NOFO, Request for, Notice of,
                 Bid, Bids, Minutes, Agenda, Resolution, Ordinance, Events for, PRESIDENT ELECT, Board meeting,
-                John Wayne, Sample, Form, Cycle, Timeline]
+                John Wayne, Sample, Form, Cycle, Timeline, enforcement, crackdown, Democrat, Republican,
+                candidate, campaign for, Launches Senate, Launches Congressional, Launches Campaign]
+
+  # Local sections (jobs, events, classes) only trust these outlets for town names,
+  # because Clifton, Wayne, Little Falls etc. also exist in other states.
+  # A story from any other outlet must say "NJ", "New Jersey" or "Passaic County".
+  local_outlets: [TAPinto, Patch, NorthJersey, North Jersey, NJ.com, nj.com, Daily Voice, Passaic County,
+                  PCCC, Paterson Times, The Record, Bergen Record, News 12, Montclair Local, New Jersey Hills,
+                  InsiderNJ, NJ Spotlight, New Jersey Monitor, Herald News, Clifton Journal, Wayne Today]
 
   sections:
     - id: programs
@@ -432,6 +440,7 @@ opportunities:
           url: https://news.google.com/rss/search?q=%22New+Jersey%22+%28%22job+training%22+OR+%22workforce+training%22+OR+%22free+training%22+OR+%22career+training%22%29+%28program+OR+applications+OR+enroll%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
 
     - id: classes
+      local_only: true
       title: Free classes & workshops
       count: 5
       max_age_days: 21
@@ -445,6 +454,7 @@ opportunities:
           url: https://news.google.com/rss/search?q=%22Passaic+County+Community+College%22+OR+site%3Apccc.edu+when%3A21d&hl=en-US&gl=US&ceid=US:en
 
     - id: jobs
+      local_only: true
       title: Jobs & job fairs
       count: 4
       max_age_days: 21
@@ -455,6 +465,7 @@ opportunities:
           url: https://news.google.com/rss/search?q=%28%22job+fair%22+OR+%22career+fair%22+OR+%22hiring+event%22+OR+%22now+hiring%22+OR+internship%29+%28%22Passaic+County%22+OR+Paterson+OR+%22Wayne+NJ%22+OR+%22Wayne+Township%22+OR+Clifton+OR+%22Little+Falls%22+OR+%22Woodland+Park%22+OR+Totowa%29+when%3A21d&hl=en-US&gl=US&ceid=US:en
 
     - id: events
+      local_only: true
       title: Local events & networking
       count: 5
       max_age_days: 7
