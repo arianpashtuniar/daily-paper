@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:09-05:00",
+ "generated": "2026-12-04T21:13-05:00",
  "general": [
   {
    "id": "25ad2970073c",
@@ -17,15 +17,15 @@
    "topic": "Money basics"
   },
   {
-   "id": "f838739843bc",
-   "title": "Instructions for Form 1099-NEC. - IRS",
+   "id": "57f7c65a7077",
+   "title": "Schedule 8812 - IRS",
    "desc": "",
-   "time": "2026-12-05T01:27:32+00:00",
+   "time": "2026-12-05T00:50:06+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "IRS (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iN0RCQXFUcHNnM0RaQnNLNk1UcWxPZUdMWHp0VUZ4RWlGS05BQWphdDJYNk1VWUlhQVVBVXRDa0FLU1ZYREk3c2dPY3Y?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB0M1RsckZVVWZKSU9HZWZhYWRWZ0NDU01lNXUxSk0wa3dJdXF4dE5WVHlQWHZ6b1VlWlF3cExmOFM?oc=5"
     }
    ],
    "topic": "Taxes"

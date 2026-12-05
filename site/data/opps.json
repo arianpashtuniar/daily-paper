@@ -1,41 +1,11 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:10-05:00",
+ "generated": "2026-12-04T21:14-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
-    {
-     "id": "35699b683021",
-     "title": "New Jersey launches annual holiday impaired driving enforcement campaign",
-     "desc": "",
-     "time": "2026-12-04T17:32:51+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "WRNJ Radio",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmczVGMzYVBZSGNaekc2N3YxV1FoUlltOFotUjc0V192QmpsWHBSNlVxQi03SVNoVUhMcHdNcWcxM3VkUktlVVdVLWtJWDRncjdIRnNJbk9heVFjLTAyLTNlZEtrSnlobWxTTS1raWRIS2c4cWQ0VlhneG54RV9EdWVJSENENTFUU1U1ZVpObDJLZE9VWHhLVTJFdw?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "141857caa231",
-     "title": "Safety Before Profit, Principles Before Politics: New Jersey Democrat Launches Statewide Student Safety Coalition, Challenges Own Party’s Legislation",
-     "desc": "",
-     "time": "2026-12-03T19:29:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObWVUSUp5OTNtRWktSmowa0hjeExiSkEycVZpbDBuYkdjVWtVN3RTZG5kOFlTQVVFdUdFaUltcWtYblljY2ltSmIzV0JRMnloTjVMQVZoN1NGRlB4b0ljNWlKYnlyaVhJb3k5MmQtMkJnYTdocXdFWERsWGRlMVI3YnFCOHRnZ1BWQUx5UUQtb3YwOTlDLVdNUHVDX3RxYWczMnZNZXJPXzFhM09oMnJSQXNtNmZ3c2MyWkg1dXFQaGFhOFU2cnB5UUxaalF5Y2prcWNzZmtYbEpUdE03SDZFQnJ2TF9UQlZKdS1vTHM2OFVEMkIzWTE1U0FfZlRrVXhwQVl1NzF1RXR5ckhQOXRrU1N3bkRCY2s4c2pLOEp3N1pYN2dBSjZyVVZB?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
     {
      "id": "dcc71cf2490c",
      "title": "U. School of Nursing, Sherrill administration launches community midwifery pilot program",
@@ -82,21 +52,6 @@
      "new_week": true
     },
     {
-     "id": "691ca3329253",
-     "title": "Project Hope to Offer Free Firefighter Exam Preparation to 75 Paterson Residents",
-     "desc": "",
-     "time": "2026-11-30T19:03:53+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0FrZGxqOFd3UzF5QUhPbzFwOHdiMVZJMV96Tk9fejdkWkJMZ1JPT01aTDV5VlNuOUUxWG4xaHg2c3FLc3Z4SzM2S0ZMa3hiZHpTMnIzMmVoNVNCQmZxR0szQmxIWGNLS1QxbUpEVnp3SXZuNkZldVNHNFNPbUQ2eDc2aFR1LU8yWXFUNVhWV29icEU3bFhXY2JrakwtVnBPYU91dWllM2p0U0diQ2hneUtzQ2VWVnBPMkxQUWhKdlI2bWVITzJnQXRrQ2xUZkg0X2dKR1FjWk91SnZmSGprOWc1eVZXQlNj?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
      "id": "38c29462cba5",
      "title": "New Jersey Launches Holiday Film Trail for Families",
      "desc": "",
@@ -121,6 +76,51 @@
       {
        "outlet": "Future Transport-News",
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWF4YVRpMVg5OXFJN1hyVWFUWVhuN08zamVOOVBHOGFsSXYyR2ZOc3dyZEFrQVBaeEp2YVBJM2oycHZWcXUzdnR4WkNsU2dSbkRickZ5ZFN5amMwaWUwNFhFaWU2VEpQQnBWNHB6TmxxR0pZU2dCZnF5MVU0MUpvUS1XYW1sam51Z1dBZ1E2NjhPVWRmX09wV0lTcVhkTDNPc2JiOENFWTA?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": false
+    },
+    {
+     "id": "b63502180b39",
+     "title": "Hawthorne & Prospect Park Home Energy Assistance",
+     "desc": "",
+     "time": "2026-11-17T14:30:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "Passaic County, NJ",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMldnRTliRmNIMEl3MnJ2RlI3dXNZdXg5R0d6ZGdQWGJkZHo4SDlRMHNiZTRpdVpUYXJlNnJXWlU4LWp3UXhUU2hNTk9FM0tndHpSUzRKRGFlSzROaXA3MXFxXzhrbGlWeVVvRkxUQWY3ZW44czZ5VTk0b3hTbmgzeU92WDFmWlZJSUs4?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": false
+    },
+    {
+     "id": "9e97c4e0092a",
+     "title": "Passaic County Commissioners Approve Shared Service Sign Program with Haledon as County’s Shared Services Network Grows | County News",
+     "desc": "",
+     "time": "2026-11-13T08:00:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "Passaic County, NJ",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kOVZTSVE0RG9wZDYxcmdiNU1CaklrSWYtYnlYMmlMSWh0SDNNOHBIdDR4Ml9fMGlWenVSMlRJNmpUTDZWMnZoMDRqMkZEX3Q4UF93cGtHbXdGX18tdzBwLUhNUTd0allKWDlCbGpjYnZrS3ZT?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": false
+    },
+    {
+     "id": "57ced1488ab1",
+     "title": "Passaic County Commissioners Secure $4.49 Million Federal Grant for Peckman River Pedestrian Bridge",
+     "desc": "",
+     "time": "2026-11-12T08:00:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "Passaic County, NJ",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ieFIycHQxbnRtWGwxNVNKcUtRRFNfOVJXRjgzWllqcy1Wc3FsMmUtb0xuazB1Uy03V0pab21BaTRyQXpZWFpiSm5CcXBoR3o5cy1oYXNuSXdFZlNncGJRNjI1Y2tvcnBub0w5T0xjR0lTR2t4?oc=5"
       }
      ],
      "deadline": null,
@@ -167,7 +167,23 @@
   {
    "id": "classes",
    "title": "Free classes & workshops",
-   "items": []
+   "items": [
+    {
+     "id": "691ca3329253",
+     "title": "Project Hope to Offer Free Firefighter Exam Preparation to 75 Paterson Residents",
+     "desc": "",
+     "time": "2026-11-30T19:03:53+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0FrZGxqOFd3UzF5QUhPbzFwOHdiMVZJMV96Tk9fejdkWkJMZ1JPT01aTDV5VlNuOUUxWG4xaHg2c3FLc3Z4SzM2S0ZMa3hiZHpTMnIzMmVoNVNCQmZxR0szQmxIWGNLS1QxbUpEVnp3SXZuNkZldVNHNFNPbUQ2eDc2aFR1LU8yWXFUNVhWV29icEU3bFhXY2JrakwtVnBPYU91dWllM2p0U0diQ2hneUtzQ2VWVnBPMkxQUWhKdlI2bWVITzJnQXRrQ2xUZkg0X2dKR1FjWk91SnZmSGprOWc1eVZXQlNj?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    }
+   ]
   },
   {
    "id": "jobs",
@@ -194,21 +210,6 @@
      "new_week": true
     },
     {
-     "id": "79fce1e4285d",
-     "title": "Savills expert shares housing market insights at Clifton College Business Breakfast",
-     "desc": "",
-     "time": "2026-12-04T17:45:37+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "UK Property Forums",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd0hYdzlzVGloNXB4YndPRDFHRVBkMjNSYjZNWDZUUF83M0dQRHZQTllQQ0JGd3hBRzJJR2xHcnFrWk9QRkhiMV9ybzlGemZRNHNXZUtPTnB6amllcnYtTTR0cHNjaUlibGx6d2N3ZjZkZmFpYTFxbmpjaTJQVC00SkhTQ29GU1gwYmdBeG1walBuTldMUW1aRFFHWmZEenk4ek5NV1RjQ2llMmpoeUZVTXVJMA?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
      "id": "1b340f79bd4f",
      "title": "Paterson Celebrates Hanukkah With Menorah Lighting, Honors City's Jewish Heritage",
      "desc": "",
@@ -224,30 +225,45 @@
      "new_week": true
     },
     {
-     "id": "c3bcbf18dfe7",
-     "title": "Clifton Festival of Lights, Christmas at the Star Barn and more this weekend",
+     "id": "c7de42b2145c",
+     "title": "Paterson Kwanzaa Coat Drive Seeks 250 Winter Coats for Residents Experiencing Homelessness",
      "desc": "",
-     "time": "2026-12-04T01:04:06+00:00",
+     "time": "2026-12-03T14:46:46+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "GilaValleyCentral",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUdSUjlBVElVdjg0TDJfaGJ2WkF1MzFkcXROZGl2dUVHMm9ZSExpMlpDaE9SWVUtQ3h4ZkhsOFROdXZsSDFDUFNzcE1nYmhVdTdWeXhBSUhGNUpwUFotWmlVRWFIMmhhR0JpYmxTRTdUcnFaU05GQ0Q0R2o0bS1CdXFrd3N3TUJvWW5LYWRFVkpvVUNSdkNTdTRqRDVPazcwb0lPanJEWmxTQQ?oc=5"
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeUxjWi16b2JuMGNNVHQ0SmFabVgzcGJUbjA1VHRiUk1GbG5xYWZEX0VFa2s2eUpaX1JsX1lsaHdvdDA4NGlMMUhEUC1Zano3UXl5djRfeWtEUWI4Y3JvRHIweUphRU9JRDg3RHZOVjQwZG1MQUhJM3NXYWptNndkS0tRb0p6eFNDV0VTYmNtcUE2NnhfOU04VjFCUjRVM1h3dXoyMEw4OE4zQzZfYkw2c3VoSFVzZmpSYVl2OVFxemY1aTNNZktJZDhuSUwxd282UnRObDl1dUlZZmM1TUVJXzRFQUJaczdUbXUyb0NlSmY?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "57b54bebbf58",
-     "title": "Sindh Chief Minister Syed Murad Ali Shah visits the exhibition stalls set up in connection with the International Day of Persons with Disabilities at Noor Ali Trust Park for Special Persons, Clifton, and takes a keen interest in the work on display. The event was or",
+     "id": "e8138e9e3222",
+     "title": "Woodland Park Invites Residents to Enter Annual Holiday Decorating Contest",
      "desc": "",
-     "time": "2026-12-03T18:45:52+00:00",
+     "time": "2026-12-02T14:46:00+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "| Associated Press Of Pakistan",
-       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPM3JiR0g1YzJ6TF90amF2Qkk2MzFDLS1fczY3LTlHMHdBOEVmQWJtVW84eU9zVzFxMTlxRzFIbmJsdjR2dllKMFBYMjRsUVUwM21mTlBKVFNxSzdfRUpKZnRhS0hrN2YwYUhpY28yV0JNQ0VzODlhaGx3Y0JGT1M3Y2x6QTJPR251eVprZkxlZ2UzMjlfaU1QRmt2N1FRYktIODZBZ1hrWG5VVVFZeHdzNm5vTXYyb2dfZnhOTjgxU2JsYWFXamJLLThfeEwwSjU0T2wwRFBHVzRoem5qN3UtNWJEbUxQT3JpZjRfVGFvMVVaaVpmalktY3lxM2hmaEQtSlNTWDcwQ2xabERyaE9Za0RETUFldUlfbE1lbXRWclRnR3B6QlpNdXdGS25Vd1RBNjdEN2JUQTEzSXRvYmk0cTFWZFJlOVNkVXMwYjUxbWx0cllnSUpXSXdjRzhDMG5FbXJoZnlaZkRWdzJX?oc=5"
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVkVhN2RXRllyQl9GSUhEbFVkVFdqQnB2V0ZrZWRfVjlwNHRudEktTmpsYk9UeERhSHZENThza0pHdUl1X1hjNHJ6dWlmbzRfSEM4UzdWcEdSdExVMzNCbTVwUnZKSDhidjFvcDRIQlFXY0pkdFV4RC1vWFJ1ZGNPVlpyelpyMnA4T1YxQmM3eXRNTHphX0o3bTg5di1rbkkySWxuRVBrWFZzVXN2MklHNkRVVHRnMTZOWVA4TDlIbDAxQlVxQ3dDa1ZzMm9RaGhRN1JTOEVGck12RWxyOFRONVhlUzM?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "4daa32eba9d9",
+     "title": "Woodland Park Welcomes Holiday Season With Holiday Market, Annual Christmas Tree Lighting",
+     "desc": "",
+     "time": "2026-12-01T15:42:33+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVjhxU1dtYjhRb2RmVVNpbk5uM09pTmJ4M09ZVkRidkJUTmZsbWNXdlhIQzFreDVvNVk2aERnT1VSYjlwdHluS0VKU3E0aTMwN2pwZWtOZXM5a1ZOUGczZHB5VHNNeHlrbk8wUmFoZmxmMFhUblU0b08xWTY4dVh6cV9ERnJfV3ZTWXBaWE56RUk3TDFhbHJpMnItdUJERzBacDVQWENSTEJfczJtZHJVN1J4dXdFY0YyaG1tMmlRcWJSZnBVdXNXX095OTN6RVRkOXItRGN2V2w3ZUNzeHhmOWg2V3lBLWNvSzIwaHVESHlwT1lBQk9Z?oc=5"
       }
      ],
      "deadline": null,
