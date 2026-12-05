@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:02-05:00",
- "updated": "2026-12-04T21:02-05:00",
+ "generated": "2026-12-04T21:05-05:00",
+ "updated": "2026-12-04T21:05-05:00",
  "sections": [
   {
    "id": "world",
@@ -116,7 +116,7 @@
      "id": "f8a706331ba4",
      "title": "Nvidia CEO Jensen Huang faces bipartisan scrutiny at Senate hearing, in photos",
      "desc": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-     "time": "2026-12-05T01:10:37+00:00",
+     "time": "2026-12-05T01:36:53+00:00",
      "outlets": 5,
      "links": [
       {
@@ -203,6 +203,27 @@
      ]
     },
     {
+     "id": "e0d031823bf4",
+     "title": "Democrats have now won 260 House seats — the most since 1990",
+     "desc": "",
+     "time": "2026-12-05T00:01:00+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFNqaEs1ZWtxbkVHa1RmSjFyLWc0QjZMMkZiRXBzQkVUR2llc0hWUFlYSTBtVHdabnNwQzhZeHJuSENUanV2T1UzQTB3TVJWMWpFaGlqc2xWbjJTUXY4M0NlMmR2Y0VlbERkTVFYWXlGM3ZXd2tRZ19oaW84cTdXdm16UW5qWUozOUJCbFh1TjlqcW4yekxTWXN3TGR4bElRRVdFN3Zzdw?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVhneFg2SW91VjFiR1R3NDJQVjdYaGVncXR6U0hMYWF6dGZKTUtNc3JKdmdQRmVGTFhtTWt6SFpzbWl1MVpUWjZMdWt6VG5fellMM1hiT1N5Y1ItRVBzOWtidmRDS3NBLVJLREJhcEF3T1FENUNXQXI2OHZGdWhHYXRvdVM0VVZ5VmRUOG5iSG5Wdw?oc=5"
+      }
+     ]
+    },
+    {
      "id": "eb113ee3bc46",
      "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
      "desc": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
@@ -224,27 +245,6 @@
      ]
     },
     {
-     "id": "e0d031823bf4",
-     "title": "Democrats have now won 260 House seats — the most since 1990",
-     "desc": "",
-     "time": "2026-12-05T00:01:00+00:00",
-     "outlets": 8,
-     "links": [
-      {
-       "outlet": "The Washington Post",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFNqaEs1ZWtxbkVHa1RmSjFyLWc0QjZMMkZiRXBzQkVUR2llc0hWUFlYSTBtVHdabnNwQzhZeHJuSENUanV2T1UzQTB3TVJWMWpFaGlqc2xWbjJTUXY4M0NlMmR2Y0VlbERkTVFYWXlGM3ZXd2tRZ19oaW84cTdXdm16UW5qWUozOUJCbFh1TjlqcW4yekxTWXN3TGR4bElRRVdFN3Zzdw?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVhneFg2SW91VjFiR1R3NDJQVjdYaGVncXR6U0hMYWF6dGZKTUtNc3JKdmdQRmVGTFhtTWt6SFpzbWl1MVpUWjZMdWt6VG5fellMM1hiT1N5Y1ItRVBzOWtidmRDS3NBLVJLREJhcEF3T1FENUNXQXI2OHZGdWhHYXRvdVM0VVZ5VmRUOG5iSG5Wdw?oc=5"
-      }
-     ]
-    },
-    {
      "id": "1ba53534ce07",
      "title": "San Antonio police say an ICE officer shot someone",
      "desc": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
@@ -256,8 +256,8 @@
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWxmNkJkTkpHRlY3Y0pIUXp4ZHVsYzJFdnprSE16WHlfQjlxVnNCQi1hVEJMWF92UEUzbWJhZEtSaXRKMGhGN1hRVV9oejBsYmlxbGs0czlPaEIwRF8tclZPbHAyMGRKYVdFQ0dHUGg0aG9Da1NxcFZobTlpbkdsN2ktTktsd0VaakhfSQ?oc=5"
       },
       {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmw1aG43NmNlSmsza0NWa1ZlMFBzcjhoTGx2ci1VQ25SNG1HY1lUTU5CY2xFYTN0aXBVdVgyeWx2S2tlN3QwRTRab3J3OHpzaDBaZ3duWDhRTjBqWDZfUjhBMDZEUmR2RUtlektJakxVQmd5YW5wU24xYjlUbGlnd19HU2ZQQjRmeF80UVhYT1J5YWhKV01aMldvMjY?oc=5"
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jOU1qdHhjVjQ5TzNCVGtvbHlUZEIxNTJzSGZ3QjBfTWpLQnQ1U2JqZ3hMRXBJeVBCSXJUNHo0bmo4MG5UQlhRV2dCNXM2Ym9OX2hfYnlUTC1LZHRrTzh5ZktHVTdtUnIxMGU3elJCQ3FrRE95VFE?oc=5"
       },
       {
        "outlet": "PBS",
