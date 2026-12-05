@@ -1,130 +1,130 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:06-05:00",
+ "generated": "2026-12-04T21:10-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
     {
-     "id": "1b40b75e00be",
-     "title": "How Many Languages Are Spoken in New Jersey? A Rutgers-Newark Program Is Finding Answers",
+     "id": "35699b683021",
+     "title": "New Jersey launches annual holiday impaired driving enforcement campaign",
      "desc": "",
-     "time": "2026-12-04T21:59:39+00:00",
+     "time": "2026-12-04T17:32:51+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "Rutgers Newark",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdXpiYnlyX1VldmQxbUU4NWZSN1JkX3k0bnUya3YyRGJPNXV4bFpLZjhJdFg2Tm5PWEl4V2dHSEFQTXVDVzUyM2NBUWR0dVIwanlaX01rNFU2N1kxVGhYZEp2UmtZYlA3RTRFUkZ1cUJfTWlnYnhJd0x0eDNqQ1pva0VzcWcxMDV5U180M1RwOGJLUV8weUctVjNRMjlfeVpQQjVRZHo0Z2hZRjgtN3hQR0NnQnIwdw?oc=5"
+       "outlet": "WRNJ Radio",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmczVGMzYVBZSGNaekc2N3YxV1FoUlltOFotUjc0V192QmpsWHBSNlVxQi03SVNoVUhMcHdNcWcxM3VkUktlVVdVLWtJWDRncjdIRnNJbk9heVFjLTAyLTNlZEtrSnlobWxTTS1raWRIS2c4cWQ0VlhneG54RV9EdWVJSENENTFUU1U1ZVpObDJLZE9VWHhLVTJFdw?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "f13168124fac",
-     "title": "Sample Scope of Services for Construction Management/Inspection & Grant Management",
+     "id": "141857caa231",
+     "title": "Safety Before Profit, Principles Before Politics: New Jersey Democrat Launches Statewide Student Safety Coalition, Challenges Own Party’s Legislation",
      "desc": "",
-     "time": "2026-12-04T21:57:52+00:00",
+     "time": "2026-12-03T19:29:00+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1VFUXRhLTFSeWhFdVludXZycjBHLXEzUGQwSWQzRDVJN3F5Q0haRC1mM1gydE5JS1dMSE1YUERybHoxNmdXSjFSMjJBN1V2QTROSVMyRkVxcHJxYjVXd1dpMFJ6QUViRkdaRFVHSE83SzNMRE9sbzNZVmt2TnY0eUE3VEhRZUdsOEFEa1FieHlDbU9rVm1vOFljd0xLZThmN0FJS2hlWmZ6NUdtUUw2ZmRVcFo5ZEJCMHBSbzlGZ3VJcUVlalY4TUdXakt3U2tPbEw2WGRMcw?oc=5"
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObWVUSUp5OTNtRWktSmowa0hjeExiSkEycVZpbDBuYkdjVWtVN3RTZG5kOFlTQVVFdUdFaUltcWtYblljY2ltSmIzV0JRMnloTjVMQVZoN1NGRlB4b0ljNWlKYnlyaVhJb3k5MmQtMkJnYTdocXdFWERsWGRlMVI3YnFCOHRnZ1BWQUx5UUQtb3YwOTlDLVdNUHVDX3RxYWczMnZNZXJPXzFhM09oMnJSQXNtNmZ3c2MyWkg1dXFQaGFhOFU2cnB5UUxaalF5Y2prcWNzZmtYbEpUdE03SDZFQnJ2TF9UQlZKdS1vTHM2OFVEMkIzWTE1U0FfZlRrVXhwQVl1NzF1RXR5ckhQOXRrU1N3bkRCY2s4c2pLOEp3N1pYN2dBSjZyVVZB?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "4b37af5a37a0",
-     "title": "$200K Grant Program Will Support Newark Math Teachers",
+     "id": "dcc71cf2490c",
+     "title": "U. School of Nursing, Sherrill administration launches community midwifery pilot program",
      "desc": "",
-     "time": "2026-12-04T21:12:17+00:00",
+     "time": "2026-12-03T06:37:51+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "Patch",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZTdPYWQwMU0zTTJJM2QtcWNUbW95SXJCdG55bC1MVEtoUlJSUTFscDFJU1l1TS1vR2V1Y3JUam13d2JqVmR6RFBzLTFnQllKc1JVOGdOdUdCN0J5YjhjVmpBNWhaR2FFaFdsc2VfVExvOW1OQThYTElKLVFiNWZnMXV5VU81cUJ5THNyU3pVSFYyVkla0gGmAUFVX3lxTE5rcUltZFdUYVo0YUtzYlRNLTJVQkJZSHRUZHAtZXVPeEJ5QWJmbXVrQTFlLVoyOEF6OTdMX1BpRlNVeDNza1Y4ZF96TEZTU2xYT1FyRzVoUHRta1ZXMEJHYXVlTENjOWxjU1Y0QlRMeE5TV01iLTZiZERLQi1qcnFlaTZfR3NudDFnbWlKSnZZTWJPdmRpT3lnWFNwckktblJiSWVxaXc?oc=5"
+       "outlet": "The Daily Targum",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUE1MRDZXSlYtNktPUHRCdk56d2FoYVRfNkRyMGV3QkdGcU0tSVdoRC1PdDhoNjJ2RGpMR2JjajFoY0xKOXhYd1U2dG5oQmgxUDVnRW9CTGx2dkNNdzZ0OE1ZckJ1OG9JSzllVnZGai11TjFGMnVYa2pzTlpSV0FuTG42REozTllSYW1QMnJtME9OM2pKTVdZTjB6MDhUMnBfNDRTNG5RVjBMRWVqRjdmeExSZnJNclpYSE9WSGx5YkFYYjVlMkEyRFhB?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "343541fac223",
-     "title": "Rifle Camp Park Deer Management Program",
+     "id": "b6ecd4411e2e",
+     "title": "New Jersey Launches Searchable Liquor License Dashboard",
      "desc": "",
-     "time": "2026-12-04T20:31:58+00:00",
+     "time": "2026-12-01T04:15:30+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "Passaic County, NJ",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0piVDZjUnlGTEpOUndKZTQ4M0p2YnotbmtPRUxBbkllOFNGX1gzNUI0TWNVNkh6U1V0OGlwbkItcVh6YXZQa2RyRGpRcXZEdkpsb3BrTThVM3ZMNjhLdHlsUVlVV1FIUUNkMUtTWVVCSF9ld1p2TEJsNl9POW1vU21wb1VyZVQ3S3R6eXhFZkZuTEk?oc=5"
+       "outlet": "Wisevoter",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjZrbUFKTWtKMnlqS0MzY2xHMGhPZnM2RVpuUF84b2lhRFd0bENmNzBhZHBHVE5DOWdwRnFCRGlVRFRZY3QzaUJnUW13RE9jLTFEZUhCYlJsMkQ2cG16ZWwyb1otVkhxLXRJRGdEWXd1ZUR3NlVJSk1sNVMtalJ2OXhjWDQySkhZLXlBTVZzOGI?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "43a1585429d5",
-     "title": "TP-862 Scoring Program Cycle 35 R1.xlsx",
-     "desc": "",
-     "time": "2026-12-04T18:14:48+00:00",
+     "id": "a8c208fb9165",
+     "title": "NJEDA Approves Aspire Program Award to Support Mixed-Use Housing Development in New Brunswick",
+     "desc": "TRENTON, N.J. (November 30, 2026) – Recently, the New Jersey Economic Development Authority (NJEDA) Board approved an Aspire Program award to support a mixed-use residential housing development in New Brunswick.",
+     "time": "2026-11-30T19:56:50+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2tUMWxQR1N0NV9ZSDdjckZnTklDbEVnem5razBzZlRkTTBCNWdMZUtobTBCV3l2NXhGNG1vaDdoQk96bFRScnVhYnVaT3hDSlpYbU1lNlJwemE5TnB0aVZEc0pmNUJLQnhYem4zNTBRbmxtVDRKMzdaWWhjLWI5eDVsWklseWRUTDBKNXRYa2pYVUV1UnNiQW5XT3ZVWER6Ym00SXhQN3VxMGc5MkZuRFdPdkI?oc=5"
+       "outlet": "NJEDA",
+       "url": "https://www.njeda.gov/njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "b788fbe0b22c",
-     "title": "fy27.28 americorps nj competitive nofo grant application timeline date activity",
+     "id": "691ca3329253",
+     "title": "Project Hope to Offer Free Firefighter Exam Preparation to 75 Paterson Residents",
      "desc": "",
-     "time": "2026-12-04T17:18:58+00:00",
+     "time": "2026-11-30T19:03:53+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTElxdFFnaTBOT3p4NWJaRWFPbXpBbVJvMGNUSUFmbk5hYVpodW15TG85clJGdDdzdVlCUnJiRDVjcXcwZnF1MzFNMmxRUXB5SFBYaEY3eWJDeXlhb3ZVblZMSklJWHZWVUlhUjdZZ2lQUUlXcWVpMHl4YjNHc1VUa2ZjOG1jLUp3UExqM1RlMjFpTEVK?oc=5"
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0FrZGxqOFd3UzF5QUhPbzFwOHdiMVZJMV96Tk9fejdkWkJMZ1JPT01aTDV5VlNuOUUxWG4xaHg2c3FLc3Z4SzM2S0ZMa3hiZHpTMnIzMmVoNVNCQmZxR0szQmxIWGNLS1QxbUpEVnp3SXZuNkZldVNHNFNPbUQ2eDc2aFR1LU8yWXFUNVhWV29icEU3bFhXY2JrakwtVnBPYU91dWllM2p0U0diQ2hneUtzQ2VWVnBPMkxQUWhKdlI2bWVITzJnQXRrQ2xUZkg0X2dKR1FjWk91SnZmSGprOWc1eVZXQlNj?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "cb95f0d35762",
-     "title": "Request for Additional TANF or SNAP Funding",
+     "id": "38c29462cba5",
+     "title": "New Jersey Launches Holiday Film Trail for Families",
      "desc": "",
-     "time": "2026-12-04T10:11:55+00:00",
+     "time": "2026-11-30T11:00:19+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWYyVF8yZ1doR1VrOS1FU3Zjb2xnQzRDLTZvV2RPdUFEeWpiZWQteXlRbG5ZU0J3YzNmQXBQal9wVlBlUDFwM1V1WEF2Q205WDMxRkZhTWtXREdpQWFudlZQTDIzRmtkdUZwZHZibERueEFseDhSTDk4WUtDYkVPVXFYam9OOERtdVlnVTVVM295cTN4SDQ5RGJKaEJsWXlxdS14bDdpT2t1Zzl6MEd2VkNldUpIR3ZXam9Bb213?oc=5"
+       "outlet": "Wisevoter",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLVZxSWVsRHlaOENpRFN1N2JoYUUzMzBGd0hadmVmRzVsNWttajY2My1COXhHNXJwWGJLcVFuXzVCQlZOQVVHbEJCMVJON2hiM3RodXR6cUpjM0d1VktGMDR3eGFkWDZCQzhyS2Z2MG5ldGxhM2ZObkN4UzR0Y1R3XzVtVUQtNm1GMUg0?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "4b4f39e35a6f",
-     "title": "Parsippany PAL to offer winter indoor field hockey program",
+     "id": "980fde8c4b23",
+     "title": "Via Launches Two New Services and Expands a Third Service in New Jersey",
      "desc": "",
-     "time": "2026-12-04T08:00:00+00:00",
+     "time": "2026-11-26T07:01:02+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "New Jersey Hills Media Group",
-       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQelhFVDVjRW8zcXJ0V2VVWXB3bnp2QTYzYkxuWTYzM0Q2M1JELXNUajVaQlJ0cGxFZ2hrTnZ6MTV1VEFZeUNVQUw0eW5wUHZvMWhxdFBKalZFR25HeDIwRFYxRjc0V2pfSngzc3FFeEV0X3Y2Qi1Dc3djSHMzd3NTX1o0ZEtJX01FRUdSdjZ1T1c1NHl6dTkxVWs3M3BZN3ZlTTcya2tzZzBvNE82R0VDWTM0akRBcTdfX0I0cklmYlpXc2R5emNKY0ExUnlfUmpOenE1UEJkU3dqdHJKZmRZUHFFU1poWkZJcDZreW0wOTRPMnM?oc=5"
+       "outlet": "Future Transport-News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWF4YVRpMVg5OXFJN1hyVWFUWVhuN08zamVOOVBHOGFsSXYyR2ZOc3dyZEFrQVBaeEp2YVBJM2oycHZWcXUzdnR4WkNsU2dSbkRickZ5ZFN5amMwaWUwNFhFaWU2VEpQQnBWNHB6TmxxR0pZU2dCZnF5MVU0MUpvUS1XYW1sam51Z1dBZ1E2NjhPVWRmX09wV0lTcVhkTDNPc2JiOENFWTA?oc=5"
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     }
    ]
   },
@@ -133,240 +133,46 @@
    "title": "Apprenticeships & job training",
    "items": [
     {
-     "id": "eaf24c130ee9",
-     "title": "Data Center Workforce Legislation: States Set Labor Rules",
+     "id": "ce74a1ba9d7a",
+     "title": "NJ apprentices see earnings jump 375%, Rutgers study finds",
      "desc": "",
-     "time": "2026-12-04T21:42:28+00:00",
+     "time": "2026-11-18T08:00:00+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "MultiState",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVjhvMVNEVHZTa3NuclFBa3lQckZjM3paZEd2eTlWWGhpU0JMdzBRQ2pseDh5Ri1GWURQMUczc0VOTXhWaHR0VlYxR3FuN1gyMGJPSTdWeHIxd2R3RElwT0N0WGN5LV9zUWJpdV9ZTVZ5Zy1vZWpsTV9OTFJfRHIyZTV3dkp4Mkg2SGFLRzNVdDJKOU1IRHJoT2VhMHVPSjlTR1UxbFhOOGxScFU?oc=5"
+       "outlet": "Central New Jersey News",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTGt4WFQ2UzBTZmluVWhzM2dVWU5KdlJ0dWtOMTRydlhIRG9remJJcmZlSEJXQnpfb2Z6TWg0S3pBZVlNbVE4NER1Nk9wUDlmMnJKa0h0M3BnRzJrNklHX054akJRdEVlQmNjeHNDV05kWWszNkVVSm5id0o4V1FVcURjSWloZDRKX1ZFMmdZRTZFQ3R5V3l0RE1QQThYLU10aENzc3JzUnIzdEpCWERMX1U0ZHB5Q2o0NjhSMjFWaVJLTUlKcGxDVW15TQ?oc=5"
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     },
     {
-     "id": "ab19f1cd0acb",
-     "title": "New York’s $10M AI Jobs Hub and New Jersey’s A 5800. How Training Providers Get Bid-Ready for Public AI Training Money",
+     "id": "431faf052dde",
+     "title": "Rutgers study reports employment and earnings gains for apprentices in nontraditional areas in N.J.",
      "desc": "",
-     "time": "2026-12-04T17:54:54+00:00",
+     "time": "2026-11-17T18:00:04+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "AICERTs",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeUlCNXRDX1JLXzVCTDFfaThNSUktVGFqMDktVFRPNWJtZGEzWHp1R1NjN1BFSktMYm1GOFZzOXliaXZrU3VVaUVCYkFGV0hIeGxIVkJLUlJEb1A4UkVoak1RR0hzVGw1U1B4Qk9VNW10Qkh4ck5OV2JXRll0c3hqSzFuRHVWQU0tWHlpWW1GbWg3NmF3X1BnNi15NWdqNUJBcjJwVVdMZkJVQ3ByRU02aGIyNGV2OU1pZ2hCeVpqb21iRlhRdEpaYUpHTmF1LWo5ekprZm9XRl9EM0VM?oc=5"
+       "outlet": "ROI-NJ",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPajczVVdXSFNJWWV2Y1o2WEh6MlB0T0g0bHMtNXpoQ2FUZzJSTUFKWExCa1g5SGpKd1FST1FXX2UxVW9XT3ZfSDhDYUljVUFQbWo4cnRhUHdUU043b3Fjc0d0bnNHQXdqS2V4TmdlR0ZJRnI3S1VmTGotNlJfcER5R0pnR1lna2RfSVBlaGVRcTlFa3IwOWJUdjlxMFZLZ3JIS1g5d2FEWmlkRlYwOWdWSWtoM3JkYTVaRDJEQ0NNTmJ2UmtHcTcwLWlyNjQ4eWY2SF8yZHBQT3JLRU0?oc=5"
       }
      ],
      "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "a03c3f5dac17",
-     "title": "ICE Cut Training for Officers Amid Rushed Hiring Spree and Trump Deportation Push, Government Watchdog Says",
-     "desc": "",
-     "time": "2026-12-04T11:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "The Emancipator",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDB5QXJjbGZwWVl5MWN3eXBhekxoSGRFN2pzS0N6SEVkQ0xoVWtUMnFQdHBtUmFiamhXN1lTOEdyUkZLSUM5SUVycXY0M1h4MTluZTB5WVJfOHgxWm5qWU9mOHZ2N3BvaWhZZDdMZVZmeUwzeXRlWVd6ZWwyV2ZYb091SnBRSERoWkFobG93Xy0wUnhGbEdRV05qS0VXbWRKUW9SNU96M3BvSGZZb05Yc3BUNA?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "0b8de9f3677f",
-     "title": "Students with disabilities gain hands-on job training at Brandywine Valley SPCA",
-     "desc": "",
-     "time": "2026-12-03T19:55:10+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NBC10 Philadelphia",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQTZpODZEMy1nWFFpN0pOMGNVcUhobFB3b1hHV2szaTBqUHpUbzRFSXlnTzVxNVNmbWVFSlJ3VndvOHF3ak9UXzRLVUluQTVibUoxSWh6ODBTNFdoVktnSHFFRTZFWTdTTzZEX0NBSlVjZi1WRXhDSkRvZmxPZUlqR2stLVVlNXk3RXlLRU9pQmo1OEc2U3N6b21lTUNvYVZvc0d2cEcwbmHSAbABQVVfeXFMUDJ0Y09YemVPa0R4QWl2aFo4TnoybzZyM3A0azRjUWc1LU5nV2RFZFNjY1RjaHRMV2Rvbjd0V3FKcGM1YUVvTzVvMlZNWlpHLWI4QXhSbWdaQzJ1Yk5fSXlpODY3S0lzc2lzQmE5Ymo2ZTFoa21KSWtJb2RkcW1ua19RSlMtRktoRDVfeVpmQ1F2WW55WTVhZEEya1hoVmNoeUh3dFhQSGhSTVpRX3VGUmI?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "2a76574e87c1",
-     "title": "ICE 'weakened officer readiness' for thousands of recruits in deportation wing by reducing training: watchdog",
-     "desc": "",
-     "time": "2026-12-03T19:15:22+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Fox News",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQS14cjFOTDc3Qi1PdF9QdHQzNW9MQVc5Zzg2YjE2VzNsc01xMWhQQVRxYjdpVnRScFBzUXNjYlEtVFdYQ2I1bUduZzVRMnRyMEdiUGxuZUlaMXlRajU5d193Y1lEMXU1N3A4WFhrYVo0X2ZxYnhneWdoMEZkblNSZTJRaWhHNWdTYy0wdXdFejJ3c0RvR1I1NHE4dDBIUGdZVmhzYy04ek52ZlpmREh5RTE4OFVCd0diMHBsVklyeThhTml3b2ZBMWh30gHKAUFVX3lxTE9BLXhyMU5MNzdCLU90X1B0dDM1b0xBVzlnODZiMTZXM2xzTXExaFBBVHFiN2lWdFJwUHNRc2NiUS1UV1hDYjVtR25nNVEydHIwR2JQbG5lSVoxeVFqNTl3X3djWUQxdTU3cDhYWGthWjRfZnFieGd5Z2gwRmRuU1JlMlFpaEc1Z1NjLTB1d0V6MndzRG9HUjU0cTh0MEhQZ1lWaHNjLTh6TnZmWmZESHlFMTg4VUJ3R2IwcGxWSXJ5OGFOaXdvZkExaHc?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
+     "new_week": false
     }
    ]
   },
   {
    "id": "classes",
    "title": "Free classes & workshops",
-   "items": [
-    {
-     "id": "691ca3329253",
-     "title": "Project Hope to Offer Free Firefighter Exam Preparation to 75 Paterson Residents",
-     "desc": "",
-     "time": "2026-12-01T15:37:07+00:00",
-     "outlets": 2,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0FrZGxqOFd3UzF5QUhPbzFwOHdiMVZJMV96Tk9fejdkWkJMZ1JPT01aTDV5VlNuOUUxWG4xaHg2c3FLc3Z4SzM2S0ZMa3hiZHpTMnIzMmVoNVNCQmZxR0szQmxIWGNLS1QxbUpEVnp3SXZuNkZldVNHNFNPbUQ2eDc2aFR1LU8yWXFUNVhWV29icEU3bFhXY2JrakwtVnBPYU91dWllM2p0U0diQ2hneUtzQ2VWVnBPMkxQUWhKdlI2bWVITzJnQXRrQ2xUZkg0X2dKR1FjWk91SnZmSGprOWc1eVZXQlNj?oc=5"
-      },
-      {
-       "outlet": "dailydispatch.com",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVU9NQXd6NnNiNjd4d3hCNmxud01oUV9DazRxcWZVdHlJY242Mjk4VDZ0bzFvaHFqZkxWVkxFRWJlT29VUXR2RnNPcVJ4empxNnJrM0ZpRGFPcG1va3N6Q3FocTFwUHhiVG0xb2h1OFgwWWhwdnA4MVBFZjNuVzgxMi1pUm5kU3pIaVdzNi1fZ0Uzb21ZZXhxR0NIWGpwaUM2ZzZOZURHUHVFblRtVkRMRUdoLWprUGYweFlVTHd5U1g3Zk1KYURQSklDMkJCb1R0b0dTQ3V1UThuZw?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "ed01d613b795",
-     "title": "Events for September 21, 2027",
-     "desc": "",
-     "time": "2026-11-30T12:36:19+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "PCCC",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbkxNNF9fOTN0VDdod0VxdnJWMms2ZHowMC12LWdJaWl6aXpSVjVJaFZpWHpxOWZJR0xfQjdBMkx4cmVMQk9vNTFDTQ?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "6586b4b98066",
-     "title": "PRESIDENT ELECT",
-     "desc": "",
-     "time": "2026-11-18T16:10:31+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "PCCC",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10X1lVd2xQOThJRmRDc1pBeHFsaEU0V2FJSmVqNmE1ZGROQkpndEg1SmJpRjVDa05CX1M3YzJkQTc4RGNQRERZRFdscnJKTERkYTlQLWg3OA?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    },
-    {
-     "id": "b15a9c39cd65",
-     "title": "Passaic County Community College Names Dr. Donald Guy Generals as President",
-     "desc": "",
-     "time": "2026-11-18T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "PCCC",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcHlycUlWQ3ppVTJMVnBUZG5YZEtiV2JGZmJrczdQbDU3cVhRbHk1eVBLMFhJQnlyeDR1YXJtTzU1d2xJZjdOZjZ5U3FMcVppaU5HU1BzQWVzZm9wV3NSZENZRkQ4MDJwOHFPMzNGQkxqN25qZTNaTFhUVE9DeDNvQXZ6SlVyUXlFaWV2amVzRFZPajNhMzQw?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    },
-    {
-     "id": "57a67804b026",
-     "title": "Events for November 17, 2026",
-     "desc": "",
-     "time": "2026-11-17T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "PCCC",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0U2dMQUpxLTRYVl9xWDJuNlBERHM2aVVVZFRMWHdTU0sydlFJR1ZCWFFlZ1pmOUZRVTdqMks5ZFFKbmNHRGxzZlNQNA?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    }
-   ]
+   "items": []
   },
   {
    "id": "jobs",
    "title": "Jobs & job fairs",
-   "items": [
-    {
-     "id": "216a3b42f62b",
-     "title": "Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments",
-     "desc": "",
-     "time": "2026-12-05T01:48:45+00:00",
-     "outlets": 3,
-     "links": [
-      {
-       "outlet": "Gulf Coast News and Weather",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLUpPRTFHTENqY2dnMVcyNDJiS1pwZGV2VjV5MjRULV9WZlROenR4enhZWmZ5TmptSjZ6SG9Hc0hFNVViVEdrVzB2akRvT0M3aGlST0VmMjNFRGZFWlViS3RoNGt4WEdFTk5ScnlrZ2duUGxlUk5CV21hS1dVZWp6RjZBelhxdW1PUVRWZzkwY3RlYWgtN01odVNn?oc=5"
-      },
-      {
-       "outlet": "News4JAX",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVW4zM1ROMWxkUmJyWi1DUlJpbFVMQzNHUExXb1J0Ujl1ZURsbmhqbko5UHZsSERPZk8taWo0dTc5WG9qUFY2dGxocVpfMG1wQ0xCQmFkWVM1X3liSmJzQ2RTYm4wVVBfNzVRVWNwUWxZVzhWNXdFcXpPU3d3c0NYUGZVRmZ3SzdMeU1SQmhZcXBZVXBPRWJySjBNM25qbDliaUYtamxhMS0wUjhRR0dYakZnLVJRVnQzci1IbEx4RWRrUmNQdkl2dVFsSm01SGN5?oc=5"
-      },
-      {
-       "outlet": "Newsweek",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1Foa2FCZU1JTFM0R2w5d0VsMUMybXRFYmZkTTNWNVBCb211dnFYQW5MVEtyN3RkUENxY2xLd0NfMDBaOXFYcDItSEpmVDVUelFLWkM0Q0pNOVB1eUZzZ3Z3LXI3Y1BYNnkySkNWVVdYT09KOHJFdVZfanJZOG1MblRHZnpMSndMWVNmOUZwQW9YSFVFMVROdUEtZGVzZVFDS255dw?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "550e0bc15418",
-     "title": "Sean Duffy Orders FAA to \"LOCK IN\" John Wayne Airport’s Name On Federal Aviation Charts",
-     "desc": "",
-     "time": "2026-12-04T20:03:10+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "PYOK",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU2wwYlZFbDdWNkdpVFA3TzVBSTJyemkzbEtkY21pSE85eFl2UXJ6TFRzaXRlakk0VmhMNmhtek1ZWkRncFdDOVpKcDItMmx2M2lKUUhPbkVaMVdUUEVnQnpfZlpRT0dGZ3VaOTUxNU5UNWQ5NVgwMHpQaHVtMjNQdEcyU2E3MkJJS3VKSGg0Ny1ZbUo5UXpzOGZPaVRlT2hKR2lMWVNGRjd6dDQyeDZSTFNJR0VPMkxIdWNVZ2k0Wkd2US1HT0VES20wOA?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "c94261e6d66a",
-     "title": "Looking for a Six-Figure Salary? Explore These New Jersey Job Openings",
-     "desc": "",
-     "time": "2026-12-04T15:32:13+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Jersey Digs",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUJobHhmUGlyaWJjYkR6TDlLRXYtSVV2M3BpZTZtX3ZZS1BySFFuckVYVkdkeHZkY1dUR2RmRlBFZFhsdUdkMHNMUHZ5SmN1Ni1fRks5dTh6MXMxOWk1SEIwV09QNXJsNzBGdmk5Nk1fU21xRDB5YzRXNEJLNXFsWDBjYzJGRE5LYThpcWFSOVExXy1VSl9RdA?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "db221440274f",
-     "title": "US hiring unexpectedly stalls as employers cut 6,000 jobs in November",
-     "desc": "",
-     "time": "2026-12-04T13:53:26+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "WXYZ Channel 7",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzc3bW16a21TbmVGazE5TjAxT1dMRzZtT2x2dXRSUURMRmU0eTlpa3FHQkp4cEhoWTVVTnZ3bDk3NmFkVF9WczlzOFFfRDRPdWk3dXFiNk9GSlp5bXpsblR5RnRHNU1INnFDQ3VnamtvaDExYnpmbHcyME5KU0RHQ1BCRk1JdU1kaGl2RW5jbE1LeC1qVlJQeWNhTE1pWEhZT1NrLVdvcFZCUmc?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    }
-   ]
+   "items": []
   },
   {
    "id": "events",
@@ -388,15 +194,15 @@
      "new_week": true
     },
     {
-     "id": "2b6bc29e981a",
-     "title": "Runaway Goat Spurs Push To Restrict Animal Slaughter In Wayne",
-     "desc": "One ordinance regarding animal slaughter in Wayne has been passed, and another is awaiting approval.",
-     "time": "2026-12-04T20:18:12+00:00",
+     "id": "79fce1e4285d",
+     "title": "Savills expert shares housing market insights at Clifton College Business Breakfast",
+     "desc": "",
+     "time": "2026-12-04T17:45:37+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "Patch — Wayne",
-       "url": "http://patch.com/new-jersey/wayne/runaway-goat-spurs-push-restrict-animal-slaughter-wayne?utm_source=article-mostrecent&utm_medium=rss&utm_term=pets&utm_campaign=recirc&utm_content=rss"
+       "outlet": "UK Property Forums",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd0hYdzlzVGloNXB4YndPRDFHRVBkMjNSYjZNWDZUUF83M0dQRHZQTllQQ0JGd3hBRzJJR2xHcnFrWk9QRkhiMV9ybzlGemZRNHNXZUtPTnB6amllcnYtTTR0cHNjaUlibGx6d2N3ZjZkZmFpYTFxbmpjaTJQVC00SkhTQ29GU1gwYmdBeG1walBuTldMUW1aRFFHWmZEenk4ek5NV1RjQ2llMmpoeUZVTXVJMA?oc=5"
       }
      ],
      "deadline": null,
@@ -418,30 +224,30 @@
      "new_week": true
     },
     {
-     "id": "b72e5536c15f",
-     "title": "Hawthorne Visibility Brigade & Community Donation Drive",
+     "id": "c3bcbf18dfe7",
+     "title": "Clifton Festival of Lights, Christmas at the Star Barn and more this weekend",
      "desc": "",
-     "time": "2026-12-04T07:05:23+00:00",
+     "time": "2026-12-04T01:04:06+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcnI0ZnM2Mk1ieE51YjBSZmt4eGJjdGdqLTNfTGZkZ0czeFJyZUFSZHJ3d0JISTlLUzVUT2hRUGxGem5jQW8xampPMjdHXzdJM2RqWUtwa3VJRTJWel80dmxtUUw5TkQ4U2RWRmEwYVhhZlIxSFM5TGJqcHZQVlZDUDdObDkwVGhucDFmTU1PWVY0SWJrVmp3c2xzdTNtRlZJdnc?oc=5"
+       "outlet": "GilaValleyCentral",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUdSUjlBVElVdjg0TDJfaGJ2WkF1MzFkcXROZGl2dUVHMm9ZSExpMlpDaE9SWVUtQ3h4ZkhsOFROdXZsSDFDUFNzcE1nYmhVdTdWeXhBSUhGNUpwUFotWmlVRWFIMmhhR0JpYmxTRTdUcnFaU05GQ0Q0R2o0bS1CdXFrd3N3TUJvWW5LYWRFVkpvVUNSdkNTdTRqRDVPazcwb0lPanJEWmxTQQ?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "a200e8a335bf",
-     "title": "Wayne Council Approves Ratzer Road Housing Development Settlement, Postpones Rezoning With Passage in Doubt",
+     "id": "57b54bebbf58",
+     "title": "Sindh Chief Minister Syed Murad Ali Shah visits the exhibition stalls set up in connection with the International Day of Persons with Disabilities at Noor Ali Trust Park for Special Persons, Clifton, and takes a keen interest in the work on display. The event was or",
      "desc": "",
-     "time": "2026-12-04T07:00:00+00:00",
+     "time": "2026-12-03T18:45:52+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPemNiLU1acHp2R3RNVk9MdEt0bU5zdl96ZlF5M0N6NDgxclZwdVY5ZU0zMG9YcGJ0ZmNMeFA0OV9GY054UTdJd0FKZm10OVlSbHhIMkw0cS04YzNKQzRMWXpKRWpWVVNLdUNkV3dFVWlmUHJDYTlnOGZuWm9ad1o4RXRkVVFzeXF0bGNxdWpSUXp0S3dvOHJCRER3ZENPWU5SNHB1ZFY3SWNEMDBVVkdHNkM5b19kTHhieXZYbWx2eGgzMWlDYTNqck4zQzZFd0tFVldLcDlCeU9pNnRJM3U5eUhjYVRWZ205T09qQUJ2R25WSTZiMUUwazI1SWMwekN5?oc=5"
+       "outlet": "| Associated Press Of Pakistan",
+       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPM3JiR0g1YzJ6TF90amF2Qkk2MzFDLS1fczY3LTlHMHdBOEVmQWJtVW84eU9zVzFxMTlxRzFIbmJsdjR2dllKMFBYMjRsUVUwM21mTlBKVFNxSzdfRUpKZnRhS0hrN2YwYUhpY28yV0JNQ0VzODlhaGx3Y0JGT1M3Y2x6QTJPR251eVprZkxlZ2UzMjlfaU1QRmt2N1FRYktIODZBZ1hrWG5VVVFZeHdzNm5vTXYyb2dfZnhOTjgxU2JsYWFXamJLLThfeEwwSjU0T2wwRFBHVzRoem5qN3UtNWJEbUxQT3JpZjRfVGFvMVVaaVpmalktY3lxM2hmaEQtSlNTWDcwQ2xabERyaE9Za0RETUFldUlfbE1lbXRWclRnR3B6QlpNdXdGS25Vd1RBNjdEN2JUQTEzSXRvYmk0cTFWZFJlOVNkVXMwYjUxbWx0cllnSUpXSXdjRzhDMG5FbXJoZnlaZkRWdzJX?oc=5"
       }
      ],
      "deadline": null,

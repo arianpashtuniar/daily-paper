@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T21:05-05:00",
- "updated": "2026-12-04T21:05-05:00",
+ "generated": "2026-12-04T21:09-05:00",
+ "updated": "2026-12-04T21:09-05:00",
  "sections": [
   {
    "id": "world",
@@ -197,29 +197,8 @@
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5"
       },
       {
-       "outlet": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHZEWlNIbW9NM0VnZ0pjNUkyRW00Vi16MkRrbWlUYWEzTFRLdnRtemJpT2NYTjNqdVY3a2lCMnZ6UnB5M3dSMkJ4ZW54TG5YMGVxSkxsZEZLZUI0SlQzYXpLZlBGOXctT0JBblpITWR5V1NFZUdDNC1tQmNBQnZDeV9abE9JcHl1Vnl4SXhIRk4tUUkzbVVEczZn?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "e0d031823bf4",
-     "title": "Democrats have now won 260 House seats — the most since 1990",
-     "desc": "",
-     "time": "2026-12-05T00:01:00+00:00",
-     "outlets": 9,
-     "links": [
-      {
-       "outlet": "The Washington Post",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFNqaEs1ZWtxbkVHa1RmSjFyLWc0QjZMMkZiRXBzQkVUR2llc0hWUFlYSTBtVHdabnNwQzhZeHJuSENUanV2T1UzQTB3TVJWMWpFaGlqc2xWbjJTUXY4M0NlMmR2Y0VlbERkTVFYWXlGM3ZXd2tRZ19oaW84cTdXdm16UW5qWUozOUJCbFh1TjlqcW4yekxTWXN3TGR4bElRRVdFN3Zzdw?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVhneFg2SW91VjFiR1R3NDJQVjdYaGVncXR6U0hMYWF6dGZKTUtNc3JKdmdQRmVGTFhtTWt6SFpzbWl1MVpUWjZMdWt6VG5fellMM1hiT1N5Y1ItRVBzOWtidmRDS3NBLVJLREJhcEF3T1FENUNXQXI2OHZGdWhHYXRvdVM0VVZ5VmRUOG5iSG5Wdw?oc=5"
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVZyM3NnNFVRdUgyUVNTOEhSQVBMODhWOWVxWUYwWFg3dURkTXJKbG1jOVQxdVdDWGRQLWtGZmpEeTF1XzhOb01fMHptWmVMWC1pT1R2MWtuZ25iOXEtVm5aeUdSX3paUmk3QU93MkpvY2E5VmIyT3VOSjh2RTJtck1LMjRUYWN0a1pR?oc=5"
       }
      ]
     },
@@ -228,7 +207,7 @@
      "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
      "desc": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
      "time": "2026-12-04T20:55:52+00:00",
-     "outlets": 8,
+     "outlets": 9,
      "links": [
       {
        "outlet": "AP News",
@@ -245,8 +224,8 @@
      ]
     },
     {
-     "id": "1ba53534ce07",
-     "title": "San Antonio police say an ICE officer shot someone",
+     "id": "c092f11a46ec",
+     "title": "ICE officer shoots a man near a San Antonio strip mall",
      "desc": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
      "time": "2026-12-05T01:03:00+00:00",
      "outlets": 7,
@@ -287,27 +266,6 @@
      ]
     },
     {
-     "id": "8aa0311af8c1",
-     "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
-     "desc": "",
-     "time": "2026-12-05T00:49:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEhTdXJiVFdJX2h6bzZBOU5VUVV5cHhLT0JKYXM1ZzlTbDIwYm0xbDByWkRmMkQtVnFjRVktaEdMSE5IeGVzZ3k3UVV6Sjd3enFKYUUzNkl3bk5pX3Y0eDFsSV8wazA4YjJMdHphdGJYMDhHTjlDU2xsOEh6MGM0d0dudXJsRC02NDNGTGc4dnVvRGNoTldsYm9xYw?oc=5"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3l4V1J5cUNLWHNuSVBJaXNIMVNJOFhrUEtqVjh4UFNhckFLeEtiaHpTakkzVEZPbzhFVXRhbl9rSzRJODFzdGJISm1CeURYZ1ZQQXBnTUFqUWdzb2R1TmhibXcxTXRmdHRtdVYwSVk1bWE0MEY5X1ZyRHREXzJCTk53bEJqd0pFdFNsaWo5RHJTa2w2bXAzNTlQM18?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yQWg2cmppeUxNNGNyX0F6ck5ubkQyV09ROXMzZmExNk1GaTJIQlhRMzJmOGk4RklkaWdZZVRNWm83S2pLaG9XQ0swQkhySldxVU9wRjhpb0xzWG9icXpfOC1TZWRMQ1E2c3J3TERQM0U4M3loM0Rrc3E1ellXdw?oc=5"
-      }
-     ]
-    },
-    {
      "id": "b9d3dc2f2e56",
      "title": "Washington state judge halts voter-approved ban on transgender girls in girls school sports",
      "desc": "",
@@ -332,7 +290,7 @@
      "id": "d99445fc1c61",
      "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
      "desc": "",
-     "time": "2026-12-04T13:33:16+00:00",
+     "time": "2026-12-04T13:09:08+00:00",
      "outlets": 6,
      "links": [
       {
@@ -340,12 +298,54 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFlkb3g4andDQUFZUFJENUdieThGWkJOMzVFYncwYV9PdjRfQmEwTHAyS08xcjc0eWEwcDRFWktjdEpnd1NsLUdmend6SzBvZi1RZ3dtdWVJTVo2QThDYnRTTWs4Mzl0dE5GLVNjeVVkaHBhTnl5aFhTaDdtOU9SMlVESlRwZUFzNWpmV2ZhUzJ4a2lxUlNCTQ?oc=5"
       },
       {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODhwdkVBeEI4MFpiS3dtNFp6aUdoNzlhQVphcVZ6anNSdERKa3Flc215Xzh5X0hwYkd0YVZKcS1Vc2JNcl8ydVFsRFVRenIxLVY5dUJrZTNGZTlJYVFZZUdkaVc2ckFxcXFDSXVvM2g1X1F3Z0hqVVRwMWtKYmFJZlNQckhLMmRrQ09oVkVGaUtqN0N0ekR6cnYwMVJMcVpHMUo1TFFUMWI2cm5N?oc=5"
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDB1RVBsYnpUVXdMQXFQbXZLT2dYYzFiaWdfakhxSW8wMVZDZXBYbE14Mko3NFdHbDhJOWNqMXY3bzVrUFhxZlVtNjlJbHhnRl9GRWJHbFRROW8tR0tsOW9mSDgtNTJZZjlrNGVtR1JwSGY1WUY5bUZfOWc1cU5CY3RoNk42WldsNm5jMG9lYXZIU1J0Q3c3enVTUjExbXVpaGZDSlJRbHJJRkRtZ09FSTJtR2k?oc=5"
       },
       {
        "outlet": "CNN",
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDBfazJPd3J1amMwSFI5a3h6cFNkRmF5c2hsWDJ3ZFlWdWtvQndhZlM1UF9aUTR4R3JUSXJ6UDZYSVZjUkJaZDdDREQwUjRPSDctcElMeWNSVjQ1eWQtcTF1VlV2QUpnRE1UakRkVTU2OTVDZ1puZnM5a0RuMGhTaGYtYXFMdmFyYnJ1Nk5YR0I2WmdteG5FMHdBUW5rbjEy?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "008bf81804e7",
+     "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+     "desc": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad…",
+     "time": "2026-12-05T00:39:35+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXFBdUYzRXBnZ2VKOHJvSFcxdlBDN1FVWFFDX2c2M3lyRkNIV1dwNmNvblQ3Xy1NXzFpOEJmNFdEODA5bHdNRmVMeVVXQmJrczdSaldHLW52QzV6U3VrbHptd1E1N09JVlpBMjJ0ZDF2Sy1TVy0zZDZBVnBiNnY3b08yUXVPTkNKUzNmNTMzNEpwdw?oc=5"
+      },
+      {
+       "outlet": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUG9zSllQaGVUTkJydVlMWTNkS21tMGp0aXNYS3dBd1AxZXlNbFBzUW1MYzNiMExrYmhXVmlWeWFJZk1xZnlmWDhONTV2bXNJYUdrTnlKZjAzbHRFUWM5YjVVenFwclhpZkhuTk1KUEM2MU9ua1EtWjVyRjA0amF2aWJJN0R6b1dySzBCS051RGthaDFpcVR2WnRHd0o1RHJ6eGp4QWxfVWphaE5NTGVYS3JBbGs3TjNQWmdkdFZB?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information"
+      }
+     ]
+    },
+    {
+     "id": "ce706a28d5b9",
+     "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+     "desc": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+     "time": "2026-12-05T00:20:47+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlZlZlBEREtaa2tua0h6QzFDYndZcVVVcHl3NThMLU9wSlZobHZEZ0NKSWp4ZkFSVk5mMlNWanVhOGNndlFYel9SbFBCT084MlJjTktVamVRbUdYbFY3YWpzR1BaREdFcklfWDM5bklGZllneWVIVmdJcnpIRXBhblh4THhwS1RBV0dQS3N5ZXBQQQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRERwRHRDZnlyTUtHMjlCT3B0YjNxaktUQW1Ua2o3dktKazZzMjk5bEx4clc5Y0lmUjdKdGFCbFlCTU9KZXhkZ21Yei1WYktabmRvU0hoU1hnM2ctcU1WRktfMXhIUkZ4YWlzOVp3Q2pUaVN2VFB3SEhuRlF2T0h1RFhKSFlUYkhiakIyS1g0bHJOcFdpQnlOeWpKajBKeXJkbjVYWnhZcmJsWHJ5cEpaeXJfa1hQeHJBalFMbmFlOXhrcHNydEhLMA?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -367,12 +367,12 @@
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU01sTW02VmhWdUhqMUlHUHVzZ01EY2FMbWlOTHZBZklBNWw2emtaUnJvNVFUbzliYWQyNlhxRVd0MXRybDFxMW83M3BzeDZtV2JuTWVONEw3U2FzYnM3N2JiVFlILUYyWkdnSk9LcnZESXI5LXBxRmdiQ2cwb3FKa0otWllfVG1wajBqSXQ2YVlrcGZzdmdsU1hMRHZUM3JDQ05BRUlkWQ?oc=5"
       },
       {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWl5djlxMzQ3cjI3TlRSVzZzN25IcEVnckoxRWZBMnVnSmZ1WWc0YXpQVjlCSm5KVXUwYUtiUDhmRE1vQzdzXzRJY1NTbHFRSHUyWm96cURESGx5SzJkWEgwb1lXZXRuaWZjaklzX2o0REdKSjFnN1hpNmYxanBZbHhOMUIxdw?oc=5"
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTktyRmtmV21zRllNWEk2c3dpWVNJSlZ5YWpuTFZjaDBjNTE2VHRFcGZNT0lmbVE1NWxBeE85eVAyY21QWWlKXzRRZ0VhT0hJTUxoc0M5YUhJRVNRMUtMVmhsczhJcHEwQ0NTX084bEVaSFo1RmlrRjgwZFhYU1gzbHlMeWZadVZNMTJyZGV2TVBzS3ZqVTllcVpDUjBDWWtVS20tYnVJOXNwSTVKY1JCVm44enhodw?oc=5"
       },
       {
-       "outlet": "PBS",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGt5c1JMNElVRFVHOS04d0ZHX2x1YkxpaHlsZTc3ekx0a3U5T0drYlVqZ3FRNUpuVWF2bC1NV2k2Y0htNW5fa29lXzZMRWF1bHIwRzJ0STQzSFhVcXZ1eDN5Z0dvbFIxdUliU1B2ZVAwLTFKLTZja2NoZjB0Qk5rQ1ZGV0VpWk80dWU2RGt5NlUxWGhOTjBxUG9CWDFTZUFCMmJyYXE1OURRVlRG?oc=5"
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWl5djlxMzQ3cjI3TlRSVzZzN25IcEVnckoxRWZBMnVnSmZ1WWc0YXpQVjlCSm5KVXUwYUtiUDhmRE1vQzdzXzRJY1NTbHFRSHUyWm96cURESGx5SzJkWEgwb1lXZXRuaWZjaklzX2o0REdKSjFnN1hpNmYxanBZbHhOMUIxdw?oc=5"
       }
      ]
     },
