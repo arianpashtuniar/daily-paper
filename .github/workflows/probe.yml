@@ -1,0 +1,13 @@
+# One-off check: does gold-api.com let web pages read its prices directly (CORS)?
+name: Test sources
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          for s in XAU XAG XPT HG; do
+            echo "== $s"; curl -s -D - -o /dev/null -H "Origin: https://arianpashtuniar.github.io" "https://api.gold-api.com/price/$s" | grep -iE "^(HTTP|access-control|x-ratelimit|retry)"
+          done
+          echo "== preflight"; curl -s -D - -o /dev/null -X OPTIONS -H "Origin: https://arianpashtuniar.github.io" -H "Access-Control-Request-Method: GET" "https://api.gold-api.com/price/XAU" | grep -iE "^(HTTP|access-control)"
