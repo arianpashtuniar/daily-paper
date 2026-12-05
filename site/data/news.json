@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-05",
  "generated": "2026-12-05T06:43-05:00",
- "updated": "2026-12-05T16:51-05:00",
+ "updated": "2026-12-05T18:47-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "1fb079fd4818",
+     "title": "Hezbollah supporters block Beirut roads as tension rises over weapons case",
+     "desc": "",
+     "time": "2026-12-05T18:55:01+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEZKel9VemNiWm5JYTdBc1ZuNjIxRHZYQlhYTlNOZDFtalB2ZFNnOEh0UmRMWlBzNFVCQUs3dTF3WTZPa1dPaWo5QlRtVFZnbXZCck9VQnVRMHoyT3Iwa1p0R3dDVjZUUVlPTVVIQm91T29HUFowcmZ1bW92QXlPTmw2MWowM2NOVHpnLTFqaXVyNllrWk1IS2dQSFdvdmt4M3J3T0lkTm90bnhtZ0J4bQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJM3l6dlRTaTNBR2NmME9GVzNwSmNLUEZoZmVVYkcxclkzWTlHZ1BVT1NoTEhMbmlNaFBraDAxZTdLb3lHYVVnV2ctbnhUcWVpblo0X3VXQU92UHM?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekoxcjN0SGhWc3ByX2FjbVdmaGVqSGZyS0pSN3l5ZHUyTDNBcUxhZzVDaUdEU19GT0tlejU2ZG1LZHZWRUhJelZHcHR5YUxaLWp6bEd2RTBKUS1pQ0JFbHp2a00xT0ZQSVpqcnNDU0x0Sk1vVkY3Y3RCMzFnVXZFQl9VS0JGVEhHWURWMnFybFExaksxSWxaYXI4Sk1fRG5qUFp4T0ZOWdIBrAFBVV95cUxNei1jMHRVbDhhbmZzZk5iMDYxRUxUTXE3SmtkNEpqR3kwejd5U0FDR21uVzJ4WHgtR0dvRkR2dU85YUx4MWdEN3pqNWp5dTNtbjRwTDl6RTAzOG5Jdm5neldHTXNVTVFsemlxRVBTUnNvOHI4azh1UlppSFNxOTI3bDFOc1hmSVVseWV2bUNVSTJWRU9kdVEtQVlVZWp3VGU2UkNVTW1lYXlTYl9R?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T18:47-05:00"
+    },
     {
      "id": "067090f4601b",
      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
@@ -319,6 +342,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "8d28c6fc524b",
+     "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+     "desc": "",
+     "time": "2026-12-05T20:24:32+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5"
+      },
+      {
+       "outlet": "Ars Technica",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdndoNnNIbktJSzNMWmhLXzBnajdLdHhNcUVIUlhKdExiQW1QU2lYQ0JEWUw4UnR6ZnZaWV9JRDJhVUVCdFZILXZGX2V2dElycWRkTzdXek9TUm1zYTNhUmtFaElYVDhaN2pBeC0wWVdDLXoxQ0ZDelJmZVcxc0IzUXpkcEIybmo1bE1uOGVNdWx0MGhLLWlWeXo2NXNTY09hWEJiYTFBUy0tQ3oxUmhyUTZxckI?oc=5"
+      },
+      {
+       "outlet": "SpaceNews",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXlzTm10VnREN21iN0RlQXVSVWd2dm5qaDZQWmdFdEdtUlZCeGJQRWFCTFluZ2lVbGZkT01iamNXSlJBSnR2MFlDcE5KWEh0dzdJLWRobm1BeDVpX2FHQi11ZENKWkVEVExLSkFDTWJXS1B0ZmVQcjFWREQ0azJia2pJakdONlY5TU15TERFZzNhUUU?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T18:47-05:00"
+    },
     {
      "id": "b66c9cb773f5",
      "title": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered",
