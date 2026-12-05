@@ -54,7 +54,8 @@ jobs:
       - name: Build the edition
         env:
           # Optional free key for video lengths + older videos. Empty if you haven't added it.
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          # Accepts the secret named either YOUTUBE_API_KEY or YOUTUBE.
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY || secrets.YOUTUBE }}
         run: |
           # Say whether the optional YouTube key arrived (never prints the key itself).
           if [ -n "$YOUTUBE_API_KEY" ]; then echo "YouTube key: present (${#YOUTUBE_API_KEY} characters)"; else echo "YouTube key: NOT set"; fi
