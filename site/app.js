@@ -388,14 +388,18 @@ function sparkline(series, name) {
 function priceTile(m) {
   const p = m.price;
   if (!p) return el("p", { class: "notice" }, `${m.name} price unavailable this morning.`);
+  // The robot records one price per morning, so changes and the chart fill in over time.
+  const days = p.series.length;
   return el("div", { class: "tile" },
     el("div", { class: "tile-label" }, `${m.name} · ${m.unit}`),
     el("div", { class: "tile-value" }, money(p.price)),
     el("div", { class: "tile-delta" },
-      el("span", {}, `${pct(p.day_pct)} (${p.day >= 0 ? "+" : "−"}${money(Math.abs(p.day), p.price)}) today`),
-      el("span", {}, `${pct(p.week_pct)} this week`)),
-    sparkline(p.series, m.name),
-    el("div", { class: "tile-foot" }, `Last 30 trading days · as of ${shortDate(p.asof)} · ${p.source}`),
+      el("span", {}, p.day_pct == null ? "Daily change starts tomorrow"
+        : `${pct(p.day_pct)} (${p.day >= 0 ? "+" : "−"}${money(Math.abs(p.day), p.price)}) since yesterday`),
+      el("span", {}, p.week_pct == null ? "" : `${pct(p.week_pct)} this week`)),
+    days >= 3 ? sparkline(p.series, m.name)
+      : el("div", { class: "tile-foot" }, "The 30-day chart fills in as each morning's price is recorded."),
+    el("div", { class: "tile-foot" }, `${days >= 3 ? `Last ${days} mornings · ` : ""}recorded ${new Date(p.asof + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" })} · ${p.source}`),
     el("details", { class: "tile-table" }, el("summary", {}, "Show the numbers"),
       el("table", { class: "health" }, p.series.slice().reverse().map(([d, v]) =>
         el("tr", {}, el("td", {}, shortDate(d)), el("td", {}, money(v))))))
@@ -445,14 +449,14 @@ async function renderKnow() {
   if (others.length) nodes.push(el("table", { class: "quotes" }, others.map((m) =>
     el("tr", {}, el("td", {}, m.name, el("span", { class: "unit" }, ` ${m.unit}`)),
       el("td", { class: "num" }, money(m.price.price)),
-      el("td", { class: "num" }, pct(m.price.day_pct))))));
+      el("td", { class: "num" }, m.price.day_pct == null ? "—" : pct(m.price.day_pct))))));
   addItems(d.other_metals_headlines);
 
   nodes.push(el("h2", { class: "section-title" }, "Economy & the Fed"));
   if (d.economy_numbers.length) nodes.push(el("div", { class: "kpis" }, d.economy_numbers.map((n) =>
     el("div", { class: "kpi" },
       el("div", { class: "tile-label" }, n.name),
-      el("div", { class: "kpi-value" }, `${n.value}${n.suffix}`),
+      el("div", { class: "kpi-value" }, `${typeof n.value === "number" ? n.value.toFixed(1) : n.value}${n.suffix}`),
       el("div", { class: "tile-foot" }, `as of ${new Date(n.asof + "T12:00:00").toLocaleDateString("en-US", { month: "short", year: "numeric" })}`)))));
   addItems(d.economy_headlines);
 
@@ -466,12 +470,13 @@ async function renderKnow() {
         el("div", { class: "tile-foot" }, c.note))))));
 
   nodes.push(el("h2", { class: "section-title" }, "Broader markets"));
-  nodes.push(el("p", { class: "section-empty" }, "Brief context: yesterday's close and daily move."));
+  nodes.push(el("p", { class: "section-empty" }, "Brief context only."));
   if (d.indices.length) nodes.push(el("table", { class: "quotes" }, d.indices.map((ix) =>
     el("tr", {}, el("td", {}, ix.name),
       el("td", { class: "num" }, ix.is_yield ? `${ix.price.toFixed(2)}%`
         : ix.price.toLocaleString("en-US", { maximumFractionDigits: 0 })),
-      el("td", { class: "num" }, ix.is_yield ? `${ix.day >= 0 ? "▲" : "▼"} ${Math.abs(ix.day).toFixed(2)} pts` : pct(ix.day_pct))))));
+      el("td", { class: "num" }, ix.is_yield ? `${ix.day > 0 ? "▲" : ix.day < 0 ? "▼" : "■"} ${Math.abs(ix.day).toFixed(2)} pts` : pct(ix.day_pct))))));
+  addItems(d.markets_headlines);
 
   nodes.push(caughtUp("Prices and headlines refresh tomorrow at 6 AM."));
   content.replaceChildren(...nodes);

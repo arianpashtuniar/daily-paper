@@ -5,10 +5,13 @@ Part A (General): one fresh item per topic (money basics, taxes, consumer
 rights, AI, NJ laws), taken from the feeds in sources.yaml.
 
 Part B (Money & Markets), all free, no keys:
-  * Metal prices + 30-day history: Yahoo Finance public chart data
-    (falls back to Stooq if Yahoo refuses).
-  * Fed rate, inflation, unemployment: FRED (St. Louis Fed) CSV downloads.
-  * Calendar: the Fed's FOMC meeting page and the BLS release calendar.
+  * Metal prices: gold-api.com (free public API). It only gives today's price,
+    so we record one price each morning in state/know.json; changes and the
+    30-day chart are built from those records (they fill in over time).
+  * Fed rate: New York Fed's public rates API. Inflation + unemployment:
+    the Bureau of Labor Statistics public API. 10-year yield: U.S. Treasury.
+  * Calendar: the Fed's FOMC meeting page. CPI/jobs dates are estimates
+    (BLS blocks automated access to its schedule), clearly labeled as such.
   * Headlines: RSS feeds, grouped and de-duplicated like the News tab.
 
 Information only. Nothing here recommends buying or selling anything.
@@ -26,20 +29,22 @@ import build
 STATE_FILE = build.STATE_DIR / "know.json"
 OUT_FILE = build.DATA_DIR / "know.json"
 
-BROWSER_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 "
-                  "(KHTML, like Gecko) Version/17.0 Safari/605.1.15",
-    "Accept": "text/html,application/json,text/calendar,text/csv,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9",
-}
+PLAIN_HEADERS = {"User-Agent": "PersonalDailyPaper/1.0 (personal RSS/data reader)", "Accept": "*/*"}
 
-STOOQ = {"GC=F": "xauusd", "SI=F": "xagusd", "PL=F": "xptusd", "HG=F": "hg.f",
-         "^GSPC": "^spx", "^DJI": "^dji", "^IXIC": "^ndq"}
+
 
 
 def get(url, headers=None):
     import urllib.request
-    req = urllib.request.Request(url, headers=headers or BROWSER_HEADERS)
+    req = urllib.request.Request(url, headers=headers or PLAIN_HEADERS)
+    with urllib.request.urlopen(req, timeout=build.FETCH_TIMEOUT) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def post(url, payload):
+    import urllib.request
+    req = urllib.request.Request(url, data=json.dumps(payload).encode(),
+                                 headers={**PLAIN_HEADERS, "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=build.FETCH_TIMEOUT) as resp:
         return resp.read().decode("utf-8", "replace")
 
@@ -50,73 +55,98 @@ def record(health, section, name, url, ok, items=0, error=None, note=None):
 
 
 # ---------------------------------------------------------------------------
-# Prices
+# Prices (gold-api.com) — we keep our own daily history
 # ---------------------------------------------------------------------------
 
-def yahoo_history(symbol):
-    """Daily closes for ~3 months: list of (YYYY-MM-DD, close), plus the latest price."""
-    url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(symbol)
-           + "?range=3mo&interval=1d")
-    data = json.loads(get(url))["chart"]["result"][0]
-    closes = data["indicators"]["quote"][0]["close"]
-    series = [(datetime.fromtimestamp(t, timezone.utc).date().isoformat(), round(c, 4))
-              for t, c in zip(data["timestamp"], closes) if c is not None]
-    meta = data["meta"]
-    latest = meta.get("regularMarketPrice")
-    if latest is not None and series:
-        market_day = datetime.fromtimestamp(meta.get("regularMarketTime", 0), timezone.utc).date().isoformat()
-        if series[-1][0] == market_day:
-            series[-1] = (market_day, round(latest, 4))
-        elif market_day > series[-1][0]:
-            series.append((market_day, round(latest, 4)))
-    return series, url
+def metal_price(symbol):
+    url = f"https://api.gold-api.com/price/{symbol}"
+    return float(json.loads(get(url, headers=PLAIN_HEADERS))["price"]), url
 
 
-def stooq_history(symbol):
-    code = STOOQ.get(symbol)
-    if not code:
-        raise ValueError("no Stooq fallback")
-    url = f"https://stooq.com/q/d/l/?s={urllib.parse.quote(code)}&i=d"
-    rows = list(csv.DictReader(io.StringIO(get(url))))
-    if not rows or "Close" not in rows[0]:
-        raise ValueError("Stooq returned no data")
-    cutoff = (date.today() - timedelta(days=95)).isoformat()
-    return [(r["Date"], float(r["Close"])) for r in rows if r["Date"] >= cutoff and r["Close"]], url
-
-
-def price_summary(symbol):
-    """Price, daily change, weekly change and the last 30 days, from Yahoo or Stooq."""
-    errors = []
-    for source, fn in (("Yahoo Finance", yahoo_history), ("Stooq", stooq_history)):
-        try:
-            series, url = fn(symbol)
-            if len(series) < 6:
-                raise ValueError("not enough history")
-            price, prev, week = series[-1][1], series[-2][1], series[-6][1]
-            return dict(
-                price=price, asof=series[-1][0], source=source, url=url,
-                day=round(price - prev, 4), day_pct=round((price / prev - 1) * 100, 2),
-                week=round(price - week, 4), week_pct=round((price / week - 1) * 100, 2),
-                series=series[-30:],
-            ), None
-        except Exception as exc:
-            errors.append(f"{source}: {type(exc).__name__} {str(exc)[:80]}")
-    return None, " · ".join(errors)
+def summarize_history(history, today):
+    """Price, change since the previous recorded morning, change over ~a week, last 30 records."""
+    if not history:
+        return None
+    price = history[-1][1]
+    out = dict(price=price, asof=history[-1][0], source="gold-api.com",
+               series=history[-30:], day=None, day_pct=None, week=None, week_pct=None)
+    if len(history) >= 2 and (today - date.fromisoformat(history[-2][0])).days <= 4:
+        prev = history[-2][1]
+        out.update(day=round(price - prev, 4), day_pct=round((price / prev - 1) * 100, 2))
+    week_ago = [h for h in history if date.fromisoformat(h[0]) <= today - timedelta(days=7)]
+    if week_ago and (today - date.fromisoformat(week_ago[-1][0])).days <= 10:
+        old = week_ago[-1][1]
+        out.update(week=round(price - old, 4), week_pct=round((price / old - 1) * 100, 2))
+    return out
 
 
 # ---------------------------------------------------------------------------
-# Economy numbers (FRED) and calendar (Fed + BLS)
+# Economy numbers: NY Fed (rate), BLS (inflation, unemployment), Treasury (yield)
 # ---------------------------------------------------------------------------
 
-def fred_number(series_id, kind):
-    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
-    rows = [r for r in csv.reader(io.StringIO(get(url)))][1:]
-    rows = [(d, float(v)) for d, v in rows if v not in (".", "")]
-    if kind == "yoy":
-        d, v = rows[-1]
-        return round((v / rows[-13][1] - 1) * 100, 1), d, url
-    d, v = rows[-1]
-    return round(v, 2), d, url
+def fed_rate():
+    url = "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json"
+    r = json.loads(get(url, headers=PLAIN_HEADERS))["refRates"][0]
+    lo, hi = r.get("targetRateFrom"), r.get("targetRateTo")
+    value = f"{lo:.2f}–{hi:.2f}" if lo is not None and hi is not None else f"{r['percentRate']:.2f}"
+    return dict(name="Fed interest rate (target range)", value=value, suffix="%", asof=r["effectiveDate"]), url
+
+
+def bls_numbers():
+    """CPI (all items) and the unemployment rate in one request to the BLS public API (v1, no key)."""
+    url = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
+    data = json.loads(post(url, {"seriesid": ["CUUR0000SA0", "LNS14000000"]}))
+    if data.get("status") != "REQUEST_SUCCEEDED":
+        raise ValueError("; ".join(data.get("message", [])) or data.get("status"))
+    series = {x["seriesID"]: [d for d in x["data"] if d["period"].startswith("M") and d["period"] != "M13"]
+              for x in data["Results"]["series"]}
+    out = []
+    cpi = series["CUUR0000SA0"]          # newest first
+    latest = cpi[0]
+    year_ago = next(d for d in cpi if d["period"] == latest["period"] and int(d["year"]) == int(latest["year"]) - 1)
+    out.append(dict(name="Inflation (prices vs. a year ago)",
+                    value=round((float(latest["value"]) / float(year_ago["value"]) - 1) * 100, 1),
+                    suffix="%", asof=f"{latest['year']}-{latest['period'][1:]}-01"))
+    un = series["LNS14000000"][0]
+    out.append(dict(name="Unemployment rate", value=float(un["value"]), suffix="%",
+                    asof=f"{un['year']}-{un['period'][1:]}-01"))
+    return out, url
+
+
+def ten_year_yield(today):
+    url = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+           f"{today.year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={today.year}&page&_format=csv")
+    rows = list(csv.DictReader(io.StringIO(get(url, headers=PLAIN_HEADERS))))
+    if len(rows) < 2:
+        raise ValueError("not enough rows")
+    latest, prev = rows[0], rows[1]       # newest first
+    d = datetime.strptime(latest["Date"], "%m/%d/%Y").date().isoformat()
+    v, pv = float(latest["10 Yr"]), float(prev["10 Yr"])
+    return dict(name="10-year Treasury yield", price=v, day=round(v - pv, 2), asof=d, is_yield=True), url
+
+
+def estimated_release_dates(today):
+    """
+    BLS blocks automated access to its release calendar, so these are estimates:
+    the jobs report usually comes out on the first Friday of the month, and the
+    CPI report usually between the 10th and 15th. Labeled as estimates in the app.
+    """
+    out = []
+    d = date(today.year, today.month, 1)
+    for _ in range(3):
+        first_friday = d + timedelta(days=(4 - d.weekday()) % 7)
+        if first_friday.month == 1 and first_friday.day == 1:
+            first_friday += timedelta(days=7)       # New Year's Day: it moves a week later
+        if first_friday >= today:
+            out.append(dict(date=first_friday.isoformat(), label="Jobs report",
+                            note="Estimate: usually the first Friday of the month, 8:30 AM ET. Tap for the official date.",
+                            url="https://www.bls.gov/schedule/news_release/empsit.htm"))
+            break
+        d = (d + timedelta(days=32)).replace(day=1)
+    out.append(dict(date=None, label="CPI inflation report",
+                    note="Usually between the 10th and 15th of the month, 8:30 AM ET. Tap for the official date.",
+                    url="https://www.bls.gov/schedule/news_release/cpi.htm"))
+    return out
 
 
 MONTHS = {m: i for i, m in enumerate(
@@ -149,32 +179,11 @@ def next_fomc(today):
     return upcoming[0], url
 
 
-def next_bls(today):
-    """Next CPI (inflation) and jobs report dates, from the BLS release calendar."""
-    url = "https://www.bls.gov/schedule/news_release/bls.ics"
-    text = get(url)
-    found = {}
-    for event in text.split("BEGIN:VEVENT")[1:]:
-        summary = re.search(r"SUMMARY[^:]*:(.*)", event)
-        start = re.search(r"DTSTART[^:]*:(\d{8})", event)
-        if not summary or not start:
-            continue
-        s = summary.group(1).strip()
-        d = datetime.strptime(start.group(1), "%Y%m%d").date()
-        for key, label in (("Consumer Price Index", "CPI inflation report"),
-                           ("Employment Situation", "Jobs report")):
-            if s.startswith(key) and d >= today and (key not in found or d < found[key][0]):
-                found[key] = (d, label)
-    if not found:
-        raise ValueError("no upcoming CPI/jobs dates in calendar")
-    return list(found.values()), url
-
-
 # ---------------------------------------------------------------------------
 # Headlines and Part A
 # ---------------------------------------------------------------------------
 
-def headlines(feeds, rules, state, health, section, count, max_age_days=3):
+def headlines(feeds, rules, state, health, section, count, max_age_days=3, must=None):
     """Top grouped stories from some feeds, never repeating ones shown before."""
     articles = []
     for f in feeds:
@@ -182,6 +191,8 @@ def headlines(feeds, rules, state, health, section, count, max_age_days=3):
         items = build.articles_from_feed(f, parsed, section, rules) if parsed else []
         record(health, section, f["name"], f["url"], parsed is not None, len(items), error)
         articles.extend(items)
+    if must:
+        articles = [a for a in articles if build.mentions(a["title"], must)]
     stories = [s for s in (build.summarize_story(c, rules, timedelta(days=max_age_days))
                            for c in build.cluster(articles)) if s]
     picked = []
@@ -250,27 +261,35 @@ def build_know(config, rules, health):
     shown += general
     result["general"] = [public(s) for s in general]
 
-    # Metals: prices + headlines
+    # Metals: today's price (recorded into our own history) + headlines
     result["metals"] = []
+    state.setdefault("prices", {})
     for m in cfg.get("metals", []):
-        summary, error = price_summary(m["symbol"])
-        record(health, "Prices", m["name"], f"Yahoo Finance {m['symbol']}", summary is not None,
-               len(summary["series"]) if summary else 0, error,
-               note=f"from {summary['source']}" if summary else None)
+        hist = state["prices"].setdefault(m["id"], [])
+        try:
+            price, url = metal_price(m["symbol"])
+            hist[:] = [h for h in hist if h[0] != today.isoformat()] + [[today.isoformat(), round(price, 4)]]
+            del hist[:-400]                                  # keep about a year
+            record(health, "Prices", m["name"], url, True, len(hist), note=f"{len(hist)} days recorded")
+        except Exception as exc:
+            record(health, "Prices", m["name"], f"gold-api.com {m['symbol']}", False, 0,
+                   f"{type(exc).__name__}: {str(exc)[:100]}")
+        summary = summarize_history(hist, today) if hist and hist[-1][0] == today.isoformat() else None
         entry = dict(id=m["id"], name=m["name"], unit=m.get("unit", ""), price=summary)
         if m.get("headlines"):
             hl = headlines([dict(name=f"{m['name']} news (via Google News)", url=m["headlines"])],
-                           rules, state, health, m["name"], 3)
-            for s in hl:
-                state["urls"].update({u: today.isoformat() for u in s["urls"]})
+                           rules, state, health, m["name"], 3, must=[m["name"]])
+            for s_ in hl:
+                state["urls"].update({u: today.isoformat() for u in s_["urls"]})
             shown += hl
-            entry["headlines"] = [public(s) for s in hl]
+            entry["headlines"] = [public(s_) for s_ in hl]
         result["metals"].append(entry)
 
-    for key, feeds_key, n in (("other_metals", "other_metals_headlines", 3),
-                              ("economy", "economy_headlines", 4)):
-        hl = headlines(cfg.get(feeds_key, []), rules, state, health,
-                       "Other metals" if key == "other_metals" else "Economy & the Fed", n)
+    groups = (("other_metals", "other_metals_headlines", 3, "Other metals", None),
+              ("economy", "economy_headlines", 4, "Economy & the Fed", cfg.get("economy_must_mention")),
+              ("markets", "markets_headlines", 2, "Markets", None))
+    for key, feeds_key, n, section, must in groups:
+        hl = headlines(cfg.get(feeds_key, []), rules, state, health, section, n, must=must)
         for s in hl:
             state["urls"].update({u: today.isoformat() for u in s["urls"]})
         shown += hl
@@ -278,13 +297,18 @@ def build_know(config, rules, health):
 
     # Economy numbers
     result["economy_numbers"] = []
-    for n in cfg.get("economy_numbers", []):
-        try:
-            value, asof, url = fred_number(n["id"], n.get("kind", "level"))
-            result["economy_numbers"].append(dict(name=n["name"], value=value, suffix=n.get("suffix", ""), asof=asof))
-            record(health, "Economy numbers", n["name"], url, True, 1)
-        except Exception as exc:
-            record(health, "Economy numbers", n["name"], f"FRED {n['id']}", False, 0, f"{type(exc).__name__}: {str(exc)[:100]}")
+    try:
+        n, url = fed_rate()
+        result["economy_numbers"].append(n)
+        record(health, "Economy numbers", "Fed rate (New York Fed)", url, True, 1)
+    except Exception as exc:
+        record(health, "Economy numbers", "Fed rate (New York Fed)", "markets.newyorkfed.org", False, 0, f"{type(exc).__name__}: {str(exc)[:100]}")
+    try:
+        nums, url = bls_numbers()
+        result["economy_numbers"] += nums
+        record(health, "Economy numbers", "Inflation + unemployment (BLS)", url, True, len(nums))
+    except Exception as exc:
+        record(health, "Economy numbers", "Inflation + unemployment (BLS)", "api.bls.gov", False, 0, f"{type(exc).__name__}: {str(exc)[:100]}")
 
     # Calendar
     cal = []
@@ -294,31 +318,20 @@ def build_know(config, rules, health):
                         note=f"Meeting {label}; decision announced 2 PM ET on the last day", url=url))
         record(health, "Calendar", "Fed meeting dates", url, True, 1)
     except Exception as exc:
-        cal.append(dict(date=None, label="Fed interest-rate decision", note="Date unavailable today — see the Fed's calendar",
+        cal.append(dict(date=None, label="Fed interest-rate decision", note="Date unavailable today — tap for the Fed's calendar",
                         url="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"))
         record(health, "Calendar", "Fed meeting dates", "federalreserve.gov", False, 0, f"{type(exc).__name__}: {str(exc)[:100]}")
-    try:
-        events, url = next_bls(today)
-        for d, label in events:
-            cal.append(dict(date=d.isoformat(), label=label, note="Released 8:30 AM ET",
-                            url="https://www.bls.gov/schedule/news_release/"))
-        record(health, "Calendar", "BLS release dates (CPI, jobs)", url, True, len(events))
-    except Exception as exc:
-        for label, page in (("CPI inflation report", "cpi"), ("Jobs report", "empsit")):
-            cal.append(dict(date=None, label=label, note="Date unavailable today — see the BLS schedule",
-                            url=f"https://www.bls.gov/schedule/news_release/{page}.htm"))
-        record(health, "Calendar", "BLS release dates (CPI, jobs)", "bls.gov", False, 0, f"{type(exc).__name__}: {str(exc)[:100]}")
+    cal += estimated_release_dates(today)
     result["calendar"] = sorted(cal, key=lambda c: c["date"] or "9999")
 
-    # Broader markets
+    # Broader markets: the 10-year Treasury yield + a couple of headlines (above)
     result["indices"] = []
-    for ix in cfg.get("indices", []):
-        summary, error = price_summary(ix["symbol"])
-        record(health, "Markets", ix["name"], f"Yahoo Finance {ix['symbol']}", summary is not None, 1 if summary else 0, error)
-        if summary:
-            result["indices"].append(dict(name=ix["name"], price=summary["price"], day=summary["day"],
-                                          day_pct=summary["day_pct"], asof=summary["asof"],
-                                          is_yield=bool(ix.get("is_yield"))))
+    try:
+        y, url = ten_year_yield(today)
+        result["indices"].append(y)
+        record(health, "Markets", "10-year Treasury yield", url, True, 1)
+    except Exception as exc:
+        record(health, "Markets", "10-year Treasury yield", "home.treasury.gov", False, 0, f"{type(exc).__name__}: {str(exc)[:100]}")
 
     for s in general:
         state["urls"].update({u: today.isoformat() for u in s["urls"]})

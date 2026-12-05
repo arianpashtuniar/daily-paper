@@ -300,11 +300,12 @@ interesting:
 should_know:
   general:
     - topic: Money basics
+      must_mention: [credit, credit score, budget, budgeting, save, saving, savings, debt, loan, loans,
+                     student loan, bank, banking, checking, interest, paycheck, 401(k), Roth, IRA,
+                     invest, investing, insurance, emergency fund, rent, taxes, scam, fees]
       feeds:
         - name: NerdWallet
           url: https://www.nerdwallet.com/blog/feed/
-        - name: CFPB
-          url: https://www.consumerfinance.gov/about-us/blog/feed/
     - topic: Taxes
       feeds:
         - name: IRS (via Google News)
@@ -313,10 +314,8 @@ should_know:
           url: https://news.google.com/rss/search?q=(%22tax+refund%22+OR+%22tax+filing%22+OR+%22tax+credit%22+OR+IRS)+when:3d&hl=en-US&gl=US&ceid=US:en
     - topic: Consumer rights
       feeds:
-        - name: FTC Consumer Alerts
-          url: https://consumer.ftc.gov/consumer-alerts/feed
-        - name: CFPB Newsroom
-          url: https://www.consumerfinance.gov/about-us/newsroom/feed/
+        - name: FTC & CFPB (via Google News)
+          url: https://news.google.com/rss/search?q=(site:ftc.gov+OR+site:consumerfinance.gov+OR+site:consumer.ftc.gov)+when:14d&hl=en-US&gl=US&ceid=US:en
         - name: NJ Consumer Affairs (via Google News)
           url: https://news.google.com/rss/search?q=%22Division+of+Consumer+Affairs%22+%22New+Jersey%22+when:14d&hl=en-US&gl=US&ceid=US:en
     - topic: AI developments
@@ -334,26 +333,26 @@ should_know:
       # Only keep NJ Monitor stories that are about laws/rules:
       must_mention: [law, bill, signed, rule, regulation, legislation, Assembly, Senate, budget, minimum wage, tuition, tenant, renters, license]
 
-  # Prices: Yahoo Finance's free public chart data (no key).
-  # Gold/silver/platinum/copper use the futures price, which tracks spot closely.
+  # Prices: gold-api.com, a free public API (no key). It gives today's price;
+  # the robot records one price each morning to build the change numbers and chart.
   metals:
     - id: gold
       name: Gold
-      symbol: GC=F
+      symbol: XAU
       unit: per troy ounce
-      headlines: https://news.google.com/rss/search?q=%22gold+prices%22+OR+%22gold+price%22+when:2d&hl=en-US&gl=US&ceid=US:en
+      headlines: https://news.google.com/rss/search?q=gold+price+(site:reuters.com+OR+site:apnews.com+OR+site:cnbc.com+OR+site:kitco.com+OR+site:bloomberg.com+OR+site:marketwatch.com)+when:2d&hl=en-US&gl=US&ceid=US:en
     - id: silver
       name: Silver
-      symbol: SI=F
+      symbol: XAG
       unit: per troy ounce
-      headlines: https://news.google.com/rss/search?q=%22silver+prices%22+OR+%22silver+price%22+when:3d&hl=en-US&gl=US&ceid=US:en
+      headlines: https://news.google.com/rss/search?q=silver+price+(site:reuters.com+OR+site:apnews.com+OR+site:cnbc.com+OR+site:kitco.com+OR+site:bloomberg.com+OR+site:marketwatch.com)+when:4d&hl=en-US&gl=US&ceid=US:en
     - id: platinum
       name: Platinum
-      symbol: PL=F
+      symbol: XPT
       unit: per troy ounce
     - id: copper
       name: Copper
-      symbol: HG=F
+      symbol: HG
       unit: per pound
 
   other_metals_headlines:
@@ -364,33 +363,15 @@ should_know:
 
   economy_headlines:
     - name: Economy & the Fed (via Google News)
-      url: https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+%22interest+rates%22+OR+inflation+OR+%22jobs+report%22+OR+CPI)+(site:apnews.com+OR+site:reuters.com+OR+site:cnbc.com+OR+site:npr.org)+when:2d&hl=en-US&gl=US&ceid=US:en
+      url: https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+%22interest+rates%22+OR+inflation+OR+%22jobs+report%22+OR+%22consumer+prices%22+OR+unemployment)+(site:apnews.com+OR+site:reuters.com+OR+site:cnbc.com+OR+site:npr.org)+when:2d&hl=en-US&gl=US&ceid=US:en
     - name: Federal Reserve press releases
       url: https://www.federalreserve.gov/feeds/press_all.xml
+  # Economy headlines must be about one of these:
+  economy_must_mention: [Fed, Federal Reserve, interest rate, rates, rate cut, rate hike, inflation, CPI,
+                         consumer prices, jobs, jobs report, payrolls, unemployment, economy, recession,
+                         wages, GDP, Treasury yields, mortgage rates, Warsh, Powell]
 
-  # Key numbers from FRED (St. Louis Fed), free, no key.
-  economy_numbers:
-    - id: DFEDTARU
-      name: Fed interest rate (upper target)
-      kind: level
-      suffix: "%"
-    - id: CPIAUCSL
-      name: Inflation (prices vs. a year ago)
-      kind: yoy
-      suffix: "%"
-    - id: UNRATE
-      name: Unemployment rate
-      kind: level
-      suffix: "%"
-
-  # Broader markets: brief context only.
-  indices:
-    - name: S&P 500
-      symbol: ^GSPC
-    - name: Dow
-      symbol: ^DJI
-    - name: Nasdaq
-      symbol: ^IXIC
-    - name: 10-year Treasury yield
-      symbol: ^TNX
-      is_yield: true
+  # Broader markets: brief context only (a couple of headlines + the 10-year Treasury yield).
+  markets_headlines:
+    - name: Markets (via Google News)
+      url: https://news.google.com/rss/search?q=(%22stock+market%22+OR+%22Wall+Street%22+OR+%22S%26P+500%22+OR+Dow)+(site:apnews.com+OR+site:reuters.com+OR+site:cnbc.com)+when:1d&hl=en-US&gl=US&ceid=US:en
