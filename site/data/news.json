@@ -1,51 +1,30 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T20:44-05:00",
- "updated": "2026-12-04T20:44-05:00",
+ "generated": "2026-12-04T20:47-05:00",
+ "updated": "2026-12-04T20:47-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
     {
-     "id": "b4612b3bfe28",
-     "title": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows",
+     "id": "72cb93f2a78d",
+     "title": "German military chief says Russian missile incursion into Poland was a 'clear signal' to the West",
      "desc": "",
      "time": "2026-12-04T18:56:44+00:00",
      "outlets": 9,
      "links": [
       {
        "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVzNoSll3a210RlN1Sm1CUnp0aVptbE5xaWZYNTBhYnpxLTNRSjAybzVuVkRzazhCcmxwd3JpX2JIWWIwaTFBeWtERDU1d1QxVUNsajhIaE4xcHJGUzlHeXVpSUtiOE5wS2pVaTQta1Z1Z3ZCeEUyNGJHZ0lGVzhyWkt2b0pYb3QyRG9TdG1tOEh4RjQ1LTg1TmdrRFBVRWlmVWtKakszUzEzSWJEaDR4QnFQNG5hRkphd29xRm4ycm1zcC1sb1RyLW9rTUNvU3JCOHVN?oc=5"
       },
       {
-       "outlet": "Euronews.com",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGhTcFlwWEVOT2FiOTlZN0ZLaFJEZ01SbjJpTFIyZHFUZmMxTm9KSVJKRHhudnBBN0RiWFIzT1NYbGJvUlZvMUltM1REcURlR3FHR1U3clJ1WU90TXpjcjdUWnFUb195YnZZS1NuQTRzc3ZmdUl3OXM5MmYzTW03RklXSVc4Nno3dktpdVcxd01OVXZKYnlxbnk4WEV3WjJ0U254QQ?oc=5"
+       "outlet": "Defense News",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaFJ3QzltRU9paWFtQTlndXVmRnhzUmdrRVdCYUJyUlZQZlJZZjd4QzJiQzQ4dFpNNGhZMUlNXzliR1pNSGFXZzc3STNzTE1jQ1dFakdkaF85X25iS3Z4bS1hSDg1M1hTcGJJT3ktbFI2VEpVU0drdVdyanBGcnB1d05HQk5WMGFORVR5azRoa0czU0dBekVaVW5CTldPNmNiNk9BekVrZ3FLRHlFZk95TDZwMEVoZHdzbVFvQnlmQ1JJeElWS2pjVVYwVk9zcFlkUlRGT3VzUVRjcl95ZUl2MklzZVhvdGp5?oc=5"
       },
       {
-       "outlet": "France 24",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXQ5aEtLdzU3dXpTNFJQMXBNTHZUQUtheDFMM2I2VENneDJsU2J4V01KeWotRUxmeDBHSlZpYVEwcTFQWndLZ1ZjbVZjTzVKSVZrZTJTZFR4NGdwaEJrZHpOMUhCbElnZXJzbTkwZzhtZHNmcThnUFBybjZrVXRnMzcycWVCSF9xUFpBNVNrT0UxWVBCYkY5TkRuOThQS3NqamRUX2VMbEFzNFY1dWY2aWl4RjdiNmJiTnphRUM0RDhUYUlrRGtPOGFBRXl0bUR2ZDhJ?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "b4c424149540",
-     "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
-     "desc": "",
-     "time": "2026-12-04T20:17:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGhBM3BreGxvbERyZmpFUVhWWVc1R08tVm43S29yemh4SXg1RzNGU1NXbDBTQ0ZjNWRYcHAycUM2Z3VQeC1uS1BlaW0yelphb0hRSE5SWHd2ZkxhZ29uOTYxdWtRcW1Od2ZISU5DVUt1bklVVDEtbHFMZXg4cWRjVA?oc=5"
-      },
-      {
-       "outlet": "Barron's",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWxvMnF2UDlxUzlhbFFpY3JNVVdoS1hyQUlJVzRMX01weTZfNzJuby11R1kyOHVONlRvdDNKNE1VdUlaUnhGX0g0LVNhaWd6Vy12UDFxYVQ0LXd4eHFqMjZJVDU4WHJzU01na3NtQmtjbks2eWpNcm80MF83RFZsd3lUM2xoMml0Z0ZDM1h6VnhmREF1?oc=5"
-      },
-      {
-       "outlet": "The Hill",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORktxYk5fYkQ3aE8xRy10OVo4MmdWeUNnX2g1NHhxQ1ZnY29HS0hydG5NeDFlT2hqd05rRWNQU3A3bnZwWFM0TmdNckVFelVWNHJTc2JHZFdCbTlQTVFIa3N6WW5ndDhNU3V5eGVXbHlPbXFrR2RjRlRJMUl2YUxWMnEtRzdlaFJX0gGOAUFVX3lxTE5qb1d6NTNDUWowZk92YTQtakRyODFYeVdIX1pBRVFjaGNtSk5Xa0dVMGZQTDJPZVVZUUo2N3hOZjZjbEhRbXJybmpCY0VjQ2RZU0otODk3OWRsX1czY1h1aGwycG9BdWpEeUx1YWRadktQOHAyUlh1cGloeW1wUUNabXNEUVNrcHM5M1FBdVE?oc=5"
+       "outlet": "cwibc.co.id",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5UHM4STBlTmYzOVg1QnowNEliR0JFZlgwb09lNnpkWHdYcjVPSUhMbkg5Sk11T0dfVjYtYm53S05VN0JFTW0tSVFtWFpIRGJRTnNacU0wb2R5bldHTkVpNTNoeHVib0E?oc=5"
       }
      ]
     },
@@ -174,6 +153,27 @@
        "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
       }
      ]
+    },
+    {
+     "id": "2c8e264b0469",
+     "title": "Militants take hostages at Barrick mining project in Pakistan",
+     "desc": "",
+     "time": "2026-12-04T22:49:55+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5"
+      },
+      {
+       "outlet": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM01kbTZfQlhRU05icWhyV3FCSl9fRl9uZkxZYjNVSWQ0WFN4ekZhSy1pYzdPSE1kRzBqNDBHNGRJN0p2ay1QRGRMM2ZKeVByZS0zSU05MmNLNFZ2aFJvQW9SRkxhc0RqVlNMRkxyMXpwYzFLeldKNFJkUlZuZVF6eVk5Vnp0N25SVzAxLVZRX29mWUFFZVNLdHBJZ2Z0aC1QUUw3cTVuMEhmRUdVZDZJ?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5"
+      }
+     ]
     }
    ]
   },
@@ -197,29 +197,8 @@
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5"
       },
       {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUVLNXRybkZEZFhtNUY1S1RKUlFneHp6Y0hOcWY1MDgtQUpYelJ3UWkybDU4Z2w4bUtwQjBGRUR0aWk5TDVTcXRscGdQVVQ0R0hZcHRUbDJrbUJja0tRR3FPQUdtcEd3Q2ppUTE0THlMazhNdXVOUk5yU1lNUWg2bmNlQzZmNDhX?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "cf1e12e7808a",
-     "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
-     "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-     "time": "2026-12-04T22:26:29+00:00",
-     "outlets": 9,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5"
-      },
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5"
-      },
-      {
-       "outlet": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHZEWlNIbW9NM0VnZ0pjNUkyRW00Vi16MkRrbWlUYWEzTFRLdnRtemJpT2NYTjNqdVY3a2lCMnZ6UnB5M3dSMkJ4ZW54TG5YMGVxSkxsZEZLZUI0SlQzYXpLZlBGOXctT0JBblpITWR5V1NFZUdDNC1tQmNBQnZDeV9abE9JcHl1Vnl4SXhIRk4tUUkzbVVEczZn?oc=5"
       }
      ]
     },
@@ -245,8 +224,8 @@
      ]
     },
     {
-     "id": "1ba53534ce07",
-     "title": "San Antonio police say an ICE officer shot someone",
+     "id": "4d2ab9434997",
+     "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
      "desc": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned…",
      "time": "2026-12-05T01:03:00+00:00",
      "outlets": 7,
@@ -262,6 +241,27 @@
       {
        "outlet": "CBS News",
        "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/"
+      }
+     ]
+    },
+    {
+     "id": "ca0a55b8e9e3",
+     "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+     "desc": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane.",
+     "time": "2026-12-05T00:38:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA?oc=5"
       }
      ]
     },
@@ -287,52 +287,10 @@
      ]
     },
     {
-     "id": "ca0a55b8e9e3",
-     "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
-     "desc": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane.",
-     "time": "2026-12-05T00:38:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5"
-      },
-      {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "358b169f8e0d",
-     "title": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat",
-     "desc": "",
-     "time": "2026-12-04T18:29:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalk1WUdSQ0FQTFlhN1VVaUlKVFB1dnkzaFB0UDZBT0daQkI5bGdUTnFqaVJid3c0S216ZFk1STdldUVkYkRBUVhKVmZ4cUk4SV9JQjJCdDN6VDVINTJJdHJWRTdQYTVoZEh0TVVpNFB5ZEZvVUlieUhIUnRsdFRDTk5xaERRb3Z6SnRFVmJsMVdBdlFRNWd5YUNaUDlSRk9y?oc=5"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1VEcjRpYmZxWTE1aF9pQzVRUzJ5UXdFaGhIUVJncXRsWXpNMzl5RjB1bk94RUhKcUFCcXM2SGZxUkJNSWpfdzZEUVN2Q1ItWHlQYVlZQnA5b3BFbTRLT3ZiR3ljUnZTSGN5dmFGVmRYOE9ONVUxa19FVXF1Mzd5ZHdiUlpKQlhIT0EtVmtobDVRRV91MEVYbi1zdnBwSHc?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5"
-      }
-     ]
-    },
-    {
      "id": "d99445fc1c61",
      "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
      "desc": "",
-     "time": "2026-12-04T13:33:16+00:00",
+     "time": "2026-12-04T13:09:08+00:00",
      "outlets": 6,
      "links": [
       {
@@ -340,12 +298,54 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFlkb3g4andDQUFZUFJENUdieThGWkJOMzVFYncwYV9PdjRfQmEwTHAyS08xcjc0eWEwcDRFWktjdEpnd1NsLUdmend6SzBvZi1RZ3dtdWVJTVo2QThDYnRTTWs4Mzl0dE5GLVNjeVVkaHBhTnl5aFhTaDdtOU9SMlVESlRwZUFzNWpmV2ZhUzJ4a2lxUlNCTQ?oc=5"
       },
       {
-       "outlet": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODhwdkVBeEI4MFpiS3dtNFp6aUdoNzlhQVphcVZ6anNSdERKa3Flc215Xzh5X0hwYkd0YVZKcS1Vc2JNcl8ydVFsRFVRenIxLVY5dUJrZTNGZTlJYVFZZUdkaVc2ckFxcXFDSXVvM2g1X1F3Z0hqVVRwMWtKYmFJZlNQckhLMmRrQ09oVkVGaUtqN0N0ekR6cnYwMVJMcVpHMUo1TFFUMWI2cm5N?oc=5"
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDB1RVBsYnpUVXdMQXFQbXZLT2dYYzFiaWdfakhxSW8wMVZDZXBYbE14Mko3NFdHbDhJOWNqMXY3bzVrUFhxZlVtNjlJbHhnRl9GRWJHbFRROW8tR0tsOW9mSDgtNTJZZjlrNGVtR1JwSGY1WUY5bUZfOWc1cU5CY3RoNk42WldsNm5jMG9lYXZIU1J0Q3c3enVTUjExbXVpaGZDSlJRbHJJRkRtZ09FSTJtR2k?oc=5"
       },
       {
-       "outlet": "CNN",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDBfazJPd3J1amMwSFI5a3h6cFNkRmF5c2hsWDJ3ZFlWdWtvQndhZlM1UF9aUTR4R3JUSXJ6UDZYSVZjUkJaZDdDREQwUjRPSDctcElMeWNSVjQ1eWQtcTF1VlV2QUpnRE1UakRkVTU2OTVDZ1puZnM5a0RuMGhTaGYtYXFMdmFyYnJ1Nk5YR0I2WmdteG5FMHdBUW5rbjEy?oc=5"
+       "outlet": "CW39 Houston",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UdzlFOHlZWDRUNWpSTU0weXR4NE9lRUNHRjhRS3lucE5DcmlqMXdMRFBmbnRKdngwRjhTdXFVXzctNzZjYWJ2UWZfeVhDRG5LRlVFUURxMVRBRThnWjgzbEVyS2JkdzVV0gFuQVVfeXFMTlVpdkZuSURaS2JIeTJ1eDVRT0w1akJXOUE3Ymd3VXdhakdKVnRtMUxqenF1dS1CZjlOYVdDNnJaa1A5VjQweU9QMnJfcTFRMXhZUHpoQ2pRT3hFNTJua3gyWTE5REVSVzVrM0p2eGc?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "008bf81804e7",
+     "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+     "desc": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad…",
+     "time": "2026-12-05T00:39:35+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXFBdUYzRXBnZ2VKOHJvSFcxdlBDN1FVWFFDX2c2M3lyRkNIV1dwNmNvblQ3Xy1NXzFpOEJmNFdEODA5bHdNRmVMeVVXQmJrczdSaldHLW52QzV6U3VrbHptd1E1N09JVlpBMjJ0ZDF2Sy1TVy0zZDZBVnBiNnY3b08yUXVPTkNKUzNmNTMzNEpwdw?oc=5"
+      },
+      {
+       "outlet": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUG9zSllQaGVUTkJydVlMWTNkS21tMGp0aXNYS3dBd1AxZXlNbFBzUW1MYzNiMExrYmhXVmlWeWFJZk1xZnlmWDhONTV2bXNJYUdrTnlKZjAzbHRFUWM5YjVVenFwclhpZkhuTk1KUEM2MU9ua1EtWjVyRjA0amF2aWJJN0R6b1dySzBCS051RGthaDFpcVR2WnRHd0o1RHJ6eGp4QWxfVWphaE5NTGVYS3JBbGs3TjNQWmdkdFZB?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information"
+      }
+     ]
+    },
+    {
+     "id": "ce706a28d5b9",
+     "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+     "desc": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+     "time": "2026-12-05T00:20:47+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlZlZlBEREtaa2tua0h6QzFDYndZcVVVcHl3NThMLU9wSlZobHZEZ0NKSWp4ZkFSVk5mMlNWanVhOGNndlFYel9SbFBCT084MlJjTktVamVRbUdYbFY3YWpzR1BaREdFcklfWDM5bklGZllneWVIVmdJcnpIRXBhblh4THhwS1RBV0dQS3N5ZXBQQQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRERwRHRDZnlyTUtHMjlCT3B0YjNxaktUQW1Ua2o3dktKazZzMjk5bEx4clc5Y0lmUjdKdGFCbFlCTU9KZXhkZ21Yei1WYktabmRvU0hoU1hnM2ctcU1WRktfMXhIUkZ4YWlzOVp3Q2pUaVN2VFB3SEhuRlF2T0h1RFhKSFlUYkhiakIyS1g0bHJOcFdpQnlOeWpKajBKeXJkbjVYWnhZcmJsWHJ5cEpaeXJfa1hQeHJBalFMbmFlOXhrcHNydEhLMA?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -502,6 +502,19 @@
      ]
     },
     {
+     "id": "5892725181da",
+     "title": "Things To Do in Woodland Park, NJ",
+     "desc": "",
+     "time": "2026-12-04T23:35:33+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "Bergen Record",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1dsWEMxT0Joa2FwQUlrN0pwR19tUGp0RnBzVFZwUEdTSTBqN1FfYk5uY25WRWE4dnhyNjFvUE1HV1RTaExpZ0FpcWNBRTdUcjBwMEMwMG5BS3FiU25LS1NOT0FzTVNOTEUzb1N3bW5OSUp3em9XTi1JLU95a2t2RlVEekN2YVZkRW9yVTNlbU04UQ?oc=5"
+      }
+     ]
+    },
+    {
      "id": "4daa32eba9d9",
      "title": "Woodland Park Welcomes Holiday Season With Holiday Market, Annual Christmas Tree Lighting",
      "desc": "",
@@ -537,19 +550,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHQ1WjdfMWM2SldqSFI2a1NzYVJ1QWt1ZlJISlVRYjRCajN6Q3BlNjE5VXBnUE1rTUZvNG1oY0I2WWFFTVF4WnNoU0o5dy12eXh0bVVxLUZUT1dsOF94V2M5S0cyUkJmaHVMeUlOSjFVR09mckNwYVloV002aGJTRi1DY3ZfSWhZTmZBenNXeEFwTHhrVERkdUxWNFlabXhLTGJRTEJFeWJGWkhhNHRPZXhpcXpIendUSmhqLVBHN3l4WXdsRjZGZkhyNTBlVUl4eEtQYnJVbU50REpUR3dzTmZENjd1dzlBYmgyZU12QjNGUQ?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "d5f997efb256",
-     "title": "Paterson’s T.J. Hill Named Passaic County Athletic Director of the Year",
-     "desc": "",
-     "time": "2026-12-04T20:31:08+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOXk1NTlaeFMydGlvcWZ4bWxDa1U4bEZSYWdVQ1ZMMHZwaXAwblNObm9MMlhkdVNKNW5MdDNTOWRwYjduVXRPc0padDFOLXVwbl9BamRsR0xOUnNGc1c0RlFBbHRJYkp0SklVcVRkUVZOY2RkVE9Tc2l5TWRqVnlDNVBRQTF2aU1oX2syUG5IX3l1SWE1YkhOSENLX2pPdm1Jc3U1NXl5em1VT1hOOGtCN0Y0ZDF0R1puMVFjYkNNVDRxUjhBOGVuN2poNEdiVlU?oc=5"
       }
      ]
     }
