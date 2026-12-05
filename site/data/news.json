@@ -1,35 +1,12 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T20:49-05:00",
- "updated": "2026-12-04T20:55-05:00",
+ "generated": "2026-12-04T20:56-05:00",
+ "updated": "2026-12-04T20:56-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
-    {
-     "id": "b4c424149540",
-     "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
-     "desc": "",
-     "time": "2026-12-04T20:17:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGhBM3BreGxvbERyZmpFUVhWWVc1R08tVm43S29yemh4SXg1RzNGU1NXbDBTQ0ZjNWRYcHAycUM2Z3VQeC1uS1BlaW0yelphb0hRSE5SWHd2ZkxhZ29uOTYxdWtRcW1Od2ZISU5DVUt1bklVVDEtbHFMZXg4cWRjVA?oc=5"
-      },
-      {
-       "outlet": "Barron's",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWxvMnF2UDlxUzlhbFFpY3JNVVdoS1hyQUlJVzRMX01weTZfNzJuby11R1kyOHVONlRvdDNKNE1VdUlaUnhGX0g0LVNhaWd6Vy12UDFxYVQ0LXd4eHFqMjZJVDU4WHJzU01na3NtQmtjbks2eWpNcm80MF83RFZsd3lUM2xoMml0Z0ZDM1h6VnhmREF1?oc=5"
-      },
-      {
-       "outlet": "The Hill",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORktxYk5fYkQ3aE8xRy10OVo4MmdWeUNnX2g1NHhxQ1ZnY29HS0hydG5NeDFlT2hqd05rRWNQU3A3bnZwWFM0TmdNckVFelVWNHJTc2JHZFdCbTlQTVFIa3N6WW5ndDhNU3V5eGVXbHlPbXFrR2RjRlRJMUl2YUxWMnEtRzdlaFJX0gGOAUFVX3lxTE5qb1d6NTNDUWowZk92YTQtakRyODFYeVdIX1pBRVFjaGNtSk5Xa0dVMGZQTDJPZVVZUUo2N3hOZjZjbEhRbXJybmpCY0VjQ2RZU0otODk3OWRsX1czY1h1aGwycG9BdWpEeUx1YWRadktQOHAyUlh1cGloeW1wUUNabXNEUVNrcHM5M1FBdVE?oc=5"
-      }
-     ],
-     "new": true,
-     "added": "2026-12-04T20:55-05:00"
-    },
     {
      "id": "72cb93f2a78d",
      "title": "German military chief says Russian missile incursion into Poland was a 'clear signal' to the West",
@@ -48,6 +25,27 @@
       {
        "outlet": "cwibc.co.id",
        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5UHM4STBlTmYzOVg1QnowNEliR0JFZlgwb09lNnpkWHdYcjVPSUhMbkg5Sk11T0dfVjYtYm53S05VN0JFTW0tSVFtWFpIRGJRTnNacU0wb2R5bldHTkVpNTNoeHVib0E?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "b4c424149540",
+     "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official",
+     "desc": "",
+     "time": "2026-12-04T20:17:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGhBM3BreGxvbERyZmpFUVhWWVc1R08tVm43S29yemh4SXg1RzNGU1NXbDBTQ0ZjNWRYcHAycUM2Z3VQeC1uS1BlaW0yelphb0hRSE5SWHd2ZkxhZ29uOTYxdWtRcW1Od2ZISU5DVUt1bklVVDEtbHFMZXg4cWRjVA?oc=5"
+      },
+      {
+       "outlet": "Barron's",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWxvMnF2UDlxUzlhbFFpY3JNVVdoS1hyQUlJVzRMX01weTZfNzJuby11R1kyOHVONlRvdDNKNE1VdUlaUnhGX0g0LVNhaWd6Vy12UDFxYVQ0LXd4eHFqMjZJVDU4WHJzU01na3NtQmtjbks2eWpNcm80MF83RFZsd3lUM2xoMml0Z0ZDM1h6VnhmREF1?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORktxYk5fYkQ3aE8xRy10OVo4MmdWeUNnX2g1NHhxQ1ZnY29HS0hydG5NeDFlT2hqd05rRWNQU3A3bnZwWFM0TmdNckVFelVWNHJTc2JHZFdCbTlQTVFIa3N6WW5ndDhNU3V5eGVXbHlPbXFrR2RjRlRJMUl2YUxWMnEtRzdlaFJX0gGOAUFVX3lxTE5qb1d6NTNDUWowZk92YTQtakRyODFYeVdIX1pBRVFjaGNtSk5Xa0dVMGZQTDJPZVVZUUo2N3hOZjZjbEhRbXJybmpCY0VjQ2RZU0otODk3OWRsX1czY1h1aGwycG9BdWpEeUx1YWRadktQOHAyUlh1cGloeW1wUUNabXNEUVNrcHM5M1FBdVE?oc=5"
       }
      ]
     },
@@ -176,27 +174,6 @@
        "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
       }
      ]
-    },
-    {
-     "id": "2c8e264b0469",
-     "title": "Militants take hostages at Barrick mining project in Pakistan",
-     "desc": "",
-     "time": "2026-12-04T22:49:55+00:00",
-     "outlets": 5,
-     "links": [
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5"
-      },
-      {
-       "outlet": "Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM01kbTZfQlhRU05icWhyV3FCSl9fRl9uZkxZYjNVSWQ0WFN4ekZhSy1pYzdPSE1kRzBqNDBHNGRJN0p2ay1QRGRMM2ZKeVByZS0zSU05MmNLNFZ2aFJvQW9SRkxhc0RqVlNMRkxyMXpwYzFLeldKNFJkUlZuZVF6eVk5Vnp0N25SVzAxLVZRX29mWUFFZVNLdHBJZ2Z0aC1QUUw3cTVuMEhmRUdVZDZJ?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5"
-      }
-     ]
     }
    ]
   },
@@ -205,33 +182,10 @@
    "title": "U.S.",
    "items": [
     {
-     "id": "8aa0311af8c1",
-     "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
-     "desc": "",
-     "time": "2026-12-05T00:49:00+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEhTdXJiVFdJX2h6bzZBOU5VUVV5cHhLT0JKYXM1ZzlTbDIwYm0xbDByWkRmMkQtVnFjRVktaEdMSE5IeGVzZ3k3UVV6Sjd3enFKYUUzNkl3bk5pX3Y0eDFsSV8wazA4YjJMdHphdGJYMDhHTjlDU2xsOEh6MGM0d0dudXJsRC02NDNGTGc4dnVvRGNoTldsYm9xYw?oc=5"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3l4V1J5cUNLWHNuSVBJaXNIMVNJOFhrUEtqVjh4UFNhckFLeEtiaHpTakkzVEZPbzhFVXRhbl9rSzRJODFzdGJISm1CeURYZ1ZQQXBnTUFqUWdzb2R1TmhibXcxTXRmdHRtdVYwSVk1bWE0MEY5X1ZyRHREXzJCTk53bEJqd0pFdFNsaWo5RHJTa2w2bXAzNTlQM18?oc=5"
-      },
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yQWg2cmppeUxNNGNyX0F6ck5ubkQyV09ROXMzZmExNk1GaTJIQlhRMzJmOGk4RklkaWdZZVRNWm83S2pLaG9XQ0swQkhySldxVU9wRjhpb0xzWG9icXpfOC1TZWRMQ1E2c3J3TERQM0U4M3loM0Rrc3E1ellXdw?oc=5"
-      }
-     ],
-     "new": true,
-     "added": "2026-12-04T20:55-05:00"
-    },
-    {
      "id": "6bf00eed27ed",
      "title": "Army still mum on details as survivors gather for the execution of Fort Hood shooter Nidal Hasan",
      "desc": "The court handed down the decision less than 24 hours before Hasan, who also wounded more than 30 people in an attack on fellow soldiers who were preparing to deploy, was set to die Saturday in the U.S. military's first…",
-     "time": "2026-12-05T01:27:00+00:00",
+     "time": "2026-12-05T01:53:49+00:00",
      "outlets": 10,
      "links": [
       {
@@ -243,8 +197,29 @@
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5"
       },
       {
-       "outlet": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHZEWlNIbW9NM0VnZ0pjNUkyRW00Vi16MkRrbWlUYWEzTFRLdnRtemJpT2NYTjNqdVY3a2lCMnZ6UnB5M3dSMkJ4ZW54TG5YMGVxSkxsZEZLZUI0SlQzYXpLZlBGOXctT0JBblpITWR5V1NFZUdDNC1tQmNBQnZDeV9abE9JcHl1Vnl4SXhIRk4tUUkzbVVEczZn?oc=5"
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUVLNXRybkZEZFhtNUY1S1RKUlFneHp6Y0hOcWY1MDgtQUpYelJ3UWkybDU4Z2w4bUtwQjBGRUR0aWk5TDVTcXRscGdQVVQ0R0hZcHRUbDJrbUJja0tRR3FPQUdtcEd3Q2ppUTE0THlMazhNdXVOUk5yU1lNUWg2bmNlQzZmNDhX?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "cf1e12e7808a",
+     "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
+     "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+     "time": "2026-12-04T22:26:29+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
@@ -312,11 +287,32 @@
      ]
     },
     {
+     "id": "8aa0311af8c1",
+     "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+     "desc": "",
+     "time": "2026-12-05T00:49:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEhTdXJiVFdJX2h6bzZBOU5VUVV5cHhLT0JKYXM1ZzlTbDIwYm0xbDByWkRmMkQtVnFjRVktaEdMSE5IeGVzZ3k3UVV6Sjd3enFKYUUzNkl3bk5pX3Y0eDFsSV8wazA4YjJMdHphdGJYMDhHTjlDU2xsOEh6MGM0d0dudXJsRC02NDNGTGc4dnVvRGNoTldsYm9xYw?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3l4V1J5cUNLWHNuSVBJaXNIMVNJOFhrUEtqVjh4UFNhckFLeEtiaHpTakkzVEZPbzhFVXRhbl9rSzRJODFzdGJISm1CeURYZ1ZQQXBnTUFqUWdzb2R1TmhibXcxTXRmdHRtdVYwSVk1bWE0MEY5X1ZyRHREXzJCTk53bEJqd0pFdFNsaWo5RHJTa2w2bXAzNTlQM18?oc=5"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yQWg2cmppeUxNNGNyX0F6ck5ubkQyV09ROXMzZmExNk1GaTJIQlhRMzJmOGk4RklkaWdZZVRNWm83S2pLaG9XQ0swQkhySldxVU9wRjhpb0xzWG9icXpfOC1TZWRMQ1E2c3J3TERQM0U4M3loM0Rrc3E1ellXdw?oc=5"
+      }
+     ]
+    },
+    {
      "id": "b9d3dc2f2e56",
      "title": "Washington state judge halts voter-approved ban on transgender girls in girls school sports",
      "desc": "",
      "time": "2026-12-04T19:16:00+00:00",
-     "outlets": 7,
+     "outlets": 6,
      "links": [
       {
        "outlet": "AP News",
@@ -336,7 +332,7 @@
      "id": "d99445fc1c61",
      "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
      "desc": "",
-     "time": "2026-12-04T13:09:08+00:00",
+     "time": "2026-12-04T13:33:16+00:00",
      "outlets": 6,
      "links": [
       {
@@ -344,54 +340,12 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFlkb3g4andDQUFZUFJENUdieThGWkJOMzVFYncwYV9PdjRfQmEwTHAyS08xcjc0eWEwcDRFWktjdEpnd1NsLUdmend6SzBvZi1RZ3dtdWVJTVo2QThDYnRTTWs4Mzl0dE5GLVNjeVVkaHBhTnl5aFhTaDdtOU9SMlVESlRwZUFzNWpmV2ZhUzJ4a2lxUlNCTQ?oc=5"
       },
       {
-       "outlet": "NBC News",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDB1RVBsYnpUVXdMQXFQbXZLT2dYYzFiaWdfakhxSW8wMVZDZXBYbE14Mko3NFdHbDhJOWNqMXY3bzVrUFhxZlVtNjlJbHhnRl9GRWJHbFRROW8tR0tsOW9mSDgtNTJZZjlrNGVtR1JwSGY1WUY5bUZfOWc1cU5CY3RoNk42WldsNm5jMG9lYXZIU1J0Q3c3enVTUjExbXVpaGZDSlJRbHJJRkRtZ09FSTJtR2k?oc=5"
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODhwdkVBeEI4MFpiS3dtNFp6aUdoNzlhQVphcVZ6anNSdERKa3Flc215Xzh5X0hwYkd0YVZKcS1Vc2JNcl8ydVFsRFVRenIxLVY5dUJrZTNGZTlJYVFZZUdkaVc2ckFxcXFDSXVvM2g1X1F3Z0hqVVRwMWtKYmFJZlNQckhLMmRrQ09oVkVGaUtqN0N0ekR6cnYwMVJMcVpHMUo1TFFUMWI2cm5N?oc=5"
       },
       {
-       "outlet": "CW39 Houston",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UdzlFOHlZWDRUNWpSTU0weXR4NE9lRUNHRjhRS3lucE5DcmlqMXdMRFBmbnRKdngwRjhTdXFVXzctNzZjYWJ2UWZfeVhDRG5LRlVFUURxMVRBRThnWjgzbEVyS2JkdzVV0gFuQVVfeXFMTlVpdkZuSURaS2JIeTJ1eDVRT0w1akJXOUE3Ymd3VXdhakdKVnRtMUxqenF1dS1CZjlOYVdDNnJaa1A5VjQweU9QMnJfcTFRMXhZUHpoQ2pRT3hFNTJua3gyWTE5REVSVzVrM0p2eGc?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "008bf81804e7",
-     "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
-     "desc": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad…",
-     "time": "2026-12-05T00:39:35+00:00",
-     "outlets": 6,
-     "links": [
-      {
-       "outlet": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXFBdUYzRXBnZ2VKOHJvSFcxdlBDN1FVWFFDX2c2M3lyRkNIV1dwNmNvblQ3Xy1NXzFpOEJmNFdEODA5bHdNRmVMeVVXQmJrczdSaldHLW52QzV6U3VrbHptd1E1N09JVlpBMjJ0ZDF2Sy1TVy0zZDZBVnBiNnY3b08yUXVPTkNKUzNmNTMzNEpwdw?oc=5"
-      },
-      {
-       "outlet": "The Washington Post",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUG9zSllQaGVUTkJydVlMWTNkS21tMGp0aXNYS3dBd1AxZXlNbFBzUW1MYzNiMExrYmhXVmlWeWFJZk1xZnlmWDhONTV2bXNJYUdrTnlKZjAzbHRFUWM5YjVVenFwclhpZkhuTk1KUEM2MU9ua1EtWjVyRjA0amF2aWJJN0R6b1dySzBCS051RGthaDFpcVR2WnRHd0o1RHJ6eGp4QWxfVWphaE5NTGVYS3JBbGs3TjNQWmdkdFZB?oc=5"
-      },
-      {
-       "outlet": "PBS",
-       "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information"
-      }
-     ]
-    },
-    {
-     "id": "ce706a28d5b9",
-     "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-     "desc": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-     "time": "2026-12-05T00:20:47+00:00",
-     "outlets": 5,
-     "links": [
-      {
-       "outlet": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlZlZlBEREtaa2tua0h6QzFDYndZcVVVcHl3NThMLU9wSlZobHZEZ0NKSWp4ZkFSVk5mMlNWanVhOGNndlFYel9SbFBCT084MlJjTktVamVRbUdYbFY3YWpzR1BaREdFcklfWDM5bklGZllneWVIVmdJcnpIRXBhblh4THhwS1RBV0dQS3N5ZXBQQQ?oc=5"
-      },
-      {
-       "outlet": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRERwRHRDZnlyTUtHMjlCT3B0YjNxaktUQW1Ua2o3dktKazZzMjk5bEx4clc5Y0lmUjdKdGFCbFlCTU9KZXhkZ21Yei1WYktabmRvU0hoU1hnM2ctcU1WRktfMXhIUkZ4YWlzOVp3Q2pUaVN2VFB3SEhuRlF2T0h1RFhKSFlUYkhiakIyS1g0bHJOcFdpQnlOeWpKajBKeXJkbjVYWnhZcmJsWHJ5cEpaeXJfa1hQeHJBalFMbmFlOXhrcHNydEhLMA?oc=5"
-      },
-      {
-       "outlet": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDBfazJPd3J1amMwSFI5a3h6cFNkRmF5c2hsWDJ3ZFlWdWtvQndhZlM1UF9aUTR4R3JUSXJ6UDZYSVZjUkJaZDdDREQwUjRPSDctcElMeWNSVjQ1eWQtcTF1VlV2QUpnRE1UakRkVTU2OTVDZ1puZnM5a0RuMGhTaGYtYXFMdmFyYnJ1Nk5YR0I2WmdteG5FMHdBUW5rbjEy?oc=5"
       }
      ]
     }
@@ -413,12 +367,12 @@
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU01sTW02VmhWdUhqMUlHUHVzZ01EY2FMbWlOTHZBZklBNWw2emtaUnJvNVFUbzliYWQyNlhxRVd0MXRybDFxMW83M3BzeDZtV2JuTWVONEw3U2FzYnM3N2JiVFlILUYyWkdnSk9LcnZESXI5LXBxRmdiQ2cwb3FKa0otWllfVG1wajBqSXQ2YVlrcGZzdmdsU1hMRHZUM3JDQ05BRUlkWQ?oc=5"
       },
       {
-       "outlet": "NBC News",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTktyRmtmV21zRllNWEk2c3dpWVNJSlZ5YWpuTFZjaDBjNTE2VHRFcGZNT0lmbVE1NWxBeE85eVAyY21QWWlKXzRRZ0VhT0hJTUxoc0M5YUhJRVNRMUtMVmhsczhJcHEwQ0NTX084bEVaSFo1RmlrRjgwZFhYU1gzbHlMeWZadVZNMTJyZGV2TVBzS3ZqVTllcVpDUjBDWWtVS20tYnVJOXNwSTVKY1JCVm44enhodw?oc=5"
-      },
-      {
        "outlet": "CBS News",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWl5djlxMzQ3cjI3TlRSVzZzN25IcEVnckoxRWZBMnVnSmZ1WWc0YXpQVjlCSm5KVXUwYUtiUDhmRE1vQzdzXzRJY1NTbHFRSHUyWm96cURESGx5SzJkWEgwb1lXZXRuaWZjaklzX2o0REdKSjFnN1hpNmYxanBZbHhOMUIxdw?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGt5c1JMNElVRFVHOS04d0ZHX2x1YkxpaHlsZTc3ekx0a3U5T0drYlVqZ3FRNUpuVWF2bC1NV2k2Y0htNW5fa29lXzZMRWF1bHIwRzJ0STQzSFhVcXZ1eDN5Z0dvbFIxdUliU1B2ZVAwLTFKLTZja2NoZjB0Qk5rQ1ZGV0VpWk80dWU2RGt5NlUxWGhOTjBxUG9CWDFTZUFCMmJyYXE1OURRVlRG?oc=5"
       }
      ]
     },
@@ -444,33 +398,16 @@
      ]
     },
     {
-     "id": "b8f31781848e",
-     "title": "Rain tonight and Sunday night in New Jersey",
-     "desc": "",
-     "time": "2026-12-04T18:22:30+00:00",
-     "outlets": 3,
-     "links": [
-      {
-       "outlet": "News12 | New Jersey",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWFCU0F2S2RyajdXalVtTXdPSVhOaGVqTFVDRTJLYW1Cd0FfY1Bfcmo4ZW5qZG9Fci1iQVl1bzdLQ21PVndFS0JScWpxSkdHeXZEQnp2cW9Tb01qcHM4THdQTndIVEFTUUl4NUl4R3l2MWJUWXMzY0E3QU9zdm14Zmd3d1R5ZnhmbkMxTXNiQmxSMEc1Vmg2bHN1VVZNeUk3MUE?oc=5"
-      },
-      {
-       "outlet": "News12 | Brooklyn",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGdJSkFhWHlNekNseE5veE85Y1pBVWlBZFhTVFd1R2NMdzJON2Q5Mlg1SjdNYWRYYVk3RUJrV2ZDSE1qb0JQQnd2bGE0VElLSWVzR0xjZV9OMmNsdzRiLUFTMVVsMDJaYk95SUE1VjlqQ2J2ZE1LWlhlRi1yVDNnZGJySUVnMjN5RXpyajUwYVVYSk5PeEU3TnUzZWg1d3Rr?oc=5"
-      },
-      {
-       "outlet": "News12 | Bronx",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNG14a2hHcDFYWW5nd1ZkNDc0R1AzVk1PWjVTci1iT2VydFhGZ2ZjTFpKQUtPVU1DQVloMWEzWk1OTGJmZXBWX1NCSE5GZTlyT2hXT0VteXpXX0s3cTRiS1VMRkNGUHpCZHhoZjJ1YXFwZy1rT3h5Tm9QTXVnSEp4aHpyX3B2NnJLRG5LcjdTenpzUjdUam5kc3FublI?oc=5"
-      }
-     ]
-    },
-    {
      "id": "cbb3007b8f5b",
      "title": "New Jersey Devils Gritsyuk is ARSENIC to Senators, Devils pace and goaltending EXCELS, Trivia Friday",
      "desc": "",
-     "time": "2026-12-04T17:35:00+00:00",
+     "time": "2026-12-04T17:47:45+00:00",
      "outlets": 3,
      "links": [
+      {
+       "outlet": "newswest9.com",
+       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOY3lvZVNUTDFCVl9lOThuWjc5T3RCd0NpdVpyUDlGc1NDTTdTTlVuR0tNdW10MnIwMWprbmhTY0JMaW5YVTFsdWVZNEVPQmNwa2pzMUJyVEh2NWthTnp0WUsteEpjNGdLTXhwRnZJck9EZnJkTHBoS2hOZ3hVWFNXOXR6aDE5R3E0TFd1RGJDTW5fUko0TU85blVRVmhnU2gwcWYtNTlBeEgyM1J0OGx0T21jbUY5U0pqdVNHWE4xTFF6ZVVHZVl6aUYxTjVmRjZNWGVIYlpkVmZzOWtGU3h5QkV5LXUwVWc3WS1IbGJYcUcxT2tEd1JVb0hYR2wtRzFscGNnMmNjZlBCaDAySnpUaWtsQUlaTVBpQy0zTjY4WTZVdk9BaDl0LVpjQjJwcW5vdHJiUHpOVQ?oc=5"
+      },
       {
        "outlet": "KREM",
        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNOFJ5clFJdVBTc2d4RUhtWkJ0VGxkMlRuNWJmdjBvb0JIR1hzdUlPbGVxVnhBMm9iRE9wTi1UZjhOWk5vZkJ2XzFQQzFLQXlsaFFRZDkxVkZzZDRUQktjN2llNWY4VVFpVWpCR1NwR3F1djMyTkVTbXZZc292Wk10WUFFVUhBaEh1VFBKbjBvdmRCSmNQRWxqNGs1bXBTcjh0T1dqWXVHTFZXc0ZIRGVpNWNPR3A3dGd6THFPSjRiSXVtaTdHUmExV0NUbU52ejVIcWNPX3ZVN2FfMEFYOGRtaGU5UFppdENEb1BpUHZLOUphQmdRZ0thM3JzbFc0dlhoSWZiUVQ3WFRCMmMzWU1LT0VGSkJwWTJjNC1pYW1hNi14MGlFRmZKOXJhUEFTQmZq?oc=5"
@@ -478,10 +415,6 @@
       {
        "outlet": "WUSA9",
        "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONnpKLVcwbjFSeE1Ub1N6SmU2Y3VFSm0waTlZUFFNVUp1S01MX2N2V0FWTzRkbVBPUkZfN2p1bWNxYmlKRkR6emdtRmFVdzJXV3BsWG53clFwcWE4SEl0OWQtMXJtWXRhcV9zTE4tMVR0RWptajR6UXdEWnk5dGZ6NVJmOFdVMlRzdDNUb1ZBTWJYMHVrMF8xazVHZXpoWWw1cUFqellZYnRmNVZOM0hiYktaaTh1Uk1seHZiZVZSMWZPZkZJTF9sLXl4aWN0ZEVzU2xhWEdRZmpZMVJRWVVmdHhGaE5OSzRURk5QeXgzcWlVV0IwZ1FYWXpTTURlNnBBbnJIUk9HajAwZFh6Mkg3SGJwdFpjWXlsTmlGcTZ3VE5DOFVGTUZDWkZMYXlYdS1kU0E?oc=5"
-      },
-      {
-       "outlet": "11Alive.com",
-       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPaVVvVy1majdOem9JM3hTSFRUSmEyekJ0aTZrb01GU3pmenJWelk3VElTaFZYUFV0anlkOTBLeF9qOEF4OTJzajE3WEVVbVVVWkNxbi12YUNORlMzdVFvMVVyMFNYOWFFd3E1eGVNQWZCYzJleEE5eWp2bzhxYVlPeFRlZVY2VWlKQnFlTnVDZWFaQ3cybExqYlRxN2ctSGRaOTQ3aU1wRkxpOXdKSHlqNDNqQ3FYTlE4NW12R2FaRFg3WGFQUkpEa3h6TW9NU2hhWC14bkFkeEt6SXNialJDU1lCczE2Y3phMWhZNmlld0RiYllucU0xcnF4YVJLbThFdEhrdkVWaVlFMFpfcURjSGpFRTlPdWJ1MTZ5cE5hY01mdVNxN2VuZ19nWG1iRmlTekZIeA?oc=5"
       }
      ]
     },
@@ -516,6 +449,19 @@
       {
        "outlet": "Insider NJ",
        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR0ltVkxhNGtDVHJ0LW5TYkRzdGlEdFZXREN0Ukd5NGpZVHpHdE0wVi1XcDVCRm1vVVRqOF9FNlRENDAzLTF4T2h3aXZLSGd0RFZJN0hkR2Z5SHY5SmMydFlHMXI2SkFoNXhkQ2RkaGJOOVZ1T09YeVkzMjlfbXNrNFpCQzdBYWllRmZuM3JpZ0xUSU5fbkJ2TFV5MzdLeUVVQi1zTEJKQjhWQXRlTnIzY1hBTXpfWnpXM1B2b0lYRmR1emJZVlVIQnp0RjVRbjc2RHRPZUhtV0NNTUxfODlhQmtZbFZvQQ?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "ec1a8d57889f",
+     "title": "This New Jersey teen created an ice cream-themed board game",
+     "desc": "",
+     "time": "2026-12-05T00:06:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVNnbjBoQTJUY2dyTmh6cGx0ZDRmamFPZ1JfbkNLVVNQVm5GRXRUM183cV9yVmZGWXA2elNFT1NxdDQxdWN3dDNKOWx2M1RFRmttRWxCTDJSd1JXcVM4ZVFyRUNUS1lid1J0bHRwcWE2WFNFZWpjMk9oeWxSTEpIdTlkOXpaTkZZSEZ1Z255Vk94aW0wN0FSZkhoc1pGcThPeFpwdTNB?oc=5"
       }
      ]
     }
@@ -556,6 +502,19 @@
      ]
     },
     {
+     "id": "5892725181da",
+     "title": "Things To Do in Woodland Park, NJ",
+     "desc": "",
+     "time": "2026-12-04T23:35:33+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "Bergen Record",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1dsWEMxT0Joa2FwQUlrN0pwR19tUGp0RnBzVFZwUEdTSTBqN1FfYk5uY25WRWE4dnhyNjFvUE1HV1RTaExpZ0FpcWNBRTdUcjBwMEMwMG5BS3FiU25LS1NOT0FzTVNOTEUzb1N3bW5OSUp3em9XTi1JLU95a2t2RlVEekN2YVZkRW9yVTNlbU04UQ?oc=5"
+      }
+     ]
+    },
+    {
      "id": "4daa32eba9d9",
      "title": "Woodland Park Welcomes Holiday Season With Holiday Market, Annual Christmas Tree Lighting",
      "desc": "",
@@ -591,19 +550,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHQ1WjdfMWM2SldqSFI2a1NzYVJ1QWt1ZlJISlVRYjRCajN6Q3BlNjE5VXBnUE1rTUZvNG1oY0I2WWFFTVF4WnNoU0o5dy12eXh0bVVxLUZUT1dsOF94V2M5S0cyUkJmaHVMeUlOSjFVR09mckNwYVloV002aGJTRi1DY3ZfSWhZTmZBenNXeEFwTHhrVERkdUxWNFlabXhLTGJRTEJFeWJGWkhhNHRPZXhpcXpIendUSmhqLVBHN3l4WXdsRjZGZkhyNTBlVUl4eEtQYnJVbU50REpUR3dzTmZENjd1dzlBYmgyZU12QjNGUQ?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "d5f997efb256",
-     "title": "Paterson’s T.J. Hill Named Passaic County Athletic Director of the Year",
-     "desc": "",
-     "time": "2026-12-04T20:31:08+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOXk1NTlaeFMydGlvcWZ4bWxDa1U4bEZSYWdVQ1ZMMHZwaXAwblNObm9MMlhkdVNKNW5MdDNTOWRwYjduVXRPc0padDFOLXVwbl9BamRsR0xOUnNGc1c0RlFBbHRJYkp0SklVcVRkUVZOY2RkVE9Tc2l5TWRqVnlDNVBRQTF2aU1oX2syUG5IX3l1SWE1YkhOSENLX2pPdm1Jc3U1NXl5em1VT1hOOGtCN0Y0ZDF0R1puMVFjYkNNVDRxUjhBOGVuN2poNEdiVlU?oc=5"
       }
      ]
     }

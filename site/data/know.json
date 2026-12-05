@@ -1,6 +1,6 @@
 {
  "edition": "2026-12-04",
- "generated": "2026-12-04T20:49-05:00",
+ "generated": "2026-12-04T20:56-05:00",
  "general": [
   {
    "id": "25ad2970073c",
@@ -17,15 +17,23 @@
    "topic": "Money basics"
   },
   {
-   "id": "adbaea04cfd2",
-   "title": "O - IRS",
+   "id": "78e996c96af9",
+   "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
    "desc": "",
-   "time": "2026-12-05T00:50:24+00:00",
-   "outlets": 1,
+   "time": "2026-12-05T00:40:18+00:00",
+   "outlets": 42,
    "links": [
     {
      "outlet": "IRS (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BcTA1MFJvU0NHSHVaWVhFYTVrTXRJVzMtV29aQVVNWjBGajBRWTBpbGVHTDZfM2YySmZjLTZJTHd3dw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDhjSWhCWmtnZ1UtWlhKWWo1ajhJSDlJODZXWHEtV3pISjJ5TlN1cy1qLTI0ZTA2WjlVR1dMV1JRTkJGV1N2VjhCOWpBQU5MV3hIOVkwY2p4SXA4VGdla0pSUWJjUU9UbU93akNuU25fMlduUUFXWTBJQ1J2dUQybmxSaXh2bmlSM3BIMXZoVUdfTk9xQ1hWYmJRWQ?oc=5"
+    },
+    {
+     "outlet": "Time Magazine",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdTlvNWhLc0xsc0hVRWhGeHVlbU1HVjQzZjl0dVVUNzM4QjdiLTJHeEYxaDMxQU9GOGprcVZlNXlDbzJUUENEOXV6WjI4WDlRcU1hbFhVNkNsYm1Odmh2bHlJSTRnU0tSWFNCMzhrTjVOaVR6ZGpXdXVTemY1YUoxdDdSS2RZTHpwejI3VGZ0VQ?oc=5"
+    },
+    {
+     "outlet": "Journal of Accountancy",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTZnbE9JUEdwYkRKOEFWMWt6VGQ5QmxEeWxsbUN2WGNOU3daUVhFakYtQzN5NFdKVEFIc05icGEzMjUwWkZSelhlaFVWQ1M1WnJaY0RTNDJwaWwtVHh5aFNELUI0NS1tTTlkSTZGTWRKZkRMWDNTMy1OMHpseXJuZnVyUjJNcGpuZUZRWTNWLVBIc3c4dW5JbFRaNTJqc2xHbzduTEpiOHFxUHI1SnBNVHBBTnlCX1QxLUl6Rw?oc=5"
     }
    ],
    "topic": "Taxes"
@@ -82,6 +90,7 @@
    "id": "gold",
    "name": "Gold",
    "unit": "per troy ounce",
+   "symbol": "XAU",
    "price": {
     "price": 3795.1499,
     "asof": "2026-12-04",
@@ -97,6 +106,12 @@
     "week": null,
     "week_pct": null
    },
+   "history": [
+    [
+     "2026-12-04",
+     3795.1499
+    ]
+   ],
    "headlines": [
     {
      "id": "bf4a64a84237",
@@ -147,6 +162,7 @@
    "id": "silver",
    "name": "Silver",
    "unit": "per troy ounce",
+   "symbol": "XAG",
    "price": {
     "price": 46.3535,
     "asof": "2026-12-04",
@@ -162,6 +178,12 @@
     "week": null,
     "week_pct": null
    },
+   "history": [
+    [
+     "2026-12-04",
+     46.3535
+    ]
+   ],
    "headlines": [
     {
      "id": "d259f083c187",
@@ -208,6 +230,7 @@
    "id": "platinum",
    "name": "Platinum",
    "unit": "per troy ounce",
+   "symbol": "XPT",
    "price": {
     "price": 1378.9,
     "asof": "2026-12-04",
@@ -222,12 +245,19 @@
     "day_pct": null,
     "week": null,
     "week_pct": null
-   }
+   },
+   "history": [
+    [
+     "2026-12-04",
+     1378.9
+    ]
+   ]
   },
   {
    "id": "copper",
    "name": "Copper",
    "unit": "per pound",
+   "symbol": "HG",
    "price": {
     "price": 5.5421,
     "asof": "2026-12-04",
@@ -242,7 +272,13 @@
     "day_pct": null,
     "week": null,
     "week_pct": null
-   }
+   },
+   "history": [
+    [
+     "2026-12-04",
+     5.5421
+    ]
+   ]
   }
  ],
  "other_metals_headlines": [
@@ -258,12 +294,12 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXpZd0hOcDk4Z3JwSHZVTzFsMlQzaEh1WGZHTE4yeEFIYVVxS0hlVmcxVmdiVjRlbkdqQ1RHX2NlZ2t4cDc2Y1ZNbC1ZeS02aXdHdDNpZWVlWmNPal9vZHVZZkUtVUFselJ1ajdrOE9YVFJmUjFtdlR3YWNQUi1VaUQtM2dDVHRFc0hackl5RFhURVVFd1F0TmVfaXQ3OExYSTVfcWZJUXhvNHBMQzJ1b2hjQQ?oc=5"
     },
     {
-     "outlet": "Buenos Aires Times",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1JxV0I5VVNMMUg3bUpjTk8zeEFLY3dlM29tNFJ2RnFGX0N0b3Brd0c2dUZPZUtzbVR4R1RKdVgxRHdwY0tyeVNjM2NWaXhjWmJlRUxodFBPWmtLdWh3TmhCODI4dnJCWHpLczY2YXh0ZVlVQldIRnk2ZlN5cGhGYUxrM3Q0a3JFWFdFZjNweTdyZzNOalhlcUZ1Q1RSaFZSdGUtZtIBqgFBVV95cUxOSzRVMXhJRmpQdDZzX3lWUkpWUl8yRGZzS1hJdzFvMGUwVWx1U2tDMWxPV01GSER6QUhiMUE3RUVaLWc0WThJTGM5SFVhQ2RMa0F4VkZHbHR4N3RiMHJ3dDdiNUtET0QzZDNWVm84NFRwRVMtUFFKQklpZHVSazg4amxVTW5QWFBVTWVCR0hZdTJwRlJCN0wzLWUyUXp6blJiZTZiTDVyX0w1dw?oc=5"
-    },
-    {
      "outlet": "Resource World Magazine",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWlRSElycmtkNEQtQ2pSbldtUzh5T0FiS0pQdm1MLXppVndlTDlfcWZsLU95Ml9PZXlBZ015UkFWZlR3WUxUQjRyNDdCV1BaX0dlTHl2WGxJYWVzMjJxR2VyY0lISjlYVXpCTjBMcWRucVpIR05hYWhHWmJRaURfaQ?oc=5"
+    },
+    {
+     "outlet": "Buenos Aires Times",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1JxV0I5VVNMMUg3bUpjTk8zeEFLY3dlM29tNFJ2RnFGX0N0b3Brd0c2dUZPZUtzbVR4R1RKdVgxRHdwY0tyeVNjM2NWaXhjWmJlRUxodFBPWmtLdWh3TmhCODI4dnJCWHpLczY2YXh0ZVlVQldIRnk2ZlN5cGhGYUxrM3Q0a3JFWFdFZjNweTdyZzNOalhlcUZ1Q1RSaFZSdGUtZtIBqgFBVV95cUxOSzRVMXhJRmpQdDZzX3lWUkpWUl8yRGZzS1hJdzFvMGUwVWx1U2tDMWxPV01GSER6QUhiMUE3RUVaLWc0WThJTGM5SFVhQ2RMa0F4VkZHbHR4N3RiMHJ3dDdiNUtET0QzZDNWVm84NFRwRVMtUFFKQklpZHVSazg4amxVTW5QWFBVTWVCR0hZdTJwRlJCN0wzLWUyUXp6blJiZTZiTDVyX0w1dw?oc=5"
     }
    ]
   },
@@ -271,7 +307,7 @@
    "id": "928031db4a77",
    "title": "Barrick Reports Attack at Pakistan’s Reko Diq Copper Mine",
    "desc": "",
-   "time": "2026-12-04T23:48:45+00:00",
+   "time": "2026-12-05T01:52:30+00:00",
    "outlets": 3,
    "links": [
     {
@@ -284,7 +320,7 @@
     },
     {
      "outlet": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1paY3B6QVhmcDV2emNKS1l3QUlsQWVYckF2SGJST25YNU5TUWlvWEhsR0FtWXduYnh3eU1KRnZaZmsxRDR4MUlSUkFmeTlOWGFLNnBDSHFWNkhtZEJSMnR5bVVGTDRfby1QRlF5SmJlbjJpVTFxeXM3MDBveUhfTFpTLXgtQldTLXJpOE5hWm1OYlZQOVY1c1E4dG13LXhN?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNamtlVk9vMHVVbUVZbUs3M3dVWEdXRmFtVUt3a1R4WU5mb1NfVjdlUC1NOEFQUmRub3VKdlRQc0k3TFVVOFhza2N0ZnJNOFpwRGR0dmllWUt4NlJoaXBPbkJkM0dpVktHU1ZyS3dHRkllTlQ1blk3bmZUUEg1d1VhT0RhYWxZdk5pZ2t3amZKWHgzU09vMEFqT01DWVVKc2p3N2xIZVFHakFoMUJMYUwxNUVRWm9RbVFjRV82LTN0MlV0ckhTVFRCa2ZSQlhSNy14ZGlpUTVnSUV4YXRDbkNOQTRiOFNpeElEWmplaHlyeGYxZ0I2VU9Z?oc=5"
     }
    ]
   },
