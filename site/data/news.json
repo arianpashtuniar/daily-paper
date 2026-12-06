@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-06",
  "generated": "2026-12-06T06:41-05:00",
- "updated": "2026-12-06T16:52-05:00",
+ "updated": "2026-12-06T18:48-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "f670785a0ece",
+     "title": "Israeli opposition leader races to meet deadline to replace Netanyahu, and other Mideast news",
+     "desc": "",
+     "time": "2026-12-06T20:49:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMER0aDNuNXNTdG1FSVpRUmNwcnhKMDBfT05fVmNCbzdwZEJGVDM0aWNlOWN5TTVTOVlheXhzZ1FjNHhTSmFheW5VU1BUd2pXS0Q5UUNXV0ZnNHpzbTN6VHRjeVhYOWZNTjZYQkZkR0x1NXQtQXdiOFpfQmlSeUx0QVBQclVNeS1YTi02MXJ3QVZTNVZFckFZTklvX2xfUlNZeWc?oc=5"
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGV6UmV6WG1ZSTM0TER2VHRlSDU0NDk2eV9IRHgwZ3M2MzNreEdFanJiS1BiSnlpdmdYV3hjZ0VheUV0bWFUUV9wdlNlRHRpeE9BbUYwMUNSUVRxUjZjeW5jbmh4VjM1OGZyYkdaTVM2eUZDTUNOXzR5c3VTdDQtZlh1ZUJqUUY0QnVRTEV5WVBtOG9xN3dfQlctSHh4YUlGZVQ4akVrSC1QX09tYUJPRtIBtgFBVV95cUxOLWloMzRqN05jb2xHaU1Mb3A0VXZEaFY2cWNIUTNSV01rRm1IVVZEbWlkTUR4SktMY1NGUm0walZFZmJyV280bVdjdy1mNUNvelJJemowY1ZWN21fS0lSdnlBdkctTlBsZDU5QXYtQ2R3M0R3UTdZMkhYeGZZaVpjMGwzSm1fVzdwWlN2c1hJWl9qYVpGUVBOUW1GTlFvUlZCZno2Nnd1ak5LVzR6ZTdrRnJmMXhkdw?oc=5"
+      },
+      {
+       "outlet": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUU9NUWdCV0N6S3lNMjlrQU8xbGwxckUwd19MNlBLZVZRT1BpeFo0OWpoUzFMVjZvNXZEZHpYQkZicGdiU0lhMng2b1BCYk42ZE1USjVULXplQkRDZXQ1OW1mY2tFZ0p3MFZ6UU1Sa3NlS1FJWWZXRXR2YkdXRHRTdzRUNU1GcWpiZy1kSGNvMWQydHlGakZUbFF4MHpPUDFEa2p4M1N0QmFIdXZ5anUyUkxmYUlQSHR1YXFTdU5SWlVVbmN3a0N0N1A4VFQxenFyRVpMQzgzZjE4WE5oelJ6bmZTazNPd3R5bUNZRjNWejBIeVd0c05USkR1eG9jQzE5bFpz?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T18:48-05:00"
+    },
     {
      "id": "908fb4f483a7",
      "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
@@ -319,6 +342,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "17235dff0a1f",
+     "title": "Ghanaian woman's ordeal shows stakes of US Supreme Court deportation clash",
+     "desc": "",
+     "time": "2026-12-06T19:00:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVThxMndkRTVrZFczWXNDU1l5VjlFQVZyNUJrODZ6Tk9nczNLVGJmNThLY1kzSlZMQkFEcWhCUFpnbldLS1V0LXlCS2kyWG93MENCTzV3MDdjWUJHTUlDM3AzQzFIN09LSERELXF2d0ZJWkFiLWhDMnRWaVJaOG14bWVaTnhlZ2YzMXVZQW9wQW9RVVFRNTVwQmF1VGl2SzdQaFRGc1ctVHRxMTU0eTVwUG5JTEQwLWZybUlRaGtaaHY?oc=5"
+      },
+      {
+       "outlet": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZm1OR0FDdkJJWDRpaGhweVZVMWFKcmkzS2dCakRyOVJZTkFkMHZhTXZ6U1BoUXBxVEUwYVZGR0tPZ3o5WmtMcUtzZUMzUWJraGhvVWhIN0lfSDVCcWVyU2FvMVBVLUY2WmY2ZUV3RGZaZVlnd2xIdG05X0pKZlJUZ0NGNjBtUTM0RTFJbHRySERHTWNuLUk4LXVoNGpQaW5ObGhjaENDNnhncUJIN3c?oc=5"
+      },
+      {
+       "outlet": "USA Today",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1FyNXhEaFJrc1czdGgzU3ZTNGdOb0FpTVhueHVka08wWUZLY0RaV1NsLTFxQXRJTzRoNTVXQUhnXzhCUElsWm5hZGJKMmVnY0lyZWZpd0tXOUp1MmlNRVozcjRhaWN6U3pJVFJsSURZRV83RnpQaFhJNUtzT2ZfRjlfSGpVVzhja3l5eTh4NkxULXJuLWpncHJPNkJHRDVWTTlFR0xPcmpwT0JUX2dvODFJWDFOM3BEeXNtc1dhQldMZ1M4SzZ4a3RvemIzZnc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T18:48-05:00"
+    },
     {
      "id": "4414f2e02168",
      "title": "Tornado injures at least 25 people in Arkansas as dangerous storm system pushes across South",
