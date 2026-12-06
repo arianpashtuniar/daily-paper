@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-06",
  "generated": "2026-12-06T06:41-05:00",
- "updated": "2026-12-06T06:41-05:00",
+ "updated": "2026-12-06T10:51-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "d45993bd47b8",
+     "title": "Fort Hood families and survivors meet Nidal Hasan’s execution with anguish and relief",
+     "desc": "About 55 people watched, including relatives of the victims and some of the 30 or so people wounded in the attack.",
+     "time": "2026-12-06T14:56:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcF9ZLVZESlhHY3UtYUFBNkxVbktUMDFVUHdzYXV2dGUwWUlYZUdkdGtUWG4wN0twdG91REVzNnZoSVpIZUE5UHNRVGdNbnNqaUdjRzVnLXBCallhUldfaWdtYVl0cGRkd01CT1F2ZGZwVUFrak1oTFdZWmFrQWQ2cVQ2M0RIYmxHQVp2SHZxa0NncnN4cTl5dWFCMnluVGRGSzdjM1piZWVqOW1vejUtY28wQ3RKRXYw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T10:51-05:00"
+    },
+    {
+     "id": "6d525bf04cab",
+     "title": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains",
+     "desc": "The French politician’s visit to Rome comes ahead of crucial elections in France and Italy next year.",
+     "time": "2026-12-06T13:56:54+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW1XMVAzbVB3UHNLeE53cTF0WlRCWXExb1VHMWdWb3hQYlZqRFdkTE1ZSnZTN0VJcVVlSzlHV1dDS3BNNVNxWXRtNndmVGJjOFg1SlZDQWhIbnNpTzhYYmRRSnNpTTFNYm51cVRpUTdDU2ZiYl94WEN3cW5NLUNKU1BvU0NxWHZ5OThWVDJQVkpYbkJiTXBMSnlDZ3huM0JtSXRibXJJQnE?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss"
+      },
+      {
+       "outlet": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWY5RHY2aWRCTTU3N0RaM0FmMjhjNmZsZjN4blZpWExFQXNpZ1o2ZkNqVENONGhqbVdDTTNwSi16ckdmTzFVRm9hXzBrbm92dFRPWlpjamVObHRmLTJGN0hFWGo4ZlJoc1l2QkRWZXVMQnBLQmVvZzV4cVlfSDV5M0I2Nk9UdU8zZWw4TG5RRFVJcDJTVk56bkdLcktNYzlIVk9haFlSTDQzZEhKT3dDQjk2U1V4enRj?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T10:51-05:00"
+    },
     {
      "id": "fe38c0ca4e38",
      "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
