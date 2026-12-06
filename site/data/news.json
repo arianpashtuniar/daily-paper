@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-06",
  "generated": "2026-12-06T06:41-05:00",
- "updated": "2026-12-06T10:51-05:00",
+ "updated": "2026-12-06T12:50-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "fa843a14f1fe",
+     "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
+     "desc": "",
+     "time": "2026-12-06T15:48:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWVRZGJ6WGpJOGcxWE52NC14Rk1QOVFMODUtR3RzMXdJamhzUEpSOWQ5MnZqMXFBNWZnVUtzdXlDZlladmk5RE9PdXpOUTJxcVM2MUdRM0pUVDNmZkxadi1GVTBBTDRGTWdpUGRiTVVyZjhTRkN3Z0VVOTVYQWdNVGJhQldoWVZlRFdXdXdnSjI4Ti1HdlBWeTFFY3E0UQ?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlRGeEFyUGhBU1RfbmM2anZBcUZpZURrU1I4ZzdNNkMyNlQ4OHhSZGdOMGFjUjZrYUJSRWRFbW1Lbm1YcHlhUjE5T0xkTWpicEZla0hVa0NmY1J1aGJHZ3lsWEh2U3d2Y3ZVdTdQTFdCRkxfNHo5TkdNZzBkNGtiMDRNN0NzMmdhSDYtRy16RklhMzNGT01qMTJfZFhOUGJFaDlsT1N1aVPSAa4BQVVfeXFMTzVKcnNHeXZyT2E1a0xDOTkyNC1SS0w4UFhGSnp2TnVWelJVSkI4akdLLV9mMkYySkpRSlVlSW9kSU1zbFB1ME1tdHlnVXV5NTc5ZFZ1X2NGYUZnTmQ3UE85c3d4S1BrcFotbTNHa1BTRGotWmd1ejVOS2lrNXgtSjNqUDYxeFNMRmc5NjVQamRncHowT25feUVkU1RGWmFtSmI3d01NSlNrTVhtWGZR?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T12:50-05:00"
+    },
     {
      "id": "d45993bd47b8",
      "title": "Fort Hood families and survivors meet Nidal Hasan’s execution with anguish and relief",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "3509251dad7b",
+     "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+     "desc": "Iran first claimed it shot the jet down, then blamed US friendly fire.",
+     "time": "2026-12-06T16:15:37+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/opinion/2026/12/julie-shut-government-down-over-iran-mike-repubs-wont-risk-it-friendly-fire.html"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaVmpkUlR1eU1vVEdVY3RrS0szMUV6QUxaai1CTU1DeTIxUEZXYzhqYUxIeVRsSEpHNVBMejl2MFh3RFphVjRzYWNXQTJZMjhJZUEtYllwMzRwSk5ZU2E5Nlk1UEdfUWZxRVJzN3JzVWFXSUMwTU5ZWG1yc9IBgAFBVV95cUxNQTYwMXdnTEY3ODBBc3Y5emh0T2lHV3YwM19fOTJSODVMaS1OR2pTTHpZMXJpSkhrRFdMbHJUc3JEajhTR09manVLUnlvaEpNNzJBMEIzLTdtUXlfcUZ4ZGhvV3ZRTDVtb05JOGVGeUhRbzF2b1hKV243VksyREhfMw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T12:50-05:00"
+    },
     {
      "id": "006013e18f8f",
      "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
