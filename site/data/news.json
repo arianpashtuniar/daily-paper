@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-06",
  "generated": "2026-12-06T06:41-05:00",
- "updated": "2026-12-06T12:50-05:00",
+ "updated": "2026-12-06T14:57-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "f73ea0b01cb9",
+     "title": "Capsized diesel tanker towed to mainland Spain for fuel extraction",
+     "desc": "",
+     "time": "2026-12-06T16:29:39+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVg0c0tSQ3NJTm10UHZtSGM4ckZnZEh3TG0xUmdDdGpYMjd1YXFxZVlGcGI3OFhiYXJWY0pERkhrTUE2WGlmbHFhcDlZX0RBRUtSSHNlNzgzblRfSE9YaWNGX2prdkJVbEtfZmRUWG0zcFRCeGxLOFlwa2w5cWpFNWhEYUg1UDBBYWxuTEN5SEJ1cHplU09SaVJCVzdCR0FVNHNHOU85NFJ4eXE0V05lTElDUkRGdw?oc=5"
+      },
+      {
+       "outlet": "Autonocion.com",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SSy1LOHAzQV80NHktb05ZTmRKUk1xNS1zbDRVdGJkYjh3S2hQcERsTm5LQ3lTT0ZiWUZIeTVpOVlqXzctYTk5ODFCQkVzRmtNUTlydWZjOU5aOHlPQ3N4WTZWQXpZV1NCN3ZwMVRBSjJFdjZiZ1E?oc=5"
+      },
+      {
+       "outlet": "The Maritime Executive",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOVZINlV4bVJtV0prZEVwR20yNl9EdHd2WWwxOEZvYmt5cXhIN0xFUWo5dHFFdzluYzNiM19IWk5YRUFsamdPRW1BSF9Ibks5emZaaVVodEhZdm96bldQZzEtR1djVmgzZjNhck5hbC1jWl85aVdueVY1X0ppbFRUTTV4MktmQTFYV0FhRXRER3FVZVQtTy1fRFNNYk9NZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T14:57-05:00"
+    },
+    {
+     "id": "b7aed9f545c8",
+     "title": "US-registered government plane leaves Moscow after brief stop, flight data show",
+     "desc": "",
+     "time": "2026-12-06T19:17:22+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5"
+      },
+      {
+       "outlet": "The Independent",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGtveFR4SE9xZ2E5aHoxYnBlNnlXY19Yb0l6bUJ1ODZnNTcxRDV4Q2J3R3I1YnZsNUtvaDJuTzNrZWw2aXo5ZzFDVHBGR3BzbEZzZG1HQkFWemhKRU9hNEp5LUNVZktjTHFjYTJhRDlhZEtEX25PdF9mRzVPVG9hWndMRGZ1LVVlVU5lU0FOcl9ZU3REb0VLWUJmVUt3TmNyOEh0OGdER3B5TE5Wci1iU1ZHS2p5QQ?oc=5"
+      },
+      {
+       "outlet": "The Kyiv Independent",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ3Y5T3BQZktfV3NwMDhPWnZsRW5IQlhhUVZsTTN0eTF4aklvLXFLYWJFQzNxYmVheHVPVXc1T2pWLTJDa1VoVVo5RWNtOEpqNTRSSV9GOVU4TjRzb1M1Q3RvNXFPeUdDUTFobGE2dWZlVm1OX0pXZ0VRaWR5RWpyZjdvVkM4Y05SbHN3NWlSNWJ6VzBGcTdKWURmOFdveWJ6NDVQNUpKek9VbVNJNnpUUzhlSDJDWDVBd3NudldrNGJ1QQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T14:57-05:00"
+    },
     {
      "id": "fa843a14f1fe",
      "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
