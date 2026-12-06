@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-05",
  "generated": "2026-12-05T06:43-05:00",
- "updated": "2026-12-05T18:47-05:00",
+ "updated": "2026-12-05T20:11-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "831b818a8363",
+     "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
+     "desc": "",
+     "time": "2026-12-05T18:23:26+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5"
+      },
+      {
+       "outlet": "DW.com",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFYtay1HRnZBUUdhSHVlZHFoakJHeDl3YVM5RG1CVHJnZnRySnR3ekhLVUxXcFptc012R1BVa0R6WFVBTXlMeFBBYy11Y0JrdldwTmlRemQ2empyWlQxRHN5SmNCcGREcGZKMVl0blAzWmRQYXppS2MxMEVBbmkxUVFnOGpISDlBQnkzdUV5SWJlRjDSAZMBQVVfeXFMTm00V2ZtUW9fZEpOYW12dWRqWHFIbDc5NmxwMU9jTmlsMTRCVjJGTVFXbkJXc3F6cE8yNXl2VDd0OFhzNVoxdkRMbnp3eVdIT2kxOTF2NEVxOUUwQlNpc2FnMUtvdG55ZzNrNlY3dnB3QXZCNWdITVM4Vng3SUhGNkFFdGhzcjY3UGZYQ1NZTThRMlBN?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T20:11-05:00"
+    },
     {
      "id": "1fb079fd4818",
      "title": "Hezbollah supporters block Beirut roads as tension rises over weapons case",
@@ -631,6 +654,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "c47e7289af60",
+     "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+     "desc": "",
+     "time": "2026-12-06T00:49:00+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "ESPN",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY19BTl9Sbi1hQVRHSDlISXFBMGY5YUNVSVdfdmRsa2NNUGdUb3ZpYUJVejZabllkcnJoNDE3Q3QxX0VlZ2JTT0tIUVkwajNiZHFKbTJDZVh6UFRXQVZtMzNsV2xxTldGZFJ3MWZrUUxybDBKMkU3R05ibHRmNFhsY1d2OHVKNE9xRUIteVhFMmpKUjZJMFBDMHNB?oc=5"
+      },
+      {
+       "outlet": "NBC Sports",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM1NZLTNsM05RUzFtZVo1azk1d1MxYVF0aS0wemUweVBFQ0E5dk1qaTZtNnBrcF9fUGpEbUZjTkFOOVlIQXpWOGZjMTFkWDZhZHpINmU5aWR5T2RuYmk2RkxmYU0zc1pzXy1zZ2NEYzRYZ3pQbFp0TTNQRzhIajZtZDFoSlZoaXlOZkViQWhpSS1ET1piZTZCR201QXFud0FzTVFIcmhTWW9YbTBxZ1FybzRSanEzLV9OZ3kxdlR4Mi1ZMTA?oc=5"
+      },
+      {
+       "outlet": "News12 | Bronx",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdfdGNmeXIzZE5WZlpUdWR5UERDR3BuVjBKXzQ1azVXUE9aTEVrQlliTVJEa1p2VkhsSkZsdzQ4UEY1VHB3YXgxcUV2Q3lrcFlyOWJndDZDU1pZZ0JZVUFmbnVZRWZrVHN0TGxHekRZVWRaSVF4YWlwNkZIVHRmTlV5bkV2UG5mR0lHQmNtRUJRNjVWeDZyeWhVVEk?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-05T20:11-05:00"
+    },
     {
      "id": "e48fbce81ba6",
      "title": "New Jersey Devils @ Pittsburgh Penguins: Live game updates, stats, play-by-play",
