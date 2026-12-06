@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-06",
  "generated": "2026-12-06T06:41-05:00",
- "updated": "2026-12-06T14:57-05:00",
+ "updated": "2026-12-06T16:52-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "908fb4f483a7",
+     "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+     "desc": "",
+     "time": "2026-12-06T20:46:57+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEN3bzFlUWRXTVlDeXNTblV3TnJXcFBzNjdUeFdaaHNGTUtnWnRueHUzc1ZFazMtU3FrTWNrcnZleE50anowTU9SR3JmYzdfdFV4S3BjUWdVVE5zV0lzQVE1UFBZeVZsTnFPTHJPZU15bXhBNlk1WUpoOG1zX0k3NjZWVlFIdw?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFVUanJhR3hJOVFTSVJLTmw2NUxoNDRVcTJXeEFvSWF0Qm9xRWdfUEY5cHhqTVMyOEpTLUFRWW5JMm9KeW1TcnRSdHlQM2QtVldEdURUX09wMldtVXRubTFGTnFSWGZJREV1QXFKaFNtcElFcHY2bExQM3RQMDBBdTJqVjZMVERDZkEzM2tXVE1PYzdSbG5tNA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T16:52-05:00"
+    },
     {
      "id": "f73ea0b01cb9",
      "title": "Capsized diesel tanker towed to mainland Spain for fuel extraction",
@@ -296,6 +319,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "4414f2e02168",
+     "title": "Tornado injures at least 25 people in Arkansas as dangerous storm system pushes across South",
+     "desc": "A radar-confirmed tornado destroyed multiple buildings early Sunday in the city of Siloam Springs, Arkansas, near the state line with Oklahoma.",
+     "time": "2026-12-06T21:17:36+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbkNnNlVZb204dzV1QjVQZ0kxRHpFenRaa0VPdk1aX1RBeWJBVk12VWd0ZWZUb3RhcDBQYVU3SFNaTVQzX0wwZXk5TzVEUVpibGJrLWtpR01scy04TVpQeWpkcDlvazJCMWJNWjJhczM2YnQ3eEVhR2Z0dGVrN01pemZzYw?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T16:52-05:00"
+    },
     {
      "id": "3509251dad7b",
      "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
