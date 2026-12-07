@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-07",
  "generated": "2026-12-07T06:52-05:00",
- "updated": "2026-12-07T12:08-05:00",
+ "updated": "2026-12-07T18:09-05:00",
  "sections": [
   {
    "id": "world",
@@ -273,6 +273,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "adc7428c53f6",
+     "title": "A 17 year old is indicted on murder charges in the Chinese chef's NYC subway beating death",
+     "desc": "A grand jury handed up the indictment Monday in the death of Liang Jie Cai, 42, who was fatally injured in Brooklyn on Nov. 25 after an altercation with three children that began on a subway train and spilled out onto a…",
+     "time": "2026-12-07T22:29:03+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNDBGRHBCQW9rdlZoV0h3OHFQQ1BpeE5mVmNYQ1g2Qk5nWTRWVUJOX2NKOHJSY2xkejh5WVFhaTRxdXUwTFZnSFZ2MU5GbktSNS1oWGh1WXpOZ0huQmF0Mm5IY1ozYmtjQ3ZoSzR5RURweHJ0b2FlM3laQm05Z1lwSkxBRm13M0UzWnNMZXN2UGt1bXZVYnM0ekdlRXUtX3JlMEtJUFg3dWg2ZGdIRGxwOQ?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDNfdlV3OUNmcjkxTWs2MlhHZU1BMk4tWEFPdnZ1NmtlX0VkdEpheVRVd3NDdTJBYW5lQTdmNTBsb0ROWFdMcGZrMW1OcWxvcjNiekpuVXRxcnRoRm5BM3FwczJkaFJHcDNkalVZTnB2VlczTFZnWVNoTXEwVkZEZG1pMzhjZjhSREJpSTYwUGNKV0VuMFZqbnN6MUpzNjZaVHA3Vk5jREFHT05V?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-07T18:09-05:00"
+    },
+    {
+     "id": "f5d043cc8e3c",
+     "title": "Supreme Court weighs whether parents can challenge Washington law intended to help transgender youth",
+     "desc": "The Supreme Court heard arguments on whether parents can sue over a Washington law on transgender teens who run away.",
+     "time": "2026-12-07T17:00:00+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcDRyZnlUZTlnT2pjNWxqTTNLR2lUQ1NNYzlnU0lsZHZNQnFVaE96SWhuS3JwN2lncUVNVFFxTlBmLThQaGNDdDhua0lMNmNtMWNHUW16UkFjVG9aYndsVFdybWdWbXBvVUVKTmNqRGRHRkJ2SUQtX1ZJY08wNXBOTUgwR0dOOTcxMkprYVRldWNEOXB3c1dQSmt6QllEak03b0JMZUg0aXpOYU9LaTVBTjZzR1FYTzZfSVE?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTndZMWEzOTh3UHBNT0VGVVVpUnlyZlkwRDJxcVVyZ3puWHJDbG8zLWc4MlVEUnBMekdHZ0h3Q09vak1iNF9ZbjJ0TzladWxTYXdweHlma21yenhCSk9lR3pfLUVlSm1WWVVfdjlqZ01qSGJBSTd6Wm9iUnh2YnZ3NnlCT19wRWdCNkVzUkRuWmNtYi1pMVh3RmpNRXhHcW1UOGRiVWUxR1BLX1c5YW9nUW9HMXV5RFg4d3V3?oc=5"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/can-parents-sue-over-a-state-law-on-transgender-runaways-the-supreme-court-weighs-in.html"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-07T18:09-05:00"
+    },
     {
      "id": "3ad23111565c",
      "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
