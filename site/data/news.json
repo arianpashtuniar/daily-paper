@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-06",
  "generated": "2026-12-06T06:41-05:00",
- "updated": "2026-12-06T20:13-05:00",
+ "updated": "2026-12-06T22:01-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "255136c1319e",
+     "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
+     "desc": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant…",
+     "time": "2026-12-07T02:37:30+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T22:01-05:00"
+    },
     {
      "id": "9d3d44ed5702",
      "title": "Archaeologists find two royal tombs at Maya sites in Guatemala",
@@ -388,6 +411,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "980f4a6d630d",
+     "title": "Feds agree to buy N.J.’s controversial immigrant detention center for undisclosed price",
+     "desc": "The lawsuit alleged rotten food, contaminated water, inadequate medical care, and violent retaliation by guards.",
+     "time": "2026-12-06T23:28:50+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTk53VkJaMjhLQmZMZjNYSjhnX0VXZzVyOW5BbGFENTdBckJDZ0VRV3gwRE93aXdYSTBrajlENmdsZm1XaWVJeUtsNFAxVXBhWlozaGVmdjZBY3BlclVmRmhuMGVCcU1xdno3RjcxXzRPRUVhMlVfbHFRN0RZOXpHZXFhUUdZQlk0UjZGTW13MTlDM1ZhYWViRG1WaDJsR2FSY0RuZjZPWkJmM2ZIOXV0R0JodWJBZ1pBdGl5SUV30gHSAUFVX3lxTE5ZUWkwUnZjb0JrVHhZOEc1TFhBNnBSTF9qUVhneWIzU2xMN3BZSnFUZS0tVkJPV2RZM09ySnVnejdCQ1BtLU5zcjZKTkRvcWthTHZodUVNNjlzbFlHYnh2Mi1qX0JKckFGZEk0SkphbXN4ZGRGWFhFYWk5ZS1tODUyMnFZNktRV1FNXzFrTDFUNk9nU3ZySTJQMzNKZ3p1WmFZUmdWZmYyeERmRGdQU216NWpaUDZqV2J1SzJ6NXcxWXNjUHNZazAwbWIzOVRvSzd4Zw?oc=5"
+      },
+      {
+       "outlet": "New Jersey Monitor",
+       "url": "https://newjerseymonitor.com/2026/12/01/lawsuit-delaney-hall-conditions/"
+      },
+      {
+       "outlet": "Mother Jones",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnoxY1I5Vkc3eGNUSWcwYnlTbnF0MGJwRW9MaHBCLWxfZ0dydjJUZnRObUFERFI1bDMtWU5pbjZWR2s4NkNTcDBiUC1Za0lRa1NSV3VQLWtaYy1Yd3NFZEVmdHZNc19KNFNHSWdYTms1RmNZT296aU90OHVaMkVvNURDcnNHa3hWdi0xUVFkNE8xZDFVREhmZGtYZEk3X0pjc3hrU2JkdVRYSmNiY3RmbTdkeHBOMUxzS1VnUXFtOVVFTlktVVE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T22:01-05:00"
+    },
     {
      "id": "17235dff0a1f",
      "title": "Ghanaian woman's ordeal shows stakes of US Supreme Court deportation clash",
