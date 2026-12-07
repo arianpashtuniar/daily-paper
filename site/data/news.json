@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-06",
  "generated": "2026-12-06T06:41-05:00",
- "updated": "2026-12-06T18:48-05:00",
+ "updated": "2026-12-06T20:13-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "9d3d44ed5702",
+     "title": "Archaeologists find two royal tombs at Maya sites in Guatemala",
+     "desc": "",
+     "time": "2026-12-06T19:16:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTJpc1JNVHVBaExtd0pXVW1rNzUzUkJnNE4xZzBzcElQUHFLTFJrNWl5ejRxbmd3T05GTE5mTzQ5cHhtSnhnRFdyS2xEQU0walpTUlpGdnhlcXktOXdPQ2JQOVpvOGh4bGdlY1QtOVFvc1hNM0Jldm9FbEVzUHhTQlNnN2N3Z2lGN3B2REtUYXlQcFFXOUhxYXF1VzYxTEZqTURxNQ?oc=5"
+      },
+      {
+       "outlet": "FOX Weather",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblJZbUszamRiVnZ4bXdlQVlrZ042MlFfLXN2ZjdQcEZ1MXRlT3ZqLXZiVTg0X1lHX0JINy1MWUJMbG51SzdRY0wwTnZtNUgyRm9WMXdGZks3R3pheGJzLUhPOVh4eVNzVW5VaGtPU2dSY2lGRmxRa1ZnY3ZGc19FZHZSam53dFJrTHYzOVF30gGTAUFVX3lxTE42cjVOakRIZ05qTnZKRjhzSFVBdGFRczRUVGxyNUpINkFCd2tNUVgwaTAyOGoxNHhLbC1jNVg0V1pJUzlnTG1GcVpWOGFQZ3kwS2VvcGJtUnBOb2dublFfeW5Xb1gzMjUtRnpYa09aZlI5ZHB2S1hJcjNMNFdWZEpzbDg2VTE3dGNTMHNvSzEwZVFBbw?oc=5"
+      },
+      {
+       "outlet": "Live Science",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeHR6T2lwN0Zfd2FZT1ludzBvQkd0VWQ3LV9RX0dlVkpzRngtaWtxVm9qdnBIVEJfRmZwbzEtNkE4VkpXMWNNX1lHVEFYUzBDTms0U1BTdDVmdHlzV0thRXhDX280dE9YRzJrYjZlZmV5RVZJaU8yeGMySmhBNk9xZzNtMUtnajk2N1BQajZfdWNBb0hnS3VQblAwZm9pZ1gxLV9rcG9JZ2tJeHV3amFFRENyYjBVbDlYLThhdDZhVWVCdEl5akFfTGdEb1RiSENCYllqRzduam5kWkJZVkNKNHRObWdpOHY4eXNjUXdudVh3WmZU?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T20:13-05:00"
+    },
+    {
+     "id": "945e54b8f6f0",
+     "title": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say",
+     "desc": "",
+     "time": "2026-12-06T21:07:43+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5"
+      },
+      {
+       "outlet": "The Hindu",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbk1hN0FRell6NF9aNHVUcUwwRWl1ZlY0Yk1ZUEFJYlgwdVpyalJPS1oycmZRQmVaQ0ZUcUo3UXZKSzViUnVmZDRZNkNOQVFpOUFuNEZkbkRFVEpKRktvZVVpUFRGaFlFVE9PcXBQaWNsT3pDTm1EMW9ualp1RmotdzhPM2pPN0s1NjRTeXhRQ2xYX2piYUhBNGllbE1JdzJ1b3p2OU4zU2FjWm10NUl6cTNudnplUHBHWEhpZ3RuT0hvNVlDdVp6anUyeW5kY2vSAdYBQVVfeXFMUFl0OENSVTFramV4Rm5ZY1pxNnlmMjBLSFBrN2VOdkRGeDUyNnloRFlsWlZWejlIWHg4LWhQY191UFE1YlJFUHlEM0I0RHRmdEtWSGVmYnJ4WnZ0Wjc2aVJJckdkX2lSYkVXVDMzMnR3a0pWSlA3ajYwSzkzVFFQRVVjcEVubUk5c1ZUaDFfcXFVTHJSb2VhNl92LVN4ZVJwRXZTZU5ZaWU1TnVMRmJMMi1KNTFoa3RKVXJUNENwUjhWbnNmZDljMktONVhEQm5DMFFtQld2QQ?oc=5"
+      },
+      {
+       "outlet": "NDTV",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM3BFaEV0Um1pYXRuWDk5a1d0ZjBvdlhKSXlQSl9oYWVwMlhvVjlyRmNuQnRFSXhGeklOSWo5d2VEYmp1SkRIa2ljYXBxeFhhU2QwUlg5WWh1QXROQVhmNlZFRFFDM0lQNWtxMEdKaW95N0dlTFZrRjRtZEJLbXl2X0RaNG1lU2hKZm91R192ajhsNGh6Ry1QbHkybjFleEhiX2JsR1pHOXgtN25pSk9adXZfcWNrekFlT28yU0dTTVFqeDVJallV0gHPAUFVX3lxTE15c2tOdlRHeVFVbXE1Qk5JUnNTbnhmNEhsQ1BqS3JZMFp2MFlLT09lcjZ6UGI0SUo4RlZUNS0tdEJpUU9ZMkM5Mjk3NXhqcllQNEFRNExQcjN5amZGMEN5bjg5dVZ3RXZHMXU5OENpTm45SDRMV05vR3o0ZTl0THk5MlFnbGFkRzhXYXMxOC1WQmVKNWw0UlY3TTI4Z0c1WGJqRS1UMHpLU0k5cmd6U2JBbEtsa1RGVjdEX2NMYTV0N21GTUd5cm9heGJGMVZTWQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-06T20:13-05:00"
+    },
     {
      "id": "f670785a0ece",
      "title": "Israeli opposition leader races to meet deadline to replace Netanyahu, and other Mideast news",
