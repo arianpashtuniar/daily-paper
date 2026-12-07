@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-07",
  "generated": "2026-12-07T06:52-05:00",
- "updated": "2026-12-07T10:09-05:00",
+ "updated": "2026-12-07T12:08-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "c1e991083772",
+     "title": "Man sentenced in Germany to 9½ years for murder and online abuse in US teen suicide case",
+     "desc": "",
+     "time": "2026-12-07T14:25:03+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMi1LTkJISnduWG9Ea2htbnVWaDNrcWViX1ZtRG9jTU43aDRoeDF0LUVnS1BnRml3SjZSMFU2eVJIbUxSU29qd1lIaHpBMEk4WmpWU0RQNU4zaWtHTXlOYU84dWF2em5tMnZXQWVQSWtuZU16MjJHLURaa0ZFV0UwOVV3bXFqLVZmcTBwamZ3LVJuNjhVazBGUVRDbTJjYVQ4?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMURwOU9fU0I0TTQ5QmdNS1NJTnNSZ3dtdmNBMFZPMzRocno5ZlUtTWtlM1o5UU54MUctMmpwX0l5WVF4U3c5Yzl3MmFWR01RS2FIZ0x5d0tJaFp5NHp4bGd4TWtKTWdoQ3ZJSXFZQ09BVTdDaVVRTkxqZ3JPTEowcDlvVzJwaXRqTnpDYnk0b21zTnIw?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTXZuZHBBSXRvek1GbW1qdllLYVBwalNMZVBGSjBFNFBsOUd5NnktLVRidDVFbGx4RGlkUWdPakc3VUk4dGcxckk1TVQ0Q1o1bWZ0Y2J6VXp6ZkQ2TGhSUTQ3NmtTUnNuN2FVUFprd1NQeEl6SVdoLVM5U3dwV0ZNdER3MlZieV9GWDhYc0szVEZTTlo0ZkpEaFViTWp1bEN2R016SkgzLWkxaWwzNFZ2NdIBtgFBVV95cUxNcXVvVk4zWVYtWmU5RkZ4cnVGbTJDVVluS2RQWTVPLTR4MHZuNk85NFB0dHJKOFdxY0VBdUZ0VTlHTVhsc1V5Wnp1ZzNXSE5Jb2JpQ1hMRkh5U2lKTU4zQ3FDa0JZcFY2TFZ4Y2JEanAtbnY5OWsxcDdtZDRwMzFuaTFEdDN5NFp2Wmk3ZTNMSDRERHZpdHJORE5tRW1wLThCeGtYZVk5Rm5GblNtSHBQdVF6MHdtdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-07T12:08-05:00"
+    },
     {
      "id": "d231621c267a",
      "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "3ad23111565c",
+     "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+     "desc": "",
+     "time": "2026-12-07T14:50:50+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEdIWHhxTENyaGFvcXQySWtBdEtXRUdVNER2ZzI3UXc0YWZNSHdyT0p2MDlrNmxLRFNfT0wtcmhZV3pOVWVsRFpGRUtLeW9DV3EtRWJQaWVvWG83anhCSHdfV0FZRXZTdDFPOU5IT0dQdlZVTWhFZ2lzelBwcDhMWHhYc2xmMS1ja1d4bzNnd0tGYzg?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxhMDAwZDNlZ3JsOG9QMHl4TG5UVnpGdU8tSHNCSGxzU0VBYU1GX1NYWjh5REQ0MnZIRGZ5SDhXbzBhOFkxTXUtMW5qcHBzdEFPZjFHdEFSMHZSLVBIQnpKT3V0SXlzMW1pV0RvOWh1SWlQVkhIUGo2NURGYUJVdmZxa2ptV1pYandRRWcyVVpJeHU1SERKWktpeWJaNWdOeHBOQVhlbnJSRXY1YnY0eWVLS3E3RXFE?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIeVJUT3dYaXdjWWpPLWo1MFlVd09rVnF5WDEzX294VUFUSm9nUlNEWndPdUNvM2tMeTgwVjlqZjlaNTdmR3p4N3EyRzlTY1ZENk9Ld21pUlJsaUxGUUdhVDJKdktOamdBd0NLbUtVOA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-07T12:08-05:00"
+    },
     {
      "id": "15936eb7b956",
      "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
