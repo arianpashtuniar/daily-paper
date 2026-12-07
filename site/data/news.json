@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-07",
  "generated": "2026-12-07T06:52-05:00",
- "updated": "2026-12-07T08:23-05:00",
+ "updated": "2026-12-07T10:09-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "d231621c267a",
+     "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
+     "desc": "",
+     "time": "2026-12-07T14:52:40+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlNvS1VyRGN6Ylh4LUdHNjhLOEJPV2VCc3NuQVNyRDFSZ2NpMFktMVJ4S1p4Vk1wRmRiQlpENmJIQXA5Ukc5c0cyTThpSzhzRTR1bGxTUmxQaXVLVDlxTS12cjMxbVNzOFBTSW1lM0NiSFg4ajFPOUU3dkdqSHR4VGJWOWs0ZzB6NjE2V2xyU3dCUDE0bXk0M2xDS2ozY19SSng5eTZxUG1YeFlPV3pmcjktemhuemF4QS1na1RaWXc4OVJTZ09tN1ZzcXdwVEd0?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0tzX3Z2LVdiR3R5TzZJdEstV1BpRjA3SFcxZEtMNUVEb29na1gyLUU5RlQxeFdkYlNNNVhfREVJT2dvRnp3LTk1VC1hRnE1eGtWSm5FS0RNNy1nczRjYmtCX05kRzJTQjI4aVcySDllZTJwOTdCeUxlLUhhTUNScDBTWS1EYjAzaGdRR0NfWlFMNmxQcmZsRlkwS3F4TGxpRUd0U055TWo0TlROWVI00gG0AUFVX3lxTE9ySXZ2YjBtRzF6ZHJiMWVHdHE4WW1KbzFiLUViVGRaNHR4aHdsSE83bThEVHV1c1N6X2FfN2Z5QW03cmNyR3dwbU1ITDd6d01fRlUxZFh6TXFGUm1ncEk1WEk4Y1V4VzEwYWR5Nkc5TmNzMjc5VERMTWJDZjFTQVBsUHNHaHU3dU1uN012RFdjVG80aUJtLUNmclNRUkhaMTlwaWtMREVGbXNNeXhxUFFibnY4NQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-07T10:09-05:00"
+    },
     {
      "id": "08d213645b78",
      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "15936eb7b956",
+     "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
+     "desc": "",
+     "time": "2026-12-07T11:01:48+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5"
+      },
+      {
+       "outlet": "The Independent",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdFBvSjl1aU4tYVFVbkNRNDVfY2Z5aWFnUHNBTy10NWFONVRPcEFiNF9tZkQxZVZaX0ZzSURUWDBreHhjc2R0QUxSTUktVmc5WUd5OFdhX3l3Y05xNG9yZENXOEd3R2pzU3hmWHpMSXg5VnBZaFlnemcxdGlVQXJYV21uRXFMdnpQbzVJUG5tckFwelFSY1RiWEh1djZpSmE0MngtcTlMbmx0QjJnRzZpNEFMZ0M?oc=5"
+      },
+      {
+       "outlet": "HuffPost",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVjY3UHAxMTVxWU9NRmd2N3k4Y3pzd0MxSWpWbUludWhaaUhFX1FYTng1eER4aVlyS09YbjdxODVDaXRBeWNTMHZLOHozREpGVkRfMVlxQ21qa2ZONnZFX1NTNTl2ZzFzdlQ3cGdrckZjZ3lxYkh3U1hxQnFpaDVrM0JVUUwzdlI5NzVoa2w1bkZsUTNLVFRpUDNFRXkyd0pad3p0SFZFZEh3SGtJZzZPOQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-07T10:09-05:00"
+    },
     {
      "id": "b6872c7a28e1",
      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
