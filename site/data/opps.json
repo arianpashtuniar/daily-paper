@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-06",
- "generated": "2026-12-06T06:42-05:00",
+ "edition": "2026-12-07",
+ "generated": "2026-12-07T06:53-05:00",
  "sections": [
   {
    "id": "programs",
@@ -22,6 +22,21 @@
      "new_week": true
     },
     {
+     "id": "a850e6eca513",
+     "title": "Education Through Music Partners with Liberty National Foundation to Debut Music Programs in New Jersey for First Time",
+     "desc": "",
+     "time": "2026-12-03T10:48:06+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "The Tennessean",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaFBXQnE5Z3NwaVNVSGs1S2d3R0V2N19SRmNHNEVzNjMxVjNha2I4YVNZQUphM3ZwZXRpQWNWbG5RVmJqYlVBbEdESGdMeFBxdGFDYUpseGZjbW9mNmlaNXpxYU1yYWp2aWV2Q3pELUFRN3B4WVdxS1FSTFBzX09SWVJSQ2hFVTlTUEhaYm95a3NRbENfUHl1UE5KQUt2MmZHVjVFVm12cjc2WFpxVFdyckNCU1RzWG9jdHdULVNoQU5JTm1oSTZaZGpNVTJJUlJfQ0RyOUhnSThBbGU5RFNaOXdua1RBQWRqelhMdGM3Q21pZ3JVRk1OTk9Na2lhUDJWWVgw?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
      "id": "dcc71cf2490c",
      "title": "U. School of Nursing, Sherrill administration launches community midwifery pilot program",
      "desc": "",
@@ -31,6 +46,21 @@
       {
        "outlet": "The Daily Targum",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUE1MRDZXSlYtNktPUHRCdk56d2FoYVRfNkRyMGV3QkdGcU0tSVdoRC1PdDhoNjJ2RGpMR2JjajFoY0xKOXhYd1U2dG5oQmgxUDVnRW9CTGx2dkNNdzZ0OE1ZckJ1OG9JSzllVnZGai11TjFGMnVYa2pzTlpSV0FuTG42REozTllSYW1QMnJtME9OM2pKTVdZTjB6MDhUMnBfNDRTNG5RVjBMRWVqRjdmeExSZnJNclpYSE9WSGx5YkFYYjVlMkEyRFhB?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "707e60fbdccb",
+     "title": "Paterson to Give Away 500 Free Holiday Gift Boxes for Dogs and Cats",
+     "desc": "",
+     "time": "2026-11-30T18:59:50+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVTJtMGNZZlpITmF3cERTb1M4bGRoN0RTQUZBRU9fSm1QYWFWanhfaUdEWXJGeWR6Um5mbG1SeURvMTAtY1BabUNrLUpvaU42T0k3RGJSdDhSaEstQUFvLTV4N0QtOUpSdlF3bVZLbjRfQTllVU1oZ2d2TjFuUWx3Q2Q3M09NTTdjdXhYOXhnUDFqZFN5VEpnaXpYTElxYmtLMEV3X0c3bDJReVpzQUJ3d0lBSDZsTnZyckhuM0dnMUE0QThxN3lWQzJtRHpwbjJqQWc?oc=5"
       }
      ],
      "deadline": null,
@@ -50,21 +80,6 @@
      ],
      "deadline": null,
      "new_week": true
-    },
-    {
-     "id": "980fde8c4b23",
-     "title": "Via Launches Two New Services and Expands a Third Service in New Jersey",
-     "desc": "",
-     "time": "2026-11-26T07:01:02+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Future Transport-News",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWF4YVRpMVg5OXFJN1hyVWFUWVhuN08zamVOOVBHOGFsSXYyR2ZOc3dyZEFrQVBaeEp2YVBJM2oycHZWcXUzdnR4WkNsU2dSbkRickZ5ZFN5amMwaWUwNFhFaWU2VEpQQnBWNHB6TmxxR0pZU2dCZnF5MVU0MUpvUS1XYW1sam51Z1dBZ1E2NjhPVWRmX09wV0lTcVhkTDNPc2JiOENFWTA?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
     },
     {
      "id": "38ee41300eb4",
@@ -165,6 +180,21 @@
    "title": "Local events & networking",
    "items": [
     {
+     "id": "b80f0e5b91e1",
+     "title": "Paterson Raises Syrian Flag as Community Celebrates Heritage, Looks Toward Syria’s Future",
+     "desc": "",
+     "time": "2026-12-06T15:41:01+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOalNDeEZDWWJWSHZ0ZmFRTHVJMzNpa2dINGY0TF9xREdXTC1IYnhUMG9zVXMxZlR4dk9TVG5JcmNfQzFtZW0yVldXMm9xSXhHeUVQeHlJcS1Scml0amthMUNBbzRVdzB6R21MLWNQbndnVi1GcjV0OXc5QTlFRVM4RmRNX05Gb1U2SFlVY05pUVo3b0JwbXV3bDJlQXlWRjRCQWdtUmt2RFV6VURxem44dXN6V1czLW8teS1GZDViVm5CbnZndFJ2RUdXRlhQRk9UelhJdjR0UHVBbHhUNUg4TTZ1LXdkY0hMdVlPVlZEV3l0aGxDenV0dmtMR2ZHUQ?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
      "id": "986086f72eb6",
      "title": "Christmas Officially Begins in Wayne with the Annual Town Tree Lighting Celebration",
      "desc": "",
@@ -219,21 +249,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVkVhN2RXRllyQl9GSUhEbFVkVFdqQnB2V0ZrZWRfVjlwNHRudEktTmpsYk9UeERhSHZENThza0pHdUl1X1hjNHJ6dWlmbzRfSEM4UzdWcEdSdExVMzNCbTVwUnZKSDhidjFvcDRIQlFXY0pkdFV4RC1vWFJ1ZGNPVlpyelpyMnA4T1YxQmM3eXRNTHphX0o3bTg5di1rbkkySWxuRVBrWFZzVXN2MklHNkRVVHRnMTZOWVA4TDlIbDAxQlVxQ3dDa1ZzMm9RaGhRN1JTOEVGck12RWxyOFRONVhlUzM?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "83947247ec13",
-     "title": "19 Pictures that Prove Paterson is in the Holiday Spirit",
-     "desc": "",
-     "time": "2026-11-29T12:02:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT01Dc3MzSDhZSHVnUHpnNnNORUwweW1sYWFrR1VXLXpiNkRiUnNKaENQdnE1ellfdS1Vb0t0dnNoX1FtRW5IRTUySkJFMS1xQXN3dlhiRGZfd2dyV0FXbGF0MjlCOTI1eE1BNDJQZHVtZTN6YUQ0YVdsNlhCd1VrdDlqTGpsNENOdDlGS2VKLTZ3V09KMlBaTmhqeDltelJCUW5VVWxzV0pYeW1fYnE3QjdOZjc5ckRoZERRankwQzdndGhPOHpHYkZCU3J1SjNMRXp3?oc=5"
       }
      ],
      "deadline": null,
