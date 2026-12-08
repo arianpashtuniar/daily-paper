@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-07",
  "generated": "2026-12-07T06:52-05:00",
- "updated": "2026-12-07T18:09-05:00",
+ "updated": "2026-12-07T20:18-05:00",
  "sections": [
   {
    "id": "world",
@@ -273,6 +273,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "ba4d7ea6ff7d",
+     "title": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case",
+     "desc": "Jurors have heard opening statements in the hate crimes trial of a man who is already serving a life prison sentence for killing 10 Black people at a western New York grocery store in 2022.",
+     "time": "2026-12-07T23:14:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhKN05xVXZvSHhFRUdJOHBSd0I5MW92cGdOU09YZUliMnk2cUphVGZld3VJRXRjdDF1eEVneFNxRFp0azNadGoyUWhVX3hhZ0s3WThndnljbVliR0VpdWt6X3ZNOTRPY3dWTTRXVjg0bDI5NEVyQktDWnZ2NWdPMDRvTjZ1WFNCMzUxQ1UxWUUweEp3eXZDSUhLV1doamVXU1VhMFlHeE9sUnQ1R1Fr?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/new-york-gunman-showed-no-mercy-in-killing-10-black-people-prosecutor-says-in-death-penalty-case"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUU4eG9fTDNVNzNxUnVLUzNpcmhjVFZTeV93NXZkUFVlYVRlRXpUMDVrZkVzdWFsLXJKZVByeGN1N1VlZnc4c3JyQUc0ams5UGhNenVBUlF5NWVVcjRoUURnZWpBMVo0OFFfakd2dm9RdUtiVmdxMHNpQmxaWEpiOQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-07T20:18-05:00"
+    },
+    {
+     "id": "95ea3162fa69",
+     "title": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
+     "desc": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+     "time": "2026-12-08T01:14:53+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVTIyQUJ5R21QUG1MVHZJbDVaNTBfNm9NbGxzSF9UTWdrNThFZHp1aUhKM3g5cHM1R0hSUHNHTFc3ejBzTF8wc19ZSV84bHNsd0pzZzRRMHNSbUtzYlRpdFIwci01dGxldTV3UEJnSGhCYmg2aXptTUY2TjIyQzQ2bTNnWXFMODN4Q0VwWmJMNU81cXNMcFAtSTJha19JS1k?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdm9FalFnNUhOVjc0RnZuWW81WTN2WlN6TWRZV3FfSUlmNmZtMlVkbWVmVG9IbDRhYzZGUE4zSkRPVlRRX2FEcXUweDVqOFhPQmNVT3ptd2Zzc1dvcnUtWFMwalhFMnVhWFNxbHdXZzlJU1l2M210ZFdTbmlWNS0yTXV2Q0k0bDZlbU1KSDRJNHdCYjV0NklNN3hObEREUXlOSnJKMko2ZHRQazBPbHZCdWo4OHkxdm50eURfZzdnQUdvUQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-07T20:18-05:00"
+    },
     {
      "id": "adc7428c53f6",
      "title": "A 17 year old is indicted on murder charges in the Chinese chef's NYC subway beating death",
