@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-08",
  "generated": "2026-12-08T06:52-05:00",
- "updated": "2026-12-08T12:15-05:00",
+ "updated": "2026-12-08T14:03-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "b3f6b8d37cdd",
+     "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300', dies at 69",
+     "desc": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+     "time": "2026-12-08T18:59:09+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnduN0tpNVEyTC1Yck9KX2dteHJWbFJiWEU2SXNCeHBoOUVaSU1FV2pmbmw2X2RoODZ3NnA3OWZvNmp6TEVxeHpfYlVwMHRucC1fUkx2NHV4Sjl1eTZWazQzZ0g4SkEwTk9rN3YtaFk2UllXYk02YlF3OG9FT191ZGtxcmdiRzZtcmtaeHFhQTZiREZheVNETmItYWJaUQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T14:03-05:00"
+    },
+    {
+     "id": "c2f03b85e8aa",
+     "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+     "desc": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+     "time": "2026-12-08T18:58:15+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T14:03-05:00"
+    },
     {
      "id": "aebbb13cfbaf",
      "title": "Lawyer urges Belgian fugitive to surrender after she escaped jail in daughter's clothes",
