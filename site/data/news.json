@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-08",
  "generated": "2026-12-08T06:52-05:00",
- "updated": "2026-12-08T17:00-05:00",
+ "updated": "2026-12-08T18:03-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "71fc73734a56",
+     "title": "Zelenskyy urges pressure on Russia after Trump threatened to cut US aid to Ukraine",
+     "desc": "The Ukrainian government relies on U.S.-made weapons and U.S. intelligence as it fends off Russia's invasion, and has repeatedly pleaded for more Patriot air defense interceptors, a vital U.S. munition needed to stop…",
+     "time": "2026-12-08T21:54:38+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbTBEbVVxR2htLXN4UkJqaWQ0Vy1CWGtma08wN0J0SEl2WjBlc0VDcWdGY2tyTzhDelNET3JDcUdPQkVOT3ZJNURHOF9IYkVLNF82a3dnSmhBMGZ4enl0c2dOOEs0czlGVGV3ZjIxbGVsNXNxdGFKM0IyMXExSHVZaG9tMXZLQmJ2M1N4QXpRRHAzTFJ0emRDN1pQSmxOczRCNnJ4dmU3MkVWSjZmb29pUWZHbEdNUUo1T05RREtsUmt3alU?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlBBdHZwdUZUZXJjaW5JSHJ3Slg2cW9hbzBMT3JyMDM0UjBSd2thR2l4VWhoSGl3NVFpU2N0NDBlOElFR0hNUUVGd2lVeDhuc3laVkkwSzV1Nl9uRkFGbG83UVZxVXRsUjhlZ3F6QktWdFM4MU5CMXJSSlFOWndLSkQwejJOSGhqeFhfaXhfS3I?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T18:03-05:00"
+    },
     {
      "id": "196dde868ab6",
      "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
@@ -296,6 +319,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "e68b0c48bee9",
+     "title": "A Kenyan court nullifies a $2.5B ‘America First’ health deal",
+     "desc": "",
+     "time": "2026-12-08T19:03:40+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFg3aHRnN25KMG4zemNpYklNTTJHY2xESUlFay1Obk9wbHZHVlg4UnlPbmliRUtZUGZTTk1lMFNSb1E3bERxaWk2bTlzV0pCY3ZYaFRKa25NYlNCeHRpZzdIclNXRDVhNHBlYm5jMm1lSGsza0FybkN6dEhTVTVtaDRyZlFrTXVqejEyU0N5dDBhTThTMEFhV3pCVVg0N08tRGc?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX3dmNUJ3U3VVc3BQTGZ6OVhfSlNQcWpSLXg3YUJocEQ1OVJYMHBUNEpwTXdaem1JV0NwWllPQ3pHY0toWmd2NU5KNUNmZzZQYWN1alZmNlpXNlJwbmNoNlhVRzhySzhhT1ltQUFkQjhzZGdDYXAxR3FQTkI5VWpqbEVhQ0gxU2duZ3dkd3RxREtKSGJuX2toZWJ1eGxFSHctUUM4dlVUR2NYb2NVUEc4cmFmLTh4dUpNaW9HOFdkb1ZLQmtrdE8zTHBLYWxxUng3Q3VNdGJxRkRIZms?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3g0ZUVtWHQyMDdhUUJtSzltVFhKd2lHTTN5dXNUY083eVRQcDU3WS15eDNIdmJKSXZHSEsxOFh6RUtaS3lEQkppSW1TSHIyOXhaSmxWUEFsMFFMdlVBNG04NGwyRm84LWM2STF4ZVFPcTUzV2EzVEw0OVlSX3dUU3VFLUtmeWtVeG5qRUtyOWJXcFF3MlNySkI3RmVqZmY3b1RycFZlTmtzZjN5UXUwN29hU1U0QQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T18:03-05:00"
+    },
     {
      "id": "666a734f41b2",
      "title": "Laurel Lee picked as the next top Republican on House Judiciary Committee",
