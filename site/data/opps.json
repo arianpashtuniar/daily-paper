@@ -1,11 +1,26 @@
 {
- "edition": "2026-12-07",
- "generated": "2026-12-07T06:53-05:00",
+ "edition": "2026-12-08",
+ "generated": "2026-12-08T06:53-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
+    {
+     "id": "b93b9e0d0d04",
+     "title": "Paterson School Board Member Calls for Greater Transparency Over $1.14 Million in Unused Special Education Funding",
+     "desc": "",
+     "time": "2026-12-07T12:17:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPMURUaExVbjZWcjlPVjQ5Snp1RmdaQUxOZGlzODl1LVduNFVuOHJLMGR0VGt2SFQ5dl8xUzY0VzdQOVJMN2dzeUR2Rk1lMm9Hdl9JVWZ0UlM2a1JONFVGTW5iOHFFTHgtVnRqOUpVQ3Mtd2tLdm50dGZGZXNmNlJyTWRNc0pMazdkNGtzNE5IVExJV1NmaFNxLUpPMTlSWHpfMGhtdVR6U2NqOUxRVFY3WnBpd3pxWTQ4dWtNVVBBcUdQN0hvOVBtZF9ucms5Uy0zSHBhaVRfckZuTmFGWWU4OENGazZITXFJZ0owTXZ3RUhIRjFWdnc2WURZMERoY0VJM3NDMjVxVWItNjl1?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "39fd51063102",
      "title": "Passaic Home Energy Assistance | County Calendar",
@@ -16,36 +31,6 @@
       {
        "outlet": "Passaic County, NJ",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3lhNGFORkFWd3ROR0NuU2UyTkhpZFh3ODl4RDNlYk1VdlV1OUFuQlFuRmxKcDhaSmlHaFpvTkc0cDR6SUItSWRMU1o4ejI3bDZXeEFGM0Y2eDQ1UjJvMGxiWlBKaGV6TUk1cm16RmNpbDQ5RFVrSGtjMnhaUWJGSFJDWjFHRFpZRURSSGVLLTg?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "a850e6eca513",
-     "title": "Education Through Music Partners with Liberty National Foundation to Debut Music Programs in New Jersey for First Time",
-     "desc": "",
-     "time": "2026-12-03T10:48:06+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "The Tennessean",
-       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaFBXQnE5Z3NwaVNVSGs1S2d3R0V2N19SRmNHNEVzNjMxVjNha2I4YVNZQUphM3ZwZXRpQWNWbG5RVmJqYlVBbEdESGdMeFBxdGFDYUpseGZjbW9mNmlaNXpxYU1yYWp2aWV2Q3pELUFRN3B4WVdxS1FSTFBzX09SWVJSQ2hFVTlTUEhaYm95a3NRbENfUHl1UE5KQUt2MmZHVjVFVm12cjc2WFpxVFdyckNCU1RzWG9jdHdULVNoQU5JTm1oSTZaZGpNVTJJUlJfQ0RyOUhnSThBbGU5RFNaOXdua1RBQWRqelhMdGM3Q21pZ3JVRk1OTk9Na2lhUDJWWVgw?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "dcc71cf2490c",
-     "title": "U. School of Nursing, Sherrill administration launches community midwifery pilot program",
-     "desc": "",
-     "time": "2026-12-03T06:37:51+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "The Daily Targum",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUE1MRDZXSlYtNktPUHRCdk56d2FoYVRfNkRyMGV3QkdGcU0tSVdoRC1PdDhoNjJ2RGpMR2JjajFoY0xKOXhYd1U2dG5oQmgxUDVnRW9CTGx2dkNNdzZ0OE1ZckJ1OG9JSzllVnZGai11TjFGMnVYa2pzTlpSV0FuTG42REozTllSYW1QMnJtME9OM2pKTVdZTjB6MDhUMnBfNDRTNG5RVjBMRWVqRjdmeExSZnJNclpYSE9WSGx5YkFYYjVlMkEyRFhB?oc=5"
       }
      ],
      "deadline": null,
@@ -64,22 +49,7 @@
       }
      ],
      "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "38c29462cba5",
-     "title": "New Jersey Launches Holiday Film Trail for Families",
-     "desc": "",
-     "time": "2026-11-30T11:00:19+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Wisevoter",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLVZxSWVsRHlaOENpRFN1N2JoYUUzMzBGd0hadmVmRzVsNWttajY2My1COXhHNXJwWGJLcVFuXzVCQlZOQVVHbEJCMVJON2hiM3RodXR6cUpjM0d1VktGMDR3eGFkWDZCQzhyS2Z2MG5ldGxhM2ZObkN4UzR0Y1R3XzVtVUQtNm1GMUg0?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
+     "new_week": false
     },
     {
      "id": "38ee41300eb4",
@@ -131,21 +101,6 @@
      ],
      "deadline": null,
      "new_week": false
-    },
-    {
-     "id": "431faf052dde",
-     "title": "Rutgers study reports employment and earnings gains for apprentices in nontraditional areas in N.J.",
-     "desc": "",
-     "time": "2026-11-17T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "ROI-NJ",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPajczVVdXSFNJWWV2Y1o2WEh6MlB0T0g0bHMtNXpoQ2FUZzJSTUFKWExCa1g5SGpKd1FST1FXX2UxVW9XT3ZfSDhDYUljVUFQbWo4cnRhUHdUU043b3Fjc0d0bnNHQXdqS2V4TmdlR0ZJRnI3S1VmTGotNlJfcER5R0pnR1lna2RfSVBlaGVRcTlFa3IwOWJUdjlxMFZLZ3JIS1g5d2FEWmlkRlYwOWdWSWtoM3JkYTVaRDJEQ0NNTmJ2UmtHcTcwLWlyNjQ4eWY2SF8yZHBQT3JLRU0?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
     }
    ]
   },
@@ -166,7 +121,7 @@
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     }
    ]
   },
@@ -240,15 +195,15 @@
      "new_week": true
     },
     {
-     "id": "e8138e9e3222",
-     "title": "Woodland Park Invites Residents to Enter Annual Holiday Decorating Contest",
+     "id": "4daa32eba9d9",
+     "title": "Woodland Park Welcomes Holiday Season With Holiday Market, Annual Christmas Tree Lighting",
      "desc": "",
-     "time": "2026-12-02T14:46:00+00:00",
+     "time": "2026-12-01T15:42:33+00:00",
      "outlets": 1,
      "links": [
       {
        "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVkVhN2RXRllyQl9GSUhEbFVkVFdqQnB2V0ZrZWRfVjlwNHRudEktTmpsYk9UeERhSHZENThza0pHdUl1X1hjNHJ6dWlmbzRfSEM4UzdWcEdSdExVMzNCbTVwUnZKSDhidjFvcDRIQlFXY0pkdFV4RC1vWFJ1ZGNPVlpyelpyMnA4T1YxQmM3eXRNTHphX0o3bTg5di1rbkkySWxuRVBrWFZzVXN2MklHNkRVVHRnMTZOWVA4TDlIbDAxQlVxQ3dDa1ZzMm9RaGhRN1JTOEVGck12RWxyOFRONVhlUzM?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVjhxU1dtYjhRb2RmVVNpbk5uM09pTmJ4M09ZVkRidkJUTmZsbWNXdlhIQzFreDVvNVk2aERnT1VSYjlwdHluS0VKU3E0aTMwN2pwZWtOZXM5a1ZOUGczZHB5VHNNeHlrbk8wUmFoZmxmMFhUblU0b08xWTY4dVh6cV9ERnJfV3ZTWXBaWE56RUk3TDFhbHJpMnItdUJERzBacDVQWENSTEJfczJtZHJVN1J4dXdFY0YyaG1tMmlRcWJSZnBVdXNXX095OTN6RVRkOXItRGN2V2w3ZUNzeHhmOWg2V3lBLWNvSzIwaHVESHlwT1lBQk9Z?oc=5"
       }
      ],
      "deadline": null,

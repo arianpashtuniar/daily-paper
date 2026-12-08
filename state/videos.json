@@ -26718,6 +26718,56 @@
    "p": "2026-12-05T15:28:29+00:00",
    "x": "How old are you on each planet?",
    "d": 84
+  },
+  "2_He_lBGw8w": {
+   "t": "Want to become a better leader? #Microsoft #CEO Satya Nadella says this is key. #leadership #career",
+   "c": "Insider Business",
+   "p": "2026-12-07T22:58:58+00:00",
+   "x": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and the economy.",
+   "d": 102
+  },
+  "IgbaMOBZsRs": {
+   "t": "What happens when you let #robots clean your apartment? #AI #tech #innovation #robotics",
+   "c": "Insider Business",
+   "p": "2026-12-07T21:08:59+00:00",
+   "x": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and the economy.",
+   "d": 125
+  },
+  "XxTvJbD2w8Y": {
+   "t": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above",
+   "c": "Insider Business",
+   "p": "2026-12-07T17:51:40+00:00",
+   "x": "We visited Meta's Hyperion data center in Louisiana, likely to become one of the world's largest AI server farms.",
+   "d": null,
+   "s": false
+  },
+  "YOWR0x16_Co": {
+   "t": "Are Old Navy #prices different online and in stores? We put them to the test #dynamicpricing",
+   "c": "Insider Business",
+   "p": "2026-12-07T16:00:37+00:00",
+   "x": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and the economy.",
+   "d": 143
+  },
+  "_opk2rZzUEg": {
+   "t": "The Flaw in This Nuclear Fusion Breakthrough",
+   "c": "Real Engineering",
+   "p": "2026-12-07T18:39:56+00:00",
+   "x": "",
+   "d": 62
+  },
+  "y1Wg-UhBo1s": {
+   "t": "The Search For MH370 is BACK ON!",
+   "c": "Mentour Pilot",
+   "p": "2026-12-07T21:21:52+00:00",
+   "x": "----------------------------------------------------- If you want to support the work I do on the channel, join my Patreon crew and get awesome perks and help me move the channel…",
+   "d": 164
+  },
+  "A_5xGnBny0k": {
+   "t": "Stealth is so much weirder than I thought...",
+   "c": "Veritasium",
+   "p": "2026-12-07T16:43:48+00:00",
+   "x": "Can you hide 20 tonnes of flying metal from radar?",
+   "d": 2248
   }
  },
  "shown": {
@@ -26768,7 +26818,19 @@
   "-UesSKZ6ZeA": "2026-12-07",
   "th9XwRihDGg": "2026-12-07",
   "wplX6t4S7p4": "2026-12-07",
-  "Vna0hkq7U1g": "2026-12-07"
+  "Vna0hkq7U1g": "2026-12-07",
+  "XxTvJbD2w8Y": "2026-12-08",
+  "A_5xGnBny0k": "2026-12-08",
+  "A5D7xIjeAmY": "2026-12-08",
+  "2qanMpnYsjk": "2026-12-08",
+  "1BU5hqbU1z4": "2026-12-08",
+  "c6wuh0NRG1s": "2026-12-08",
+  "u4RMsjieSI4": "2026-12-08",
+  "Wic2Ychvpdg": "2026-12-08",
+  "flmkQZvN_g8": "2026-12-08",
+  "vgA0CE7XP2k": "2026-12-08",
+  "A0D-A8MK4nU": "2026-12-08",
+  "S4L_0CDsd1I": "2026-12-08"
  },
  "articles_shown": {
   "https://www.atlasobscura.com/places/crypt-of-st-sophrony": "2026-12-04",
@@ -26782,7 +26844,10 @@
   "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/": "2026-12-06",
   "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters/": "2026-12-07",
   "https://www.atlasobscura.com/places/tantiusques": "2026-12-07",
-  "https://spectrum.ieee.org/robot-sounds": "2026-12-07"
+  "https://spectrum.ieee.org/robot-sounds": "2026-12-07",
+  "https://www.atlasobscura.com/places/pozos-de-garrigos": "2026-12-08",
+  "https://spectrum.ieee.org/2026-ieee-genai-for-good": "2026-12-08",
+  "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/": "2026-12-08"
  },
  "channels": {
   "InsiderBusiness": {},
