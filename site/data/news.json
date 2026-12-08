@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-08",
  "generated": "2026-12-08T06:52-05:00",
- "updated": "2026-12-08T14:03-05:00",
+ "updated": "2026-12-08T17:00-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "196dde868ab6",
+     "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
+     "desc": "",
+     "time": "2026-12-08T18:04:33+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0hVd2tRR0xSaHVzRHpNdVdvLVJpTGNuNXRZZG1hc0JyZTBxR2t1MW1ESGdZcngtYmJPNHAwOTI5QnFIWkxhNmhrSHZldUpoNkZPQ082anZGNW9HaXJZbVMxLVdXbGhkMElwbnBLRzRXREJlV2dBUlNId1NseFp5a2c5M1NSWUxOdGdKV0RFYXBYRVRiNXp4RHRQSlJTdw?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZFJ0cklKUUE3VEp0TEtIUGlCcEY1X0pDd2VnZWhOcjZFOXpSemlrREZzQmluckdxT0lNRFlnYWdpSERsRmVvWVBjZHoxMFdlTHQxRnQtdExPZ2M?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T17:00-05:00"
+    },
     {
      "id": "b3f6b8d37cdd",
      "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300', dies at 69",
@@ -273,6 +296,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "666a734f41b2",
+     "title": "Laurel Lee picked as the next top Republican on House Judiciary Committee",
+     "desc": "",
+     "time": "2026-12-08T19:33:30+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGd3NTdSY0NjN2VPTDlkc3A4cjY5RldWRTBWczFXbW1faExITGh6dWtoVW1ZSVhELTN1WWU0UERfRjdsQmwyN1hfQy04WDQ2M2hVekYwMC1DV1dpeWY1QTdESk50LWpWV1IzS2hjNU1sUE5PUl9IaEtrOXFTblNTN1d1N19LTVVFVURhdlZDVU15M3p5MDlBY2w2aUlFUjg?oc=5"
+      },
+      {
+       "outlet": "The Texas Tribune",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTN6emVQRkVoTEdMWUZIcXQxcE1XMkkwYmJKdUdqdEJodU1ucU0zSWJlZlFNSlUxTVBXeWtsLUp1aVRpUGgzeElfd3NZNWZEdzR0RDBnb2RWelFuQ05adnZ2bjJZbU1lZ1pRUS1lRXI3QzhFOWJaY0ZuQnlKRk1pZWZGUHRkdkRmeE5LMkpmWkc0SlNoYmoxYnRHWFlISGxkNzZuNVZHem5oUXFvRHc5MmJWV29pNFFRUEt5a1NGZ2xxbmNB?oc=5"
+      },
+      {
+       "outlet": "Tampa Bay Times",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR0kydFZFWFB6MnEzaXY5U2FIRUxObXBtQXBhNFVRejRMZDM2NjFXbEYxWWs1MVFLTE5kVmJCUVVPUjdVWEZDdng1Y05DTXNVajRVR0hXMU1sS3JrUloyb3dGT0pHNlQwTkFtelNZQnFZN0VKOXNKaTA4QUYzcUZ3NjlKREZxR29xSS1LLS1pRG92SHNuMUs2SlhrTnF6UkFFM09jU3BYSGVJVmpnSDZv?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T17:00-05:00"
+    },
     {
      "id": "226605636758",
      "title": "US government plane reported in Russia for the second time in 3 days",
