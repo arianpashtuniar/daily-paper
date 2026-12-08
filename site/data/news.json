@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-08",
  "generated": "2026-12-08T06:52-05:00",
- "updated": "2026-12-08T08:22-05:00",
+ "updated": "2026-12-08T10:08-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "7260db08e5b8",
+     "title": "2 years after Assad, Syria faces multiple crises and slow progress",
+     "desc": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+     "time": "2026-12-08T05:53:15+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUUVNQ3BWVWFad3JyeG44eXpjTklFSXRtRVVnU0ZZdG92dVZILWliQk9VU0F6WDBLNy1xQl8xaFlhYkFLQkhHeXNWdk9fR0FqZE5ERzJxQTd6OWNDNDhxS0tILU1ocVRnS2ZtVkJtbHZDM2dLc0x3U1N4OE56eGZmUUxHblBndm1CbmN5Mk5YOWFydEZSZGQ0UDJ3N1FEbE5QbGd2LTRmTXF5cEJjb3FmMXBvWmdWQQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPby15Ym1WUE82ZnZyTndJZWtEd3lVWmhMa3BtTHJqS1pNOWRGN3RnVm0ydEhYdVFqVjhNME9Dc0d0eThRUG0yUmZQLVRJbzlZcVE5QmdGUXAzVGtfSkhGTV9NWFdwMVFRd09nZGlSSVlJZGxFTEhMNWxPQmRqNEhPU3hwUXFFZVZicmxpX3JYM0YwWEUtR29rclM3WlNUSjBRVFFKd0h3?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T10:08-05:00"
+    },
     {
      "id": "04cd378cd941",
      "title": "Who are the militants behind the attack on Barrick's copper mine in Pakistan?",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "86e772dd3765",
+     "title": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it",
+     "desc": "",
+     "time": "2026-12-08T12:19:40+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFpaT2pSZDZBeGp0NjVLQ2pIRUFJOHdpMmsyRzhIeXF3T05Ya3k4TGw2VXN1SmF3TDdiY3hGTEJMbU1iVEg5S0tYNDhmSV9lcVZVWGdRYko3RGxfY0lzUk5qck5xYkZUWTI4cUdNRlpncS01amtqQnBSMWV1ZTR2MENlYWttUzdReDQ0SngyRjdvZk0?oc=5"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMFRsenVETFZYZ2Qwb1AzdzRPSzZtREphSFdTWUtseEYyYnQxWm1HWHlFeWZEYUNaMDdHeElVWVVteXgyZk55YUd5VEtsRUNjLTZKMWdjZ3J0ZXhGZGd5T0Qtc0t6bVI0dzJEU28zTkF2X0F2ZTk3X3NxM0EtVTFrWU9NRjFMMjczbzBvNDM2d2ZESi1VZG9N?oc=5"
+      },
+      {
+       "outlet": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnp5Slhzd0pRb3cxZUFRZHdNUEdHa1RISDdad0cyOUt3TWhaTF9fdGg5aVVtV1EtaWFKb2pwNVpCNUljMHJhZWpzX1hnY1c4OTZ6V1VPRkdJMUxhUzFpSU1ObThZT1U1em5FM0tFc0dkXzlWU1YtbkVTeTlBYVZfWWtZaVoxNHE4LTc4RlQ4UkdnMmliSnAxVmV3SXFLSmc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T10:08-05:00"
+    },
     {
      "id": "0a734c63a64e",
      "title": "Ruby Franke’s kids urge parole board to keep her in prison after child abuse conviction",
