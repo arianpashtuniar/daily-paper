@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-08",
  "generated": "2026-12-08T06:52-05:00",
- "updated": "2026-12-08T10:08-05:00",
+ "updated": "2026-12-08T12:15-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "aebbb13cfbaf",
+     "title": "Lawyer urges Belgian fugitive to surrender after she escaped jail in daughter's clothes",
+     "desc": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+     "time": "2026-12-08T16:22:05+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmdKWUNfNmVnV0E5R3N0Q0dhN0pubG84Zmp4c1Y4bWhEVUR2RlNUUEFiV1J6UWpsbFYxNk9Gem9BQlJ1dTJ3YW5fMzUxRzQ0bVQwSjhjeHk1dUFYSW1wZW1JM0J5b2hZNEo3dlNXZk1jZHFOMHk0MDJqUEtjYk1NUWRNaE5LbGhoelpFQ3VxTURHU09UN0RWRUpSaE9YME9Vb1NwTTJnaW5pLU0yRFNVay1WdlNFbThYX1phRjVMaw?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjZJUElYb012TEs5OV9oaHpKUkxmeGFUT3ZzenlUVVNfMlF2ZGVROFJOUGFOd0Mxb29ENVltYWNoUC1ieUJHMlBIdGk2NHRpRVdWdHBlUFN0U0FPWjVPTEFHZ25SY3pMaTZtRFVRcGNjSWRZbjRlYzBsVmMwVml6VzdkMW5RVUZnYXkwYngxNWJDRmNHUmJ1bw?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXZELXJJeDZWbWtHUEl6Wmd4RW54eENGeWtqWmE5MV9BQXNRMlVMMl9tT1dRZVRfSzFiY1NRb3RyMlpKMzM5SU0yam1vUW9HQ2lCUE1VZ3hIZER2R2JaekFoMGstWF9qNFU1UVNUR0o3OUFVUFpMbElKaFNDS0RZeXY0TGJsMi01YWhuSGc0MHlyUzRuZU5uLU5KQmJkXzhjRkZyLTYzRdIBrAFBVV95cUxPWHduZXVWcl9kampPVWRLdjZNN1RjT2ZXQXFjckZRdDYwUk94N3FESGtES0YzNWptYU11MFFQeTRoUEpOcXlVVVJtYWt3ZGpRTkpFelQwaEpWaVlkRFBvbzhUMEJMYW0tX3VsRDlGNlNFdHMzR215U1lnVWhlMmpmTEFVcTRFVnVXdUVwX0EwV2c2T3J0Y1RWWDhENTVXVUFJdkN0Qzh5WC0yYlBG?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T12:15-05:00"
+    },
     {
      "id": "7260db08e5b8",
      "title": "2 years after Assad, Syria faces multiple crises and slow progress",
@@ -204,6 +227,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "226605636758",
+     "title": "US government plane reported in Russia for the second time in 3 days",
+     "desc": "",
+     "time": "2026-12-08T15:56:51+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRUs5LTdOa3NyR1h2cU9aemdSUnNFMlBxNUpKeUg4R29iRWc1RmhaamV0ampqYjkwZ0wyLV9qMk45eWJaZEF1MVFSTURKUWk3ZkI1YlhGcC1QQTZLUUdJZjdzUVE5YllzYkcxWjdCc0Q3aGZKQTQ5alRkX0tNUjhWV0ZZdm96TGJndnhJSGlQaw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjJ5MUxqdGprWXB6TnZzRUlDWUxyUldQT1RWbmloY2drNGU5THJYbFFnclk4alc5TFBnRlhZVWpXdXV6SmhxVEp4am5yR3lsQzlwaTQzNXZqQU4yNnRjanNfNV9fd0FwSldOUml0UUdwZUNXbGI1dXY0YkI1QWVWTUNCZjVUbmhrX0gyZm9IdjRCNFdBdGRUUHp6QV9Rc21NdE9ScjV4MkpZRDVWVmpLMGpYQnRlMm1QaXVNeFBaUFdQWC13MUh2dQ?oc=5"
+      },
+      {
+       "outlet": "The Moscow Times",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1pIVnBDWkRGQ05YTGhmdXFCYktCSE5BbGU2eXQxek5FWE0zbG1rbmx6SklxSkdmT1IwMlRXVFc0eG56ZmVKNHFrYnFvbjFvWHZaWThHdHd1MGJuSWRuc0VESDd0OWhKRG5XbGlsUWJjRFdpRzEycU05Q0ZpcWloQXhSNENmeF9kZlVzc0FsNFVBNk9nUHF6UXRHNEkwN3RZVG5EMkVteVdjUmxWcm9Z?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T12:15-05:00"
+    },
     {
      "id": "86e772dd3765",
      "title": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it",
