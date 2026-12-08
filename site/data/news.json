@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-08",
  "generated": "2026-12-08T06:52-05:00",
- "updated": "2026-12-08T06:52-05:00",
+ "updated": "2026-12-08T08:22-05:00",
  "sections": [
   {
    "id": "world",
@@ -181,6 +181,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "0a734c63a64e",
+     "title": "Ruby Franke’s kids urge parole board to keep her in prison after child abuse conviction",
+     "desc": "",
+     "time": "2026-12-08T06:56:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWTV0XzRDdGVZbDJ0OHM5ZDBQQ3NfYURfUUZwSGVTclhFYVRQaFlXa0ZPYzhyODBpd0hGU1NyZ1FkZENtZ2VqQ1o4X29nODB4bWxkcUhhLS01YktvMDFRcE02eTRGSkNpcWVTSVJnbDJMTVliNjduajNERTk2YUVOMC1qeDZVeVJyd1FYbVVtYlhOeWlDdHJWbnlyWVAyN3RCbG02b08wUUxHc0E?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWFlSQ1ViamROVDY1X3JNQlJBMGpGYW9qVktPaUZpOGNYMEdhWWpvd0NPaXp6UnFhR3o3a2dmTFJxTDBmN0ZsMUljLV9ha3RFdlhuNXVzcFhtak8wNzZ0ampaLTluM2Z3ekJIN251M0kxU1FsQTJWb21yaWhxa1hDMnkwa2R6cDc4aENtN3ZtWEJMSks3NGNRY1dnUTgtQXJqWTRiMDY5NEtmOEpPLThZZ29aY3Q3LUp1Qnc?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uWEJQbHZ3ZEhVUk1LZWpKbVViZy1YWFUxSHh4M2dHTjcyWVc3N1FYT3ctUzkzeUtOSmdfYzhHSm1hRTRBSnRYSWJ3R25ZX05ZVE55OVEzOUg5Ukk4bjNCaWliMUNWNHl1TFBHYmxRM1ZuMVFpbVE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T08:22-05:00"
+    },
+    {
+     "id": "2903e2d63a62",
+     "title": "District attorney to launch separate probe into ICE agent's shooting of man in Texas",
+     "desc": "",
+     "time": "2026-12-08T07:53:34+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmJCY3lFR0s2RGM5azNHVExQalZ5VUE4TzR0d3ZTOWJQOVZ0V3ZHTHItVzhiOEJjQmdPb1lVWHNrV0F4OG9TakNZeWt3X1R2VkFfTE42YUJjMU5aYWo4TnNSdXJpNDMzWS1FMFIteFFGTE1peUJZNnVrcVktaTJ3U2NFNUJQaXVyQVExQWxRQ04wem5kdW56dURMdk1lNGNtcHdtQ1F1OFF1WVpRVF9pU1pBSHE0YVZkbUFJeUxXeVJ5LTBNYXc?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NWWcxRmRwLUt0Vjk2NzBrOVIyLXIwOHRJYUx3NEZZZUtxTVlBdmlQZ05qdFhsOS1TS3pSSkdhYlFWZF9fQlZEb19SandmLXZIck04SzJDZWFFRlRncThsWlY3SXJvNEh1TVQ5VXk2ck9YdF9GdXR6NW44ONIBgAFBVV95cUxPTmtrdEx5LVI5QkY1MTBqdlNzTDZmOFFHYmQ4dGlQRU5FOVF6TVc0N2NkOElFQ2Z6YW5Ud192cUxQcWVrcDE2aHRNLXZSZ0ZiVUNLZWstT2xOb1I5TmFXaHRhcW8xcnE3bjRpdlpoS05jeFd0eEl0b0xwU0FkNWFDVg?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN21ibHhpekZwVkxONFEtcGpJaWdaSzhrTTRxWU9oNm5RTk1EUUpKb2QySDZzTmozeGRhOTRROUJGVDl2UFVnZWlJOWVtcHB4RkxBekJERmxEZGszaU5GTHhlblljUzZRdk04ajFkM01XckR1WnpuamZiZm80R1ViLTd1Q2VZMG1PZEZWNkpwcHZLNTA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T08:22-05:00"
+    },
     {
      "id": "c2ab99ca8478",
      "title": "Explainer: Why would the US government shut down?",
