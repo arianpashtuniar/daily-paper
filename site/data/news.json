@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-09",
  "generated": "2026-12-09T06:33-05:00",
- "updated": "2026-12-09T08:38-05:00",
+ "updated": "2026-12-09T10:43-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "8e42dce1a57b",
+     "title": "North Korea fires multiple ballistic missiles towards sea, South Korea says",
+     "desc": "",
+     "time": "2026-12-09T10:26:45+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlNpS2NFLThZVlJxTFRTb2NWQUtqdUtkZjRrZTFVUGpOYjZPeXd1UDYwbnlKWDd0SEtHYzUyclVKM2pyT3hKcjZnUVBTYWlKOFNDd05TVVVfYjZhbUZPVVl4MjRQUUxtaU10U0FXTFVmWFBxb2ZFVDJsRUJWMUY5Vk9jWlpOZTg1OFYxOEkwSFg2XzZwdk9raGM2LTNLZWvSAaQBQVVfeXFMT0pUOHdseTc1Rk1HaFViWGFKWEtpeU5MbWRvWTM0Tk5rekVvUlNYUndQd3BrNzM0VjJ0QTNQTWl4QlhDdkNKcm92eXh3cDdlbGk2Y0JRS2RGcFVYYmlUZHpSWXZ3MHBFQldjYjRRM2U3elZzQVRJY3NDQ0FFcGQ4TjJ4VUN5aFYxUWJYdklmaXZTZGVWR2t0NWRlZVlJbjFCajk2WEo?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb2N4Q2c5UWM2SXFpcGJyYWtfNzU2Z0x4WVI2VEN6Mk5QS0tXaWxPUGQzU3d1cmhJN2NWNnBZdncyOTZYazlGcGEzTEpObVhEQ29ybDZRTEZrQmJXdWZ4bXJFWEhvX1E0SGhoMlBZM1YzeDNnanVHU3piNTdoZlJWNlk0V2tCNzBHMk83RjBvRl84c1Mza1B1c2EzQmZ6dHU0T0J5alB2aFBCYXJ6dUtyODAya2bSAboBQVVfeXFMT0std1lsVmtBY2RtbHA4bzBuMjdjZW9tNEFWTDN3V1dJYmdibDB1SXNfMnl0UXhvamd5UjBHWjFPcHIydUxEUDE1UHE0cDNrNVJLR0VaSkNaNGFwMVZjd3l4ZzJLTGJObVBvT3NpRG5FdGZad29EcldaV2FDUVNXSHI2OFJFNVpXbHhUX3Z6Nk95UWk4bE9tTGM5VXhaNFRLakFDazJJVFZkRHJUNEdmNmVYcjlBU2xjcmFR?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-09T10:43-05:00"
+    },
+    {
+     "id": "91165226a822",
+     "title": "UK-Iranian national in court charged with spying on UK Foreign Office staff",
+     "desc": "",
+     "time": "2026-12-09T13:46:48+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmtUM2RMZFVnRWo0YUM4NE00TGVPYjhjdjMyb0ZSV0FoN0tZUnNkRmFaVUF1Skt5OVVOLThLbkNtdjlTMVJndmN2UmN3Q2pHUU91U0pRaktzaHRqaVdfM2gwMnkwRU43aW5qZHZJeUhMTGNISTNfYVdrV2RqdXh0cHFPelptUlZJbzZ4UkFUU0pONlFYVjJQMXU0ZjlrY0RacXNUMG5HbEc5bTdyVzBMS2wtRXhGU0tMR0E?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TeXVsWFhjMHd2S3RxZzVpQkY3YVQ4NFdkN25pbnk4d0s3d1k2amdjcFFTMXAxYlc3dVN3bXJqdkJ1THp4aUZqQTN1VXdkVy15aWE3eE96UnFfVG8?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-09T10:43-05:00"
+    },
     {
      "id": "a9efacde816e",
      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
