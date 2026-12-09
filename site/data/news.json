@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-09",
  "generated": "2026-12-09T06:33-05:00",
- "updated": "2026-12-09T12:34-05:00",
+ "updated": "2026-12-09T14:03-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "c76fbaa26406",
+     "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+     "desc": "The Republican-led Senate voted to effectively affirm the deal with Saudi Arabia, even as some critics argued that the nuclear agreement lacked adequate safeguards and could set the stage for a nuclear arms race in the…",
+     "time": "2026-12-09T17:46:01+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-09T14:03-05:00"
+    },
+    {
+     "id": "910b13fe075b",
+     "title": "UK prosecutors charge influencer Andrew Tate with 4 new counts of sexual activity",
+     "desc": "Andrew Tate and his brother Tristan are in jail in Miami, fighting extradition to Britain to face charges of sex and violence.",
+     "time": "2026-12-09T18:23:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV19XYWJqb1BrLUl3cmlqa0ZKMmNJbjBuMEtubE02WG1xOEE1aVZlNE53bTBmLUN1SlRfSWhOWG11R0phR24yNWEtTEhQT0I3dGRyaWxaZUlEUXZYT1VoQU1JaGZWQmtaZGhVelFFdTZEREwtdzVKcm9kTmJaVC1wTHRNbWtWZFJnX1Ryb2pMTlE2cmltQkZhVFlYVkxsZEk?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXdodUFUNzRaOHFCOW9taUNhT2M2d2xkanhVQUFQSWdYX2M0VFZVOHpmSXRfR09kLWktTl93NnpaWFdzMWtZYl80aVVPcUg5c19JcllHcHlFdFR0YjFiVUR2RHBQc2xxcE8tcTFRQjJIUVUxdWRDS293aG42NWxid2xyT21NSWg2Nnl5Y3psU1poRjhtSG9Xbk9uaW96VDd1M0FnRkRGUGQtUzFo?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52bUJvTVpSY191V0pBbmdDUHcyMUtuM1dfeXVVNUg0TkFhR0F2RWVFZWowQnotM3RDMUMzUTcxT3NHT0dobHFXeGpHVUd6eS1HVS1DTG5uZ1p5Y0E?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-09T14:03-05:00"
+    },
     {
      "id": "9ceb669a100b",
      "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
