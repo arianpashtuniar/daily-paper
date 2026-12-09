@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-08",
  "generated": "2026-12-08T06:52-05:00",
- "updated": "2026-12-08T20:24-05:00",
+ "updated": "2026-12-08T22:15-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "0b1ce785626a",
+     "title": "North Koreans told to use app to donate for warships",
+     "desc": "North Korea is leveraging a state-promoted mobile app to solicit citizen donations for military and public projects, continuing a long tradition of government-mandated fundraising in lieu of formal taxation.",
+     "time": "2026-12-08T19:50:07+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdkRKQnloTnFpTFdQRmJ5VFdzT1U3aEEtY1dpQmtxcVdmcVpCXzluUkV3SWxLUjNCSnhEb25aT29RRWFsWk5kRnlLUDM5dXNYSnRnbXVTd2RES2c?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3JGVFdtbGhMZnhGd21zVXVia0xSYkU4OExxSzU5eWNLZ1BGWE81UHVqWU9zTW1ra3ZndFFud2pNTHVaVVcxS1k5TlBUekZVYnExN0tYUGRtYzBIOEZtVnowNXZyOXE2YnlIdG82dU1QTXVmeTRQMXNmd290UGtmaE5lVzFIVll3OGMtanI1Y3VBczRNSG5OaThxR2NxWXpYN1pkZFpjWkFUMGtHQ1NEbWgyNF9nVEdNLVE?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSFhSTUM5MlNLSUpUajdieDhWbDRHa2x1VGNXVS14dFhINTYyaGp5bFQ4S2RwcE9WTllWQVY2T3BFYWRBSkdfaXl2MmJFOGJwQ3RZeGswUDIyTFNKdmVVLXJTSWdobXpCWWp0NWpmT3JHR05VLVNnS09aczN6Qk9wVkdDX3kweE1JYzVRSVZaQVlScU9ZQVZmaHk2cUU2NW9XSmVYQW9lOExHQdIBrwFBVV95cUxOOGtnWVh0VTFMdVhyczNjdkxZYld1Sk5nZkdydzVhZnRKckZsbnMzYkNSNzdDQ1FRNEVndlRhekxoajBvLWM4YWpVRVBuZmdDWnlRRzR2RE8tcGI5ZHFyX19seXl5VmtkMTU5VkhpOTh1SldxRDhZdldJNGFqaWFXRjdNcWpBUWVXbm9fLTRIYmZlbVFPdVBEd3BVTHlEcUg4eHBHZzQ1bjJuS05CTWpR?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T22:15-05:00"
+    },
     {
      "id": "71fc73734a56",
      "title": "Zelenskyy urges pressure on Russia after Trump threatened to cut US aid to Ukraine",
@@ -319,6 +342,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "cbc0d7091916",
+     "title": "Fort Hood shooter Nidal Hasan’s remains sent to family after execution by firing squad",
+     "desc": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+     "time": "2026-12-08T18:33:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzRuVzltTWNhb0hwOWE5ZWtLSWZsYmFNNVJBdi1nLWpzb3E2M2NwbmJxTjhkeVFEQXF1czNOQVRzUzVfajlzUW85V0I5QndPRWRMRXpfUjlOZXNvQkF0OWpmX2dMeGR6SE5CMVdxeUdIaHVNLVB1bFVBODEwSVIzZ3JzVER1VEFHdno4S0QtN2xPOUZMcllFbg?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFVBR1p3ZlZtWDJnUzhwWjYxaHZoZ3NFMTBnNndRWWM2SFAwYTJBZXRrWXE5T05SeUdpR1AwdGdxOXJ1UzNnVFpFeWM4bXdmTVhqWGFkeXptUnVVdG5mUXpINm1OcmphazRRckc1U0VncWVvMDY4amQ0T1Vfa0VpYkdpOVFtUWxzempwVXVfVWVYYUllb0ZKYU9KZzN3SVhaaUhvLW9mVUJRallTaXpnMkp6NFU1RkI4cXI1a2VvMA?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T22:15-05:00"
+    },
     {
      "id": "7ad9d8c2eb68",
      "title": "US House tees up Wednesday vote to extend government funding and avert shutdown",
