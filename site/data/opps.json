@@ -1,11 +1,60 @@
 {
- "edition": "2026-12-08",
- "generated": "2026-12-08T06:53-05:00",
+ "edition": "2026-12-09",
+ "generated": "2026-12-09T06:34-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
+    {
+     "id": "df30d2a7b4d2",
+     "title": "ICYMI: New Jersey Department of Veterans Affairs Launches First State-Level Veterans Experience Office in the United States",
+     "desc": "",
+     "time": "2026-12-08T21:30:06+00:00",
+     "outlets": 2,
+     "links": [
+      {
+       "outlet": "NJ.gov",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fQmVXS3ROR0pKcHpuSFN1M3VsM3VvRzlTMlpOV3JoX0pXOVc2N2Y2SHpzSmlMUXVjZHhVZVdremJhUHY2bnA4c0VXc0wzckcyNGQtLXdBZWlWQlN6cm4xYVFOQ0dqU2tVSWh2R0VVMA?oc=5"
+      },
+      {
+       "outlet": "WRNJ Radio",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWVhREU0Z0NBc3ltSno4RWdYN21zWldmN2R4c2hPU1prTTR5QlV3QjRrajJXUjRLTmtXNlhEQkRQMFU0R3NTdlExNzNVY2pHSEt5NFNCWFVUM1BuZGhUNHZUTXg5Um1EY0ZtbmNBdU1IcWVSSHl2RnVLRGg2cVp5eEtQSkJEekFkMkx2Q1V2WEVaZzJpcEt1ZFdSbw?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "97bd6d775e20",
+     "title": "Governor Sherrill Announces Allocation of Over $5 Million to Support NJ 211 and Code Blue Programs This Winter",
+     "desc": "",
+     "time": "2026-12-08T21:30:04+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NJ.gov",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ETzdOTDAta2R2V0ppMmxybVhlN2dZaU81aUZjUWNxRmVmdUFTaGxFM0gzaHB6YVprVE5UdkFRRFNVMGhaUnFNOTQwUTRhc2M2d05UeXNmazBXemlkenpxa0VEdDRwUVYyaVRMUU9hRQ?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "fc392d56b5a0",
+     "title": "NJ launches first state office to help veterans access benefits",
+     "desc": "",
+     "time": "2026-12-08T20:31:42+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "PIX11",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGt2V1BjUllEMG5XcnBTYjhkYjlTalZqSGVaUi1odGlZTUZ1TmxwSmIwU3B2eVo3RmwtODk1OHhtSWVoQTBqakVFcFpXTk1VWXg4UTVub2NrLTQxM0dMY2VNODFxTF9NUXZZaTZPYU5JVXBxbXNYbU5uUG1QOVkzdVNiT0xZNm13NzBvRjRUcFhNT1gxVFpuVzVvWjJQWnFEdThHbUlSRm9OQUthQnfSAbMBQVVfeXFMT2tEQmJ2WERSckw3NmI4VXlLZk1qdXp2b3REaUx2SThmQzdSbnpyeVM3YVdDM3RhUGo1VXBJWnZoZzAyd29QeE5yYjdrRTRjZVpWbzVHZ2N6dmYwaXoyRE4zVTU0a2xjekFNbkhScWI4SUR5UDhMeWdzU1lFdFpueUpJZll1LWV0dGV4VkQ1cHpabVc5b3ZiaGVwcDJUS28zRG1BbDNaeHJvVjJoaGdwRi1kNTA?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "b93b9e0d0d04",
      "title": "Paterson School Board Member Calls for Greater Transparency Over $1.14 Million in Unused Special Education Funding",
@@ -86,23 +135,7 @@
   {
    "id": "apprenticeships",
    "title": "Apprenticeships & job training",
-   "items": [
-    {
-     "id": "ce74a1ba9d7a",
-     "title": "NJ apprentices see earnings jump 375%, Rutgers study finds",
-     "desc": "",
-     "time": "2026-11-18T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Central New Jersey News",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTGt4WFQ2UzBTZmluVWhzM2dVWU5KdlJ0dWtOMTRydlhIRG9remJJcmZlSEJXQnpfb2Z6TWg0S3pBZVlNbVE4NER1Nk9wUDlmMnJKa0h0M3BnRzJrNklHX054akJRdEVlQmNjeHNDV05kWWszNkVVSm5id0o4V1FVcURjSWloZDRKX1ZFMmdZRTZFQ3R5V3l0RE1QQThYLU10aENzc3JzUnIzdEpCWERMX1U0ZHB5Q2o0NjhSMjFWaVJLTUlKcGxDVW15TQ?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    }
-   ]
+   "items": []
   },
   {
    "id": "classes",
@@ -135,6 +168,51 @@
    "title": "Local events & networking",
    "items": [
     {
+     "id": "5a86c54abdfb",
+     "title": "PCCC Announces Open House December 12 in Wanaque",
+     "desc": "",
+     "time": "2026-12-08T20:26:36+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY1Fia295dk1LdkU3SXZTNml1Z3oxLWJmb2VvNjJmSy1oR19uaWlpLWM5b1g0Sm92YkxZRHRJNy1zVk9zMG00VDJRd1RWbUtaYS1faFFVU0hSbWkxUk9ESElyUDh6VVUySkpEdXQ3cmNVZTBiN1ZkUUhZSlRtX1RpdHN1NjBYeHVXdHR2bHZGeWhnZU9IY2c3cFRjTWl6WEZ5cWFCdTd2RVNPZDVqb0dDS0NoaXFYd2M?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "5759c31b57f0",
+     "title": "Annual Tree Lighting, Holiday Marketplace in Little Falls Kicks Off Holiday Season",
+     "desc": "",
+     "time": "2026-12-08T15:07:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaklublF2ZFBWclhHNEFXUWZDRTctMTBiWmwzV3czUWp2Zm1zbGcwMW5haWVjdlRvbXM5ZzY2cmFzanBJWHZPS2VWZGZESlNCUWFyT3BLMS1Ndk5TMGQwRC1PMS03Y0N1SUFrRW5kU2FtT2thZjZrbWM5WGhmbFRYZXduTUlCenFBVUlKZkR1c1BOWEFvVFFSTGl2OUVUUWNCVUhMNkM3THA3SXpaNzB1SU1FaVBXTUFpSnBOZTY5VWwxX3hDelNnRkpQWHpSYkwyZXB1Uzh3YmN4VmNib3BlZzNZUGpDQ3FGSV9Ub193?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "97bd09b00422",
+     "title": "The Totowa Tree Lighting and its Deeper Meaning",
+     "desc": "",
+     "time": "2026-12-08T14:20:14+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa3ptWVV2WTQwQ0VEa2tUMmV5YUtQS0RuQXZKNElMMnZCWC03MGxLd09ja045ay1mY3RnMFJiSVAtdGdIRC1aVi1BQzZ2cVl2NjhCbWJfMHFvZDJXMXAwai04dUJMUU05VWZPNVZmWHFWX2lMRThRdDJISG05aEFLWE0xT2wwR0dqNzFSTlNUTmNCcnpfeW5salRxczVGazRkbk0zOWc0bklQd0o1aHBEdW9TQ3NjakZnSk04N2Q2M0Z3cmc?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
      "id": "b80f0e5b91e1",
      "title": "Paterson Raises Syrian Flag as Community Celebrates Heritage, Looks Toward Syria’s Future",
      "desc": "",
@@ -159,51 +237,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHQ1WjdfMWM2SldqSFI2a1NzYVJ1QWt1ZlJISlVRYjRCajN6Q3BlNjE5VXBnUE1rTUZvNG1oY0I2WWFFTVF4WnNoU0o5dy12eXh0bVVxLUZUT1dsOF94V2M5S0cyUkJmaHVMeUlOSjFVR09mckNwYVloV002aGJTRi1DY3ZfSWhZTmZBenNXeEFwTHhrVERkdUxWNFlabXhLTGJRTEJFeWJGWkhhNHRPZXhpcXpIendUSmhqLVBHN3l4WXdsRjZGZkhyNTBlVUl4eEtQYnJVbU50REpUR3dzTmZENjd1dzlBYmgyZU12QjNGUQ?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "1b340f79bd4f",
-     "title": "Paterson Celebrates Hanukkah With Menorah Lighting, Honors City's Jewish Heritage",
-     "desc": "",
-     "time": "2026-12-04T12:04:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMGs4OFpiNTdha0lya25LTTNxeVI3MHlDVWFZc0ZtOGxfQ0ZQR3JIdGZ3MldhLWdYb2hmX3JqOUNiUXZmbExKdnRaNU1VTS1RcE9MTGtocVg1eFptZVFXQkpPYVFPRUl0bVNEQ2JuQVZVSDVRZ1RvYzBhcUp4b3ZqODVWaVVqa1ZDQWhxY050OFJoOUd6eVU4TFFnS0dwdXpSY2RRYmpnTWx3Y1RiLWdrOHQyMHNyTXdGVk9HN3I5YjU0aXVUMDhPMHdXZFJWZl9oVEw1ZXdMeGVWWGRETDRqNW84bkw0MW9vcEJOMTVWYjRiSk1KYUNj?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "c7de42b2145c",
-     "title": "Paterson Kwanzaa Coat Drive Seeks 250 Winter Coats for Residents Experiencing Homelessness",
-     "desc": "",
-     "time": "2026-12-03T14:46:46+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeUxjWi16b2JuMGNNVHQ0SmFabVgzcGJUbjA1VHRiUk1GbG5xYWZEX0VFa2s2eUpaX1JsX1lsaHdvdDA4NGlMMUhEUC1Zano3UXl5djRfeWtEUWI4Y3JvRHIweUphRU9JRDg3RHZOVjQwZG1MQUhJM3NXYWptNndkS0tRb0p6eFNDV0VTYmNtcUE2NnhfOU04VjFCUjRVM1h3dXoyMEw4OE4zQzZfYkw2c3VoSFVzZmpSYVl2OVFxemY1aTNNZktJZDhuSUwxd282UnRObDl1dUlZZmM1TUVJXzRFQUJaczdUbXUyb0NlSmY?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "4daa32eba9d9",
-     "title": "Woodland Park Welcomes Holiday Season With Holiday Market, Annual Christmas Tree Lighting",
-     "desc": "",
-     "time": "2026-12-01T15:42:33+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVjhxU1dtYjhRb2RmVVNpbk5uM09pTmJ4M09ZVkRidkJUTmZsbWNXdlhIQzFreDVvNVk2aERnT1VSYjlwdHluS0VKU3E0aTMwN2pwZWtOZXM5a1ZOUGczZHB5VHNNeHlrbk8wUmFoZmxmMFhUblU0b08xWTY4dVh6cV9ERnJfV3ZTWXBaWE56RUk3TDFhbHJpMnItdUJERzBacDVQWENSTEJfczJtZHJVN1J4dXdFY0YyaG1tMmlRcWJSZnBVdXNXX095OTN6RVRkOXItRGN2V2w3ZUNzeHhmOWg2V3lBLWNvSzIwaHVESHlwT1lBQk9Z?oc=5"
       }
      ],
      "deadline": null,
