@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-09",
  "generated": "2026-12-09T06:33-05:00",
- "updated": "2026-12-09T06:33-05:00",
+ "updated": "2026-12-09T08:38-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "a9efacde816e",
+     "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
+     "desc": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+     "time": "2026-12-09T10:38:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-09T08:38-05:00"
+    },
     {
      "id": "b89ec44225a2",
      "title": "Supreme Court to weigh Trump administration deportations to countries where immigrants have no ties",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "61ea249b31f7",
+     "title": "Man accused in Tasia Fortune’s death is released after prosecutors say there's not enough evidence",
+     "desc": "",
+     "time": "2026-12-09T11:18:57+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemEtd3JhSHRUODBXUFpMU2RJMTcwNVFtOHJXYXdCeklOUmdoYmotYjN1VXN0U0hXSi1WbXlQRGVZbkNHbXJTTFJMMVY5aS1BbGFhYTBfaFByUFhEek82WkpIeWtVWXBWM0JPOGhEMlFXVHBISXY5QzQzclMxTFgzdmkyemJFTENRTFVELTVFZk5zQlE4eDN6M3VDbm54dU9va3NnQ28tOA?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZUFVN3RhTVczOGRVUFRENk5yZzJjcXdDRjVMbVU1SkZBTUpyaUtuMW10aTJ4UHFqaDBrekp6Y0kzVTY5dUs0Vk82S0VaRUN0YmY1UzgzdmtDQXBIQlF1Z1F6V3JDaUdQdnJ5bUxFZ1ZlX282ZzdpQzJmUkVJVmRYanRxTG5jVHJnRnRzSXhJNldGRFRwQmEwTlhOY21tcEw2Skh3?oc=5"
+      },
+      {
+       "outlet": "USA Today",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPazhQOG9LLUtBTjBlb2taVy1xYW5oRV9KWkJlZ0xpQlQ3bDEwZkFFVnRRRzZjUXlSemZ6MldOcnlGY3hYbDRTSzQ3bl9RejRSRG5MX01nOEwzNVZtUjFINnNzRDRYcWh6QkFWVmhIREZiNDhncTQwa2lnWTd1MFBDbnQwVmg2QnpSSXVidXZEUkpTVjJRTm5Gd05reWt0NWljUktOWTlNTjBsNW9fQlN3Q3JSSlFpM1Z4bTFucE5NeFM?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-09T08:38-05:00"
+    },
     {
      "id": "81ad4d07621d",
      "title": "Pelosi’s farewell address caps nearly 40 years in Congress",
