@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-09",
  "generated": "2026-12-09T06:33-05:00",
- "updated": "2026-12-09T10:43-05:00",
+ "updated": "2026-12-09T12:34-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "9ceb669a100b",
+     "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+     "desc": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+     "time": "2026-12-09T15:39:22+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemNEanFPTFZHUlhqNUV6MkNCemRhay1wcmpnZjVXMW9yX1lzT1RKUzIwbVpvMDhaRXVIWmpwZWd4OEo2alNMVkZUc2hrN2V2dXRrS2RNcERRQVBzajZhTmJjSVEyMld4UGtRZFNYc3ktT3ZTYUFReVlNeEtFWHJiOTNldTNjNWNvYWhqMzcyR0tRbzJWTnJ6dERSZnlwUlFFaUhrY3ZteGRmZnRIXzdnMG1OVm9TVDBabEdfYkpWMm1UdFptVm5F?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-09T12:34-05:00"
+    },
     {
      "id": "8e42dce1a57b",
      "title": "North Korea fires multiple ballistic missiles towards sea, South Korea says",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "43f19763335d",
+     "title": "Utah judge throws out murder case against a man who spent decades on death row",
+     "desc": "A man in Utah had his 1985 murder charge dismissed after DNA evidence failed to link him to the crime, following nearly 40 years on death row.",
+     "time": "2026-12-09T16:54:37+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDBFVldhSzY4cjR3MjZ2bndBZkR6ekFzQWxHUmNGdTZ6WDJhUHg2cnJnT1k1ZEc3RTVGWnFHOW16RjNreDhDd2FtbU1lbkI2V3JJTUxtSHBnc2FpZ3BfZ0dsVXh4WVhrUXhvNzB0S1F2Zzc0UTRhZWo3Ty13bFJhNVlVMmJVMzNSMGRsSUYwdTI5UVdhTnZ3SVRKVGhXQ29zazBseg?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUk1xVGtVQUV0OXhka2lqLXlKV29wRkZJSDhHMDhKYnIycWN5SjROOGJwU0oyLV9ubEtXUmxVcjlXRUUtRXhWRnVmenB3ZE1oVVh4Tnk5Tm1rYmpUS3BnbFdnS3N3NUFvVTNzNEx0akxvQ0hkY1dfRk9mQVczY2lpM2tuekhmclFqbXhUeUNJYUY0cC1SNVNxUTFydHY?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHZDZGVLbWVNT09Ua3Foemt2dk5LLWp5c3VuZGVHQmhkeW1mcVBScTlJZ18yR0ZiV0Vsc3V0TnFDbTZOU09WNjA4Vy00cUZFcjVtaDA0Z2xfZWNTRHN4bEdsdmR6cjF3ZlJDUGpxRXNXUkpFMVctbHpRQl9QT2c3ZEZYY18yT3N4amR2ZW1kYTdEb1Nl0gGaAUFVX3lxTE8xaUVoVGhHOHpGdWV6OGlLX0cxQnQ3MzMxME9jV2ZUZkx6c3BFOHh0ODFtSTQ1dFZtRjd0T1VGOXlWbTdOVmdaZzdISEZDLXFjdjliVmhCTTFMY003SHA2N1VxX3FmaE9hNkJwWF9TQmVkbTNQVzU3cE9GYmVNSjMtTUE3T3pjQWhmQmlCbmFxekx6NnR1SDdNX1E?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-09T12:34-05:00"
+    },
     {
      "id": "61ea249b31f7",
      "title": "Man accused in Tasia Fortune’s death is released after prosecutors say there's not enough evidence",
