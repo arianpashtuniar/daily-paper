@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-08",
  "generated": "2026-12-08T06:52-05:00",
- "updated": "2026-12-08T18:03-05:00",
+ "updated": "2026-12-08T20:24-05:00",
  "sections": [
   {
    "id": "world",
@@ -319,6 +319,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "7ad9d8c2eb68",
+     "title": "US House tees up Wednesday vote to extend government funding and avert shutdown",
+     "desc": "",
+     "time": "2026-12-08T23:56:24+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMEZNV0pvdVB2Y0Fuc0ItOC1xeDJXOXgxVXhoX1pPc1VLMlpSY1pTRXg5RUpMMDJHNi1RaUtKeVhLWUtGWklEMHVEdnZfalc5OV9MZDVyQW83MGh6OTlkWVhNQzlnS1NXQlpMckFrLWRLZ2RNajlKajEtMmdVVzMtcGN4RnZybzhlSk1LR21kSDgtREpjWmNMYkZNSWYzdDZSeU5DYUNnQ2fSAa4BQVVfeXFMTVBTSm5WLXFhd1pqZW1XQVl2M29DcmpDbGM4OG5Xa0Y1dUJ2clJQSTNYS19PY2t0V3FyTEwzZ2huYXZZLXRBb0lrN1I1N3dJYjFQOWlZV3lYNE1HZUo4eHlvY0doSHI2R3B0eXRpcE1rUGk0RWNIWmF4NF9LaDhKbnowaTV5YlRZNTdxM1pzck1VU2dtTjZ6LWh5ZEZZZk9WbldoS2NDMnJELU55RTNR?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZT081MW1naFc3YXdScXVrbjB1RmlIZEcwSkdmOXAtWWk3Vnk3VmVoT19JRU9ONmVZVHEtSTExTW5kWUN4U0ZjVW9qVFBWdlRWSllVZnEtSW9uaV9FNWQ4VTBZZ2dZbXlGZm8tQ0ZtN1FxWVpZdTNVRmQxT2h4bXc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T20:24-05:00"
+    },
+    {
+     "id": "cf13aaa99b3d",
+     "title": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef",
+     "desc": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
+     "time": "2026-12-09T00:23:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBVTgzclNwVFVZVHVvWHl1V1NZdDd4SFdKeDBydDNIRHJyTFYwWmN4aTJSMjFlc1AtcjJoaTdBNG15SWxobXAzV2ZyazZLbWpHaFlzVlZPbzZqVWlJT0JCMGozYjcycnZGQ041cXpRQkdJeWIxYzVOWVliMFdybTRhQVc4cGdrQUNBbmVDcU5mOENmNHhQbGF2MEhvMy0?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1NNSnBsS1d1eU9ZNFJ2Z1p1emRVcGU3cy1HYmJIbkFzTl9KX1F6NzVCQ0JDcGJIUFdCLWM3ZUhzUG9XWVhETTRzUUY3NkZNeF9UMWtsSFhhSHlELXZpaGJKaFoxMjNzYlZKQ0R6WXVhQ1ZaTTJDLVA3elhzSDJFcmFrRzIwTURiQTZldVJxT0hNZVNYOEgwT0ZBdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-08T20:24-05:00"
+    },
     {
      "id": "e68b0c48bee9",
      "title": "A Kenyan court nullifies a $2.5B ‘America First’ health deal",
