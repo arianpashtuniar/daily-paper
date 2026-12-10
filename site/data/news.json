@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-10",
  "generated": "2026-12-10T06:30-05:00",
- "updated": "2026-12-10T16:19-05:00",
+ "updated": "2026-12-10T18:26-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "16c661d0f102",
+     "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
+     "desc": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+     "time": "2026-12-10T23:11:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnFxeWV3RnZUcFRES21IT3lobFdSSDJLMnFUSDhrSmRoWmNja3pfbGtqY1VDVU5rcXZ1RGNOb0tSVFpvWWRsTy1zM1RNSHI4VXRKM2xvUjdhLXdxbF9CWUlydVRuOTlhZHFoamRFbmZGVGNHbXJqbERkMWZ4LXZWODdqRUEySWRLSl9XS3JkX0NPUQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXBwbW1IT3Z0c0UxZkxJUXlWaVNMajhabnVTanBFREo3dGlCV09CLWZXam1EVEtDRjRxV09jWkxycGdrcF84aDFSdHJ5SDMyUEwwbHJxb2lhb0RjVi1rUDF3aWJJMkFWU0wyaTEwWFh1SUZjOHVfeVJWNjJkd0doakpmWkZJdnBRTFNn?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T18:26-05:00"
+    },
     {
      "id": "c18d22679810",
      "title": "Canada plans to boost foreign intelligence capability amid US strains",
@@ -273,6 +296,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "268c39cfc883",
+     "title": "Trump asks White House lawyers to review presidential pardon industry",
+     "desc": "",
+     "time": "2026-12-10T21:04:02+00:00",
+     "outlets": 10,
+     "links": [
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53Z0VPUHdYdTFGcDc4S0dxU0FyWmNOX2VfcWdRYjY3OTJpRm1FU1YtTkpGMVFZNGotcklEQUtxckcxelVtZjVWVGlJTFBQUTlGUW1oNFZGU09oZzJ6elRUdTZZMDEwZGhDdWkzR3hFQ3cwUDZkZFp4Sw?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZZUdUS1JVRTktc21vVGJiNDh2R3dyX2VVOXJSZ3p6aTdSV2JBYkM1ZkFMVFh6R0diaTE4UjhjV0Nvb1lFaTNxcWN1SXdiTFhJVTJ2WGdYNHFRcVhDQmxHcUhoNVdQWElfaGc?oc=5"
+      },
+      {
+       "outlet": "The Bulwark",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYVRzYmllekxlV185LXdYdmROaU41TUs4NEwzX1lNYnJpY24taVJKcE1yUkkwNkhIdFU0NXo0NDdPeENya1VMQk5NRkJrZWJ5NURPS1FsMWJCaXZFUVhuTzZKWm5HUkpIc1BUTkwyZUNxNThnb0dEMlhDX1BENnJfeVBka3FwVjE1SjdnSHB6YU1pM3MxSnNVUldIRjdGZVRTX0RWaTQyd1E?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T18:26-05:00"
+    },
     {
      "id": "c4c4a53d1a01",
      "title": "These Democrats are celebrating as AOC rules out running in 2028",
