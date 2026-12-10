@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-10",
  "generated": "2026-12-10T06:30-05:00",
- "updated": "2026-12-10T08:50-05:00",
+ "updated": "2026-12-10T10:47-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "033627df78bd",
+     "title": "Crocodiles found at alleged gang property in Ecuador",
+     "desc": "Police in Ecuador have recovered around 10 crocodiles from a property linked to the criminal gang Las Aguilas in Milagro",
+     "time": "2026-12-10T13:59:58+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQXzQzU0VQbno0U0tiRkRYTUhpaEp1RXdUenoySGFzTkRXSkM0SjhTYUxHVW1NYWdGZWVJQ001R29nVEZtalRUeXIzaFBNUThuMmFGNVdmaENwR1pDYjd2M0diOGVFTkozUkJUVWMySFlRRF9RSmRYdGhLbWl3dzhLZzFQX1dSd0hhUXlTWkZyMG5VRkRUajhCNDl0UVZ0UQ?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmhNbXFNM2M4M3MyTUx5eGxZbHFtakJkZEJGV1lpRzBkbklycXlMRTFVMkk0dVhHVmRlVXpYR1hPcXFZMFNXcVNvbUlnVGVuTTE4VHVZRkFSY1N0bmw2YmI5NTRVYWJfczV3N0plbGVrcVFHb250T29yVzJGeFZ4QUJNQVk2b0tXQURaSlEyZUZUcGFFSkE?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JcnhCaE1HQ210VHI2aTV2cmswTWRkUy1RQnNTS0R1UDBDcncyTkxjSklRVGMwSFRSVTdtdmhhN1NIOGJHamNBVkZ0V19TdXd4enJ6bDktd1NlS00?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T10:47-05:00"
+    },
     {
      "id": "0d2a4e5f4c29",
      "title": "Netanyahu on the brink with Israeli parliament set to vote in new government",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "956bad44ff0d",
+     "title": "Judge rejects Luigi Mangione’s double jeopardy claims, allowing state murder case to proceed",
+     "desc": "Judge rejects defense’s double jeopardy-based arguments for dismissal following Mangione’s guilty plea The judge overseeing Luigi Mangione ’s state-level murder case said Thursday that these proceedings can continue…",
+     "time": "2026-12-10T15:23:00+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmJ3b3FVUF9OMDdub0ZSY0Q4M1NVV0QyNk9WWFlHcUl2c2FwaFJkVUp2ajBZY1VjRUdxX2hDai1acEF1dzlFVlNDczdKNGljRENZV3daSHgwc0dBX0pkeXA1THBjSnVSN2hNZ1EyTWFQZE55b3JNNmN6NzhwRzBqOG5DaFYwVDg4MXJ1NXVnTUc4VFpWYUdSZHdCcWExenNTZWF0dUE5RnVwV1I2NXc?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/10/luigi-mangione-new-york-state-charges"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzhSYUk2SjY2LXlaTVg1WHdJM2pXRjV6UkJBNnNkNVRFMHBDdjltb2NzczE0RU9iUUxvX055TmQxMFI0OFRNUEpsMUY4cDhXX0xsZ2VtZ3RSbk84MC1uZWViTDhxd2V4amhaLWJyM2lrTkhGRGlBY1JZODMyY2dkalpZM0pVZWFhMHgydmxLbXlncDJMcmowVm96amRoWlZ4Q0FNS3Q4clBYc3o4S2VUalQ5eVBuZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T10:47-05:00"
+    },
     {
      "id": "312f2940ff13",
      "title": "Gabby Petito’s parents bring wrongful death lawsuit to Utah Supreme Court",
