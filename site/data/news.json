@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-10",
  "generated": "2026-12-10T06:30-05:00",
- "updated": "2026-12-10T10:47-05:00",
+ "updated": "2026-12-10T12:38-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "5fb4496de4be",
+     "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+     "desc": "Former UN human rights chief and International Criminal Court judge Navi Pillay receives the 2026 Nobel Peace Prize.",
+     "time": "2026-12-10T16:24:19+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPallOcFVfMDFwaEZmSHRpY1lTdmxrTmtwaGszVFQtOU1tSWJ6SHVSaDRoejVfY3J5Sy0yQzFYblZTWTliNU9mNDktSTFPV3R2OUlBZk1lRkp1Xy1tUzFxXzFoclFIMDV6MFFLSm5UX20yTlJQaE1Lb0ZiNXJSejlEYXlxNXdMVFVSY3VxcFBQQWRnTF84YmpaLUMyUEluUGM0dVVDY1NndGFXWGQtX2FFc3hWVzlvTEk?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkJFekpxOW1FeVo5bWVLWjRCN3BUMDRFMmU2R3pPQW1WVjVTOUllQ1FGcV9UMEZacC1VR1hSa0RMRUlWLTR2WGRJR2xDd0d4R3l1RGNHak1QT3pjenNpZDZYNlRpdnp3d3loS1UzSkZ4dGJEYm53Mzd3aEg2R2FlcGZ5azNZTE1rd0w3Sk1oaFhIX2JlT25QRjBsVnFEUG1fTmRpMUlqR1JfaHpN?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T12:38-05:00"
+    },
+    {
+     "id": "a4d4cc0ebb68",
+     "title": "Israel will have a new prime minister if parliament backs Eisenkot’s government",
+     "desc": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into…",
+     "time": "2026-12-10T17:29:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/world/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkots-government"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T12:38-05:00"
+    },
     {
      "id": "033627df78bd",
      "title": "Crocodiles found at alleged gang property in Ecuador",
