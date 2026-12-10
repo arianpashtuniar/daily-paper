@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-10",
  "generated": "2026-12-10T06:30-05:00",
- "updated": "2026-12-10T12:38-05:00",
+ "updated": "2026-12-10T14:27-05:00",
  "sections": [
   {
    "id": "world",
@@ -250,6 +250,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "f8df9ca9cfd8",
+     "title": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
+     "desc": "Kash Patel ignores agency’s own eligibility requirements to honor ‘greatest president’ at graduation ceremony The FBI director, Kash Patel, welcomed a new special agent to the bureau’s ranks on Thursday, a recruit with…",
+     "time": "2026-12-10T18:33:50+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XYUFHUVFtTVJ1dU9xWkZYT3RoQURaNUZZN1BhRWtrY1ZSU3pPUlRQc2NrdDRCZktFTUpGV2J1RDBuODdQTmlfVFd1eTBsVVVabERNSlpfMlFfal8wcmhueUpvQi13R3F4MHVsTGpmSGdwYWxtOVdkUlpKWVpOZw?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzV2cmhBZGZxb2M1eWM3T2xXTkhvV3gza1YtcVlDTXRkeExValdNT2dncFNLdFNDRDZiNHRLbDJyc3NpbjV3OWhCS1l6SnVsdG5zdkNZbFlraHJfRkhyd01fWG1UYXpYOURzSjlsTVMxZGsteG1kaTFhUjVRRnU1YXdJSThFSjl3YjRtU3RMYkpHWnBWT0M3S1ByY1lVWTI1M05ZeEZLcGRCOVV2OVR3d183c09veTBTNG14SExBNk85aXVEWlEzRWdKd1RfSVBDWHd3QmZn?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T14:27-05:00"
+    },
+    {
+     "id": "4b28fb4baedf",
+     "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+     "desc": "Key China-US trade agreement was set to expire January 10.",
+     "time": "2026-12-10T18:48:06+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T14:27-05:00"
+    },
     {
      "id": "956bad44ff0d",
      "title": "Judge rejects Luigi Mangione’s double jeopardy claims, allowing state murder case to proceed",
