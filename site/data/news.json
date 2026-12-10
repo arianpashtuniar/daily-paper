@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-10",
  "generated": "2026-12-10T06:30-05:00",
- "updated": "2026-12-10T06:30-05:00",
+ "updated": "2026-12-10T08:50-05:00",
  "sections": [
   {
    "id": "world",
@@ -181,6 +181,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "312f2940ff13",
+     "title": "Gabby Petito’s parents bring wrongful death lawsuit to Utah Supreme Court",
+     "desc": "",
+     "time": "2026-12-10T02:56:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFSUmNkOUR5R0FpaDQzeC1MTklZY1ZyTWlYQm5SWEN3cS1WOWFva1NsWTdZM3lHdS0tTXlCNmtDN015N1d0a2hUU2thMVFjY3NlcjgtcnVPbHM5djhja1pqalAyeDhTS21TdGJUWllHVkVib0t5VnpmUHMxenlnX1BveXpMWkRDcmV5STI1T2lyRFp5Qi1VYTQxYi1HQURO?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUUpDRTdjNEtSbjVPaXZmSU9qVGZSaGJrMVZaaVhhS2V1djNpZ0I4eF85V2pWbHV6NzhBd3VwTmdlWjVid1RKTkhHUHpGZ01aNDg1Mlg5a0JYU0JXcTE0RzJGYTk4VE04cm1CQ0lxNDUxcjdnZWUybjh1aTA4S2hZQnpRa1V1dC1MZ1E?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNTdyaDZiVjBVWXdOLThlbVVCWVdRbm5mOHJfcE5kOURmQ0Q4V01uRS10VG9KYXdHUVJmRGh0VFQtS0dVX0NSeWdkUlozMWhMcDVfTE9wZThaM2s4alRXaDNBbkRscXo1bG1SRHI0aklHYnp6UEJCYlVEb19lMjRReF9rcw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T08:50-05:00"
+    },
+    {
+     "id": "6855ebe8cbce",
+     "title": "Trump administration strips American Bar Association’s authority to accredit law schools",
+     "desc": "The association council said the revocation has no legal basis.",
+     "time": "2026-12-10T12:22:43+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHh4VnNqbUQ0ZWpxUmNSdGg3cWlCYTZZS0JNMW1LZU5QcGxfdktuT014VFlLbUNkYjRTWGFVeVhHYl9ndktjQ243X2w0TEFYWERmSnB4b2szVnJaV2VwcTFUZFRhYjBGazg4WUV4QnlJejZ5UEdsc2dsbVpBa180UHdXcmlDVmozcWd0ZU1OOWliTDVNT05vbXBnWEVQaG9CQ3dRQkJCOGptQQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjh2UDhpQ21ORTFuc2h3aE5tS3d1YjM1czNwOUNwWnFxOWxyS2UzRkVRMnFuZ3hyQU81akozYjRKWnY4bEZEOVNLcnR2YUhhVEtYN015UUhXQUh0OVltZGdvRjd5U1JaNE50N3F4bmlRS25SSURTVGZ5NDdkV1ZQajY5VEtVMHozZlFzNVotZTdEdFdaZ05KbXU2R3YwRF9uN1RiRVJRcHljbWx2Nkd5dHRza2FmQQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T08:50-05:00"
+    },
     {
      "id": "2a6543b94b04",
      "title": "FBI Director Kash Patel made unannounced visit to Russia, US attorney general confirms",
