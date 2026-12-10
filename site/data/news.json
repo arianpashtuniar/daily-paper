@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-10",
  "generated": "2026-12-10T06:30-05:00",
- "updated": "2026-12-10T14:27-05:00",
+ "updated": "2026-12-10T16:19-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "c18d22679810",
+     "title": "Canada plans to boost foreign intelligence capability amid US strains",
+     "desc": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to…",
+     "time": "2026-12-10T20:12:34+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOGx5dGp0dDlNSUdqY0ZmUnQ2dE9WQ3VaTWU4WTVtMGVpWTR6SUJFcXlxNkI3S240YjUzdWx2MVJ2ZEpEeXRMVkEtdUFCdkE2Tk10dW1aUnhtRjIwbGtldDRtMXpxTGxKTjl6UFktSlhWbEphOTFGN1hPS0tKMDFGQ3luRGp5MWRNQkVwMnVwaXR5c1JNNkZRY25zY0xzYW1OMlg3Nk45Z3JjLUpuSjhfV09IMERKclZq?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1TjRsWVkzdDBSNEtqNlJWbTVoY3pJYV9MTlZsc0c3Ty1PbUR5eFJleUJXZmdDNHVkOEJmMDg5RTFoREhNUVZTbUhzVkQtWEE4SnNhZTdNRFBRdVk?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGFuamdPNjlSWFFsdGdvUnFWUjNsQ3pXOE16LXpOTGF1NzA0ZXB1Z2FmdjlDbjRfbHJobkhsRmdsM0V3R2lFOF9Ba05PUnBLaGNwdzlfdy1oZ1N1ZGtob1VnbFlUd0lKVDZ5MUwwMWN2WFNLSVpJT3dOQWhPazhzRTVZSnJxbVJnM2R2WWFHWE9RQzlNcGs2NlRXT2wxcEFxdEttOWk0Zko4d9IBrwFBVV95cUxOc2xSajA5cTA5QmdDV2VkV3lDXzIyS0lzUzVhYjc4Y2xkTWUxMzhpVDdPNGRlOUhyTzhSTGZBTXhkMEJDZGU5MngxZkVvYUp2NDFzNXc1eEdrSzZSTXZCYndXT0JrLTdvWnUtY2tfaUdTcEctUlRUSVVWWm5mbXMxbGl4bWEwQ01sZndXYWVidExsbHc0aC12QjZGUW9JOTVpQWptTUZ2QmVsNlBTaEM0?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T16:19-05:00"
+    },
     {
      "id": "5fb4496de4be",
      "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "c4c4a53d1a01",
+     "title": "These Democrats are celebrating as AOC rules out running in 2028",
+     "desc": "",
+     "time": "2026-12-10T14:20:15+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVUVVemxhYngzNUp4NmR3VTM5NDgxSVR3dHFlSWxRcFloOFUxVXZxSUNYckd5c0NjQWVMT2JmQU82STZNdXl0LWxVRG00NGROZzhIT01PQ3ZibmRsc01CQ2ljYkU0NkNMWGVtdXlyNmxFUW5DYXFnM0Vhdm1hbGVxNzRBcHdtSFp1eUg0bHdBUmxDNlRwR2Y5QWhwelpSX1BkODg5dFdlY0FFNU9SWU5INFpFUXpEeG9ZUTIyNUFjS1h0UQ?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXl1c09ROXdadFdRbEt0VnJhQ0xkc0NXVUxtNkNqcEk1N3FWU0hVNnBibDc5WlJBekY0c01QckNPMlM4SmNYRGRNMTU4NlRKeFZhYUZRUko0bkNWQkx0UTlRNzFlcGxjLS1sU2tiMk4xeW5oOUl1V09UX2pELUZNWGNLZ2J0eHYtOXlxbUx3?oc=5"
+      },
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVllWHE4OGRVMVNEZENqUUJ0TXZiNmI5eDRHN18yMGVjMXZWUlhlbXdabHhxeDZPTi1wa0ttLWViNk0tOG1Sd0ZKSThocElEVUl2LUZyemxNQ2dZcmJBQjJmV3JsOHRkTGR3WDZJZHZXSmJ2cC1fX085NndiTk82UTh2a01NWGZwWGRQag?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T16:19-05:00"
+    },
     {
      "id": "f8df9ca9cfd8",
      "title": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
