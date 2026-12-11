@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-10",
  "generated": "2026-12-10T06:30-05:00",
- "updated": "2026-12-10T20:39-05:00",
+ "updated": "2026-12-10T22:42-05:00",
  "sections": [
   {
    "id": "world",
@@ -319,6 +319,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "3b01c5296398",
+     "title": "Coast Guard recovers 2 bodies after boat capsizes off San Francisco and ends search for 1 missing",
+     "desc": "",
+     "time": "2026-12-10T19:44:24+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa2p3VzNZS3dQNmx0YnBGSUpjWnVSek9wM3ExSXpmMjlvVGo4MHEtcnRLc1IyZFBDbEpaYlJlVWh4ZmkwTGpQRE1JNmVlcHNyUFFrd0tFamZsUWZyQ1dXMnQxNFl3SHBmWlI0dy1QT250eVhseUE5REstTnR2VkxidjJZdmNRUUxsZmtleFBTdmxwLVE?oc=5"
+      },
+      {
+       "outlet": "San Francisco Chronicle",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMXh0bW1Xc2gzcjQ4Nkt4UDZ4MXpxOThKOVMtdXhhT2Z5X2JJYlh1Z2kzWENQN3R4ZFhIVXhqdEkxcmVqdUtzc21tU0tPT0IzbHQxN2J2dHZlLXNwUGRSSWQtNUVsdjFlZmxGYWh3a2xFWVdzR293QU1mZGo5NVRUYjBSNlZnWDhKczlXdjJjMTVBMFpGQjFLR1VVMXpNVVluVFpWY1dfNA?oc=5"
+      },
+      {
+       "outlet": "KCRA",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWdPT1Y4aWUtcklRbFNyb2p6WFpkRzJuR2hzMDBmTDdSWnVRNy1leGh3VWhDdmNtWU9NdjJnVC1SVERmZzgyTmY1T0psZUxtOGtxOU1zTHZfZmxJNkd2LTNBX1B0bnVFYWpCR01QTkZjTWpjOWpOM042WWlRTHZPMGJZbEJtMjYyMXc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T22:42-05:00"
+    },
     {
      "id": "e2400abb32ce",
      "title": "New York City attorneys move to delay trial of youth arrested in subway violence that led to death",
@@ -677,6 +700,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "10298dce9d49",
+     "title": "Author Salman Rushdie’s attacker gets 10 more years tacked onto prison time",
+     "desc": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
+     "time": "2026-12-11T02:29:24+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWxGQ0xjeF9WS3FhekF0eFBVaXVCYWVzeC1nQm9NUGZKX3BKc24tLWgwRkU1aG5vT2hIM1Y0bG5qQ09ha25uV3YzVXUxN3JzVUZCMmtycXgyNm9YY1g4M3BESWxZV1I2UkxGazBoYWhadkZhRTFTd196Xy1DUmtZUDRnTV9VR3hqcXZNRldyZGhEMkdfRmhSTVlWOTBNVjBmenc?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/bergen/2026/12/author-salman-rushdies-nj-attacker-gets-10-more-years-tacked-onto-prison-term.html"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T22:42-05:00"
+    },
     {
      "id": "6cfa33356e41",
      "title": "High-scoring Devils continue roll with rout of Red Wings",
