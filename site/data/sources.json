@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T06:33-05:00",
+ "checked": "2026-12-11T06:24-05:00",
  "feeds": [
   {
    "tab": "News",
@@ -7,9 +7,9 @@
    "name": "Google News — World (multi-outlet)",
    "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 267,
+   "items": 292,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -19,7 +19,7 @@
    "ok": true,
    "items": 100,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -27,9 +27,9 @@
    "name": "Reuters",
    "url": "https://news.google.com/rss/search?q=site:reuters.com+world+when:1d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 100,
+   "items": 99,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -39,7 +39,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -47,9 +47,9 @@
    "name": "BBC",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "items": 37,
+   "items": 32,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -59,7 +59,7 @@
    "ok": true,
    "items": 45,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -69,7 +69,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -77,9 +77,9 @@
    "name": "Google News — U.S. (multi-outlet)",
    "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 331,
+   "items": 338,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 100,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -99,7 +99,7 @@
    "ok": true,
    "items": 100,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -109,7 +109,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -117,9 +117,9 @@
    "name": "PBS",
    "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -129,7 +129,7 @@
    "ok": true,
    "items": 30,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -139,7 +139,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -149,7 +149,7 @@
    "ok": true,
    "items": 100,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -157,9 +157,9 @@
    "name": "NJ.com",
    "url": "https://www.nj.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
    "ok": true,
-   "items": 50,
+   "items": 49,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -167,9 +167,9 @@
    "name": "NorthJersey.com (via Google News)",
    "url": "https://news.google.com/rss/search?q=site:northjersey.com+when:1d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 88,
+   "items": 84,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -179,7 +179,7 @@
    "ok": true,
    "items": 5,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -189,7 +189,7 @@
    "ok": true,
    "items": 35,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -197,9 +197,9 @@
    "name": "Google News — New Jersey",
    "url": "https://news.google.com/rss/search?q=%22New+Jersey%22+when:1d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 100,
+   "items": 98,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -207,9 +207,9 @@
    "name": "Google News — Woodland Park",
    "url": "https://news.google.com/rss/search?q=%22Woodland+Park%22+NJ+when:3d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -217,9 +217,9 @@
    "name": "Google News — Passaic County",
    "url": "https://news.google.com/rss/search?q=%22Passaic+County%22+when:2d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -227,9 +227,9 @@
    "name": "Google News — Paterson",
    "url": "https://news.google.com/rss/search?q=Paterson+NJ+when:2d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 22,
+   "items": 30,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -237,9 +237,9 @@
    "name": "Google News — Clifton",
    "url": "https://news.google.com/rss/search?q=Clifton+NJ+when:2d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 25,
+   "items": 17,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -247,9 +247,9 @@
    "name": "Google News — Wayne",
    "url": "https://news.google.com/rss/search?q=%22Wayne%22+NJ+township+when:3d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 19,
+   "items": 22,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -257,9 +257,9 @@
    "name": "Google News — Totowa / Little Falls",
    "url": "https://news.google.com/rss/search?q=Totowa+OR+%22Little+Falls%22+NJ+when:3d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -267,9 +267,9 @@
    "name": "Patch — Wayne",
    "url": "https://patch.com/feeds/rss/new-jersey/wayne",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -277,9 +277,9 @@
    "name": "Patch — Little Falls, Totowa, Woodland Park (via Google News)",
    "url": "https://news.google.com/rss/search?q=site:patch.com+(%22Little+Falls%22+OR+Totowa+OR+%22Woodland+Park%22)+when:7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 22,
+   "items": 27,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -289,7 +289,7 @@
    "ok": true,
    "items": 94,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "News",
@@ -297,9 +297,9 @@
    "name": "Daily Voice — Passaic County (via Google News)",
    "url": "https://news.google.com/rss/search?q=site:dailyvoice.com+%22Passaic+County%22+when:7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 14,
+   "items": 9,
    "error": null,
-   "checked": "2026-12-10T06:29-05:00"
+   "checked": "2026-12-11T06:22-05:00"
   },
   {
    "tab": "Interesting",
@@ -310,7 +310,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UCcyq283he07B7_KUX07mmtA",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -321,7 +321,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UCR1IuLEqb6UEA_zQ81kwXfg",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -332,7 +332,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UC9RM-iSvTu1uPJb8X5yp3EQ",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -343,7 +343,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UCuCkxoKLYO_EQ2GeFtbM_bw",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -354,7 +354,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UCMOqf8ab-42UUQIdVoKwjlQ",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -365,7 +365,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UCwpHKudUkP5tNgmMdexB3ow",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -376,7 +376,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UC1ZBQ-F-yktYD4m5AzM6pww",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -387,7 +387,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UCHnyfMqiRRG1u-2MsSQLbXA",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -398,7 +398,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UC6107grRI4m0o2-emgoDnAA",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -409,7 +409,7 @@
    "items": 15,
    "error": null,
    "note": "Channel ID UC415bOPUcGSamy543abLmRA",
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -417,9 +417,9 @@
    "name": "Atlas Obscura",
    "url": "https://www.atlasobscura.com/feeds/latest",
    "ok": true,
-   "items": 17,
+   "items": 14,
    "error": null,
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -429,7 +429,7 @@
    "ok": true,
    "items": 0,
    "error": null,
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -437,9 +437,9 @@
    "name": "IEEE Spectrum",
    "url": "https://spectrum.ieee.org/feeds/feed.rss",
    "ok": true,
-   "items": 5,
+   "items": 4,
    "error": null,
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -449,7 +449,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Interesting",
@@ -459,7 +459,7 @@
    "ok": true,
    "items": 7,
    "error": null,
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -470,7 +470,7 @@
    "items": 10,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -481,7 +481,7 @@
    "items": 100,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -492,7 +492,7 @@
    "items": 100,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -500,10 +500,10 @@
    "name": "FTC & CFPB (via Google News)",
    "url": "https://news.google.com/rss/search?q=(site:ftc.gov+OR+site:consumerfinance.gov+OR+site:consumer.ftc.gov)+when:14d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 92,
+   "items": 99,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:30-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -514,7 +514,7 @@
    "items": 14,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -525,7 +525,7 @@
    "items": 10,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -536,7 +536,7 @@
    "items": 20,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -547,7 +547,7 @@
    "items": 100,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -555,21 +555,21 @@
    "name": "NJ laws (via Google News)",
    "url": "https://news.google.com/rss/search?q=%22New+Jersey%22+(law+OR+bill+OR+%22signed%22)+(students+OR+%22minimum+wage%22+OR+tenants+OR+renters+OR+%22young+adults%22+OR+drivers+OR+college+OR+workers)+when:7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 62,
+   "items": 63,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
    "section": "Prices",
    "name": "Gold",
-   "url": "gold-api.com XAU",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found",
-   "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "url": "https://api.gold-api.com/price/XAU",
+   "ok": true,
+   "items": 7,
+   "error": null,
+   "note": "7 days recorded",
+   "checked": "2026-12-11T06:23-05:00"
   },
   {
    "tab": "Should Know",
@@ -577,21 +577,21 @@
    "name": "Gold news (via Google News)",
    "url": "https://news.google.com/rss/search?q=gold+price+(site:reuters.com+OR+site:apnews.com+OR+site:cnbc.com+OR+site:kitco.com+OR+site:bloomberg.com+OR+site:marketwatch.com)+when:2d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 98,
+   "items": 99,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
    "section": "Prices",
    "name": "Silver",
-   "url": "gold-api.com XAG",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found",
-   "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "url": "https://api.gold-api.com/price/XAG",
+   "ok": true,
+   "items": 7,
+   "error": null,
+   "note": "7 days recorded",
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -599,32 +599,32 @@
    "name": "Silver news (via Google News)",
    "url": "https://news.google.com/rss/search?q=silver+price+(site:reuters.com+OR+site:apnews.com+OR+site:cnbc.com+OR+site:kitco.com+OR+site:bloomberg.com+OR+site:marketwatch.com)+when:4d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 99,
+   "items": 100,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
    "section": "Prices",
    "name": "Platinum",
-   "url": "gold-api.com XPT",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found",
-   "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "url": "https://api.gold-api.com/price/XPT",
+   "ok": true,
+   "items": 7,
+   "error": null,
+   "note": "7 days recorded",
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
    "section": "Prices",
    "name": "Copper",
-   "url": "gold-api.com HG",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found",
-   "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "url": "https://api.gold-api.com/price/HG",
+   "ok": true,
+   "items": 7,
+   "error": null,
+   "note": "7 days recorded",
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -635,7 +635,7 @@
    "items": 100,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -646,7 +646,7 @@
    "items": 36,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -657,7 +657,7 @@
    "items": 100,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -668,7 +668,7 @@
    "items": 20,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -679,7 +679,7 @@
    "items": 100,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -690,7 +690,7 @@
    "items": 1,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -701,7 +701,7 @@
    "items": 2,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -712,7 +712,7 @@
    "items": 1,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Should Know",
@@ -723,7 +723,7 @@
    "items": 1,
    "error": null,
    "note": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -731,9 +731,9 @@
    "name": "Governor's office (via Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Anj.gov%2Fgovernor+when%3A14d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 15,
+   "items": 18,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -741,9 +741,9 @@
    "name": "NJ Dept. of Labor press releases (via Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Anj.gov%2Flabor%2Flwdhome%2Fpress+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -753,7 +753,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -761,9 +761,9 @@
    "name": "New NJ programs in the news (via Google News)",
    "url": "https://news.google.com/rss/search?q=%22New+Jersey%22+%28%22new+program%22+OR+%22now+accepting+applications%22+OR+%22applications+open%22+OR+%22launches%22+OR+%22pilot+program%22%29+%28residents+OR+students+OR+%22young+adults%22+OR+workers+OR+families%29+when%3A14d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 60,
+   "items": 62,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -771,9 +771,9 @@
    "name": "Passaic County government (via Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Apassaiccountynj.org+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 53,
+   "items": 62,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -781,9 +781,9 @@
    "name": "NJ apprenticeships (via Google News)",
    "url": "https://news.google.com/rss/search?q=%22New+Jersey%22+apprenticeship+%28program+OR+applications+OR+registered%29+when%3A21d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 25,
+   "items": 30,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -791,9 +791,9 @@
    "name": "NJ job training (via Google News)",
    "url": "https://news.google.com/rss/search?q=%22New+Jersey%22+%28%22job+training%22+OR+%22workforce+training%22+OR+%22free+training%22+OR+%22career+training%22%29+%28program+OR+applications+OR+enroll%29+when%3A21d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 28,
+   "items": 26,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -803,7 +803,7 @@
    "ok": true,
    "items": 12,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -813,7 +813,7 @@
    "ok": true,
    "items": 8,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -821,9 +821,9 @@
    "name": "Local job fairs & hiring (via Google News)",
    "url": "https://news.google.com/rss/search?q=%28%22job+fair%22+OR+%22career+fair%22+OR+%22hiring+event%22+OR+%22now+hiring%22+OR+internship%29+%28%22Passaic+County%22+OR+Paterson+OR+%22Wayne+NJ%22+OR+%22Wayne+Township%22+OR+Clifton+OR+%22Little+Falls%22+OR+%22Woodland+Park%22+OR+Totowa%29+when%3A21d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 60,
+   "items": 62,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   },
   {
    "tab": "Opportunities",
@@ -831,9 +831,9 @@
    "name": "Local events (via Google News)",
    "url": "https://news.google.com/rss/search?q=%28%22Woodland+Park%22+OR+%22Little+Falls%22+OR+Totowa+OR+%22Wayne+NJ%22+OR+Clifton+OR+Paterson%29+%28event+OR+festival+OR+%22this+weekend%22+OR+library+OR+networking+OR+celebration%29+when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 47,
+   "items": 56,
    "error": null,
-   "checked": "2026-12-10T06:31-05:00"
+   "checked": "2026-12-11T06:24-05:00"
   }
  ]
 }
