@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-11",
  "generated": "2026-12-11T06:23-05:00",
- "updated": "2026-12-11T12:34-05:00",
+ "updated": "2026-12-11T14:24-05:00",
  "sections": [
   {
    "id": "world",
@@ -227,6 +227,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "b1989593aa02",
+     "title": "The House passes a 5-year farm bill with rare buy-in from both parties. Senate action awaits",
+     "desc": "The bill has to be passed in the Senate for it to become law and the Senate adjourns end of next week.",
+     "time": "2026-12-11T18:31:54+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJsd2NOWktVc2RSZ0VpM3B2UTdFbGRuUlpfaS1aTTd1YUxBMjhQd1ltSGprWUpoY3VONExCYW85ZUJkLUZtdFlOaXNYV01Wak54dGNtWFpYaUVhN3NFV190U3VfTk5hWFc5MFZHcHZucnl1VkxKUUFhUEFMeG1nT045bjFxdk9YS0xLaW90ZzBWQWJzRkE?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3BCOHRXLUwxTjFPTVg0ZmtxVl8zWEZrMU44X3FySFkyTVN2enJHakxkY1R3WUNtcEtNQ3lKd1lEdUZXQk9vSnZKSFdDanpDSE80SWdJaHp1a0cySW8xbUR3MXp6QVlGSW5TWGd1eWVaaUFpTmdYUW1zRDVhNGlVVk4xb1kyYmlfcHl0NGRR?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T14:24-05:00"
+    },
+    {
+     "id": "dc603620d600",
+     "title": "Trump made honorary FBI agent as he visits Quantico",
+     "desc": "",
+     "time": "2026-12-11T11:23:47+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWEJyTmVzNHBnV1Ata0ZGWXM1ZDh6LWFBVmE4cDh1azJMRUlnV1dYbkpBX3lBNVg1VXRQdHdvOGQ0Qk1Uby1MRXpFXzFCZFduTHNsd0RwZ3dwR1dvMG5VVlhlY2swZVlqS2xYN3g1Wmpjd1MyRnI5Tnp0RkFjV0Y0cVhDb2tfNm8tS2ZQcW80UDFmaDVOdnB0RFVDbThBRWx6ZjBz0gGoAUFVX3lxTE1fdnczRmxtb3M5WkhoY0lCOGJhQnVKQW5NRnJQMzBHUHlybC10ZXNMc21GOEQyeEd1SzB6N2lHYnhmbnVoUS1HZEc2enc5ckdqZkEtWDlhdk55Zm9vZ0JiQlFYN0JLTWRBQksycW9yWFY0ZXUyUFdyZFNEM0xOc01FWms3OUV6UkVqLXdvWHZMTG54eWhLNGcyY1RwS0UtMVhSUmJUeHZieQ?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sc1dueUZ2WkpEZmc0UG9yZ21rWWxWa1NzSVNkNGh3VnZPTmFaSjJVTzdBay1pQ3BfM1VGbkNtd2dxdjR3YWw4N1h0a3d6bUV6S0phdnkwSWphWFhxWU1RbGlxc1UydXFlNGMtUzliZ1g4ckNEV19ZY0tHYw?oc=5"
+      },
+      {
+       "outlet": "Forbes",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ045SGY2Q0NuOVVhNHZ1Vm9WanVubXNxeDRVd041M2lCSFZDMnNUTmwzdmM0YWo3NGFXUTBKbTNFYmt5VGQyVFR0Rzd6UG9vTlpwSTBRMG9jSDJ4cDY4ZG1GUm4wMTdZdUNkM283ZVlxU05tOXBYRlpZTmt6RWNiR244bElzQ3ZGZmZWY2UwazY?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T14:24-05:00"
+    },
     {
      "id": "1f683b880588",
      "title": "'Making a Murderer' subject Brendan Dassey asks to be released early from life prison sentence",
