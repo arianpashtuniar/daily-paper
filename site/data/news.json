@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-11",
  "generated": "2026-12-11T06:23-05:00",
- "updated": "2026-12-11T06:23-05:00",
+ "updated": "2026-12-11T08:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "5a26f42eedd3",
+     "title": "Punch the snow monkey dies in Japan",
+     "desc": "",
+     "time": "2026-12-11T12:25:27+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG5xcEZlS2l0Tmk3NmFtME8yTmhOTnN6ek5LOE16MlZwWi1aODZsZllnV0R0NzhENjdXZy0wVkE1U3FDM3FVOWlfREVFeWRmajU1dnpEaHY5ZmtzXzh6aS1SNWs4Z3NPWlZrNWFPdzVKZzBhNDVKQ21ydE96QjFaN3JiYVR6TVhqRS1NSA?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPdFJLdW9nd1Z5SE0wdW5nTkxjdnppSVJSdjJ4UDNxb1BjUUxBalNZc3c5NVBwdDE3UlFtT1lhUGctNXl6T2p5MENHLUR1dlNRc1JCQXBfVmkzNDhraWhRZE9WSzJ1RF9sSkU1SzJkZDk1Zw?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVJEemZWdkhNYmFUV2dKWVVFM2RQZ1Y1UmtJdjhpOV9JRVZMb3hPWHB6V2sxVHdDUFJUZnFseWt5ZExYTl8yNGh2Y0I5Mm9VSnJfOUcyc3hWenlKY3hydmRDY04xdjZZaDk4azFMS1NMbllRSi1OTkZtTE9OcS1uYTJkMVA2LXpnam9vRjRPNlQzRUlCM3o2T1VjVXlZQnQ2b3ltUWR1Yk9iUzV1UWNYN2Zn?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T08:39-05:00"
+    },
     {
      "id": "fc0b3cffe305",
      "title": "UK probes passport data breach after flaws expose Harry and Meghan records",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "06b27f3a9e50",
+     "title": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
+     "desc": "",
+     "time": "2026-12-11T12:39:56+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?oc=5"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T08:39-05:00"
+    },
     {
      "id": "d9040f51e75c",
      "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
