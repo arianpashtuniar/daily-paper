@@ -1380,7 +1380,20 @@
   "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss": "2026-12-10",
   "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie": "2026-12-10",
   "https://www.pbs.org/newshour/arts/don-mclean-who-penned-the-masterpiece-eulogy-american-pie-dies-at-81": "2026-12-10",
-  "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/": "2026-12-10"
+  "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOal9IWEkyR3FhY3ZWcUswRkMxNWEycGlHTFFyWTVPOW1QeEVRcG8yLXRZMTBoOFVTa0ZKUEFvVE1IVkFEU0N0dnlrcFM0MGtOMzByRUplVTNkUUQ5d1JHS3dUZDRzS3ZJamszdWFBUnRaZ21WSHpSY3lvQVFsX3IwVGYtVXVVbS1oamZadFZvMzlIQlVHTEhXdEx4bjA?oc=5": "2026-12-10",
+  "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWUItU2E5N3J2clJCQlRYYzhzOElmaUxVc3F1VWh6QWZXUG1keUlOeVlJWEhENmxDdENwcnVYVzE3a2lKVzhMZmIxUlkzUnJ1UlVKTjJrX0h2TEU?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjZnR2djdzdwV3Y4NTdhMVVBOTZRakFsNGRuTjJxa0pZRlg2VWtEMWtLU01LN0RGUmtKUDZLbEg0aFBsQmV2aFhaa1h2YjdEc2lOdnJWRzFvLUQwS1QxQU5JSGt6YVZObzhVNEwxRkVCNTZjczRHZld0VzFSaVVHM05UTzBvdFp5U2prcWRKdlJ3bDJzYk04TDFodUthR1FueTJMdWxndDNaM0k?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEp3cHRuX1g2OTdUM2RPMmVvdVA4OHQxb2E2LTkxdGFyZXJJd2taeHNJbTJQNUJfVk45akxiakhPMW4tSUJBWlp5Z1RaRnNvX2pwYVVDRjBNUlprLUF1T0s2VjYwTzE4VUZfS0ZZaEtuYllqXzBMYlFqR3BpNU8zQVFTR25KWVRtdG1hYm5Vb0dOczVlcURwcg?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX05zRjZ0N3V0RUx2blBldlNPQlltUmdUb3RJak1sbzdKVWh3c0otdEFIMGJ4dEZOc21zdGExWXhxNlNDeXYyNWJSVkw0R1JkdllqUmJ0U0R6NVgxZEdUMmt2MEd5dVBkclJ3bDkxRWJoM3pVcEVCNEhZaXVVMnpkYWQxbWNzQnl5RW8wOWlOU2s?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQWxEdDdFYm5zaklaWVpBU0lPN0U0SVkxd0xta0NNSEtMLWRhZWNaS0VKX29rYXJtMG8yY2tZMElTcUM2WUY5TDQwYnljOWl0SmVHZDVkOGc3SEM4ZDM1RzRVTVBkMS15eEpvLTN2NVE5MFZWdjZnblZaUHRPTkEwdHIxc3pIVFpOX0IzWnktb0p4X1piV3pEMzViVHNQNVktSWc?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa09qWUtpN0oxcndOY2dKYWh2dm9UR0FkSUJKMlVLODh3bk9OcGJsY1pJWGhNT1dmWTAzenNDUUFQMnpnTm45Q0c4S3drTEZtclJVNkt1YXRHS1loN2V3QjJ2UDk1dEdTaW1aSW1MRk93dmVYMHNidE1KNHY5VDBjWnRHZkw2Z1BWZ1JrSl9TSmczNUR4a3VWdEd6akE0Yi01V2Vub0NR?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXU4TFRKUndQcVU3ZHBiY0ZqTU1iV2ZmZmRfUkpVSTJmWjBGMUV0Qm5UZEdUUFcyd1dqSVVMdV9CdEIxU3ItYmZVbGstdkhZYWtJRW9nVXZQQWZZOWRWZ3NYYTRiTzJoanlDVG9YT3VLRFVoNlpVMVZGaGp6MzVTUjc5SG5oWFozWnVwbzg1YTFpRTNmNjlHYV9iR1E4b0pJeXlZdGJqd0JIMFh4aXdsb0xENzRCSWVLN2Y0?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUgxbTVqbXYzdXhLdDhTdGlIUzFPT2NJZXBtaFRjUFlGYkJ6clVYdEI1cUFyYUJkdGNZU1FqR2RTMndwNmFpcXhyNmRYZWhrYUZLVThfSVpHbnNTdTcxRVhLb3lNX2E2b3NxYi1mZ0lhWWpPVWFUNmdVWm1tTFVoQWg1Z0FQM1hZN0F1d3RpMEtPRVlWQzhV?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDBMazIzdFNBWUZYRnEwTWxPNXJrbGNFb3FVblBiamUyS3ZOWkRwNGNRb3BCTW5FdVhUWG1YNUs3cVRfMVVwY0dsZWY0T19JYTJqTGhSSmdaUW9nUlc2bmpsQWRBdzZWTkhDWWI3dWpEWGF0RHNzUkU4RnFBeW82V1lEd2xjaWkwVF9tbjE5N3ZucHJkSkZfNWlGNA?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaDIyOERjLXMtbTFJU0NwMmFEZ3ZwR0pTSXJmR3NiWGZXbG5IZWdTcFpldW1ZWWVIZWhRWG9XNDhKZjRTZm5XajFkQU1aVVlhc29WSThqSmZ6T0RnUmVBdmJ6YXl6ai1sZHdzeEQ3ZmFFVERyY0VnYkthbzRGRy01UF9MQVdrZG5rQ19Ub0x4TVVrbkJGZnU1azhLUENWcHpSSGUzc3U1Z1h3d1dwc2RxMGtBMzFuczVFNHRsU3VMSGM?oc=5": "2026-12-10",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUFNrY096Wm81MHhRZ1Ayb3RNQ2FJRnpOcVlDbmQ4Qmo1cmEwOVpILTBGcE1FRWRkeXd6VmpFeHN5Y200amJudGJJUVFjdDV3QU9nS1o2bU5WdnJmRjZMX2ljTUJqc1FURVNobmNQTUFWU1B2Qi1jOHhFellYVzNUeWZhaFNVLU54ME5rSk1fYmdiNWhzUHZEY29tSlY3WlhRZ2NZRHBsZE40MzVVNXdMNi1CN3A?oc=5": "2026-12-10"
  },
  "titles": [
   [
@@ -2466,6 +2479,14 @@
   [
    "2026-12-10",
    "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81"
+  ],
+  [
+   "2026-12-10",
+   "New York City attorneys move to delay trial of youth arrested in subway violence that led to death"
+  ],
+  [
+   "2026-12-10",
+   "Pope Leo calls his predecessor’s divisive text on divorce ‘prophetic’"
   ]
  ]
 }

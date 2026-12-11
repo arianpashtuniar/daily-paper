@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-10",
  "generated": "2026-12-10T06:30-05:00",
- "updated": "2026-12-10T18:26-05:00",
+ "updated": "2026-12-10T20:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "045cc7ada239",
+     "title": "Pope Leo calls his predecessor’s divisive text on divorce ‘prophetic’",
+     "desc": "",
+     "time": "2026-12-10T16:22:47+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUFNrY096Wm81MHhRZ1Ayb3RNQ2FJRnpOcVlDbmQ4Qmo1cmEwOVpILTBGcE1FRWRkeXd6VmpFeHN5Y200amJudGJJUVFjdDV3QU9nS1o2bU5WdnJmRjZMX2ljTUJqc1FURVNobmNQTUFWU1B2Qi1jOHhFellYVzNUeWZhaFNVLU54ME5rSk1fYmdiNWhzUHZEY29tSlY3WlhRZ2NZRHBsZE40MzVVNXdMNi1CN3A?oc=5"
+      },
+      {
+       "outlet": "Religion News Service",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa09qWUtpN0oxcndOY2dKYWh2dm9UR0FkSUJKMlVLODh3bk9OcGJsY1pJWGhNT1dmWTAzenNDUUFQMnpnTm45Q0c4S3drTEZtclJVNkt1YXRHS1loN2V3QjJ2UDk1dEdTaW1aSW1MRk93dmVYMHNidE1KNHY5VDBjWnRHZkw2Z1BWZ1JrSl9TSmczNUR4a3VWdEd6akE0Yi01V2Vub0NR?oc=5"
+      },
+      {
+       "outlet": "Vatican News",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXU4TFRKUndQcVU3ZHBiY0ZqTU1iV2ZmZmRfUkpVSTJmWjBGMUV0Qm5UZEdUUFcyd1dqSVVMdV9CdEIxU3ItYmZVbGstdkhZYWtJRW9nVXZQQWZZOWRWZ3NYYTRiTzJoanlDVG9YT3VLRFVoNlpVMVZGaGp6MzVTUjc5SG5oWFozWnVwbzg1YTFpRTNmNjlHYV9iR1E4b0pJeXlZdGJqd0JIMFh4aXdsb0xENzRCSWVLN2Y0?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T20:39-05:00"
+    },
     {
      "id": "16c661d0f102",
      "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
@@ -296,6 +319,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "e2400abb32ce",
+     "title": "New York City attorneys move to delay trial of youth arrested in subway violence that led to death",
+     "desc": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+     "time": "2026-12-10T21:17:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOal9IWEkyR3FhY3ZWcUswRkMxNWEycGlHTFFyWTVPOW1QeEVRcG8yLXRZMTBoOFVTa0ZKUEFvVE1IVkFEU0N0dnlrcFM0MGtOMzByRUplVTNkUUQ5d1JHS3dUZDRzS3ZJamszdWFBUnRaZ21WSHpSY3lvQVFsX3IwVGYtVXVVbS1oamZadFZvMzlIQlVHTEhXdEx4bjA?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "outlet": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjZnR2djdzdwV3Y4NTdhMVVBOTZRakFsNGRuTjJxa0pZRlg2VWtEMWtLU01LN0RGUmtKUDZLbEg0aFBsQmV2aFhaa1h2YjdEc2lOdnJWRzFvLUQwS1QxQU5JSGt6YVZObzhVNEwxRkVCNTZjczRHZld0VzFSaVVHM05UTzBvdFp5U2prcWRKdlJ3bDJzYk04TDFodUthR1FueTJMdWxndDNaM0k?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-10T20:39-05:00"
+    },
     {
      "id": "268c39cfc883",
      "title": "Trump asks White House lawyers to review presidential pardon industry",
