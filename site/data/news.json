@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-11",
  "generated": "2026-12-11T06:23-05:00",
- "updated": "2026-12-11T08:39-05:00",
+ "updated": "2026-12-11T10:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "d2ce025486e6",
+     "title": "Kyiv blast kills general, Ukraine calls attack terrorism",
+     "desc": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+     "time": "2026-12-11T15:24:39+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOUUY5ZjRVQ3V3TDBHSWtVNUtNalpMeTgwNU5pdXRNZ1JhclhlMEhvdVIwNmhkeFVhZ3M1MEM0aGszcUY2cXhmSzYyM1NBM01NZTFXRldGbWVNY3BDZ05LV1JITnhES0FtWFZmbjMzQjBtM0NGQ2VkYUpqVG1WdzQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T10:39-05:00"
+    },
     {
      "id": "5a26f42eedd3",
      "title": "Punch the snow monkey dies in Japan",
@@ -204,6 +227,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "a5db4139139c",
+     "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+     "desc": "",
+     "time": "2026-12-11T13:00:06+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbnJOTXJnTEhUUE9oVXg2NjI1OHF4NG9XZ2xnUHc1RmtqblpMWDBKRkJsU19OejBleG16dG5oQ3VEY1Y5MDFzWDd0ZnF0cThGczBQdDl6WDNsY0hCRDVRYjBUdERrYjRrMG9aTFdRTG1xZFdyOWNxYmpzYlY3QTItQ0lMbHlyWWlpN25wYWhBNDZUVlQzVTB5NUIxc25ETUR1MTM0U1Y4ODY?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xcUxJZTF3dkwzQ0tKYUc3WThiZURfd1p0Y3NadW55Tmp3R0dWN2pMZThCWkhtdklsNlJZLUpWb3JFcmpTSnhJTzU1QkFreHpLMGVxYk9sYkNzOTVVYWFjUlg3ek8wUFhuNXd6SVhITDFXWUJtdTNIMkhqSy1aV0E?oc=5"
+      },
+      {
+       "outlet": "Axios",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xcVM0V0wwTFJjS2NPWlNqNS1NLVo5bGdBakhmZTBzeWNKWU1SclpMc0l1YXlfcHlLLUdOYmxoR2FVRHBtMElfRGtOa1M2Z3pFR0pWQVNYVEZrTnMwdEdiRllZUG5IZ21ITDVFRmllRmxXdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T10:39-05:00"
+    },
     {
      "id": "06b27f3a9e50",
      "title": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
