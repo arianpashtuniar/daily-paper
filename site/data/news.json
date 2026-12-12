@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-11",
  "generated": "2026-12-11T06:23-05:00",
- "updated": "2026-12-11T20:36-05:00",
+ "updated": "2026-12-11T22:30-05:00",
  "sections": [
   {
    "id": "world",
@@ -250,6 +250,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "d809ffd0cea2",
+     "title": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+     "desc": "",
+     "time": "2026-12-12T02:18:53+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5"
+      },
+      {
+       "outlet": "Roll Call",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzZrb2JuREdrWm5jSVBsRGpubFYyb1htYzh0X1dtZkNtVnFYbl91UFdwMk53UDV4VU0xemtIMmZMV19pZVVLZWF2QUt3UlNWRUhvb1YzeFQ0LUxweXA5enMwTk5mOHJLVzh4U21obUVKMFZUZ0tfQjd1d25xcUlveFpvV0N3dmVlM1BtNnlHT2YzNkxRY1BvOE5PWmJTbXhtcTJfM0pxRDNVV1lNV3c?oc=5"
+      },
+      {
+       "outlet": "Plagiarism Today",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zSkp5V195U05uT0VJQUJQZkhMWThLRG5sNk5KTjFVNGJfSDZ5ZXpTUTBHbXliaHk5NVZpSGk5alNEOWxJLXhGZmt0VHZoVWtER3JYb1BBY3U1U3YyektVSWxWV1lXb3hxZHJxaUZuRVIzbDTSAXhBVV95cUxOcFhIcGxTU1QzcGsyS1paQWc3Wm5VSDBKTTNYQ0stM0lpYUpIWl9fb0ppRndQc29kNGRKTkNhMFl5NUcwVkZvUTQ3alIwcHBfM1B0U05wTTVWbC1ZWWZBSFR4d1lGOEFFd1VBYk1Qbl8tR2I3TloxeEY?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T22:30-05:00"
+    },
+    {
+     "id": "2838ad0666c0",
+     "title": "US Senate advances stopgap bill to avert weekend government shutdown",
+     "desc": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+     "time": "2026-12-12T02:59:35+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05lbHk4S2dtM0VoWVNKZ0dJYloxdW00c2dPV1BmQ3ZqWXZ0R01reGpEMDZHX2ZkWjBUN1B0aV9URXh4VUtLRUFoanlkaEdfdnd6VVZPSlBxTVpIM0FVd1Y3bkRGV0VKdjBBdVl4Z1p1SGhKdDg2MTYyalotenlJWnVYRU9SMzZUNHJGeVJsU1Y1LW9TaG56cWo2aDRxRmw4bzk5a1FGbWczSWs0cGpCLXlEWDRQLWwwMFE?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T22:30-05:00"
+    },
     {
      "id": "ac9b72e7ef79",
      "title": "Trump mixes his properties with the presidency for the G20, and some decry ‘bad optics’",
