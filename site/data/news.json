@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-12",
  "generated": "2026-12-12T06:57-05:00",
- "updated": "2026-12-12T06:57-05:00",
+ "updated": "2026-12-12T08:20-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "d98a58328ebf",
+     "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
+     "desc": "",
+     "time": "2026-12-12T08:16:58+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZEpGYlNadTI0bTJobnRwX3dmNm1DejNEN2o1b1VXaS1YSlotbDJ1eVRha1dkSUVQSTQ2N2pUSUV4ZHBROWlNbXg1LTBfSWpNb0FYN1NuQ1JUa1N3QXpnSFdqU2o0M01jLUNEQ3dnNWwtNWRLanY1VVpkOU1NUWs?oc=5"
+      },
+      {
+       "outlet": "eKathimerini.com",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdzlPc2I3YXl0VDJfTzlraUQwcDZZYnp1YTFtOXJ3Z1liVjFabjR2V1RreGd6VE5XZWlpMThqbndfNjJQX1VGZFBIdkxHb2NyeW1mT1pSVWtNZl9jR3RxaEZUb0hoZlNZajdJeUZETTdERmV5VEpfcTRyZlE2TEZFRUx0d0laQTJTdnc?oc=5"
+      },
+      {
+       "outlet": "The National Scot",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTW5TMHZsWWFSWVBrYXdLem5QbTBRc0RLZFNJdE9OcFh3VzN0TmNXYjByTGlxVjQ4RU5JaGZFNlo2QU9McHNkMENsaWVEM3h1enRyV3c5dEdqMU1na0dkWlg3V2k5aUtYbW01cnE2NTJCblBhYTEtSzVMblo4MTQ4MHhodmFIN2dwcExFaUthSW9EcndsdWxINjJRUQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T08:20-05:00"
+    },
+    {
+     "id": "b67c44c2b5f2",
+     "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power",
+     "desc": "",
+     "time": "2026-12-12T05:01:09+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVU9taWplSHBxMXZoMDlxeVNoX1dBNk1PNFBFNl9Fd2RYendlem9uczBERzl0UUlPdE1lSTYyMjdmeWhGeXA3V09zNEdSZ01IRlN5dTRQU2M4VG53NG0zenlqUy1GZWl1OXY0UHZENUIzNkpSNGhWWVJPWFJ5d1dXaWJUaThuZUVESHJZRXlXVF84QnRuVzhvdXc4MG1QQU5Ba2R2Ums1QW56ZFR6WnVR?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2YwVy1NSnJ0dlZJYjlTYW95OV9FNHlZb1VFUno1RGtKdnhiVFlNU3pONHY5VHpVM3hicVg1a2JZV3ZLZTVWZDJseTI5SVh2aEVvSnZtdEJJaEFQaVQ2bVhidmFlUWxMeWFUSkVJZWczR1doSldOMWNRS1JxeVA3RXNOMmc1RGZxcWk0aDFfSUJXTkZSNnZiSXU4RGFSQXNXTGtXbTZPYloxNm8?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QazF3VFd6REprTERsZC1EUEUwSDhJN0wwNnBjcmItbWxncm1HaGFWY1c3NGgzejdwM0EtNXk1WUZHWmthY2RNLTJMeUhJbFBnZFlLcm9XSXUxYktWMzlYWXdCWlpZZUMtcU80TDdOQjRSOVBmMFU0TlczWQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T08:20-05:00"
+    },
     {
      "id": "92182c80b25c",
      "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
