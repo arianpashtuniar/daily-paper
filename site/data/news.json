@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-12",
  "generated": "2026-12-12T06:57-05:00",
- "updated": "2026-12-12T14:16-05:00",
+ "updated": "2026-12-12T16:06-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "582b57916af3",
+     "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
+     "desc": "The stopgap measure will only extend government funding for three months.",
+     "time": "2026-12-12T19:21:21+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzBMTEh4MXFfMDVWODdHWDZkcnRQZGlZclU2VG9BV0RzNnFCMkUyNGV6TDVYeGtkWHZ3aE1GYmxMZlRfMERHbW9abFFpZ1RYZHUtWXlDNjJVNjlxUV9rZlZWLTJtVHNuX0VoaUltREFDZVkxNDhJUnlUdzZJSkZ3bmdPM2Q5eXRqSkVIZ2lxdkI4bF9PTUQzQ20xNExaZDFIRnFUYlFPLUQ2TFky?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T16:06-05:00"
+    },
     {
      "id": "59d906a5c58a",
      "title": "Belgium in crisis as government collapses amid months-long budget spat",
@@ -273,6 +296,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "0cfa7fb54dfe",
+     "title": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack",
+     "desc": "",
+     "time": "2026-12-12T18:21:24+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGs3R0g4X195Nll0VFJTelZZQldVeF9DbzBVU1RMQmF5Q1AwR05ONkpvYjRLWGwzOW5qX0dvNnJuXzlvNTZYUmZtME5wd0NydjR1clJfREkxWktRdmFCUDZtX2gxSVV6UFJKVEJBbzJfT0VjUjRkWDNvMlZFLTBhMkllckJQVTh5bzN6ZC1kQzJpdFdLYlA4a0pCM2VNUQ?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRmdCLU1ZQm83WW02UGN5Y0JDT09QNjR5UDk2ZVBUaU91Rk9tZ1JYLV8zNFUzVVVwNkFuVC1pLS03cFFZWDBoaHhVQ0stQ2VlNk5oWmVuUDV6Ty1GdDVYSmRTRWlTLTd2S1lsOWRvZTJlN1dzejFB?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XbXVfOF9qZDEyY3dqNnRaQzJYVUNWeGlJNnlmX0ZnOVZlQzlSOUF2RlpQYWppcUdQel9sMFhiQnVmMUlfRUM3NFU4dTRoTkE1OG1BNldyNFRsd2FESUR6aUhQZDltc01ndThlbEJqcw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T16:06-05:00"
+    },
     {
      "id": "51e36efaee35",
      "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
