@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-11",
  "generated": "2026-12-11T06:23-05:00",
- "updated": "2026-12-11T18:12-05:00",
+ "updated": "2026-12-11T20:36-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "a692ca4d3784",
+     "title": "Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans",
+     "desc": "Newark claimed it wasn't liable for a trucker's 2015 crash into an unmarked low-clearance railroad bridge, but NJ's top court ruled it is.",
+     "time": "2026-12-11T21:50:42+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT1hER3EyNXk5TThJRk1Vc29hSTVhb3BGS3ZUaXl1NWlMQmc2endkY0JGdk1qN3BPTjBwc2FaMHcxQ0NuMVRHbG5QT0o3dmxYTUJRUU1hNHJ3RUNiLXp2VDFBakFwUDV3d1oyVFRrWFRIYTQ4SW5QQV9YX3YyRFRndG42ZWhjTWhHMVR1MFZvUUt2VnQ1bkE?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ0oyQWRCWU9GeUpOSnZHR1cyc18zdEgxU05ZcTJMYWpQLW9pWTB5d0NmWkJZa0ZUOUg2cENEQ2k0UjlUNWxYcG9HdkVfS1FZZmZFY2hmTDNaRjFTVGhqTi03Zi1WV0NvWTRFM3ItXzNITEx4b3dqektaODVaVVlkZkZSMHFHR2ZTSjgzNnFkVml4NnB3VGR3WGVSMVJWV0N4NEI4eUZVd3DSAa4BQVVfeXFMUDBST3c0T2JrY3cyTVU1c0ZHU2pia01DOG5ZeUhXTUFlQ2o5Q0oyOWs2RE53ODRCTE5TbHNiZXdJY0ZUcDVyVEJLQ094OW9SX2g2eVpuRnhWNU1ZMUNLc0Ita2U5QkI1dkRkQTlCYWxHNjFDVExWVURDbXhWcTZ4WFdBS1JLb1czOGc5c3VOd3N1bXJwLURUNDh2QkNVUzR0QUNDWUxTMUVyMjYtRlFR?oc=5"
+      },
+      {
+       "outlet": "New Jersey Monitor",
+       "url": "https://newjerseymonitor.com/2026/11/20/nj-supreme-court-reinstates-562k-verdict-against-newark-for-bridge-crash/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T20:36-05:00"
+    },
     {
      "id": "d2ce025486e6",
      "title": "Kyiv blast kills general, Ukraine calls attack terrorism",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "ac9b72e7ef79",
+     "title": "Trump mixes his properties with the presidency for the G20, and some decry ‘bad optics’",
+     "desc": "",
+     "time": "2026-12-11T16:47:25+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3VZQ0hnaDJLYVdBbWlkWjlGNE16cnJTRU9iV3lOcTBJSGVrSGVJcUhDajV5eWJzcVZpQ09PejhXcDJoYWJiWklOSmkxZkRDVF92R2FvYUNlcjlmMVNfU1dxc1N2VWxRMnliZDN3Q3dOWkdqdFNWcW1RQ1hROEJwdGVmSnpKQWtINXRZXzV4ZjhHZ0s5b3BtcU5n?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTzM1RER5dFpMMUlpUFA0ekp5UFExX0NFb0Jodi1UblpaWm9KUFppZXVxRDl4TEI5M3Y5bUFRNHdobThSRk95eXRnaFdhakdmYm5pM0VmcS1zUXkwVnlnZnVGSFoxaldfUEdscU5pd2ZvZXZ5WGZIWTNhWVpial9fR25RbE1Za2lhTjhZRUhPSjFyX2NFby1IUG1MNUcyWUJkaWVvQWZ4VVVyNHRnTE5lVnhZcmEzclFxRUZrQkU3bw?oc=5"
+      },
+      {
+       "outlet": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1o5dU1Ta0U3ZnVHS3F5YUlScFRSR2pWd0lBb3ZWVWVscUVSYzJVY21IYm9mTkx4OGhzM0ZQbXVqTHFsZEJ2MHJBR08zeW1ISzA4YnBKb2lEX1hEc1JKSDRwLXVsRWtlMHlmclQ1ektyb1hnZ3pWa0ZQcVJYVkI3TVhlWElnLVlpelZoTnJyTy0zWmdueXM1RThrM2szTHJfTmc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-11T20:36-05:00"
+    },
     {
      "id": "900b17c87ba1",
      "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
