@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-12",
  "generated": "2026-12-12T06:57-05:00",
- "updated": "2026-12-12T08:20-05:00",
+ "updated": "2026-12-12T10:07-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "66e7e3cc1574",
+     "title": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive",
+     "desc": "",
+     "time": "2026-12-12T14:03:49+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaFFFTW1yM2NzSnFaeEZsdlJFMk5KWXNLMnJlU3BOVXFOMms2Xzd6UUdpb09QQzl0ZU1TT3VhUG55THhZV2F3eGtMeXpjUm1PcGRiQXdSTXVPSTBaSy1RamlXNktWdWFHaEpndG1fTUlMV3hiSlEwQ2pGUzVYRTVXM3U2a1NZX0tVY191bzQ2S214Rk1zbmJaeGhPZWlqaXNPWHZ2ZXpjWHFLdGRqNTFrQlZTUkI4dlh5T2NyU3p3YzNTRVdZS0lTcGpqamI?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzFwaWpzT091ZzBwNWxXbkIyVi1QUnZpSDZab0dfMDBFbjJvbTlYVzFSV1RkU3o4LU03OHhGTzNBWHdld1BqVUVVeDVIcXBqbWZReXFKVUpPRGF6NjFGQ1VjemtyOWJZSWlzNFhfT0ZrSjRjSzlaX2djQ0xqTWVtNnNIdllOcnZDOGNfUzg5Qy1iMUJOSF93VU84Y2dCd0R5YklpWktCMnJMdlc0LWfSAbMBQVVfeXFMT2tseFA1NDJSQVQ2bGwyLXNMNkpMRzhDRF9Lcl9MOE55b085cWlhX3lzZjV0dWQ0bl81NG1Qbi1zRzZkMFAzeDRXcVUzXzd6TGhseWRxa3BzUVYtNlE2MGlNZm1TbG5hZmxmSERrTmoxMzY5SldBMkdJYkp1TDlNUEJzbjk5RF9naXFZdHp5cHFMR1huYWRqYkg1QTlwYXlpLWkzQ3pORGxkRU1TRUxKS2FsNmM?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T10:07-05:00"
+    },
     {
      "id": "d98a58328ebf",
      "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "179270781a23",
+     "title": "'Do you have any colonial weapons?': Body-cam footage shows arrest of Benjamin Franklin impersonator",
+     "desc": "Boston police bodycam video shows officers arresting a Benjamin Franklin impersonator in full costume.",
+     "time": "2026-12-12T14:28:15+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGZtV1ZRcFk0LWtaNG42WFF2QTRaamluQTkyYnhTaTAzQU5WWk9iOUllTzNOS0sydUJ2NkVfY2c3R2RmR3JKNWRTWkREeURQREdDSVBMWXUzX1g4Qlh5TE1EZkg1VDB3VzdrLUtCREczWDlpYW1SM3JhLXROcll4THR6SGVhUjVoUjZ2VzBfMTAxYVh5LXRrVjF2cDBjZ9IBowFBVV95cUxOTjc1VTc3SXFUbXFLd0l5RHFfbnNpdHM1SWl2cXY0RWhCbzZlWk9RRkpXUG9HZzRxOVV4dTJ2ZXhlejlWMGcydVg4ZVkxVTJEQzMxbHQzYUo5V3Y0YUZfY2pnVVpxbGE1LVo3c2tRcFh5LUFuX0UydjR0VUlqZXJHdDh4emJSbDdoU19rMmhYd2EyWExJVF9qUGdGLXdvdW13c2dF?oc=5"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/benjamin-franklin-impersonator-arrested-in-boston-what-police-asked-him-caught-on-video.html"
+      },
+      {
+       "outlet": "NBC Boston",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelRjZnUzNWVFT0pKdFpLWmlrYXBNYWhiekJzeWFScUVaVThORUZXRUcwcTlBeGZBbmdfZVctMXpIeU4yaHZIRVNWeE9qVE0xV3UtLU52Q3JqTjljTEVTME5PMWpKcmJxbUhhV0pWRm1SUjhfdHNTaDRGa05KcThPVXRkUlRjZ2JEcU9ISWRJYngzUkFXWXJj0gGfAUFVX3lxTFBGZVF2blVySFhhc2ZsVlBURklJQVZUOFE3MWFLTVN2N3lwd3EwYm1NR1luTkY3c19JUUpSQ3R5WU9fMVJEVnVpRnhkbFByMWg1NmllS18zSTB6M0JJb0twV3NNVl9GWmRHS2FrWlpuX1NJV2x6SXFPNGZOelVjU0dDQmxvZ2VrNGpjVDhwUXFJT1NDMmVkTDZqQ0lCbHEwZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T10:07-05:00"
+    },
     {
      "id": "6520a0c0c2f3",
      "title": "US calls Mexico's manufacturing practices unreasonable and actionable under trade act",
