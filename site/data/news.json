@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-12",
  "generated": "2026-12-12T06:57-05:00",
- "updated": "2026-12-12T10:07-05:00",
+ "updated": "2026-12-12T14:16-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "59d906a5c58a",
+     "title": "Belgium in crisis as government collapses amid months-long budget spat",
+     "desc": "",
+     "time": "2026-12-12T18:18:37+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdVd6T1FqOHNlc3RISXh4NXNxS2ZWYW1kajJlVVAxTmJoWG93ZEtSWHNDb0piRkM5a19OcHpDQXY3RHRLcy14MDR6RkxXQ0lWREdrY19sS2l3ams?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T14:16-05:00"
+    },
     {
      "id": "66e7e3cc1574",
      "title": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "51e36efaee35",
+     "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+     "desc": "",
+     "time": "2026-12-12T18:58:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUpFZ3dBVzBjUWQxdlZ5akdOX2lyZHQtSXpfMGVyMEwxemZlczZKa2JzNVl0d3lOMTVGejVPOU84blpRdlBQMkcyUV9RS1FVcHdOYXRoN21ERlpjZjZwdkQ3OWRCamRDUWRPNWFxNmhHOEFaV0g1YWZKaFpSMXgtcHRRYUtLOGR4dzk5SzcxTWg3WVFKaXl3NHJpQVMxd3hxcVdOaTVoMnNKUkdfYVdmWC1zSQ?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUTFMejRmdVRXQ29CU1U4SHp4bk1ZUkN6SklPM1Yxako0Vl9PRS1CVGNkZ0NwNjVETFlCejBjRXRGVkZVYXQyMXBLcG1jTkJYQjZrYmpuTUtaUWZfU2VFTmN3NWRPaDFuZktpTVlsanJ4UFQ5TUE3V21wbVdQTWJ5RW1QdUo4VGN2UXc?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclFYU0NNczktVGxGbmYxMC04VW1MVjVYMkNPWURFMlZiVVdZdWtjRFQ4YW1WRlRabUh2YnNLWDBETFQ1cTZ5Vzd6MmxNZ0JTMGZUSXdUM05HeTduTzRSUk8zY2xoUVlwdUVRbnlYcEtvWFVzSEFfOGdxeTFNWWVNTjV0YXlxMjBEc05iMlJYTU56QzV2S21IM2VnNVRwdHVUWFNBQTVSM1NlUDJNTGfSAbMBQVVfeXFMTnpLTGYxRmlDVFRZOXM5VXdLandFTDZoMXdqTUg3U0NVaVQyeVN5NHZGVEI2cE8tOVl3NlIweGs1a1JsZ0JoZXU5SVhSYXJhTXpVbUM5YmtQY2NadTJqSzY4WU5BNTk1ZEg4TUUyWUE2YzlFcllOSXNPSnhVNnpjM0xhbFVlQm1DYnZWV1ZxYVg0d3czcDVrbWhwVnlHV3N0ZTdYYWhGZ1JhT0Q0NnhHV1BwMms?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T14:16-05:00"
+    },
     {
      "id": "179270781a23",
      "title": "'Do you have any colonial weapons?': Body-cam footage shows arrest of Benjamin Franklin impersonator",
