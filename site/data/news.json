@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-13",
  "generated": "2026-12-13T06:07-05:00",
- "updated": "2026-12-13T12:13-05:00",
+ "updated": "2026-12-13T14:13-05:00",
  "sections": [
   {
    "id": "world",
@@ -296,6 +296,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "63e8460a4f42",
+     "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+     "desc": "The AP reported the move comes after several state computer systems have been hit with cyber-attacks.",
+     "time": "2026-12-13T18:27:45+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTk0UXhISlBITWxYd0dJMkMwcUJ6NUR6X0dzRDg0R2p6X3E5YzhLbV9IX1g0VnE2aFQxcFEwU3hsVmdnMU5IdXh1dUtiOC13V1ZDa2dyS2trUGVha09vSU1iUXAzOEVLekdRaXhfb04yYlQ3T2hqcHVuNG1OMVhCYU10cHV6MmhrR1VYTVh1OEszaUZJVVhMU2ZCb294b2xrck90MnZZRTFPX2lpWThyZmRMT01uQm1P?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSi11bEtlUzdHVDBneURidUp3dmxHOTF5OU10V212eUZldmlXQS1LSjROTXF5UmMzWlJoR2NDcF9FNVd2ZXhVcjRTemRYVW1zWmFNUk5jMXBrMUt0VE00V0xkb0hkYjlvRm04a3E1RTNiMXd0MlhlZ3lYcE5ZcEtNX0xVQjhXUm02NFVhRTY3MzJWX3NTNVIzZmpPWkUxWlg3Q0RFNGVJQnc0STVTV0x2azVWdkpDbFlBa19YZGVLRm5ZWWFkbUFzUVlLNA?oc=5"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/social-security-administration-cuts-off-state-computer-access-why-and-what-does-it-mean-for-benefits.html"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-13T14:13-05:00"
+    },
+    {
+     "id": "8c60c92171f1",
+     "title": "Louisiana U.S. House Runoff Election Live Results 2026",
+     "desc": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+     "time": "2026-12-13T16:07:58+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWktQVTBoS2VsOWhIT1pKdU9Fcnk3cnMzTXNuN3dJWk1fNnQ5Ni15Zzg3Uy1uVDRtREZqSlMtT0ZiMGhacVhYNmVuVUhDeW51dllWdVJfSlV6S0R5V2pqWC1CMFU2TGxISENubmxXX3FaWC1TOHk0V0tkOVdpTEhNdzNvdw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHZyb1pKUjJrUFdoeE00QTgxRmxSaHJfVFBLRnRCOTAtLWdCQ3NKWU9ubnhnUUpRMzJzQlRPOVhvbUtMRVpISGFZM1NweWdGdmpITUVFVHpHdGhDOUo0eWpQanRhUWRvRHlZUWR3N2w4dkk2UVVwRjJfSkpJTXQtVHZPenZRaHBDY0t0MF9qN2VIS0x3X1VR?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-13T14:13-05:00"
+    },
     {
      "id": "7d81b75b306c",
      "title": "Mississippi approves new state House and Senate maps to boost Republican seats",
