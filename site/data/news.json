@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-13",
  "generated": "2026-12-13T06:07-05:00",
- "updated": "2026-12-13T10:10-05:00",
+ "updated": "2026-12-13T12:13-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "c89d4cc8626e",
+     "title": "Move over, James Bond: Canada finally gets its own real-life spies",
+     "desc": "",
+     "time": "2026-12-13T15:00:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iTnkwMkVZaC1EazcyLUVBLURhRU1hS0twZWhXTEtDYzM3Y3JPb2tNSDhCczk4ZkZRWkRRUkxjT1RKbXgydnFJN253UHJkVGlDZ1lOT3FFc3pfTW8?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYjhaMlJLYXlhTDlDemYxWVJxbGcyLWJTcDBWRGdOQ3BOaUhGNVZlRGZ5RVhfbHRxd1drcUJmRmM5X0t0MHBzSUFfS3JPMjRTN2hGUE1uZWhrNnRVRE9aRV9NS0xieGhvM2FSSXNWck92M2ZxNjJxT1JsSm9rcWZMLQ?oc=5"
+      },
+      {
+       "outlet": "CBC",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMXFsQWtHRENNamxpWDFVdUxYT3Y2U2lLQmNldl8ySmpSUDhUbWR1VXFoWFgwWVFqTEIxZXFPZUJISU93MmNPNmV6UlFUWnI0NnEtOUZfVFhuRnZEcjJIWlNqVnJKMzAzNU1kOURuY1ZRdGlwLTk5a25SUDNSZUh4NGVmakk?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-13T12:13-05:00"
+    },
+    {
+     "id": "2e21ff70627b",
+     "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
+     "desc": "",
+     "time": "2026-12-13T14:24:07+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXFzTjZmOEVrSm5ISkE3NFNEWU9VUTc1eEZPQlVaRWFIY09QYVk2eDNuVXIxUHFRenFvYlpHWlE1NW1zUEpSaUNZZ3pkS3BSYUVvSXoxRTI2OWVndW9qVC1WRFkxSEF4aDd5MVVzTkJKTDZZM2lsVkU4cnpxNTlfOC1aVWZoVWg2ZW9ocXNUYTZHQUlRbmhEd2pFWmFzVzBhd0oxUnQxQUx4Rkwyakx0WQ?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWjA2TndULU5LbklJMjBHdjcwNTZYQlZ0UnU4WllteU5WRlJFdTlCQ1hiLTVZQVlyNVRsanpIbWRaZVMwV05aQm9RNnFFN24zU2wwVFVXR3VWZW13SDhHWnNDd3V6aFBpTGRlLV9kc0MycGFTemcwcnBLNi1ab2M4eFQzQndOTnJUTV93?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-13T12:13-05:00"
+    },
     {
      "id": "53c038a4ac95",
      "title": "Tiger that escaped Indian zoo safely recaptured, minister says",
