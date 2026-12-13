@@ -1,40 +1,25 @@
 {
- "edition": "2026-12-12",
- "generated": "2026-12-12T06:58-05:00",
+ "edition": "2026-12-13",
+ "generated": "2026-12-13T06:08-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
     {
-     "id": "09141cc44706",
-     "title": "NJBIA launches website rating New Jersey legislation on affordability",
-     "desc": "",
-     "time": "2026-12-11T20:09:06+00:00",
-     "outlets": 3,
-     "links": [
-      {
-       "outlet": "ROI-NJ",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUJ2dWNkc2FIVTFLTFlSNEl2Znlid3dtVUtJUjhpZWoyRXh1dktVb0Zvb1p2Sy1CS0V1V0JzbWdjLW1LRnZMaTd1SE9kMUp1R2Y0Z0pLMlRiXzNJRmVFSHhtSTZDM21fNElmTXBwNGFPSndxWi1HMnV2T1NvOTV4ekhMSmdwMFI5WXc?oc=5"
-      },
-      {
-       "outlet": "Wisevoter",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTU5SS0NGRWlfWU9jLWR2c19EQUE1ZlpyNGxLaEpYSGRHTmJVcHRZbUtrZWJFU1Y4OWw0ZEpiQmdiZkh3OFBnLVZDQnBRdGNfeWV2SmRCb192Sk1EeXZiSDF4V05sUWpxSnN5YU9RN0RJR2VNN2xXVEc4aHJmaEFzd014YUZCRnozRnJsc0k5VTR0SmJ3a2c?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
      "id": "45718fe4ab7b",
      "title": "New Jersey launches third annual youth competition to combat hate and bias",
      "desc": "",
-     "time": "2026-12-11T18:26:00+00:00",
-     "outlets": 2,
+     "time": "2026-12-12T14:58:00+00:00",
+     "outlets": 3,
      "links": [
       {
        "outlet": "WRNJ Radio",
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmlhVnBCc09vNkVoZ1Q3SFRSQl9FYnF4X0hqZkFSd09qU0lMblRyZXAxMEh4QUwybEVrdEtGVEU4U3MwRmxTZDhtZXNEN1JKaFNmU2RuNWQyS1ZTa002MXdWMzlJRzU3Z25iMUktelBISkNYdm9zX3NYYnQ4aGhnbzRqTDR0U01iVmMtbXhjd0lERmZrZ2NlVnA1SHJodw?oc=5"
+      },
+      {
+       "outlet": "Courier-Post",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUp5T3NKN1FwcERfdVFYWUw3ZXYtb09JSzJvNEtaMFVORjN3LW9sODBFU0lkQmZHb2R4OGFOM29mbFltRHNjcGExWXFrN3ZjbHVrWnZXTWpaaUZyX0NienNId0NhemhUTWlWdFpFaEsydzUwZEJ1ak5mT2I4U2o3emdHSkY3RWNoX3BHWWNKRDBKbUV1V0Q0dW9vYmtQWDNMQm9UcWRVZE5hOWJDN19PUGp2LW5WbXBtX1lvcjA4eEI4Mzh4a1pIYTViZmVZaHhnaUVCTlJKckpwMDRkRzh5T2ZKNmNRVUIyMTNZ?oc=5"
       },
       {
        "outlet": "Wisevoter",
@@ -49,19 +34,19 @@
      "title": "ICYMI: New Jersey Department of Veterans Affairs Launches First State-Level Veterans Experience Office in the United States",
      "desc": "",
      "time": "2026-12-11T14:00:00+00:00",
-     "outlets": 4,
+     "outlets": 3,
      "links": [
       {
        "outlet": "NJ.gov",
        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fQmVXS3ROR0pKcHpuSFN1M3VsM3VvRzlTMlpOV3JoX0pXOVc2N2Y2SHpzSmlMUXVjZHhVZVdremJhUHY2bnA4c0VXc0wzckcyNGQtLXdBZWlWQlN6cm4xYVFOQ0dqU2tVSWh2R0VVMA?oc=5"
       },
       {
-       "outlet": "PIX11",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXZycE5VeG1nREUtSDFKYWFzY1psQzBaU1M1UmstNnpNcGc0S0ZIMmxHUEo2TWxMeHY2OGxyOGVYaW91SnVtT19TWnRsNHJudXRDWFkxNlBaOTdtcmpzemVTNWVtUEFSOXNrdnplV0RGaVJQc0tOcXJUdDhkSEYyb2JQX0FOeVXSAYwBQVVfeXFMTjZVS242TmxKTl9uaEJKMkpLQTN5djM4Rzh2R0lleVJLcEZfb3RWbWpMNkc3UFZkYkZZaEN0eW9nT1B4NGNlZGE5TjF0TVhudE1VbjVIMmEzMHlodjRqRFlSdXAtNC1VdDJjUTBoa2xHQm1yQ1o1VGhmSDBvUzdtSERHdDU5OUNPcUNtbWM?oc=5"
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVZ6T2kxVjZHQUpHMlFBWkZzRWVCM3FMc1pPVjN2SjhDRTd5WUlrNnNlRFpZWmEtaTNXeHJwNl8xVDhiM2N5WEFnLXRXQ2FVelRIMGlVeDhqTTdiVzkxZ24yZmFOOElVem5Zd1lUWHg4ZFJGUVlMRUE1WjFRWUFxYmoyZ2NPU0Y4ZHZEU0VHbUZ4eVVfNFBvanBWRjlKZFY1Y1Q5WFFuLUNNbXRWbFZFY2xmSVBvUFplZ3FPRjNaMk5CRmtPdURZeEZlVUYtS0tFdWFjX1lYMVhhZW9vUGY1aW13NGY4SWVyVzJoQ3czb2hKaFdZN0RKQVJodE10Mng0UmkwQm8xT1RMU05keTRVVEJXVjBfQXZKU0VfU01LeGE?oc=5"
       },
       {
-       "outlet": "WRNJ Radio",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWVhREU0Z0NBc3ltSno4RWdYN21zWldmN2R4c2hPU1prTTR5QlV3QjRrajJXUjRLTmtXNlhEQkRQMFU0R3NTdlExNzNVY2pHSEt5NFNCWFVUM1BuZGhUNHZUTXg5Um1EY0ZtbmNBdU1IcWVSSHl2RnVLRGg2cVp5eEtQSkJEekFkMkx2Q1V2WEVaZzJpcEt1ZFdSbw?oc=5"
+       "outlet": "AOL.com",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY1RHeG00NUU5LVJFUXprTFJLeDRiT1c3TVg1N3lXTjBPRmk3eUZ6dnU1d2kydTVHTE9HSU9zQW9SVW1WdkdLczBQLURvOE9TbFJzbW5MOUhvMDNIZy1IdGNhbm1mS05WdkFlX2o1UE9kR0ZSai1udnphenZSUXNTNlBaakZuaUpCRnlYOHNR?oc=5"
       }
      ],
      "deadline": null,
@@ -77,6 +62,25 @@
       {
        "outlet": "NJ.gov",
        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sdGNQTFRtV0VOSG1qMFFvR1prZ2NPYk94MDJHcmhSWU54TWkyNzNXcTZzazQ0b2MxSHdsNEZqS204bldscWlCWE1paVRjbmp3cEJYa28xRzNMYUpYZ2NYczVVeGRDNlg4eGpxS0lXSQ?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "09141cc44706",
+     "title": "NJBIA launches website rating New Jersey legislation on affordability",
+     "desc": "",
+     "time": "2026-12-09T19:50:00+00:00",
+     "outlets": 2,
+     "links": [
+      {
+       "outlet": "ROI-NJ",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUJ2dWNkc2FIVTFLTFlSNEl2Znlid3dtVUtJUjhpZWoyRXh1dktVb0Zvb1p2Sy1CS0V1V0JzbWdjLW1LRnZMaTd1SE9kMUp1R2Y0Z0pLMlRiXzNJRmVFSHhtSTZDM21fNElmTXBwNGFPSndxWi1HMnV2T1NvOTV4ekhMSmdwMFI5WXc?oc=5"
+      },
+      {
+       "outlet": "Wisevoter",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTU5SS0NGRWlfWU9jLWR2c19EQUE1ZlpyNGxLaEpYSGRHTmJVcHRZbUtrZWJFU1Y4OWw0ZEpiQmdiZkh3OFBnLVZDQnBRdGNfeWV2SmRCb192Sk1EeXZiSDF4V05sUWpxSnN5YU9RN0RJR2VNN2xXVEc4aHJmaEFzd014YUZCRnozRnJsc0k5VTR0SmJ3a2c?oc=5"
       }
      ],
      "deadline": null,
@@ -105,8 +109,8 @@
      "outlets": 1,
      "links": [
       {
-       "outlet": "PIX11",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGt2V1BjUllEMG5XcnBTYjhkYjlTalZqSGVaUi1odGlZTUZ1TmxwSmIwU3B2eVo3RmwtODk1OHhtSWVoQTBqakVFcFpXTk1VWXg4UTVub2NrLTQxM0dMY2VNODFxTF9NUXZZaTZPYU5JVXBxbXNYbU5uUG1QOVkzdVNiT0xZNm13NzBvRjRUcFhNT1gxVFpuVzVvWjJQWnFEdThHbUlSRm9OQUthQnfSAbMBQVVfeXFMT2tEQmJ2WERSckw3NmI4VXlLZk1qdXp2b3REaUx2SThmQzdSbnpyeVM3YVdDM3RhUGo1VXBJWnZoZzAyd29QeE5yYjdrRTRjZVpWbzVHZ2N6dmYwaXoyRE4zVTU0a2xjekFNbkhScWI4SUR5UDhMeWdzU1lFdFpueUpJZll1LWV0dGV4VkQ1cHpabVc5b3ZiaGVwcDJUS28zRG1BbDNaeHJvVjJoaGdwRi1kNTA?oc=5"
+       "outlet": "AOL.com",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xV2x5Y3RuMkZSS215ZjJsRkIzVC1EeFJaY0F2VmVqY3FHRlo3SUFzWDJBcEExSFEtaHdWWk1QOUUtS0JVYWtRVF9QbS1qQ2V0Wmo4LUV4TmdjbXhiXzNxMHgzbk1scmxjTEVjdlVhVTkwWGhvTjRPaDdGSTRIS1k?oc=5"
       }
      ],
      "deadline": null,
@@ -188,7 +192,7 @@
      "links": [
       {
        "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXpaVG9hQmV2dTFqLTZmRy1vS3h5MDIzcG5lazJQUEdUcDctWTRDVUd4OHMxa3laVDhKMnBXYjRGZXZpVHh3Z0s3bnJDTzN6aFVZUDg4R0NTaUxYOXRmREVzTUNWRXI1emlIZ2tlMWFqanFVVEd1RDhJcjVuSGxRemg2eW9aOVZVdkRISjNCYXQ2V1R2dDFkMHdFNk5kRk1UdjY4TGNuUE5jYTd4emIxcQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZWlVMktDS1JTNWc2ZFZpYk5NOGQ3aGJlaXBFMTl0RGRoNDl6TVVTeEo4S1M0QnpzeWF6VklzZkFMWmRjNlBScWhkREpvaE9TTFZ2dUZZZEswNGppWmMybVhvLW1Bc21NRGxNSnFwdzFwWExGWVgxVmwxTkdSOUVWUk5LbUFUVVdsSGtsekt6RVM3NHN3YVRBSEU2MjZRY1VtOXMycy1zc2ZSancxQzZ6OGg0TGktMmhlUXNKZ3VOa3BlRVBpek40VTNZMVlfMGNUWmp5cWdyTnN4WWRHazlMbA?oc=5"
       }
      ],
      "deadline": null,
@@ -225,21 +229,6 @@
      "new_week": true
     },
     {
-     "id": "f6858d8210c1",
-     "title": "The Jewish Festival of Lights Celebrated in Wayne with 10th Annual Township Menorah Lighting",
-     "desc": "",
-     "time": "2026-12-09T17:17:23+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQU3RkaHNqTlYydG5WQng4dEJpQURpc09WNVQxQUF0TTYyMjdXYk9vRFZtNWs3ZnVsaFB4MGk1WWxlTm5mU29GbDFuUUhQRXloT2V5NkZOTjRwcldqRmowd2NCbUhTNEhpY3lOWC1QbE1sWjZGUXY3dWVmQlJZZE1vamdIdlp1X1lHRVZYVlFycUZ5TFF4VXAxZkV0UzNZcGtUcF9wU1BSM0pXSFc0RDlOQjJfTk5paHBqMGpDbkctazBINW9GZTVLUDlBSlVFMHJhSGVzbHVGaXJ5eEh3anJ1bkhkUVJZMUhDRmNGTkExNTdHLUtpaXc2YmlCV0d4d3lyOU5n?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
      "id": "5a86c54abdfb",
      "title": "PCCC Announces Open House December 12 in Wanaque",
      "desc": "",
@@ -249,6 +238,21 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY1Fia295dk1LdkU3SXZTNml1Z3oxLWJmb2VvNjJmSy1oR19uaWlpLWM5b1g0Sm92YkxZRHRJNy1zVk9zMG00VDJRd1RWbUtaYS1faFFVU0hSbWkxUk9ESElyUDh6VVUySkpEdXQ3cmNVZTBiN1ZkUUhZSlRtX1RpdHN1NjBYeHVXdHR2bHZGeWhnZU9IY2c3cFRjTWl6WEZ5cWFCdTd2RVNPZDVqb0dDS0NoaXFYd2M?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "5759c31b57f0",
+     "title": "Annual Tree Lighting, Holiday Marketplace in Little Falls Kicks Off Holiday Season",
+     "desc": "",
+     "time": "2026-12-08T15:07:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSER5a3NYS1g1ZlRySnVxOXp2WjEtcm9CcXZBZ2ZCczlZU2Y2Ykg0cTY5ZTdqTkwyMWRyaWNGajJud05lSFhsbk9fdmFKZU5fTk1mWE1jenQyVVppU09ZemdDUllmSU1saGticWxuSUNqd3BpWVFVMTNZeDVIR0xXZGxDdEV2Q1dpRnFjZU1MSk9JQ3dENGFwU3NfR3FwTlYxOEpKU3VvSDh2a0Vfb0VBZk9Ub1hOUDdpYUFCakFReFpFT3ZxTHc?oc=5"
       }
      ],
      "deadline": null,
