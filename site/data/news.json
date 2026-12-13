@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-13",
  "generated": "2026-12-13T06:07-05:00",
- "updated": "2026-12-13T08:24-05:00",
+ "updated": "2026-12-13T10:10-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "53c038a4ac95",
+     "title": "Tiger that escaped Indian zoo safely recaptured, minister says",
+     "desc": "",
+     "time": "2026-12-13T10:15:02+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGFKSzJlY2Z6aTNKeXFCaTJVVzJ5UjZwMGRpdlFzVDJLc1poUmViWjQyQkZwWmNVa1lXb2pvNUVEX1Z1aDdJb1VQUWhtQzZXT0ZCRnY1ejdXcms1N0FILVV1WW42SUpfQnZvSkZZeWhPT1pLNU9EOUdFdVFJc3BiX3dJa2RKd1M0ZVZWVHZlQThDdU83b2lVbUJXYU1TeS1NNHZleHVQSDVBcmN2cm1Eb1Vhdks2SHFMaTROUTdrcGlqdkE?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdkRUSFBacXprRnBsNjBsRm80TkdXUmFRWUxMbzlpQldjTThsZ2Nfc2t3TGdMTEM1aFJ0SzRMYlpBV1BXSWtyRmdEZFNVa0lscHY2Ymt2RkRUMXEwVXBFc2RITnhiN0hDSlJOZUh4NW1SYUpFTHBkZU85VnMtTU9BRGR1ZElaNWUyWDlxSUdZbUFoeFZPTkNCT2IwbmcyeDgtcE0zYjhUcndVNGxFenk1VUt4bw?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TbTgtX1BGM2tWWkNrQ0EtZlpnRjg0alFBZjdVTjFYQ0xCVkZPN0ZUcDhHRGlrWnZOeFVtMVoxckROVEsxS1JJV29KZ05haFROaWd5LVNpbks4TEhRVWFYTF95U1hWMDg2VGJvRkl0SGFfX3c5VEE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-13T10:10-05:00"
+    },
     {
      "id": "389869b038ef",
      "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "7d81b75b306c",
+     "title": "Mississippi approves new state House and Senate maps to boost Republican seats",
+     "desc": "Democrats will enter the new Congress in January with 260 seats, compared to 175 for Republicans.",
+     "time": "2026-12-13T14:50:45+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOWk4MFR4UzNtVjJGSGRlb3BpSDJrT2ZZMmtuSmcxREF2MjFFNlBQY3J0Nm5fTXBpeHIzOGt6YzdpNXFjUWtOUDZMWjd5ckN0eFlhMnNJQURnQm1KOVpIWFFZRUsyMElkYUFESFdCSkctSnpHRWlUUFVacFU3eF9PanVGOFMwbjFvWjdkQ1lpbkFrUV9xeUtseHVWOE0yMW5tQ1ZxREZWOEREVDRXbUdrdURVUGRwUE0?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZEN0Q3FTV1J3blNOWW5pM3BmWkxQQVNkOGt0alZfcDF4UVY0bDFiODJfMFpJeFk0d2J3TDVFaVJoZlBNajBKRW94b1U1WWZEcURJUzRXZ0lRM0FKYlNVMXdEbV9JQ2VWcHF1bldjY1dQWTRCT2RieG1tLWsxXzFKYTBoZWNZU1E5Q2JvNGJBcm00bV95dEZZQVFSS1l2VVNrRUgxeVh1X2dIaEJvSTdmMm11UW5LVVJHSXpN?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-13T10:10-05:00"
+    },
     {
      "id": "77e3ecd3b190",
      "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
