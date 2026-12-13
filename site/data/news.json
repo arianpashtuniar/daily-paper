@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-12",
  "generated": "2026-12-12T06:57-05:00",
- "updated": "2026-12-12T20:50-05:00",
+ "updated": "2026-12-12T22:48-05:00",
  "sections": [
   {
    "id": "world",
@@ -342,6 +342,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "8e44d03d2a77",
+     "title": "Which Democrats might run for president in 2028?",
+     "desc": "",
+     "time": "2026-12-12T16:32:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2QteV9LNDJKZUFCYlZtN2ZNV3dvYUFCUldKVm9RRlQxRUExZE5DOG81TzFmMGIwNDQtZ25QYUt3MlVoZVFoOVRLTk04MzRrWnVYaFdHRkllQk1xbEI1bnJ6Ry1kOG9IMzFGQ0x6THdKSDQ5bDUwZFltaldRT0JCVFNfd1NhX2FhRU1ZNHlMREhld0dIbEZnNDdn?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFhseVRHTGpHTHpwZFRGR2RYSmxoY1JYTk5JcWxORXlyUXpCamVqeC1jUm5wanNOQmMtZG9jZ3NoM3pCZ2dLdzRoaThpUnUyUDBRS0tSd1ViMnNlbWtjY19xcXAzX25oUlA0RFkwaDk0TEhsaXIta19fZ3hqSzRTWW5PVU5CUzRLMGpweHQ5eFZ6RlZWbWx2UmJUZzU0V1U5bWNMN3NsV2EtUFZsa05yRUxBMFpWYmc?oc=5"
+      },
+      {
+       "outlet": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQblhFekFBakZ5alVDZ1NuMi1fdE5LVnFyb1BDRWZ4eVVpdGJ1bEN1Z0VTbThlYnFqZ1RWdjRfaHd5clhCdlpDU2syTDhjYXJob0VidkctVnVIZ2ROdFh5d3JsRVhaZ09JdXpJVW5YVV8xVGtEV2FNaVdlV0p5NG15VUJCZXB4dl9Cd0F1Y2VucXZodGJKZTkxX0c2WDJCSHVSV0dmX2dMRnA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T22:48-05:00"
+    },
+    {
+     "id": "9a13e7dc3107",
+     "title": "Off-duty border patrol officer fatally shot driver in San Francisco, police say",
+     "desc": "",
+     "time": "2026-12-12T22:09:31+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3pFUU5FRE95SEgyVEx0LUdwdEs5VW9BNFpFeWNPZmZCWkZTNUxnTldTZl9VSWgxRVBvMkl6NFgyS1VGazBRbTFMYkhVZ3k1X2tGU1NJU2hIR1VaQ0NibGxueTVrS2tUd1JxS2Yzajg0enM4dUJseWlDOF9kYXlodkxNdVBkTTZPZkxQSkxjQ1g2OC1KamswUtIBngFBVV95cUxNVElNby1HQW03T3czMmJqX0pMbkI0dTZZb3A5WDVRVGFTYUhtejlGTVpjQl8zS1NtTUdQSTlPNExKTEtweF9UbmpHZDdHTnBycXJmTTFxUkNla2Jub3lHVndIb04xUW56RDdnMU10T0lvVVMtYzRIWjM1aVk3OTJYSTRYUExFRzFLeFc3Zm1tdi1ScWxYaWwxODJxemt0UQ?oc=5"
+      },
+      {
+       "outlet": "Mission Local",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ3NGSDRLUVF5QzhFcFVDQ1hDNlM2aWpOUXk5T0Ffb0JBVmFjR0ZZb0gtOE45U0lMSmNnYUpySE42WGl4dmtOakdmY3FFUjFZZDNsM0xFWmRMRkpMLUJsSng4d0trTlJXTFVlVTh4bTJybHVUYkt0NW1jTkJkdC1aUHA0R0piQ2plaWprZ29yd0RBcW1RTjktNld5YjhsOUtT?oc=5"
+      },
+      {
+       "outlet": "ABC7 Bay Area",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmsyRmlXaENNaUlNQVdLMmo5a0R1eXJJcGdqY202TUhwZTduUnJhcEdlZHJSaUxnTW9KVk5VS0lFbzJaT0piclhnOUtMdVVRN3ZXQ19TS0QzRkVRQlJ3cFFoYzNlWnRwRDVwbVBaRzZIN0d6dkFFaGc1YWtwRHpXUmFjcHJKSFM3dWxNNnNQWVpRUUVpbGRGV1J4VTZaY09vWmphVW9LLWliaVJ4cUFZWGg2dmhfS2hZZ3BGeGdMcHJQQS1nUHhmUzg3YXF2M2JTNjkxcTlkSjdiTzdDaGfSAeMBQVVfeXFMUFFrSFF2M29PQUdBZVlFN1ZrcjZLdG5IUUpNQ2xqLW10OW5zeC00WnM0SG9zb0Y5Zm15WVE4MDhDakppNTBVSlR3RGVkbmNTY2p0QVFMTVR5V3ZaajJSMHBOOF9SYTgxcTNCc2FxaTlEOGx0cDdYVnpCYVdzTXZ2S0pheVZQOTVZSldvakUzRldtWjVBTUJNRVQyWmxFQnREMVJOVkNVc2NtUkdsSnJ3S1RLNE9Jd1dQQTZnblc0cllzQjlxcF9Sb29CVWtrUUxBOGRxQURCQWFRS3lZY2JWVDFiN2M?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-12T22:48-05:00"
+    },
     {
      "id": "0cfa7fb54dfe",
      "title": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack",
