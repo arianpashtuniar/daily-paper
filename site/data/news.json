@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-14",
  "generated": "2026-12-14T06:45-05:00",
- "updated": "2026-12-14T12:41-05:00",
+ "updated": "2026-12-14T14:28-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "162ad338c42a",
+     "title": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+     "desc": "",
+     "time": "2026-12-14T19:04:23+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORzN3VFlqTThCLXltN1d0QWcwMkhXdTNDcm1KUVR1U2FmZVoxeXVUT1RoSzFWbUVYY19VNTY3Q0lFaGpfbGd6c1NsTm04SEpHZjJOM2pEVXhsYXVXdEhoZ1I0VTlUclItWGo0VnhKYjROQ252UnBxMy1QREVUdXpDc0pmdmNlTkJlUVgtNlI3MkE1NjQwQVFleGZ2cGR6YUhiRGJuM1dnaWNONzZvUnEzaGItdw?oc=5"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWpYSkVlNDVNT2EwamhHUlJQLVllcWR0dEREdlZIMU43VjdTRzVWUURPMURNTnY5V1BSU09NUUVWU3NvbXBjT3JpdDFXVTh0VWJXODhUSGNtMlMxWS1zeDBqbkVKUmdwaGw3c1ktckNfN2FYdEM0dlV1MVRSR2FUTGRScGNiXzdGdHNFcNIBkgFBVV95cUxOakRvZDRzeGtaM1BfOVJsNnZObl9vS2NLVjhFTGM0SFlyWHZnS1pYaEdZYmdqYkRHV1g0QjUzWGpQYUJZd1F6dWZNMlppX1ZBNEYxY0JPOVpPcVdXZG1BSUFsLVBpQmxsOXNoOHFvWnVncC10UEhVTXJTT0hnZ2JIMFA0YU9Kc0RmZXo1X1VNVnpXQQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T14:28-05:00"
+    },
+    {
+     "id": "02674f1eb2d5",
+     "title": "British MPs ask home secretary to review Prince Harry’s police protection denial",
+     "desc": "",
+     "time": "2026-12-14T19:02:54+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWJGdGpodUVrcVhIQ0dyVDZ4S1NKRjd0Q19tQm9nR0dGTFh4aHRVbE05Tm1fb1kwb2RWeHFLRUt0RnRlQ3preDhqZjlxVnhMcHZ6LVhiM1Y0bEt5MHBaOV9UT1VJYll3T2xmekxzVnZhX0t2TFhGa2xfcWpQWXMwYjNfcExVZFptcGxxOFd3Z3RHdw?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xaXBqNGFUa3doTXZhbEdrNnhoOGhWekREZmlDQThydHM1b0szNzBldzVQb25LaHpzeVZBMjUyYVZSWl9PTm9TNWVMbTFmNkhDemlVN0pkSEhMZGM?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWNDdnBKTWMxWEE3cDV6OEdKYmF6X2xiV3MtTV9kTFZBWEZTN3VTVkZfU0x6SnRCNkVQY3FnRmJNSXItQllRUHZMWDgxNS1tZEs4WVlVbEJ2MmhqZ1JqWVF1TmRCZnE3eF9kaVk4Q1FzUEJfaDVvcWRCM0VsTnRGUFhvRG5XMnJoZS13em9ucFRwRTA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T14:28-05:00"
+    },
     {
      "id": "5a91dfd6b4dd",
      "title": "PODCAST: G20, China quake, Serbia blast probe and Israel's new government",
