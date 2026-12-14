@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-14",
  "generated": "2026-12-14T06:45-05:00",
- "updated": "2026-12-14T16:17-05:00",
+ "updated": "2026-12-14T18:27-05:00",
  "sections": [
   {
    "id": "world",
@@ -361,6 +361,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "cc1ec19c93b5",
+     "title": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says",
+     "desc": "A 17-year-old charged with murder in the fatal beating of a Chinese immigrant in the New York City subway will be tried in adult court.",
+     "time": "2026-12-14T21:51:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHItbnVJdklycmdQQmh0UlB3YjlHVkx6VWxWSGtCODVyMHc4dklkVG4xN3RZcy1kZVoyaDhpc05EN1p4TkdZWDhleWZoWHpWNG04T2ZLWVBta2piZnFCQU44SWNOZFEwNEluSlZJb1ZfMW9OWTlrZi1TZDgtYndxTHhmM3BYc0Rqc1pfVGdRbFNieENkbHZTdC1Pc1pRZw?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/judge-rules-17-year-old-charged-in-nyc-subway-killing-should-be-tried-in-adult-court"
+      },
+      {
+       "outlet": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXZib3RVa1NXZi0tNzVJSUdJNnhIR0FuY21UcXM4WXVvbVY3UWdpVHR2SkJaVXg1NnNWYlVoUkRqbmlabUxfSUZWc3hrQS04ekVOTC1uMjZIem9NWWlMMGJxblVWWGZZMjdzMUg5UmlGS2ZTcnk1eDI4WmtULWJOLVdhLVltekpJQnZGcFc5dVdjMGtKS0pGblg5X3ZXeVNLN09B?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T18:27-05:00"
+    },
+    {
+     "id": "f352949737e9",
+     "title": "US judge dismisses Trump DOJ's latest prosecution of ex-FBI chief Comey",
+     "desc": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist, saying the Justice Department had missed a 10-year legal time…",
+     "time": "2026-12-14T23:05:00+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0RPV1VEYmZLeUZWZk5SQnRkeTlGa3ZxMC1QcWlnelByMGpudE5FWU5JeGhiOTNKX3l5UHZ5QmswaWV0dnphVzBES3BpRTdJTXQ0X2N5aDRVUGtOMXlsUFVCTkxJeV83dkJhU2xDMmoxWHJXM3VMa25LWTR1TU81MnJlT012Y1MyaHlTT1ZPMjNFSE5CRHBUSF9NV3pDVzJIQjFZTEJkZjBOMmxnY3c?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1pVY2tiNm9uLWgyb013RDRMcG5SeFd5aHBYdlRoenEzZkZ0VTVXcjVieGhUSUxrMFM5eFhQeTlLbGliZWNFZ0JQV3ozNUJ2UnFsSDMyRmpwQTI3MUdfVlNqMUpNSTNQYWtrWG9FOHRBVjZKZ0lxM1g3a1NXaGhfMi12U2xsSzdBTG9wTzcwWlpsM2FPNzBiY3cwdw?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUJWNWxIeDZQR0NWd2FfSllyUm0wa1JMaTliTldOaWRoWF95cDdQaG81VUxva1A2akJlWUh2QmJnUy1qbUVKYlJqM1RkODZYdU1vNE1JUkloNDgxQlAyN3drMzJoWlhIYlNxcG1SYkZCOXdIR1NjcU40ZlJfSHJHaXNPOTdtMXVtR2drX3FNV2NMd29RQmVQT1ZDeHlDX29NMjkyekllX0VxN1dqZU14eE83aWJPNTNQN0tnTVRQYVBDb0lSdHJiNjBR?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T18:27-05:00"
+    },
     {
      "id": "75f997644b0c",
      "title": "US House passes five-year farm bill, including food-aid provision backed by Democrats",
