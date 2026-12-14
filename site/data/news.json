@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-14",
  "generated": "2026-12-14T06:45-05:00",
- "updated": "2026-12-14T14:28-05:00",
+ "updated": "2026-12-14T16:17-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "fe94de7ebf44",
+     "title": "Brazilian indigenous chief Raoni Metuktire has died, G1 reports",
+     "desc": "",
+     "time": "2026-12-14T19:04:49+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWlzN0l0TXR5YjdFOWFJWEhSNjdndU9vSjNoNVN4azcyUTk3aHNMNmZBNlBvcWJKeEVRQVYxNHZwQ2JQTlBJTkh1OUVrdWtrdTRya0g0RU5lZnRpUXRudDdobzdpZWR1VVRJMWdqSWpsaG8zNnRObjN4MjE1MUlpMzF5SlRhckZfdjlLbHdNckE0ZnhhR3E1MDQweGZYeTBIQlBoYVdGdjNBSldfSXRnYkp1MA?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1A0MVlTTW1GMWZjV080YkJaUmY3UGtHc25OTEdQMUZYTVAxUmVsdEZSRUZpZmU5UElqWExGdnVDbnItclpYaVV0eVFWa1FMQkc0RlZDcXB0M3dNcjBPanFHTmpkS0VDSE8tRVl6Z2dNUXJzN2tQaEZKdnVqQTZQRk9tclBjQW5FZVpFRjBWbmw4MXU2ajFrREZVN0VqOHdoXzNV?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pckQ1dlRTWDlOUUhZSGVfVTBsWkNCLU14dGtCVl80YUVxM1JBY2pYaU1Md3ZZX3htNDltVXlHWkxUQ1EtVm4wQW9nZW5vU01kaVZzbEpFUjNTWUJjTGtVUnBpbEpFdTFlbW96OTN3RkU3b1ItU3l3?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T16:17-05:00"
+    },
+    {
+     "id": "b6e2c2e817e9",
+     "title": "What to know about Israel’s newly launched commission of inquiry into the Oct. 7 attack",
+     "desc": "",
+     "time": "2026-12-14T19:07:40+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3BxblZLYmdNWXRwYWY2b284Tm5jY3lOd2hFaThBb212d0JqVEpxRlRGVlNEb2NfMlFJckFiWHIzQUVVcVJyYzFFdlRCVE9ndU1vaEJkUXVXNk54SDVrTUt3eG1SX1lBQVFra3lGTlo1SFZyTHl1RXRyMXF0LThQZl83aXFlMUo2N1BDbGo0WHBnUGQ0N0dGSjZLaW9VQXNYYmNBM3ltSHVMZw?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUxPVzBoSEYzY3N2Sl9zdkotMjdYRkF3U3NLMlNENVRxYkRKeF92QVlFX3gtbk1Ncmg1R2tnTEFRYWRvQTlrZVA5Z3FDa1lXN0FiYmJNaDQxTmloV2JPcXlwRVJRcWZZNHRINHhCdDdXdVdBTi0tc24teEhZRWdrdA?oc=5"
+      },
+      {
+       "outlet": "Pittsburgh Post-Gazette",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMWJKZXZjR0MzbnRmRW1IQ0pEdW1DdGloZnh4YmRlQXoyT2syb0p6dmR0eENrVnp2NTN0MXJpVzZGa3U4UWpjc04zTW51dkFJYU5DRk4zYTFYLUFlSmNidTdFTTJnYlY4R1JCbG9TTUFhNmRMTVVuSlB2NklhX1hLZWIzcUFJSWN0OVB4X1hXdVdIUGh6ZWpwQ2NORldwOTNRZ0psSUtHYVdKSXJVeHpsQ0lYTXVhWGcxWmNMTjQ4ZjhKVkIz?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T16:17-05:00"
+    },
     {
      "id": "162ad338c42a",
      "title": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
