@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-14",
  "generated": "2026-12-14T06:45-05:00",
- "updated": "2026-12-14T08:57-05:00",
+ "updated": "2026-12-14T10:58-05:00",
  "sections": [
   {
    "id": "world",
@@ -223,6 +223,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "75f997644b0c",
+     "title": "US House passes five-year farm bill, including food-aid provision backed by Democrats",
+     "desc": "Republican House speaker set to hold votes on Monday or Tuesday on provision to bar Chinese entities from buying US farmland The US Supreme Court let state laws in Texas and Louisiana that require public school…",
+     "time": "2026-12-14T15:41:46+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVh3NjR1VFl4bjZDZnNJdzRlc1pxZVpReC1fek4xdVdlMDh4dVJSNFNJeDd3bk4zQTYzYnlEWmRLU2xLRFBIVzREcDNCWEFYNC0zc083T3gtVjBKdFI1cEZGVllrOTZOMUdNWnJkaXIyMFlqeFZWRDQxdld4OWl1M1plamJZZFFOYVJjQ3Zja05pU0wxekxYSENDUzJTRS1ScjFvM0RwSHZ4M2FxZTZmNzgzOXpMS3p0bWVZ?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVEtGamZ4TzdTSXktQWZvT25tWU1WbmUxTFBZS3JUM0cybHZmYmJHTW1qZ0NpaTNSdnRtT2xmb0tueHl5QURsQnR1SEsyZXNVRnh1ZkFxTVBObDhkWWRDbGFQOWNYRU5yY2NxSXlmSkE1RkdNZ2dzN0V4RnZ1OGE0cjdGSUR0UTVJYVFNNWRQUDNxOU3SAZgBQVVfeXFMUHI0ZE5PVVRSX1kyY3VPbkdWOU9ycEJCSUlFb2ZiajhqbmlqSEtPbkx4Skd4dGF2RGtWcmtycTQzSjdMMUZQVGpWT2Q4WmEzUUc5U0t3TVZhV3E1dVNsQnJqSy1qQ1AtbkRqU3RmYmxBdGNNT1Y2TEtfaWFlaF9uYmtRc0N2UExfMjZ0akxHdjBvQVl0b3FxY3U?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T10:58-05:00"
+    },
+    {
+     "id": "6df1549ba1b6",
+     "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+     "desc": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom.",
+     "time": "2026-12-14T15:48:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjdrc1ZNMkNQZWw2UFZNMmQ0VloyOTdZVmIwMFNheVZuR1JzSWFPaXNnOS0ya0dJVjJYd0xnajVMVVVJOVRtTXNJOFdwNXFaY2p5cjRmVWJETUJyTHZkX09QQ05XaEdSR1pTclBvQWxheVBqaW14b3BmOEYzYlJMNkZ2eE9mSXZGc1F3M0RTVWRaWkstMlBvTmdfdDRMUQ?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzg1eWlERUs3UGoxeG9HQ25oOVBrNFdTRjAtTzdfSEdCbFZfUVVTYjhtSDllZFBhVGpUYzF4ck5jOXlzMHdNUFlrUkRRQzc5WFBBT3RHUE1LQUhIUEFYbE50SlY4N1RfbkJDcXVtaDZYSFRHSU1waWRta21yY0NIMA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T10:58-05:00"
+    },
     {
      "id": "4ae2e8b97d56",
      "title": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia",
