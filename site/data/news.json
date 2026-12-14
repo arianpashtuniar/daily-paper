@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-13",
  "generated": "2026-12-13T06:07-05:00",
- "updated": "2026-12-13T20:42-05:00",
+ "updated": "2026-12-13T22:42-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "3638b5f16add",
+     "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+     "desc": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+     "time": "2026-12-14T02:20:57+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeWVDMEVwUzdpMlJCM2s5eTlVaVNWRHlHZFB1OTYtYTVsV2l0QlVyeEZ3bjVFT1NXckNYZ002NHlUU2pUc3BFdnVpWVEyVFZRdHVGVjMxNGsxZURNcmRSUUM0dzVPU0RpcTZ4ZVdyaUltWDdsS3d5RFpmckRNZDFZSGtuY21TcVZvaHphMUxnanB2T3FZczFJM1Boekx5XzA?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-13T22:42-05:00"
+    },
     {
      "id": "52c7811f415a",
      "title": "Former Canadian Prime Minister Paul Martin dies at 88, his sons say",
@@ -319,6 +342,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "499dead10216",
+     "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+     "desc": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out incumbent Democrat Karen Bass, was…",
+     "time": "2026-12-14T02:34:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhEMExjX0ZTbTFOcjdiTUVQUGY5T0hUNU5qOHU0bkN2U0pmUnQ3Y0ZuNUNKWmhYaTZLdEtmdS1zekZ6NjRYZ2daOFpwaXE4NXBKZExVR09HRWFQbDdUX0Z6OTZPMFRpQlFOa3MycE1CbC1Ka3JOSTlJZUphSWdCa3BkdWxVVEZwcnRPblRsSHE4XzJiRnpyLU9YanU4dDJjWWc?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in"
+      },
+      {
+       "outlet": "ABC7 Los Angeles",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUVZTnc3b1JUSFIwNVhEWmh0Wk1uTHFWNVlpdzdRYS1rUUR2TlF2b3ROVi1GaTlFcktCS3JEVWM4VkJWcFhVRFlSbzc5S01kb0xqS1M2VmQ4V3I1OGdseTBKVmtOVnFwWFYya0VHZVJfNVBHd01Xd1QzOC1YbUNoMklIVDRQYWvSAYwBQVVfeXFMUEhSV1pYaXR0MEZuMloteDI4V1EwS3N1SnI1dUVUaHlYZm1sVDlkejhfckhDMExHUEJNakNFUDMyR00wT18ydGNMSm1rRERsOVBXeE5vM25pOUxiOGdxRFlzbTBUT3RKeWYtTzhodWhXLTBzdWg4SnVFaHJvYzFWUl9XcHYtUDJ6bFRKY3k?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-13T22:42-05:00"
+    },
     {
      "id": "da218875b5e3",
      "title": "Democrats choose Philadelphia to host the party’s 2028 national convention",
