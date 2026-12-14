@@ -1,77 +1,59 @@
 {
- "edition": "2026-12-13",
- "generated": "2026-12-13T06:07-05:00",
+ "edition": "2026-12-14",
+ "generated": "2026-12-14T06:46-05:00",
  "general": [
   {
-   "id": "edfa351f139e",
-   "title": "USAA Savings Interest Rate",
-   "desc": "USAA's savings account interest rates are extremely low, though members of the military could earn slightly higher rates.",
-   "time": "2026-12-09T16:07:56+00:00",
+   "id": "d894e0ec4e59",
+   "title": "Can Democrats use Trump’s school choice program to help public schools?",
+   "desc": "",
+   "time": "2026-12-14T11:00:00+00:00",
    "outlets": 1,
    "links": [
     {
-     "outlet": "NerdWallet",
-     "url": "https://www.nerdwallet.com/banking/learn/usaa-savings-account-interest-rate"
-    }
-   ],
-   "topic": "Money basics"
-  },
-  {
-   "id": "d68d3773a49d",
-   "title": "New 2027 Tax Season Rules May Affect Refunds, IRS Says",
-   "desc": "",
-   "time": "2026-12-13T11:00:00+00:00",
-   "outlets": 2,
-   "links": [
-    {
-     "outlet": "DailyVoice.com",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOODFKa25DYy03U25wRy1HOG1tYlhDdGEweWcwWVMxWUs1Q2M3dDBsdDdjcGdldlU1TWVCbFExdTZMSHp5SU02RDRnektSUW40ZlgzVU1TQ0xCU2ExMG0zTmNDUDk0My16Mlk3a0s4TERNMmd1T2JXZ1NkMkt5eDRLNjNGdXFVTzhUZmdZMnBR?oc=5"
-    },
-    {
-     "outlet": "Men's Journal",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaGNsWHJqc0dabm1BSDJoNGFxWnJPd29POXgwRUJNVnJheUw4YWg3aHZiQ2NlSUZuYnk3dENOeDRIeGNpQVpfeXFnTWt5NEo3dElEaGVTSnhrRW8yV19kRk84MVhlVUREaDFtT2lMeDVPR0NFNFBPSlZaRnlfcDY0SHpvaDdSb0I3ODJRUjU3OVQ2dnRJR3R1VFFMbmdnYnpl?oc=5"
+     "outlet": "Vox",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPekNXUEdleDJBb3RMdzRBMTRfa1ZxYi1fZEtaN2FVV3pMNHJLaUtDTTdIVW1UZmdhRHBTQ29wbnE4eGRpa0h4VDh1RXRtbkxnc0ZKb2NWTi10T1g4N0ZkTVV4eFI1NlhaZmhsMzdXaE9iWkxaNFF3WVlrRFpKNFhjTXlTd2Z5YXRiTXdEc1UwMnhjX1RrekFjbElWMndHNWc4bHVLRnZnS2dHUE1DbzdYU3FCSjM4dklOSVlYdVpTS2ozeDZPRkZOZGN3dE5FaEtvVEE?oc=5"
     }
    ],
    "topic": "Taxes"
   },
   {
-   "id": "9ef35fb577ac",
-   "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
+   "id": "bc8074dde1c4",
+   "title": "Closed Commission Meeting - December 14, 2026",
    "desc": "",
-   "time": "2026-12-10T16:48:32+00:00",
+   "time": "2026-12-13T17:44:58+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "Federal Trade Commission (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRVlzSmp0c0JRb0RER081bHU2Wmd5bXZYSmYxdDAzcjB1WVRtQ2pITEdUYkxJaXlZVDJVb0N2RnZ2ZHJlOEVsZzhZOUNMRVpfTnI1Unp6S1AydTVSYTJSVDVTV1BMYTBuLWRaTXpLbmJlOUJ5VUp0Q3p5Um5aUk10eDcxVWtKQnRCaVlYaVM2c1N0a09IUkdJbkJLZDBqODAtMWZ5ckdaWDEycXNPV1dJY2kwdllJZGphZm81MTh3ZGlBam5LZ3BJVmtVR1IxdDByemZaQl9UNlVaWjU5VGFvSU83ZFpmcjctdk1NZG1FOE0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzJ5TlJwb2dYTUhWdDlHYlNWTkJWVEtfRDd3cWFQZDVTTTg3UnJjWG1xczY1TTZtMVBNaDNQZ2xtZ0hRS1JRR2FuRDlsZjlJYnBOeTFTMVdWV09zU1JiTVkwS2VJeDAzWndPSjFaQXp0UHZPQ1YwNFdfRS02OFYtR004dGVfTUhnWUh6MDFfRFdnaEU?oc=5"
     }
    ],
    "topic": "Consumer rights"
   },
   {
-   "id": "a79b1d54bed3",
-   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-   "desc": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-   "time": "2026-12-10T17:25:57+00:00",
+   "id": "99f3ff0e1d53",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "desc": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach…",
+   "time": "2026-12-14T10:00:00+00:00",
    "outlets": 1,
    "links": [
     {
-     "outlet": "Ars Technica AI",
-     "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+     "outlet": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     }
    ],
    "topic": "AI developments"
   },
   {
-   "id": "526d78306017",
-   "title": "Andy Kim Says Medikids Bill Has Schumer and Jeffries Backing for Under-26 Health Coverage",
+   "id": "996cc93df060",
+   "title": "New Jersey Vehicular Homicide Bill Advances",
    "desc": "",
-   "time": "2026-12-12T16:12:00+00:00",
+   "time": "2026-12-12T14:13:03+00:00",
    "outlets": 1,
    "links": [
     {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUY2cHBLREFwX1ozMkdBUkxvNm1EanZ0NmJWLTNXTmhaN2pkSTNpTG1JYWVxdXZJRk1vMUdfWDE1a0hpQkRvbGZ5enVDMGo0bHhFcjlXUVY0aHNrRlBrYjhVaWlBc3drRVZLVGZHdExVREJRc19nNzBLbGl5dTYyOW0zOWhSWkNjeUQ5QTJkcUFSM0JFUkhr?oc=5"
+     "outlet": "On New Jersey",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NQmpEUWJPTU96SDNVM3VBRlphWlMwUUpzREY2dUE3a0Vqd0hucEd6TDFRNEg4WHhFYUZ4MEZCYWN5LVRubXYxZ0FHWU1URnF2WlF6dUUzUEttM01oTVBWalBxd1RzTk4yNjdVQmlYaEFKTU0?oc=5"
     }
    ],
    "topic": "NJ laws that affect you"
@@ -84,8 +66,8 @@
    "unit": "per troy ounce",
    "symbol": "XAU",
    "price": {
-    "price": 3731.4199,
-    "asof": "2026-12-13",
+    "price": 3689.3,
+    "asof": "2026-12-14",
     "source": "gold-api.com",
     "series": [
      [
@@ -123,12 +105,16 @@
      [
       "2026-12-13",
       3731.4199
+     ],
+     [
+      "2026-12-14",
+      3689.3
      ]
     ],
-    "day": 0.0,
-    "day_pct": 0.0,
-    "week": -63.73,
-    "week_pct": -1.68
+    "day": -42.1199,
+    "day_pct": -1.13,
+    "week": -74.2901,
+    "week_pct": -1.97
    },
    "history": [
     [
@@ -166,45 +152,23 @@
     [
      "2026-12-13",
      3731.4199
+    ],
+    [
+     "2026-12-14",
+     3689.3
     ]
    ],
    "headlines": [
     {
-     "id": "d5f3aabb9d75",
-     "title": "Gold price holding $3,700 support, but strong U.S. dollar remains biggest obstacle to recovery",
+     "id": "4bd776ff3c73",
+     "title": "Gold falls as rising oil prices stoke rate hike fears",
      "desc": "",
-     "time": "2026-12-11T20:37:30+00:00",
+     "time": "2026-12-14T11:10:55+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "Kitco",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdXFiZ2lfVF90dW9oRnF4S3JxVXY4OEpsSnU5VlNCTk04bFkyYm5EdUNRU0NSZXRveFRqT2xSekNNTDB6R3dHb2hsUXRva0w5TEFVS0RVTkV3Tjd2MnNvMmhkRlpLZGxTeUc0dGZOMWtyVFJmNFQ0bkJBTTBIbTlWZVhpZGJvTmpYbFJIN2FCR0pBQ216bGNQdWt5WnA2akNPSFo2NlNNR1NmZHJhTjN4dHptY2hwYThvN1dR?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "b8918278559d",
-     "title": "London’s gold standards gain foothold in Hong Kong’s new trading hub",
-     "desc": "",
-     "time": "2026-12-11T16:26:02+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Kitco",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOME9zVW15MmJHZGcwZmNQS3M1QTRRb2RmeTBPLW5nd01FdktBWTI5UEw3SzBzOG5rUVYycWdPSEctREJGOGxRQWdjQjFHX1RldEg3RkZqR1hmY1NxNEEzNGhpb0hYc0VxcjB4VXdQcjFzTkNtTXFVV1diOTA2WE1TR1hzZEc0Y1E0Nlc3SW1zN25tc0J5ZnpHbVJhWkNRUWVTVHpZOER5VGFfWnZrM1ZvMHBnVXI?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "ef79605a1d05",
-     "title": "The price of gold today, Dec. 11, 2026 — and the best places to buy",
-     "desc": "",
-     "time": "2026-12-11T15:54:22+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "CNBC",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MTElWazREM0J2QmhIM2thZnY5THJsLVVWVTNhX1JYZ0NRSkp6dFRKaHdIOWpXWEdveXd5SjRMOTloWmRaNndqVEZRd3hPVlZWdEw4cDc4UXJlZ01yM3V1WDhfRlFGSEhWb2JuaTZkd01sd9IBd0FVX3lxTE0yaVVRaFJWMnpGTmdKaVVEaTBvUU1XTUZOLVVGalNObHNCQnBqcUlBSHE4ZkdUVkxOTWpMQWg3RlBvWl9RV0FMRGdIZkJiTGNuZHNSbGQ0TnVOQ0wyeExCcWlfdzl1bEVhZ3VvUlhtcGRNeWFxNXNJ?oc=5"
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5"
       }
      ]
     }
@@ -216,8 +180,8 @@
    "unit": "per troy ounce",
    "symbol": "XAG",
    "price": {
-    "price": 43.8455,
-    "asof": "2026-12-13",
+    "price": 42.8565,
+    "asof": "2026-12-14",
     "source": "gold-api.com",
     "series": [
      [
@@ -255,12 +219,16 @@
      [
       "2026-12-13",
       43.8455
+     ],
+     [
+      "2026-12-14",
+      42.8565
      ]
     ],
-    "day": 0.0,
-    "day_pct": 0.0,
-    "week": -2.508,
-    "week_pct": -5.41
+    "day": -0.989,
+    "day_pct": -2.26,
+    "week": -2.671,
+    "week_pct": -5.87
    },
    "history": [
     [
@@ -298,23 +266,13 @@
     [
      "2026-12-13",
      43.8455
+    ],
+    [
+     "2026-12-14",
+     42.8565
     ]
    ],
-   "headlines": [
-    {
-     "id": "24444a69dd2b",
-     "title": "Gold and silver prices: Is another dip buying opportunity setting up? | Metals Minute Phil Streible",
-     "desc": "",
-     "time": "2026-12-10T15:18:31+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Kitco",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2F3WmZaNFlCR042YTllT204ZGZkN0lwdGVKQWxEb2hJa2cyU3hsdlFLWVhkbzY3T2tmUWFDUGRxNHVvU3liazl3ckpkR3UwSTNZNE1mbVV1enNnTUtPRExKbXViR0xXRjB1ZU5mWVJlQUgzeDc1WkpGNFlTd1R2ZUdtbTdtODZPbGJuMzNxb3ZrT05oeXBhbGZjVE9zcmtSc1lTNnNYTmdjYW1PUmh3YjBUMkd6bmxzOC1GQU9B?oc=5"
-      }
-     ]
-    }
-   ]
+   "headlines": []
   },
   {
    "id": "platinum",
@@ -322,8 +280,8 @@
    "unit": "per troy ounce",
    "symbol": "XPT",
    "price": {
-    "price": 1310.2,
-    "asof": "2026-12-13",
+    "price": 1295.9,
+    "asof": "2026-12-14",
     "source": "gold-api.com",
     "series": [
      [
@@ -361,12 +319,16 @@
      [
       "2026-12-13",
       1310.2
+     ],
+     [
+      "2026-12-14",
+      1295.9
      ]
     ],
-    "day": 0.0,
-    "day_pct": 0.0,
-    "week": -68.7,
-    "week_pct": -4.98
+    "day": -14.3,
+    "day_pct": -1.09,
+    "week": -88.84,
+    "week_pct": -6.42
    },
    "history": [
     [
@@ -404,6 +366,10 @@
     [
      "2026-12-13",
      1310.2
+    ],
+    [
+     "2026-12-14",
+     1295.9
     ]
    ]
   },
@@ -414,7 +380,7 @@
    "symbol": "HG",
    "price": {
     "price": 5.4811,
-    "asof": "2026-12-13",
+    "asof": "2026-12-14",
     "source": "gold-api.com",
     "series": [
      [
@@ -451,6 +417,10 @@
      ],
      [
       "2026-12-13",
+      5.4811
+     ],
+     [
+      "2026-12-14",
       5.4811
      ]
     ],
@@ -495,141 +465,149 @@
     [
      "2026-12-13",
      5.4811
+    ],
+    [
+     "2026-12-14",
+     5.4811
     ]
    ]
   }
  ],
  "other_metals_headlines": [
   {
-   "id": "aae4bc66dff7",
-   "title": "POSCO acquires 30% stake in MinRes lithium venture",
+   "id": "6350c7d508f6",
+   "title": "Copper slips as China supply squeeze shows signs of easing",
    "desc": "",
-   "time": "2026-12-11T13:18:44+00:00",
+   "time": "2026-12-14T08:26:30+00:00",
    "outlets": 3,
    "links": [
     {
-     "outlet": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb3VEN0VTNW9qRHNfV2Z6bzQzcnU1T3BXcHNSZ3pqUm93U0tFVjNqYTdEUXpYakVJZUxwb0UzTnNNVnhlaE5oalVHekZDVk9xTi1zMTFRU0J6MExFUU5od0N5bzVuMkg4WmlGaEtJZGVWS2FMWFloZDc1dGxDcGpIQnN3?oc=5"
+     "outlet": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZEUzZXBSR28tWFZHbHBfQXFVUUJLMzZjUnZZUEVoVng2WDQ2RXFQVGY0V0tWVVpqc3N2Y0cwalVMQi1BT1p3Q0w3VjVjMWxOdVBUSVNmQTBOcmplaDRGaFlGZXBHa1NFNGo5Tm1yS1c0NXpra0RPQ2tiQllIbmYwRUY3UnJNOEl2UW5td1pfWV96bE42Y0xNV2hqZFNaNGtRblNldDFpbnVrN01ONHJpR3JUSFlDc244akcyU3ZoalVUZG9aMlBR?oc=5"
     },
     {
-     "outlet": "Mining Weekly",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2ozWFpzdUoxaUlTWjN4ZmlxZGFOc0xvS1BQTzhFZnh1NG5xYldJRW5CeldSUVloTXlNWnJvU0ZrSnlYOG1DSzFHQkF0dk9ubHFwTDJ5TDNCbEl6NE9JSllaWnlacWl6M0JscXdWZG5DS1NxeUFJeUw2M2szakFLelBLUmp2VU0yLTI0WS1LQjJSRmx1NzRmcVU4X1lLMldrTnc?oc=5"
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzVHVOcGtsVGtMY1NqVGNwTkdMd3l4Y2FwWDVjb05wRWNtRm1GeW9UQzJyTVZBdy1waXpXeWtuTmtLYmpOWFl3VHNBTjBadTBmZ25V?oc=5"
     },
     {
-     "outlet": "The Korea Times",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2UycTl0MUg0UUVlM01tUU96VXNzYlo2MGJaeHc1TUZIT1V0M1ltVnV3NXd1VEU5ejcwSmtBdXl0cXZFSmhNbXBqOVRndzNPbGhhVTRBRmVndGE1cnVUbmJwc3ZWMS1HUkRhaExLcHloZ1FYY2lHMkRZV3ZkNGZ4WW8xS0RkSVNPV1lzUG03ZGU4a3dpV1hsMGFpRUFvZElNMGFkMWtmaTYtMU56SlhVdkNrOE10UjNCSzZYc9IBwgFBVV95cUxQWFRWU0gwSWNBQzR0LV9UOWthZkp0WloxQWhzc3BPUE5Ib1o5Z2xEUzdzNXJRUzU1MW01bFREOWc3LUJXM3ZpcDB6Rlh3b0pSWDBxSTVqTEU5aG1STDJwYWlwb09SVlNteXVsNDhISkI4TElnMXFjTmRSY3VSQjRlS18xd2R5NmNNQjY3S2xLQ29jVzg4X05PNVM3MkV2cU1qMENfUndHZGFEenhienpGeldZTGY4azJUZzRZLXJEODQ4dw?oc=5"
+     "outlet": "Business Recorder",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHRWdsQTJjRkFPcXkwNDNCNUFmenRaOERId0NneWh3c0pSLXdZellSNWRmVi10UzlFcXNRaVQtbEV3VVhnazQzc3FXazhmMW9G0gFWQVVfeXFMTUdrVlUwYXRnWkgyRnFtYTEtclAzRkwwVXR0Nl9UMUpoZ042U3p6WmJOSktvUHJRTlVPNkxWYTR4MlJpQm1HUVBFNmpYNllRc0MwZkJlV1E?oc=5"
     }
    ]
   },
   {
-   "id": "03954971df4e",
-   "title": "EXCLUSIVE: Chile regulator charges Codelco over mine accident, document shows",
+   "id": "2091d5185f59",
+   "title": "Rio Tinto plans $4 billion copper push as it unlocks $12 billion of capital",
    "desc": "",
-   "time": "2026-12-10T22:45:10+00:00",
+   "time": "2026-12-14T09:36:12+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkZDVzhsOWJueXpmQzB6N2Jmc3hSaTJrUUozdTlPaDJOSXBOclVxNldVbHRCWU56VzM3MWxVZUhQcVU4eEhpcmJKT2ppcjZkM04ySFlqa2I1bEZubTVWTGhlVDk0ZmYwZXp4TTFKd1NrSUR6TjViTEVfU2xpQU1KVW53MjFsU0tDOEVuTWhlNmxXaHc0d2FuUlBwSFdzNm9vOFBPZ0Z4a3dybkxCODRGSVJLQm55Y3M?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPck5sUS1OZnhKazFpWFlpVjB5R2FUZTBNYjB6ZTRWekIyZ2p2cWdldjVnLWk0UklETzRnM0UyMUFzQ0dTTDFBdVRvU3B6QTJQWld2R0ZnQUlzN3lWX0xmbzYxQTkwMElOcVZNc2k1SG5WeHFfMWF3V2QtaEwtNGJEaVhLTDJTYU9NSmhzSmRnY3Jra3ZvTGxjcVhiVm1WQ3RwRVIxc1BHT1R0VDA?oc=5"
     }
    ]
   },
   {
-   "id": "ab5f2e1761c3",
-   "title": "Copper price surge fuels thefts at Japanese temples and shrines",
+   "id": "aa09d1ebe2ed",
+   "title": "Uis Lithium Mine secures major EU backing, unlocking jobs and millions in funding",
    "desc": "",
-   "time": "2026-12-13T08:30:00+00:00",
-   "outlets": 1,
+   "time": "2026-12-14T09:11:15+00:00",
+   "outlets": 2,
    "links": [
     {
-     "outlet": "Modern Ghana",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fTkw4QXFuYWRyTzBaWUZwSlpBSTV1SUQtQVZFb2dDU3VUakktNWcxYnJla0VNUDlyNlItd09nWUMyX1ZaYUlwc2VQZ1FKcVp3YTl6aDdXUTZkZXItU05PQmYxNVE3b0nSAVxBVV95cUxOdl9ubE1xQkpmRzJ3Vk95bHRRQlNxTUt6b1Q3cFI3c2l2M2lHVmZWTEROUmdXUkNmZDZzcXdzeDNmaDhGM2FCM1UtMTM2VjVyQ2ZlVGY2QzNhUFhhbQ?oc=5"
+     "outlet": "Namibia Economist",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVhFUUU2ejA3eHZXNTVIV2NnZE5CQkhPOXVyeTlmbjhaY1VSei1EWnRGTkg2aWJQLTVlYjhDRDVTRUlKRk9WcFZzT0lFamtWdkd1NHFhZWVmUks0ZElGVWpCUHg0aHozOTBZRnhnanRwRGF2QjVkbDZ4UUpWd0l5Z0RmUlo3OEo5Z3o1dXFiYkpKcXM2Z1dSdGdnMFNTWlZoWG5td0MyTzZwUQ?oc=5"
+    },
+    {
+     "outlet": "Mining.com.au",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XYjJZSnk1Q2U2YUR6bkpFaS1Qd0pack5Bcmw1X08zYjVVdTlxVjRUX3lFTDBwR0dQQnl2NlZ3Q1pkSkdXSWx4SFhtVE9PemdoWm5tcU9GbmU2SUU?oc=5"
     }
    ]
   }
  ],
  "economy_headlines": [
   {
-   "id": "02ee8a3df0d0",
-   "title": "Inflation and retail sales in focus this week as the holiday shopping season heats up",
+   "id": "97197a41874b",
+   "title": "Bank of England set to raise rates again to tackle Iran war inflation risks",
    "desc": "",
-   "time": "2026-12-12T09:00:00+00:00",
-   "outlets": 1,
-   "links": [
-    {
-     "outlet": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNczNYV1pzVjhIUDB5bloyT3BpdzFqa0JWX2oybk1DNTdPUEpjbTdVN1BlMDJaU19ybk9MN1JSTzFtcFhleW5IN2Q2ZzAyQ0dkNlhqUXBEYl9MTTRFWlJDdDVrMjYtSzFlYWlIMTFzYlBjQ01BakxGakxRdERTcUNWRW5CTkZnUklBNThBbzVGQUhjTVgtd0tKODQ1OA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "d52286cfad20",
-   "title": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
-   "desc": "",
-   "time": "2026-12-11T17:02:04+00:00",
+   "time": "2026-12-14T07:23:21+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkRhdGR6eTZoUlRXSW8yMUZlUjZEN3VFZVBWdl9JZkhVcFdvTUwwYXNOOE8zS1NPdk5pdmJBUGlzSzgzMGtKZGowMC00NUt3RkNqVFFFSmJ3WVc4bzhEX2J3dmlHQlYzM1lhV042VzVTZHBDVGd4SVRhNmMwQVlxckk4dTBKSHVEcmJVdHh4S0MzMEd4a1F4MHZmVmIwME0wLXNhODlaSThSejNFMm05MFB3?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5"
     }
    ]
   },
   {
-   "id": "901320c21e81",
-   "title": "Fed's Waller says he read email on rate demands from Trump, and \"deleted it\"",
+   "id": "fff4fd536d09",
+   "title": "Goldman Sachs expects BoE to hike rates this week; hold likely in 2027",
    "desc": "",
-   "time": "2026-12-11T20:01:14+00:00",
+   "time": "2026-12-14T05:31:27+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmdvc1hKZ3VhODZSbFR5YlRQMGdseDBsMG5XblZxYVRKSGltRk9BMHFodmVGTHIwckoyQ1ViTzJKdERkNTVxUEFZNklaNzZoNnltcnJXY3NmbUZqUXRGcHZmdnlpUjBvZkNaNUg2R2VGQmtVQ3N1OFprTDc0Wi1NNU5nNTVKUXNpSVNfYjJvMlR5VE9hZ2NfZUVhaWxKeUVFQVF6ME5UWW4?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2NkdW14cFNFMjQxVXN0bWo0LXdQOFNNMjA5T25pWnNlY1V0SjFIUVZrZzNfNmcwWHBhN0NrNDdreEd4OUpSZlExOTJ3d2E4cldEZklqZE1acTZlU01fQnRtcVRSREJNNWt6VTBWcm5HUXdFQ1lja28zT01SXzNnWENPTkpmcFQ2MkNqdnRMNjRyZ3Awc1pxRUgxT2c4Tjh2NjV4ZkpTeUxONTFvbEkwMXZaT2U?oc=5"
     }
    ]
   },
   {
-   "id": "78dd24b36e66",
-   "title": "Fed's Cook says central bank has more rate hikes ahead of it",
+   "id": "a75677c92c0d",
+   "title": "Indian shares subdued as investors await key inflation data",
    "desc": "",
-   "time": "2026-12-11T20:45:45+00:00",
+   "time": "2026-12-14T05:10:16+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXRkQ3lqNzNYNHFhRUpzZ3pxWVVtbldYSGYtMkRXVGxqajI3UUdhOVcwUGdyck5KS1d3OTREbGdOOHg0bjZUZV9lbEJRTlJ5X2ZZT3hJWmNVRUoxNU5lVzVlZFBPVkFNbE1ydmNQYW1XZ3hJM05RdkNzQjlXOVRFU0FxWTlwRHhZTVFMS3c1S0FrUkNGNnFDMFdUellQQWJxOXlWdW5aalUxdUpvS3N3RDV4ZjQ4U3ptRnc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "f3a8c106e226",
+   "title": "Japan business mood hits 35-year high, cementing case for higher BOJ rates",
+   "desc": "",
+   "time": "2026-12-14T02:12:39+00:00",
+   "outlets": 1,
+   "links": [
+    {
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5"
     }
    ]
   }
  ],
  "markets_headlines": [
   {
-   "id": "816448ebcba8",
-   "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
+   "id": "23045f2bafb0",
+   "title": "Dollar nudges higher as traders await slew of key central bank decisions",
    "desc": "",
-   "time": "2026-12-12T23:34:52+00:00",
+   "time": "2026-12-14T09:50:58+00:00",
    "outlets": 2,
    "links": [
     {
      "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUU01UWF6MDdDQWNHMnlJQkxWRWVlM0xORGNJdzV5RTdSbV96WmJpMXJBZU56R21TTk9GZ1FjblZ5NUJaZ0QxaWhjVTQyQk9aYXdaRmZ5SE51N3B5YXJmNWxqUGhQYnNQZWMwWHNRMlNFSm1JUXI1aVFxVDBrMTkxTUhtVzhNNFVidENJX05NMngtZGxkTHZPeTJTYmM2RGxoR1pRWlBoNVBuUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5"
     },
     {
      "outlet": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wcE45cFljX04xZ1JuaWxhN1lwMV9UNFFTbndEcTdKMHVxcll3MkM0cmhBWUM4d3JSdHFVcUhCSWFnOXFtV3N2TkdLRGxjR3Y1bjBWS3dxb2VlNHo2MFVrTnFOQTFYWURLYjN4cm52QlHSAXZBVV95cUxOQmExcnBOQTBMV1dZekFpazYtTHBlOU4ybXNyRmxBSmRSS1hZSDlWZ3Z0ZnpqdnBZNjZrdXlXeUpMN2drMWdzSVctMTR1SDNoMUgxVmN5amwzdUxxV1NjdFktOWFhZHRtRVUtRFNuYldZUUJpeTZ3?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUpiZTFudEVLNkVHUldJR3NiSEFJQTYxcVBsYkl3S1V6cFpFLXlFTWRXbVNQbkx3dW5qVlNvWGprS0k2VngxWnZJb3JOUUtCdEZNY1dNT2lhNmJWclJmeGpGbVBUMUJIdERnVkxwcXpDNkRjd3paWEpBS3pYSzZxV2Vn0gGHAUFVX3lxTFBpZVRfLURVcktxR2dsMEJBMlJfYTZaSURxX0N0eVhWdWNWYk1kdXgyQnpweTZQV1AyeHlqcGJLTUZOaUtsLXF6SkdPRHhJVlBNZXhFOE5MZ2RJaVJyTVZuUDFyVjRVX3JqNGxsZ1RyeVdKMjhHaE5PT3dfcFprdHVUUEwzZmhHYw?oc=5"
     }
    ]
   },
   {
-   "id": "a7307238105c",
-   "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India",
+   "id": "dc6bf020af04",
+   "title": "AI Weekly: Elon peers into the singularity, DeepSeek makes plans",
    "desc": "",
-   "time": "2026-12-13T09:52:00+00:00",
+   "time": "2026-12-14T11:35:08+00:00",
    "outlets": 1,
    "links": [
     {
-     "outlet": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1VLNmpQcEZCU1hqSllSaElXSVQ2eGx4dl91TDdyT1RxZm91aFJNcFV6N1VxQ3RON0cwZloxQkEwOGtHWl9MVUtKcTFFYTdIdUt6Z1EyV0lLVm1sdUV2MEllYnZkRTdmT0wxbUxjV3hzN18yOUJTRGZZeXZXR2VZYl9hakhsNXh1Q1VfWGxJemk5aFdwcXFLajAxYzZiclRUamFMTWdMRy1ka1JoOUE?oc=5"
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rUTdWNVhLUFE2NDRsVksta1VXTkw0clpJZkxNQloxblFFb1AtQlpkTDZNUVJ5Ri0wTHFRV204R25WSzRjc2N6VWpDRnhoUWNHUXRtOEltUnZySFJoODh4ZzdMd1k2R2lYVWVHUWpEMHlucGtCaFk3UTdYVXpoQQ?oc=5"
     }
    ]
   }

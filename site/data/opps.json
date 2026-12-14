@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-13",
- "generated": "2026-12-13T06:08-05:00",
+ "edition": "2026-12-14",
+ "generated": "2026-12-14T06:46-05:00",
  "sections": [
   {
    "id": "programs",
@@ -11,7 +11,7 @@
      "title": "New Jersey launches third annual youth competition to combat hate and bias",
      "desc": "",
      "time": "2026-12-12T14:58:00+00:00",
-     "outlets": 3,
+     "outlets": 2,
      "links": [
       {
        "outlet": "WRNJ Radio",
@@ -20,10 +20,21 @@
       {
        "outlet": "Courier-Post",
        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUp5T3NKN1FwcERfdVFYWUw3ZXYtb09JSzJvNEtaMFVORjN3LW9sODBFU0lkQmZHb2R4OGFOM29mbFltRHNjcGExWXFrN3ZjbHVrWnZXTWpaaUZyX0NienNId0NhemhUTWlWdFpFaEsydzUwZEJ1ak5mT2I4U2o3emdHSkY3RWNoX3BHWWNKRDBKbUV1V0Q0dW9vYmtQWDNMQm9UcWRVZE5hOWJDN19PUGp2LW5WbXBtX1lvcjA4eEI4Mzh4a1pIYTViZmVZaHhnaUVCTlJKckpwMDRkRzh5T2ZKNmNRVUIyMTNZ?oc=5"
-      },
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "09141cc44706",
+     "title": "NJBIA launches website rating New Jersey legislation on affordability",
+     "desc": "",
+     "time": "2026-12-11T20:09:06+00:00",
+     "outlets": 2,
+     "links": [
       {
-       "outlet": "Wisevoter",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFp3NGJLc2R2NXQwTGZacXl2OWJpZkNVek5RT3NEdDB6YlRibkdrLThUV0JoejI1X2dXNkZIZC1oSk9rSWpwS1o5NmFqMDRIa29vamwxSmctRVBqdENRaXJrTHo0ampUMTNPUFBsYjFBVVBadVFYeGs2Wkw1YmVlNUJ4R3A3bnZn?oc=5"
+       "outlet": "ROI-NJ",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUJ2dWNkc2FIVTFLTFlSNEl2Znlid3dtVUtJUjhpZWoyRXh1dktVb0Zvb1p2Sy1CS0V1V0JzbWdjLW1LRnZMaTd1SE9kMUp1R2Y0Z0pLMlRiXzNJRmVFSHhtSTZDM21fNElmTXBwNGFPSndxWi1HMnV2T1NvOTV4ekhMSmdwMFI5WXc?oc=5"
       }
      ],
      "deadline": null,
@@ -56,31 +67,12 @@
      "id": "920d1d886213",
      "title": "ICYMI: Governor Sherrill Joins Department of Banking and Insurance to Highlight Get Covered New Jersey Open Enrollment During Roundtable Discussion at Visiting Nurse Association of Central Jersey Community Health Center",
      "desc": "",
-     "time": "2026-12-10T00:11:08+00:00",
+     "time": "2026-12-10T04:18:45+00:00",
      "outlets": 1,
      "links": [
       {
        "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sdGNQTFRtV0VOSG1qMFFvR1prZ2NPYk94MDJHcmhSWU54TWkyNzNXcTZzazQ0b2MxSHdsNEZqS204bldscWlCWE1paVRjbmp3cEJYa28xRzNMYUpYZ2NYczVVeGRDNlg4eGpxS0lXSQ?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "09141cc44706",
-     "title": "NJBIA launches website rating New Jersey legislation on affordability",
-     "desc": "",
-     "time": "2026-12-09T19:50:00+00:00",
-     "outlets": 2,
-     "links": [
-      {
-       "outlet": "ROI-NJ",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUJ2dWNkc2FIVTFLTFlSNEl2Znlid3dtVUtJUjhpZWoyRXh1dktVb0Zvb1p2Sy1CS0V1V0JzbWdjLW1LRnZMaTd1SE9kMUp1R2Y0Z0pLMlRiXzNJRmVFSHhtSTZDM21fNElmTXBwNGFPSndxWi1HMnV2T1NvOTV4ekhMSmdwMFI5WXc?oc=5"
-      },
-      {
-       "outlet": "Wisevoter",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTU5SS0NGRWlfWU9jLWR2c19EQUE1ZlpyNGxLaEpYSGRHTmJVcHRZbUtrZWJFU1Y4OWw0ZEpiQmdiZkh3OFBnLVZDQnBRdGNfeWV2SmRCb192Sk1EeXZiSDF4V05sUWpxSnN5YU9RN0RJR2VNN2xXVEc4aHJmaEFzd014YUZCRnozRnJsc0k5VTR0SmJ3a2c?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81M3VmQVZ0T05MbkhLb01PalllTHA0U2ZZbmZSeTFKdE1rZ0E2OFNxNHF1R25IWm90c2hwbnpzZVRNQ2o0eTllNTlLM3Z6UU5UWnc5R2N6dGtkcjZEU3BMLVNjYw?oc=5"
       }
      ],
      "deadline": null,
