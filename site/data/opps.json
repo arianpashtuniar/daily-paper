@@ -1,40 +1,40 @@
 {
- "edition": "2026-12-14",
- "generated": "2026-12-14T06:46-05:00",
+ "edition": "2026-12-15",
+ "generated": "2026-12-15T06:29-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
     {
-     "id": "45718fe4ab7b",
-     "title": "New Jersey launches third annual youth competition to combat hate and bias",
+     "id": "920d1d886213",
+     "title": "ICYMI: Governor Sherrill Joins Department of Banking and Insurance to Highlight Get Covered New Jersey Open Enrollment During Roundtable Discussion at Visiting Nurse Association of Central Jersey Community Health Center",
      "desc": "",
-     "time": "2026-12-12T14:58:00+00:00",
+     "time": "2026-12-12T21:42:42+00:00",
      "outlets": 2,
      "links": [
       {
-       "outlet": "WRNJ Radio",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmlhVnBCc09vNkVoZ1Q3SFRSQl9FYnF4X0hqZkFSd09qU0lMblRyZXAxMEh4QUwybEVrdEtGVEU4U3MwRmxTZDhtZXNEN1JKaFNmU2RuNWQyS1ZTa002MXdWMzlJRzU3Z25iMUktelBISkNYdm9zX3NYYnQ4aGhnbzRqTDR0U01iVmMtbXhjd0lERmZrZ2NlVnA1SHJodw?oc=5"
+       "outlet": "NJ.gov",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81M3VmQVZ0T05MbkhLb01PalllTHA0U2ZZbmZSeTFKdE1rZ0E2OFNxNHF1R25IWm90c2hwbnpzZVRNQ2o0eTllNTlLM3Z6UU5UWnc5R2N6dGtkcjZEU3BMLVNjYw?oc=5"
       },
       {
-       "outlet": "Courier-Post",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUp5T3NKN1FwcERfdVFYWUw3ZXYtb09JSzJvNEtaMFVORjN3LW9sODBFU0lkQmZHb2R4OGFOM29mbFltRHNjcGExWXFrN3ZjbHVrWnZXTWpaaUZyX0NienNId0NhemhUTWlWdFpFaEsydzUwZEJ1ak5mT2I4U2o3emdHSkY3RWNoX3BHWWNKRDBKbUV1V0Q0dW9vYmtQWDNMQm9UcWRVZE5hOWJDN19PUGp2LW5WbXBtX1lvcjA4eEI4Mzh4a1pIYTViZmVZaHhnaUVCTlJKckpwMDRkRzh5T2ZKNmNRVUIyMTNZ?oc=5"
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUTA2a3REQTNQbVljb3BCVW5FUHJFcVBiOXB6c1BLSk43Um5IOGZjYjFXM2lGVUpRQ05TenVOa3Uwa3pGcjFMaUVGREtoa2dHU2dBNE81OE5YMnJ1bEo0cF94cXpYZWNnWXo3QU1RT1ZPaE1pNzdtT3RaUE5IZlR5cGlKaFZOam9YSTlHa0V0dHlJNVh3eWVPN2UtQ3ZPRmJ3ODdOeVRuRWJOdllSSk1yeThMaVNWWkFKN3huV1dENFpuS256VEVKVklwTEZvaVlpQkFOUUw5QTRTNG5XRFZtNmh1cExJREdZRG5CbUdaSVJRZHhtNGFlLWF2b3dUTFhQNm0yM1p5WDFSZVdqT3V3?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "09141cc44706",
-     "title": "NJBIA launches website rating New Jersey legislation on affordability",
+     "id": "efbe8c82a0c6",
+     "title": "NJ launches third annual youth competition against hate, bias",
      "desc": "",
-     "time": "2026-12-11T20:09:06+00:00",
-     "outlets": 2,
+     "time": "2026-12-12T14:58:00+00:00",
+     "outlets": 1,
      "links": [
       {
-       "outlet": "ROI-NJ",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUJ2dWNkc2FIVTFLTFlSNEl2Znlid3dtVUtJUjhpZWoyRXh1dktVb0Zvb1p2Sy1CS0V1V0JzbWdjLW1LRnZMaTd1SE9kMUp1R2Y0Z0pLMlRiXzNJRmVFSHhtSTZDM21fNElmTXBwNGFPSndxWi1HMnV2T1NvOTV4ekhMSmdwMFI5WXc?oc=5"
+       "outlet": "Courier-Post",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUp5T3NKN1FwcERfdVFYWUw3ZXYtb09JSzJvNEtaMFVORjN3LW9sODBFU0lkQmZHb2R4OGFOM29mbFltRHNjcGExWXFrN3ZjbHVrWnZXTWpaaUZyX0NienNId0NhemhUTWlWdFpFaEsydzUwZEJ1ak5mT2I4U2o3emdHSkY3RWNoX3BHWWNKRDBKbUV1V0Q0dW9vYmtQWDNMQm9UcWRVZE5hOWJDN19PUGp2LW5WbXBtX1lvcjA4eEI4Mzh4a1pIYTViZmVZaHhnaUVCTlJKckpwMDRkRzh5T2ZKNmNRVUIyMTNZ?oc=5"
       }
      ],
      "deadline": null,
@@ -52,27 +52,27 @@
        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fQmVXS3ROR0pKcHpuSFN1M3VsM3VvRzlTMlpOV3JoX0pXOVc2N2Y2SHpzSmlMUXVjZHhVZVdremJhUHY2bnA4c0VXc0wzckcyNGQtLXdBZWlWQlN6cm4xYVFOQ0dqU2tVSWh2R0VVMA?oc=5"
       },
       {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVZ6T2kxVjZHQUpHMlFBWkZzRWVCM3FMc1pPVjN2SjhDRTd5WUlrNnNlRFpZWmEtaTNXeHJwNl8xVDhiM2N5WEFnLXRXQ2FVelRIMGlVeDhqTTdiVzkxZ24yZmFOOElVem5Zd1lUWHg4ZFJGUVlMRUE1WjFRWUFxYmoyZ2NPU0Y4ZHZEU0VHbUZ4eVVfNFBvanBWRjlKZFY1Y1Q5WFFuLUNNbXRWbFZFY2xmSVBvUFplZ3FPRjNaMk5CRmtPdURZeEZlVUYtS0tFdWFjX1lYMVhhZW9vUGY1aW13NGY4SWVyVzJoQ3czb2hKaFdZN0RKQVJodE10Mng0UmkwQm8xT1RMU05keTRVVEJXVjBfQXZKU0VfU01LeGE?oc=5"
+       "outlet": "PIX11",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXZycE5VeG1nREUtSDFKYWFzY1psQzBaU1M1UmstNnpNcGc0S0ZIMmxHUEo2TWxMeHY2OGxyOGVYaW91SnVtT19TWnRsNHJudXRDWFkxNlBaOTdtcmpzemVTNWVtUEFSOXNrdnplV0RGaVJQc0tOcXJUdDhkSEYyb2JQX0FOeVXSAYwBQVVfeXFMTjZVS242TmxKTl9uaEJKMkpLQTN5djM4Rzh2R0lleVJLcEZfb3RWbWpMNkc3UFZkYkZZaEN0eW9nT1B4NGNlZGE5TjF0TVhudE1VbjVIMmEzMHlodjRqRFlSdXAtNC1VdDJjUTBoa2xHQm1yQ1o1VGhmSDBvUzdtSERHdDU5OUNPcUNtbWM?oc=5"
       },
       {
-       "outlet": "AOL.com",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY1RHeG00NUU5LVJFUXprTFJLeDRiT1c3TVg1N3lXTjBPRmk3eUZ6dnU1d2kydTVHTE9HSU9zQW9SVW1WdkdLczBQLURvOE9TbFJzbW5MOUhvMDNIZy1IdGNhbm1mS05WdkFlX2o1UE9kR0ZSai1udnphenZSUXNTNlBaakZuaUpCRnlYOHNR?oc=5"
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVZ6T2kxVjZHQUpHMlFBWkZzRWVCM3FMc1pPVjN2SjhDRTd5WUlrNnNlRFpZWmEtaTNXeHJwNl8xVDhiM2N5WEFnLXRXQ2FVelRIMGlVeDhqTTdiVzkxZ24yZmFOOElVem5Zd1lUWHg4ZFJGUVlMRUE1WjFRWUFxYmoyZ2NPU0Y4ZHZEU0VHbUZ4eVVfNFBvanBWRjlKZFY1Y1Q5WFFuLUNNbXRWbFZFY2xmSVBvUFplZ3FPRjNaMk5CRmtPdURZeEZlVUYtS0tFdWFjX1lYMVhhZW9vUGY1aW13NGY4SWVyVzJoQ3czb2hKaFdZN0RKQVJodE10Mng0UmkwQm8xT1RMU05keTRVVEJXVjBfQXZKU0VfU01LeGE?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "920d1d886213",
-     "title": "ICYMI: Governor Sherrill Joins Department of Banking and Insurance to Highlight Get Covered New Jersey Open Enrollment During Roundtable Discussion at Visiting Nurse Association of Central Jersey Community Health Center",
+     "id": "09141cc44706",
+     "title": "NJBIA launches website rating New Jersey legislation on affordability",
      "desc": "",
-     "time": "2026-12-10T04:18:45+00:00",
+     "time": "2026-12-09T19:07:58+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81M3VmQVZ0T05MbkhLb01PalllTHA0U2ZZbmZSeTFKdE1rZ0E2OFNxNHF1R25IWm90c2hwbnpzZVRNQ2o0eTllNTlLM3Z6UU5UWnc5R2N6dGtkcjZEU3BMLVNjYw?oc=5"
+       "outlet": "ROI-NJ",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUJ2dWNkc2FIVTFLTFlSNEl2Znlid3dtVUtJUjhpZWoyRXh1dktVb0Zvb1p2Sy1CS0V1V0JzbWdjLW1LRnZMaTd1SE9kMUp1R2Y0Z0pLMlRiXzNJRmVFSHhtSTZDM21fNElmTXBwNGFPSndxWi1HMnV2T1NvOTV4ekhMSmdwMFI5WXc?oc=5"
       }
      ],
      "deadline": null,
@@ -107,36 +107,6 @@
      ],
      "deadline": null,
      "new_week": true
-    },
-    {
-     "id": "39bcaaaeaaf8",
-     "title": "Neptune City Teen Launches \"A Very Hawthorne Holiday\" Neighborhood Light Display to Honor Late Brother and Fund Pediatric Research",
-     "desc": "",
-     "time": "2026-12-08T19:41:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOY1pwMF91Qnc0TDZLY2dtZEd4bXJCaEpmU0NZd1BwN0VIVDRpVG4tOVBNRndOeGJURWNrS2llbkVIc2tNS1ZKcV90NnZzQTB0ZllyU1pHdHNDZGJLZThsRzRsN3lrSFdEVWFhZndOOUMtWVRUMkNydTd2Z19zb1FPaUFDSXZldmZXY0hUdmE5TVF3VGxVY1VUU3BXZzhzUnZTRjY3Z0tseHpZZ3FnYzd4QUJyb1hxNi1oTjJfVTlMV05HZ1lfRUJDdjJMaHJjWFd2TzBqcmF3bk1Ub2VaM251Nk9SQmhHb1lhQkFuYnhTOWcxUEtEY3ZLTm5Sal9UMmk5R3RNalBNZ29EWHhNd25zRm5wUmtvU1JlTnVkSklhV0otS1dSN0VsUkhya1doRjlBLWRsVFl1Rzk?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "707e60fbdccb",
-     "title": "Paterson to Give Away 500 Free Holiday Gift Boxes for Dogs and Cats",
-     "desc": "",
-     "time": "2026-11-30T18:59:50+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVTJtMGNZZlpITmF3cERTb1M4bGRoN0RTQUZBRU9fSm1QYWFWanhfaUdEWXJGeWR6Um5mbG1SeURvMTAtY1BabUNrLUpvaU42T0k3RGJSdDhSaEstQUFvLTV4N0QtOUpSdlF3bVZLbjRfQTllVU1oZ2d2TjFuUWx3Q2Q3M09NTTdjdXhYOXhnUDFqZFN5VEpnaXpYTElxYmtLMEV3X0c3bDJReVpzQUJ3d0lBSDZsTnZyckhuM0dnMUE0QThxN3lWQzJtRHpwbjJqQWc?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
     }
    ]
   },
@@ -175,6 +145,21 @@
    "id": "events",
    "title": "Local events & networking",
    "items": [
+    {
+     "id": "488417441f9d",
+     "title": "Annual Breakfast with Santa Event Held at Passaic Valley High School by PBA",
+     "desc": "",
+     "time": "2026-12-15T04:42:58+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXhQU2dlc2hFWjNGbU5FUjdPX2tfZXByeFFNczFkbTgycm4tTkJDb2ZaeXJQLVBmSDhmeFFiTkl4WmN2RDNPS3puV3p1eWRKNjEzQi04bWQxSVM4UVF2eTQ4eVFXaDUyRTB4elJIc19HSUJmcFV1TjNmbF92ZnhDakdaMHh6YU1QRXg4cHNyYU0yWmNEUUN3N1h0UVd1dWo2V2daYnVuOHlBbWIwanlscklwdXlITEswV25kTmlNUl9iZTk3YUtnRnpJYU9odDJ2ck12TWVOMFRrQQ?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "43a564330fd8",
      "title": "Menorah Lighting Ceremony Celebrated in Little Falls for Hanukkah",
@@ -230,21 +215,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY1Fia295dk1LdkU3SXZTNml1Z3oxLWJmb2VvNjJmSy1oR19uaWlpLWM5b1g0Sm92YkxZRHRJNy1zVk9zMG00VDJRd1RWbUtaYS1faFFVU0hSbWkxUk9ESElyUDh6VVUySkpEdXQ3cmNVZTBiN1ZkUUhZSlRtX1RpdHN1NjBYeHVXdHR2bHZGeWhnZU9IY2c3cFRjTWl6WEZ5cWFCdTd2RVNPZDVqb0dDS0NoaXFYd2M?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "5759c31b57f0",
-     "title": "Annual Tree Lighting, Holiday Marketplace in Little Falls Kicks Off Holiday Season",
-     "desc": "",
-     "time": "2026-12-08T15:07:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSER5a3NYS1g1ZlRySnVxOXp2WjEtcm9CcXZBZ2ZCczlZU2Y2Ykg0cTY5ZTdqTkwyMWRyaWNGajJud05lSFhsbk9fdmFKZU5fTk1mWE1jenQyVVppU09ZemdDUllmSU1saGticWxuSUNqd3BpWVFVMTNZeDVIR0xXZGxDdEV2Q1dpRnFjZU1MSk9JQ3dENGFwU3NfR3FwTlYxOEpKU3VvSDh2a0Vfb0VBZk9Ub1hOUDdpYUFCakFReFpFT3ZxTHc?oc=5"
       }
      ],
      "deadline": null,
