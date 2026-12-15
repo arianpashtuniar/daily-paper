@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-14",
  "generated": "2026-12-14T06:45-05:00",
- "updated": "2026-12-14T18:27-05:00",
+ "updated": "2026-12-14T20:40-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "62e787c1f478",
+     "title": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'",
+     "desc": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to…",
+     "time": "2026-12-14T22:54:23+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpSVgyWEdDZk9zOGV5bWRyZ2QxWG8zT0YzcXZVLUFjN3FYWmJVWWFYeWsxSFUzN1FNejhCNEl0X25zTkZ2ZWF2UHpBVnF2T2dfbkNjUmV4WUphblE?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDhXWnh2X2YxR0ZvMUUxb1ZMd1JCd0psUDdCLTdFamVDay1RRW1jUHk2WnBuVlphaGplRXl6YWViTUJWWHFnZFAwelMzSDM4Zy1HZnRkRFlvYjZLMTZSN25lakRTLVdhWkNKTmVMbHpwZ2l2YkxnUDgwZmxEUUN3VnlMRTItUVh0Umt6dzlmZTZIb2w4dWVrNEg5U292TmtNZFRONlgxMXFhREVmenpBa09vTUs?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T20:40-05:00"
+    },
     {
      "id": "fe94de7ebf44",
      "title": "Brazilian indigenous chief Raoni Metuktire has died, G1 reports",
@@ -361,6 +384,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "604c28b725bd",
+     "title": "Trump White House plots to run out clock on Democratic investigations, sources say",
+     "desc": "Could join Defense Secretary Pete Hegseth in the dock.",
+     "time": "2026-12-14T22:43:06+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5ncWtiWlN3MWJCR0VtQUY0eUJES0p6RHBnTHVmRS14Y2J6NkVYdzltdHFUWTNmVzh6S3RsWkFQMWFsUXJHQjFaUVUzX1lCZGtNdXNwLXMwR3lsSVhEaXZCVlV0VlhEelZSbXI1cWFNWFhWZUlCRGJwU3o2TTFRZFF3OFNrWUk0WFQwWFRZ?oc=5"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/politics/2026/12/jeffries-dems-have-new-trump-white-house-impeachment-target.html"
+      },
+      {
+       "outlet": "Forbes",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYkNCZmUwaWwyWHBSLVA3Smp0Q1N3N2IzQ0ZkY1ppMG02dVFMR2piNDBDX2JaYUFBTkpOdU5BTGZ0UnRCY25HOWFOd3BBM3ZNWUFLUzVtYU5DVTctLVBpbWhGaVBmQ0U0MjRyX0RIdVhmU0ZQNW82Y012cEhWYmVyUFh2VUdhSDl6VFB2Y3lWQ3FCdm5GVDNwNTNWNmJYSGJfNDdNWS1yWmJTczZVSTBXUnZlUUxrVFI3c0d3Q1p5RDg0RE03ZW0wbl82ejV6RXlDcnp0TmlHcG84R1ZQLTN0dzBWaWU0Z2t4MC1SaDllRkdXZnc1X3ZsekxLMGw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T20:40-05:00"
+    },
     {
      "id": "cc1ec19c93b5",
      "title": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says",
