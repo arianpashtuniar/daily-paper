@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-15",
  "generated": "2026-12-15T06:28-05:00",
- "updated": "2026-12-15T06:28-05:00",
+ "updated": "2026-12-15T08:42-05:00",
  "sections": [
   {
    "id": "world",
@@ -181,6 +181,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "9db3c439d0eb",
+     "title": "Medicaid is already fraying under Trump's work rules: \"This is ridiculous and it's wrong\"",
+     "desc": "",
+     "time": "2026-12-15T12:55:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYVVNNb1JEZElKNXNSLV9ZZ1dPdTdCSEF1S0lnYjg2YjhqdWZpV01LQUJGRlRKd0pKVjkxZE50Z1RVemlYSkwzV3VyRzdlTUltcTF5N3dGUkpDV1BuU1RhLWl4MEdhalFBSnBzSndHbExOQQ?oc=5"
+      },
+      {
+       "outlet": "KFF Health News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb05NV25mX3ZLNGhCYjRXVFEwUDRRUEZVSU9Ra0s1QTVhS2czTlU2ekNVMW02Ukpja1ozXzA1aWotSWxYUFIxTmR0eUpvbTg3eGM0WVFtUGpzVVp1TEJYTGZXY2pFWWp1azdEc2xjS0NiaXpOeVgyc3FjZU5SVTl2aUNvb0RFTnY1TV8xVzlqRm5ieWtVcEtrdnN5RG9HX3ZrX3QzNw?oc=5"
+      },
+      {
+       "outlet": "Modern Healthcare",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSG42ekt6YUhkQlRpV09RVTRNNHd5WXhHVU9WM3FXemRxdjlmRHJQeG9oOF92VmdLMXpSSGc4MW1Kd3lvRWNQYy1WX05Sak1uOFBfSllzNTJpeDJESXJiNG1BQ1RHOHh6LVg5aUtGZ1l5TUJEd2pKWkRsN1k1eXRLRjk4NUxFelE2YV9UXzlXbXJaVWZvLTM1WnVEaGQyR19fc0NOTGJqVmR4QQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T08:42-05:00"
+    },
+    {
+     "id": "7836ea0488d6",
+     "title": "India and the US ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs",
+     "desc": "",
+     "time": "2026-12-15T08:52:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVlfelRuc3hxa1pGeGtLMFdNX2RXT3pYOThKcGVLSmYwMzBqRTNnazdXWmVJdmc4bGU2UWZLV210UG1kbmlQZ21WR3N0VjNqS2I3ZFk2TVdkS3BfdC1Ua0pBaml5X1VQalZqYnY3OWpGczVnVkRaQjN2Q0x5Zy1IcmowYmVuVl9FeXppTXBtRTRwUXNtZUJacTA0cTU0Z012QjR5dWFzTGhwZw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNE13Y3JFN2pJUzRfNUVUa2lpazNWT0RGTmVWZnV5Y3ZuQ21qeEdfS1MybXhrNjM0WU1CT2Z6RXVJQmVGbExocks2RXFGOER6SkxSd1R0aXhJdlNQTEhWVmFlNjFIaVVib1hDbHh1TWx0ekVFMGJ2UEdPMUxVc0Yxb0FkOUwzeGhua1pzNHNYcHdPektHcUFFaGE3aXBkQQ?oc=5"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQU3ZyMDBaaUoxbVBDUHB2eW9SaUI0c244dXFPTDhMcXhIQlJlZnRmcTNnNlZYRmtOaTdzSHBOcDNXWFgxNkVCZm1vUG9RM2VMLUpzemRJQlJmRDd6Z0ZVTzVKaFpKcXdRVHZVdHhxUzd1eVZo0gF6QVVfeXFMUHpVLXdXUWl4NFpDakY2bGd3MXFFOVFWOXg2d08xczdkdjJOWURqd2FTRko5bkU3X0VrbEl6bVNSNVJxYUx1ZnYtajNiOXI2aXhURm53YW5FeWo5d09uS3k2dnYzRFljRUZ3aHg4aFRtYXAzd2lTOFZiWVE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T08:42-05:00"
+    },
     {
      "id": "3bfd0006c127",
      "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
