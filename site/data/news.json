@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-15",
  "generated": "2026-12-15T06:28-05:00",
- "updated": "2026-12-15T10:43-05:00",
+ "updated": "2026-12-15T12:32-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "31f43a2d2f91",
+     "title": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks",
+     "desc": "",
+     "time": "2026-12-15T16:15:32+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2VpeHRFcWp0VFFTZ19vZnNkRnRTWktLWWY5VEkxbTNDLUZtbHJsYmlocWVIRzJaaUJOd0xtc2RnSjZrd3AyV19RRkhXWUY1T0lHOFdycVlGZC1GcmhMc2tmTGFXdWFGRjhDdlZIZHhraVg0Y1JaZUNCOWFRVlJnVGkzY2NiQjItSFpVc3lxWTFXZ2l2OEFnTF95b29UWkZK0gGmAUFVX3lxTE9RZDVrVklNbTZ5SzBnTmNrXzJsNUJjcTZWenZtS3dvemNWbUZhZ1I1Z3RGcnFRWEc5ZlVyQkxwLS1fWm5Hc0oyT0d3bm9aU25YNm9lRWI3SEI4RGdMb1J6OXVjLXZMQWFlVncySl9FNGlmSGVaSUNZa0NfTDZMTlVXaGVoaEU1dDNxMEJsbFNlaUt5MjZ6R0dmenNwalRJTmhqbHJKWUE?oc=5"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXdSYkQyb19EZHFkSV9TU3VMNUkyN3FGX2JKMDRfZXRqMmVEMVpMcE9QVXZDR2RtTW1qczVpXzZFdmc1V2JOOGZpV0ZzaTNfeV9LWTNxeXhDM21tSWxXWXBaNEUzNDdQc3gwR200ZzhBTlkzcjcxMGE2SDRtRVhYYnlNeDdFaklFSjMwWEpyNkVCeTRGNllVeE9IMVc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T12:32-05:00"
+    },
     {
      "id": "fbe965fbfbbc",
      "title": "2 planes clip tails on the ground at New York’s JFK Airport, injuring 3",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "240379e91e57",
+     "title": "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days",
+     "desc": "Brown's swearing-in Tuesday cuts into Republicans' already narrow majority as they labor to pass key legislation in their final weeks in control of the chamber.",
+     "time": "2026-12-15T16:31:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN295MFFfcXdDOGYxU2pGNk9rN1pJRENZWk9zbzVkVmNnZFlDaUFnN0JsWGVLbDlNY1dtRkV6YVpreFBXWGVRNGJIWXA5dGpDbkE2YlhGeUJWYTMyUGxmQ2tHUnJsblVBVHBZNmMtZHBFbUtreHJxNjdzQlZzM19tYlRKaFRaS0dINjdXbUJrRkRsc2hvdHgyc2kweHkzNVVlT2htUFJn?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UMTF3YTc3ZGtPbS1fT0JZdHFkVmktd0xobnRCNmJPcDcyRWpxNTFzYnlzMU0xXzZDMzhVTXRWYk5sQmN4ZFEwSVZQN0Z4UkNrS2lCU0praEcyMnNXTFVXcEdJWDdoVW9jTUZDODB1d2F6dk0?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/watch-welcome-back-ohios-sherrod-brown-sworn-in-as-senator-after-winning-back-a-seat"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T12:32-05:00"
+    },
     {
      "id": "9db3c439d0eb",
      "title": "Medicaid is already fraying under Trump's work rules: \"This is ridiculous and it's wrong\"",
