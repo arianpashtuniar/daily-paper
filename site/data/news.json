@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-15",
  "generated": "2026-12-15T06:28-05:00",
- "updated": "2026-12-15T16:14-05:00",
+ "updated": "2026-12-15T18:21-05:00",
  "sections": [
   {
    "id": "world",
@@ -296,6 +296,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "5774fc269ee5",
+     "title": "House Speaker Johnson says he has no regrets as he prepares to pass the gavel",
+     "desc": "Johnson said Tuesday he is \"without regrets\" as he winds down his tenure with the gavel, preparing to step aside from the leadership after Republican election losses ushered Democrats to power.",
+     "time": "2026-12-15T20:58:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVVLdWFRU2hxU1JNMW15TC11T1hwa1ViVkN1Zlh1RnRZLWg5a1lSUFprRnBNNnhnYnpSVnJ0aDNPbW5JTG5MbDBTSFVZZGlndlB1bm5fd193U0V5eHBMTjVZNDc0QWxHZGJLSXBFZUk0T0JxdVkzM2g4WTJtUUZLUWtFT2w1LS00TlR2UkttRXZJVWFEVTltWDFn?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSTFDVjRQbTNOQW5laUVFZ1dOYmVTbXk1VnVsVy1GUk9DODg4Nzk0cWFjMFNPeW5zRkhCQS05T3lwS0tqb2dGQUpMdXA1ME5SX1B4TVFkMmJCbEdmZ01ybUdYNHl2a3lGSkxlUjcyN1h4eVotZGUtVjlwekdQZjFlbTFqR1RKZEU?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/watch-live-speaker-mike-johnson-gives-farewell-speech-on-the-house-floor"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T18:21-05:00"
+    },
+    {
+     "id": "07b736ec54fb",
+     "title": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit",
+     "desc": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+     "time": "2026-12-15T22:56:42+00:00",
+     "outlets": 10,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnkteDUzaFBMN3F4MTV1cnMyM19NTDJ0OFJVU09uZ0x5N0tFaUZnQ2RNTGZ4RFpGMFV0eHRHaUdPamJTcGRZMDJEMVhJck5JVzd4eDRKRTBWNVVzVDFSaE9lanBVYl9PV0k5eXd4cnJvNXQycm5NZjdRMDBSZWpWbnNQWndSdnJKZ3ppZnRBQzk?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T18:21-05:00"
+    },
     {
      "id": "08bb06edd748",
      "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
