@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-15",
  "generated": "2026-12-15T06:28-05:00",
- "updated": "2026-12-15T14:28-05:00",
+ "updated": "2026-12-15T16:14-05:00",
  "sections": [
   {
    "id": "world",
@@ -296,6 +296,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "08bb06edd748",
+     "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+     "desc": "Jesus Ochoa, a Customs and Border Protection agent, shot the Minneapolis nurse nearly a year ago Nearly one year after his death, Minnesota prosecutors have charged a federal agent with second-degree murder in the death…",
+     "time": "2026-12-15T21:05:22+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T16:14-05:00"
+    },
+    {
+     "id": "ab4a58f45dab",
+     "title": "Trump scrambles to get G20 summit back on track after Lavrov controversy",
+     "desc": "",
+     "time": "2026-12-15T19:56:31+00:00",
+     "outlets": 10,
+     "links": [
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfc0V0VTl6TXcyYnM4Q1AtQUVMbS1pRkF0QkFQQ2MzWFN3M3pyU08tNDdHVlcyWFhKcWx4emFXaFN1TTNDb29hRGRVMlF3MmpiTGtDWU5zd2sxaFY5VFdYWDk2dHZoWUhLQXpxck9Dc0R1dw?oc=5"
+      },
+      {
+       "outlet": "TVP World",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGx6UGlkNnlldlVZeURXalQzQlE5Zm9FN0h3Vi12VzYwd3F3ZDZJYUpNb3poa3FzQTRnU3FLTXJkY283X1dWeG9vVFBUMWo4NlRwVnNNNHJETHFNUnh1NkFvWHYzSmFPWC1uXzBQeTZ5aUxENmxIb2Rla2loc2JFM3hqaDE3SlhMZmVfMXV2SWp3Qld3eHowSVZ3RHg3MmtIbVVZ?oc=5"
+      },
+      {
+       "outlet": "Notes From Poland",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUpEdW1GUjF2SXdWTnJNa2JGNEFMN1g0d0FPcWRZNktWc2xqZDAySmRDRkN0LXgyOTRtYzNaR083ZkUwWmFaZUtuWWp6dzBuVGU2OXIzd3RrckxRWWJic0lHT1FMUDV4TTYyanY1cUxoX0llVk5QZjdjNWg5RE1zRV9nUnA3MDA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T16:14-05:00"
+    },
     {
      "id": "240379e91e57",
      "title": "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days",
