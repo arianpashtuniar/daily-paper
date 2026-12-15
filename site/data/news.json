@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-14",
  "generated": "2026-12-14T06:45-05:00",
- "updated": "2026-12-14T20:40-05:00",
+ "updated": "2026-12-14T22:43-05:00",
  "sections": [
   {
    "id": "world",
@@ -384,6 +384,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "5166ca3940ff",
+     "title": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says",
+     "desc": "",
+     "time": "2026-12-14T23:39:43+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0phSVo1QjhfaS1qTWF6c1JyU3Rldzc2OVg5T0dmbTJfUXBpVmNDei1wRmlkbFBBYXdaQm1EYVhCMUd5bE1GVjJLOFotNkEtUjV0VXNJQlZkcTVOZUp5Z3kxdW1EOFpoX0NHRGF4djM4bGc5TVltcVRXdEt4SHhHQkZzYldVVlh0My12dXN6T3Y2U3NxZ05FeUZ2QWVlMEMwZ3BmYkJIN3MyUmF2UnVqOWdnQURkaVRvOFJLVUp5WQ?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3lmb1VZbVdqQVhuZUc1VlRXS01lVmZxOHA3U3N5ZFBHb3F5WnhZNTgwZGN1YXNzRHkxZHVQOUU0aFJQR1BPYVJLT1lLZkZWdEVDUWlJNm1KUkJDd2pOdjN3cS1SakRtOXpDbFFDRGJMQWJyMS1rQnp0SGRhQWJtQkZldWdFNkF5Q0NwMGRPRmVCTTBQaW91c2VUbzNXbVNqbVJrZEc3T05ZVXFpTjRqdHlJY04wWGJUVmV2cDJtLW5PN3lrcTVnclVn?oc=5"
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMF9HNlVvQ3ZBcWJ5WGtqbW9SUlNrUU9zOW1ZTXFQaWVLd2VsU05fX0N4YmY2MS15c1hyOTU2SjNuZ2QtU004MGlaMk9rdzRaV0xmYVNmQ2lGcWRMSEljSjNJc1lHVEd3dm1ReERKR3JVOWI4VF9jTHJiR3NjdVFkQUltXzR6R1VRUmlRTHhfNA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T22:43-05:00"
+    },
+    {
+     "id": "2e26b69d9f41",
+     "title": "California Supreme Court indicates governor is 1 vote short in bid to commute death sentences",
+     "desc": "",
+     "time": "2026-12-15T02:46:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEdTVVk0bUJkdGNqRFZzN2QzTVlSUTh4OUw2VjBzbVBScEFmZGVSOGpycWg4QzFoQmRueXh5NWJBWEtBNGNpdWN3cncxQkdiZWRMV0dIV1h0MXRkRnFtaWJneGlEcDRFOHlpOXRiY3kwMHJXb2haVEdVMWFGNUlFMXJYRFJiaDZLTUE0VzBCeWNGNE1xaGp1N1dNZ3EwNEp2dUg0czhRNA?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTV2N0g3VUVIVVZxMUJ6di1Wd2s0aGNiUjRrQ0ZzdmxRVTNrWEVsZUhvRkVfYnJZdVBlNjhlUkZXUTFVV2g3WVFXa0lUM29rUlV3a0pCN0ZSMmt4SHEzUUEtX19kVkFYWU50ZXdfWkNOQUlMRFd6WHQxRUMxWEtBZnk2MTN0OEU?oc=5"
+      },
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWndjOEhxNXhUQVJ5TkJ4ektjWWphVnl5WTJCRk83UG1lUWJPWWllMW83MElDRUlaNW9FSGhZX2UtS3NPTTNfQUNBbWFaa1dXbnp3WWV2SF8zMkFJQmRHcXRFeDdnaGlUTXhnUDhhdGdhd1VKT0V0cDhza1RaaXJDcG1YMDIyZDdLU1RZ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-14T22:43-05:00"
+    },
     {
      "id": "604c28b725bd",
      "title": "Trump White House plots to run out clock on Democratic investigations, sources say",
