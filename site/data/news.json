@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-16",
  "generated": "2026-12-16T06:35-05:00",
- "updated": "2026-12-16T12:38-05:00",
+ "updated": "2026-12-16T16:41-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "8e4d7fda0659",
+     "title": "A new air-defense plan for Ukraine takes shape in Paris as Kyiv looks beyond Patriot interceptors",
+     "desc": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on…",
+     "time": "2026-12-16T16:47:25+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHBTaXh4V3NoNHFjUDZfeVprZmphRXc3Y21hM25jX3VybGVhR1F0THU5V2QwakVVNGF5UzRvNDdlMHp3TjlYeW00UFNJY0tJUWRmY2R6dm9BUkIzZDROM3Bad0F0YUNIU04wMmk5ajhBakhYd1RQUHo1QVR2MzBRWWl6SllfNzM2eGw4NWRKc0dLOHZzNEprb0dBWXRWc0VucmhGVmZWNWxuNEk?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDFtbGRtUUdYbWQ0dld6aWpCRDVWRnUzVzJIaVd5ZjQtNTd0Ym9aemRkZFB5Z3JPTkozc2RBWExmdUdjLUpEaWlJdjJERGx6V2Y3WjJaWGhuOTZvbjZqMzRWY0wzOGdMNHd3c0NlVkRMS01IRnd2VUIybFE1WmtyVm1UeFdWTUk4Z094amRtZ3o0QWl2dVJZQ3JYbUVyLXJxVlljemFxd1lMTjhCNEtuMFk2cWcyVk0?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T16:41-05:00"
+    },
     {
      "id": "6b1b41c12472",
      "title": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "c1eb13b62d3d",
+     "title": "Trump says ‘there’s no corruption from me’ when asked about hosting G20 at his resort",
+     "desc": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+     "time": "2026-12-16T14:39:17+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0M1eDAzd2dha2k4NmFmcnBTUm1Xd05IUmlVRndxVGlnQzA2RnZSYWdGTjc4aVdjeFdrUGxWVUpabm9qbURlVVhhSUhVbWN1V0lMZC1fTmtIMXJWajAxX2F4NXRvbUw5ZEdhb1B2N2VRa3dmLUlPaUdJMUFxZHlfQVZrYUpGcHJpazhOVk1OUQ?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVVSNE5jbV82VHdpU0RQWUozSEUxRjhGVnZDYTVWdnNGWWN5RzhBOS1DWkdSNk1yNGVBREk1WGVlckJGZ01ETHozclVKWFptZVV6WG9FQUVTOXdOMmxhZUJGV2RqUmVZMjRRcDV6TmFHZWlhTjZZcjRaeE5zUEEwdHA0c3RScVVBb01RRzRsZzFkOThDaVVnTnBPcGpWQ2M2bVRISzhNeFFmZmZDWXJJ0gG0AUFVX3lxTE10TVVGSkRyeGFJWC1SREV2NkpNU1kzejZxenBVUWh2ak1ONTFtbl96SnhRX0d5TWRzUXZ1MTNfd2txekloc0d0SG5iYzM5UVc3dk5kRk80TGo0LVcxeDV4MnJWM1hoTGltRWpXRGZ3YkppWm9vWkdpQjBVYkt0YlY0Q0xyRjJ4eHRRSUlpMXJlQVQyQ3dSUUl1TldMMTBQVjU5TWo1eVBQUU5nMi1jbGNtV09SNA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T16:41-05:00"
+    },
     {
      "id": "32e221621c94",
      "title": "US Army specialist testifies he committed no crimes in Polymarket bet on Maduro’s downfall",
