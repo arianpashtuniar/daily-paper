@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-16",
  "generated": "2026-12-16T06:35-05:00",
- "updated": "2026-12-16T08:58-05:00",
+ "updated": "2026-12-16T10:44-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "499a0252cb15",
+     "title": "Man faces 29 counts of manslaughter over 2010 New Zealand mining disaster",
+     "desc": "",
+     "time": "2026-12-16T04:44:01+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOXFpTGp2ckJBQnlycUJoZmZFRlNMaklzRUEwRmVyNVNXT2NtSDBOd3Zjdk5McFQ0Y3V2N0padTZMVHRzRElnV1ZxWmlmNTROZGxyNHhaRHhKUnM3MVJHVmJxRFhPV19SQzBoSUY4UmdJWHJuWnp0bVRZS29DQUY5U0lreklYanRSTzV3RUlneTd4dWdYZUQtcnhQTEpDYnRsdmpRT1J5RlZiNU03Z0ZjNnBKVUVqdE9vaE96eERUYVdzOWY0?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3NIek5MNHVVZWEyWWxKVjVRb19tQ2pvZ2pEakZuSkplWXZQcVVpMXFDd3pfZHR0OTA5d0JBN3RMZ0pIYjVTdDEwbkp6UkdXZjlaWE9GQWR4R01KbmlicnlWVzhBd3lQSHQ0Y2t5czRUamY5UlR4WndKZE1rN2w0cFN3QXNDQUt3Zlc4VmRIbHV1WkNNVTlMT0doQXdrMXlkb2pDS0ItcjB4dDQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HLW82d2V1eDV4bmxOYW5NQ2pxTUN2UlBKa0FRZzByQTRnRGoxRExkS0lacV9kYXFWa1U4T1hjdU1wZ3h6VUdWYXhCQzRKcjRhS094T3RMMW8tdGM?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T10:44-05:00"
+    },
     {
      "id": "0efddb8addbe",
      "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
@@ -204,6 +227,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "35762f7e1c24",
+     "title": "2 dead, 2 injured in shooting at Charleston shopping mall",
+     "desc": "A shooting outside a South Carolina Kohl's left two men dead and two others injured.",
+     "time": "2026-12-16T14:51:21+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVFfbDU4Q0VRTEM0RHdrci1wMVJFRXpTV3NDS25pVzctcEd6TmJLYXB3LWVfS1hpOG1WTVF2VjFUMG5mWFdXWVFqMl9ERDVCc0ZwUktjc0tKVEk2Y0tTUmZNQVlLbDlZOEhCYzNyVGpPYW9QaTl3TnZlaVE2RWdCODhWZ2hHc25hdXfSAY8BQVVfeXFMTWx4Q18wR1l3b0k1aE0zZS1aQ1daNTc2QjNjTzc5cnNrMjBHRmo3Tnh6bVlidjh6QmVqM2N5UW94VURFQVd2REc2ZHVLdVdPQ3lPUk1tb2NrS082dlBqMmtONTQ0ZEU4MXhWcmZVcDhLZ29PeHlHem01TWlPeGJSMnZFeDVuMVlWc3ctSmdzdW8?oc=5"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/2-dead-2-injured-in-sc-mall-shooting.html"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObm1ESnFISnh6OXhaWlp6SmRjdkRXaFQtOFBKWkdOUzVtSkNKblFTN2g4YmhlbUJza1pNT1hIVGszbl9nN0g2VmVVSk1jd3VoUmZMOHlCdWU5Z0VxeW1GXzZnaG1kRHY3SW9JcXNpMnN6MldFTFRESGg1Q2hfYUIxandNV1NYRzZWeEQ5OVpkN3FOd1ZudlM4NnVnYk9tY1c5RHZEZmJkcXI1Rk1PVF9EZDJUX09CUldnQnhIcDVoQTdxWUnSAcgBQVVfeXFMTktVZjVOSmJkbWVYcTY3MUlrMXJQWnNUX21PZzZ0dkFuU1pkWFdmZE5NWnZKbjBYZUVOZ09GaGF6Zko4dXlqT3FxX2xvMmk3S2RQRGtsSUNMc0VRMkh1OUNZRUo0aEVwRUNWSXd5aW84Y3hXbFBMWE9NRzh5ck54ZjAxS2hxWWdLdHBwZjE2S0ZDcjk2cmxlS1g3UU1RTXl2d24tSlJJZjFRbGZxSGpGYlFoN1pkWmJWaXNJUkVDQmFvUDFScTVVeGI?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T10:44-05:00"
+    },
     {
      "id": "6550064df36c",
      "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
