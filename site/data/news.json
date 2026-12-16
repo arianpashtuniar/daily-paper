@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-16",
  "generated": "2026-12-16T06:35-05:00",
- "updated": "2026-12-16T16:41-05:00",
+ "updated": "2026-12-16T18:37-05:00",
  "sections": [
   {
    "id": "world",
@@ -273,6 +273,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "0b789849da78",
+     "title": "Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar",
+     "desc": "",
+     "time": "2026-12-16T21:29:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0RPV2VneHVjeVNfY19SNFhxZ3hKUThEV3htck5WeWQwVUpwTW9pTkpkZThKbnFCLURFZzR6OGZBZjh6VlJZb2sxNk5WaUhONWtES0p3OXBqTkpYclF6S2UzN21oSjdjLURLYXBaSk5uY1AydEdNSVZoalprLXkwaVVBdEFTNjZWRWNxeU5YczJza1VsZ2JqbHNn?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LYkgxVlEwdFpVSnB6LXdCSko4eWJEZ2dDME5hd3pjbDdqZGhuUnFPQ0N5ZTJ0bkYtZDRqbHA5WmlGM1JuLVVOODlxX1ZRaUpHclNNZjlKMU5RR0ZpY2hjaXNUUWkwdU45RG9HdlYzMDRnOWViTUczaGVDaV93Zw?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdkx5cDFlYlhrTHVQUjZzMlVzbXBhaFpLZi1URkpnTjNsWmtac3c3YVdUTEhKaF9YQlVEb1RxQ2kwb2N2ZmtTdXB4d1hlSnpudEpRV1BhNHhkYVpPWC1iZmZoMjcwVXBtUS1PcHVCUVdodGRHWVE2NmNpTEJkRkhsRlhR0gGHAUFVX3lxTFByOGdzTnVKT0lhZzNPRzd1LXVpZXZMVG91WmlfYkpUSWxOQ0ZrUGtROGt0aUsyekdVbHlidnVxVXlvaUNpOFhGUVNtWXJyd1dhaDlqMTVnbnhnRDFnaFdseElVeUVGTlh5ZWp4cmkyS1BzaXFxOWxmeVpZX1cyb3V2Z3hZcE5idw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T18:37-05:00"
+    },
+    {
+     "id": "a6a35095ec87",
+     "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault",
+     "desc": "Wilber Rafael Garces Perez, 28, is charged with simple assault on a federal officer during a traffic stop and shooting A Venezuelan delivery driver who was shot in his car by a US Immigration and Customs Enforcement…",
+     "time": "2026-12-16T22:28:12+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1MyUXU5RzM5ekl6aEoyc0ZiTE41NThjWEVaZWpNMGlheEJxd1g1ZVN1NjdncW1KTVZhaTlpZGRRNWgyeENJYnBfdkI3UkJLTnVIXy1ZTTJEX2Q2b0hQUDJ5NFg5UmVDcm9QQmRjTlBzWnJvVlk2QW5WRDB3OE9aSWtWV2ZxaVNUNXRZeEFEbmgyZ1N0QVN3QzhpeWZ1ZS1FS0tj?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/16/venezuelan-driver-ice-officer-assault-texas"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKVkJ4SEszYTFrVnRWMHNMNUgyc0ZlZjNlQ1VwSUhLN2tSd05UUmVGd2hLQUJOX3gyMjZpNWw3dVQ5VEFONF9kaV85a1hPMXk0aDM1QkFQX2NVaDM2OXNaQk1VTnNxZDluMHJVQ2JwYjN2dEc4bHpvNEIyTTZCZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T18:37-05:00"
+    },
     {
      "id": "c1eb13b62d3d",
      "title": "Trump says ‘there’s no corruption from me’ when asked about hosting G20 at his resort",
