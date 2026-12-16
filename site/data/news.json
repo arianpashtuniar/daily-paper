@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-15",
  "generated": "2026-12-15T06:28-05:00",
- "updated": "2026-12-15T20:16-05:00",
+ "updated": "2026-12-15T22:44-05:00",
  "sections": [
   {
    "id": "world",
@@ -319,6 +319,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "8ad600aba4d5",
+     "title": "World leaders chart own course, expose rifts with Trump at G20",
+     "desc": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+     "time": "2026-12-16T01:44:27+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T22:44-05:00"
+    },
+    {
+     "id": "48e401f9ea8b",
+     "title": "Supreme Court declines to intervene in Washington state girl’s lawsuit over trans athlete rules",
+     "desc": "The justices denied an emergency appeal from a high school wrestler challenging rules allowing transgender athletes to compete on girls' teams, over a dissent from Justices Samuel Alito and Clarence Thomas.",
+     "time": "2026-12-16T02:03:40+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlJMMktYQjJYVU14bDEtZVJFM24wNnFfRkZlUFg4ZWdZMWZFOVVjb3hYOUZ5REVyTHh1VjhySzc5OUVIZ1ZJakNjSzFDLThmVlNmSzF6QkM4dGktWUY4MDY4cGpCMDlpQ3NVbjFJQ195THJEMkF4enNuR1Y2ckEwMWE3eV9kSDh3a1UwaHcxeEFBQWg2RUJn?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzgyWi1sZlQ4cVBFUEVYMnZnTEpSVlFxd0JsV01aZ01nRXJaSGpNT1N1RTBrcFZKenc0Y1hGUFJvNUU3LTBlc3FKM0xkeW9za0l0VlNZc25uRk1WYlU5X3AtQVRzNGZ5WXZUcldnc0xoUU8zb0FrN2cyd2JxX1c0bUdub0lYV2RIaXVuTkdXVzRFLW1oSXBPV0F1X04yZ1VJQi1LMnZRZw?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQjZpcnRLb1lIUU84QU1VVXdrZng0ZzRDRms3ajlOY2xuRHdWa3NIN0RWUHlJcXl6dFRPS3ZzTWZmbHNNeENEeTNRRjRkLXNBb0RpdXk4aHpibS1rdnZVdVkwQXhFWEhOU3N2Mm1FV2N0U2FzaER0Z1hBTGdwNkZTQnR5X3F2dWQ1Wm1ZcWllOWxPcnZHYU1kMWNweVhyTEJpR2c?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T22:44-05:00"
+    },
     {
      "id": "4c40870b3335",
      "title": "Trump administration cites national security in asking an appeals court to lift blocks on arch",
