@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-16",
  "generated": "2026-12-16T06:35-05:00",
- "updated": "2026-12-16T06:35-05:00",
+ "updated": "2026-12-16T08:58-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "0efddb8addbe",
+     "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+     "desc": "",
+     "time": "2026-12-16T13:21:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fLWkxSm80NlQ5aFlMMldDS0Vob1lKQUdNRVplNWNmc25pR3JhM0Rpdm1lekJJaTQyTDdUbExZaWxkR3JDR0NIREc0a045eHZvNTRFb0lMU2hiMlE?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYURMdThmZ3FxZXRiT0xLYTFmcTNhMVpCem1SNDBuYVVPNllVRUlQSmNsM1FhWDUxZXdyZWpfbkpXMFZJVUhnUDV4bU5yM3paZVhyNUgySzA3V0stMWk2ZlMtWHRnNW9POGhJdF9KOFBXY2xpdmZYMW54cFB5VXJQLTVyU0dNNFVzOXYtV21tQTJxcm5qMW1EdHlvVG0?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T08:58-05:00"
+    },
     {
      "id": "7845518c4a95",
      "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "6550064df36c",
+     "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+     "desc": "President Trump told reporters he believes Putin wants to make a deal to end the war in Ukraine, while Zelenskyy does not, citing his \"gut,\" rather than any evidence.",
+     "time": "2026-12-16T04:19:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0JOa1N3OUcyOFFreDBhZ1ZSZGVLNEwxaXhZZWwtVmhLME1EZ0s1djlnNFc1b1QxR216dFR1V2RpdjRzSWl3Y2d0MG1tZTkxeXFTNmUtSmZxdjNrc3RnWnBPWkI2OVlOWktGN0hmOWJDNFBTNzRNYkdleGtFdU5jQklMQzQ5OGkxRlVHR1BpamJ1VDdiU2FJNdIBngFBVV95cUxPdjJoajBJVnNPZUR0TjZ5dTZKSFFtaGRVY0ZEVG12ZmpldXFOajNBNWRwbTFXWDhvejJfbXFnRnk4VU1xazVBRmVjdnBUZTdfd29ELXp3eHV0NG5xUkUza1hyOWFFakJqdXJvODBQb1F6b1lET3lpN3RyQWlpeWd2LUwyRjU1b2d3b25uT3pzM1FoUkJNSjFXZUNZd3RWQQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTC1PU25yN0xMUXF3cHR5eUFfbEhxQ1lVdHo5REtZdkFqdTN6dkRQTkpNZEJUS1JuSHJOcmhMM3p3eDFvT09nUFpPNzV6aGZSWmJ6WEZDN3l3bTg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T08:58-05:00"
+    },
     {
      "id": "57f5d21fb7e1",
      "title": "Watch a replay of the Portland School Board’s school closure vote",
