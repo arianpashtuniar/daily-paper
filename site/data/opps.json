@@ -1,25 +1,36 @@
 {
- "edition": "2026-12-15",
- "generated": "2026-12-15T06:29-05:00",
+ "edition": "2026-12-16",
+ "generated": "2026-12-16T06:35-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
     {
-     "id": "920d1d886213",
-     "title": "ICYMI: Governor Sherrill Joins Department of Banking and Insurance to Highlight Get Covered New Jersey Open Enrollment During Roundtable Discussion at Visiting Nurse Association of Central Jersey Community Health Center",
+     "id": "4051c9fb4d3a",
+     "title": "Wednesday: Paterson to Host Utility Assistance Day to Help Residents With Energy Bills",
      "desc": "",
-     "time": "2026-12-12T21:42:42+00:00",
-     "outlets": 2,
+     "time": "2026-12-16T00:02:27+00:00",
+     "outlets": 1,
      "links": [
       {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81M3VmQVZ0T05MbkhLb01PalllTHA0U2ZZbmZSeTFKdE1rZ0E2OFNxNHF1R25IWm90c2hwbnpzZVRNQ2o0eTllNTlLM3Z6UU5UWnc5R2N6dGtkcjZEU3BMLVNjYw?oc=5"
-      },
-      {
        "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUTA2a3REQTNQbVljb3BCVW5FUHJFcVBiOXB6c1BLSk43Um5IOGZjYjFXM2lGVUpRQ05TenVOa3Uwa3pGcjFMaUVGREtoa2dHU2dBNE81OE5YMnJ1bEo0cF94cXpYZWNnWXo3QU1RT1ZPaE1pNzdtT3RaUE5IZlR5cGlKaFZOam9YSTlHa0V0dHlJNVh3eWVPN2UtQ3ZPRmJ3ODdOeVRuRWJOdllSSk1yeThMaVNWWkFKN3huV1dENFpuS256VEVKVklwTEZvaVlpQkFOUUw5QTRTNG5XRFZtNmh1cExJREdZRG5CbUdaSVJRZHhtNGFlLWF2b3dUTFhQNm0yM1p5WDFSZVdqT3V3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbDBpYnNUM0RNeHNzRG9jZW9iX2l5WXRPQ3MwV3VCelJYZUhYWWpJRnJYaVhUOGxSUUdab2pNSGh5OXkybWV5M05nQWotZ3U0OC1fNF8zSGZLUWQzNTRyUlJ5d0M5eE0yaWxXOGtFSVdDSC1QUV91aEs1emE1UXh5OUZOd3JnNkZvTHhnRFdRRHFKUzRMWUpFRTRXTm53SkZ2SmhSRWhsMVQ4S3pKV0l4NEFvVmk0bEdkbkVBc3F5emZUbGVTV0lqdmhWWk83QXRFdHdwOFExXzBva29IcmJBaHRlQUR2MEZvaXB0aHE3TjhCMG81LThRQWt3?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "77137681b211",
+     "title": "New Jersey Launches Holiday & Family Feel-Good Film Trail",
+     "desc": "",
+     "time": "2026-12-15T19:36:37+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "WDHA FM",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhZRlJOUkwxbTZUbkNualcyVlFBdV9FN1hKYmxLeXE5WnkxVC0tOGRPRmkzc3oyYkJwZjNsZ0djMEVJVzF1RVdGNE11Tk9KQ085ZG9nSndYQVQ0bmRYTjF0WndkWENCaUNaejA4RGs4MTRueDcxVGhXZmV2ZjhaX0k2aXBDRzNMUGtUaUdLaw?oc=5"
       }
      ],
      "deadline": null,
@@ -64,6 +75,21 @@
      "new_week": true
     },
     {
+     "id": "920d1d886213",
+     "title": "ICYMI: Governor Sherrill Joins Department of Banking and Insurance to Highlight Get Covered New Jersey Open Enrollment During Roundtable Discussion at Visiting Nurse Association of Central Jersey Community Health Center",
+     "desc": "",
+     "time": "2026-12-10T04:18:45+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NJ.gov",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81M3VmQVZ0T05MbkhLb01PalllTHA0U2ZZbmZSeTFKdE1rZ0E2OFNxNHF1R25IWm90c2hwbnpzZVRNQ2o0eTllNTlLM3Z6UU5UWnc5R2N6dGtkcjZEU3BMLVNjYw?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
      "id": "09141cc44706",
      "title": "NJBIA launches website rating New Jersey legislation on affordability",
      "desc": "",
@@ -91,7 +117,7 @@
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     },
     {
      "id": "fc392d56b5a0",
@@ -106,7 +132,7 @@
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     }
    ]
   },
@@ -146,6 +172,51 @@
    "title": "Local events & networking",
    "items": [
     {
+     "id": "c916cd390067",
+     "title": "Woodland Park Celebrates Hanukkah With Messages of Religious Freedom, Kindness and Unity",
+     "desc": "",
+     "time": "2026-12-15T18:07:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWFBKN2NNSVNIdzZ1VWtxaW5mVGhnTkxQNk9yTUl3Q2ZLazA2YjNCb2FQZUQyakh5LS1xblFVb1M1emVvM0ZEOGJ1VHlQdFpwSUZZSkxsdFFrbndkeVFlZFZDTnNjNm9UY2dWUXUzU0tJckhndDFGMTBoZXR6RWpJdVpjdWZHSXJvU2JiOURpUFlSTDk0c1l3Xy0wdFpCS2dFamJzM1VZQ3R4ejdMWFJObXJDbU40UU1LNmxFRGg2aEs1YktuX3NUT0FhQVNmZ0c2UmxqQXJhTWttYlBVaDAtQk8yTXhWbjRTZ05YZDFyQ2dQOG5jOUJUTm1zMEFnUQ?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "186ba921e51e",
+     "title": "More Than 1,000 Turn Out for Paterson’s Annual Holiday Toy Giveaway",
+     "desc": "",
+     "time": "2026-12-15T16:43:30+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVmgwSU9VdmE0QmhLMDNEekEzT0Rqcm5wT2ZHZ2QxdkRWdWZlbzNla1gtSjNoakhuOGd0dFpHa1BmVWJHeTlpaDZxM1hOUFIwTE9aS1VyOEY2REotdjVTTDBPMW8wcnM4UVp0c3Fod1F3dm5QSnVCbWl5cmJKbndkcG51OHFyZXZUNW5EbHRMbG96bG01bTJiWFdZRDkwUWUzNUxfWlViMFZZTUR3MmFxZHo0NEZ1XzJxRFVfV01DUjQzb0RrSUNacGdwZmd3WEtnYXc?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "1b6190fbf0df",
+     "title": "Paterson Police, Local Fraternity Bring Holiday Cheer to 260 Children",
+     "desc": "",
+     "time": "2026-12-15T12:41:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGVWTDRUMzFva2dNb3dIaHFfTGlYYlNYbDVFTG8wU1QwREMwQkxkcWRLS0ZKRFg4NGVmeE5WbEJsbWlhOGM2SU42WThmc1FiSDBURWh0S2RQUlJiZE1SUHQ5c0N1N1F1N3VqcC00ejF1RTZSUWhCT0ZZa0dLUUlxVU1hMG5GbkI3R1Y3RW9fcGo5TGw5Y0hzQlVRN1A3TE5mczVRazdaSDh5Z3VKWW5QSXVrR3FDWDA?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
      "id": "488417441f9d",
      "title": "Annual Breakfast with Santa Event Held at Passaic Valley High School by PBA",
      "desc": "",
@@ -154,7 +225,7 @@
      "links": [
       {
        "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXhQU2dlc2hFWjNGbU5FUjdPX2tfZXByeFFNczFkbTgycm4tTkJDb2ZaeXJQLVBmSDhmeFFiTkl4WmN2RDNPS3puV3p1eWRKNjEzQi04bWQxSVM4UVF2eTQ4eVFXaDUyRTB4elJIc19HSUJmcFV1TjNmbF92ZnhDakdaMHh6YU1QRXg4cHNyYU0yWmNEUUN3N1h0UVd1dWo2V2daYnVuOHlBbWIwanlscklwdXlITEswV25kTmlNUl9iZTk3YUtnRnpJYU9odDJ2ck12TWVOMFRrQQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm12WTFYUGlLR3RBbmRKMkJSQ25BdUtpaG0ya1FZUTZGOWhkUTZ3TTVOX1dIa3F5S21pa1Y1dUNGYzJyRFpQOENqdU1pZFphUHBBckZRaVNuSzd5VmNWbUJ6TmZXQWZWMFpTVEdQeGVqeGNVeTMwNF90OFV3VnNUcUpWY01QdG9XR05OamIxZnMwU2tZRnhWeDdPT2FrSHVxcmFmRFg0S3MzVUFocGhBdnJVRTktRDlvNmhZcXVB?oc=5"
       }
      ],
      "deadline": null,
@@ -170,51 +241,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZWlVMktDS1JTNWc2ZFZpYk5NOGQ3aGJlaXBFMTl0RGRoNDl6TVVTeEo4S1M0QnpzeWF6VklzZkFMWmRjNlBScWhkREpvaE9TTFZ2dUZZZEswNGppWmMybVhvLW1Bc21NRGxNSnFwdzFwWExGWVgxVmwxTkdSOUVWUk5LbUFUVVdsSGtsekt6RVM3NHN3YVRBSEU2MjZRY1VtOXMycy1zc2ZSancxQzZ6OGg0TGktMmhlUXNKZ3VOa3BlRVBpek40VTNZMVlfMGNUWmp5cWdyTnN4WWRHazlMbA?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "a6114adcd85e",
-     "title": "Paterson Healing Collective Brings Christmas Celebration to First Ward",
-     "desc": "",
-     "time": "2026-12-10T22:02:07+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcUlJRlpldkNXRHhNaVY5S0pWV2d2YTk1ejJyN2ZUblNIa216SlVMWmZDSWxiYnlEb3BVN1JaaGlJcW93Z2ZSNm9yVDlMSVFzTUtxRktkYld3cEZPMkNLc0Y4N1RTU0tHcWVtOGRsTEsyVTJIN2ZEZzZtc1l6N3BOMFM4ajh3eURkZ2t0bWk3SWtOeXZ0Z3lDZEFNUG9uRk9IV1Baa3UtZVNnN3JNTjVGQmRRVEpKamhWYS1oN05TZ1l4Mll6SWVScWNlOWxJZUhGUmdRQnVn?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "94c63fb39e5b",
-     "title": "Little Falls Brings Back Nativity Celebration After More Than 40 Years",
-     "desc": "",
-     "time": "2026-12-10T14:52:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMUhxT0ktdTZad01IeVpwZXNqc2ZISDFZaDdpODNKZVRKaWFTWmJMMi1BenhRcEY3Vll6LVpEZXR0SFNNSEVfMHEzU3F5TlVqT19ueTZTZUFzcWFZU0cxLXo0dHdSVWh2dzh1SzZrSy1XN1ZlTElQR2FHWFVaUG12c2M0TzU2MGFuaEpjYjdEb2w0cE9vc1ByVW14UV9zVEhhSGJMSUs0LWJRNVU5dVZtUDBQRVJCRHY0ZlR5LS1fYmZhR3FVWUY3RXgtazFocDhTWDJmUnphcEZfNHBFNlpobkpGbEdJQjQ?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "5a86c54abdfb",
-     "title": "PCCC Announces Open House December 12 in Wanaque",
-     "desc": "",
-     "time": "2026-12-08T20:26:36+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY1Fia295dk1LdkU3SXZTNml1Z3oxLWJmb2VvNjJmSy1oR19uaWlpLWM5b1g0Sm92YkxZRHRJNy1zVk9zMG00VDJRd1RWbUtaYS1faFFVU0hSbWkxUk9ESElyUDh6VVUySkpEdXQ3cmNVZTBiN1ZkUUhZSlRtX1RpdHN1NjBYeHVXdHR2bHZGeWhnZU9IY2c3cFRjTWl6WEZ5cWFCdTd2RVNPZDVqb0dDS0NoaXFYd2M?oc=5"
       }
      ],
      "deadline": null,
