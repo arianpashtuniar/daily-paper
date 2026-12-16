@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-15",
  "generated": "2026-12-15T06:28-05:00",
- "updated": "2026-12-15T18:21-05:00",
+ "updated": "2026-12-15T20:16-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "ac52f15468d1",
+     "title": "New German far-right state premier unveils plans for 'remigration' office",
+     "desc": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany –…",
+     "time": "2026-12-15T18:01:05+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbVB0TjJmd2JzMzBhSWtfVWw0YkZUZmtRdmxyeURGd1B4cmxQallhWlo2QVlIVmU1TzFLeXBrYUFiZEMzSmxlMVU5dndSS3VBaEM0QThzX0U2b0pRbS1aMWVkMm1QdUVNeWhtbEpxS0thU1ZQWllFbjZ2XzJtMGRTNGxFd1FfVXZxRFNiS29xT0h3ak1GcjQtNWZLNktKWk9KeXp2VndNQTk3ZVJkbnlGcHhmUldUYWZ2bW42b3J4MUs5dHhmOTRrY1huQzE2QQ?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVJ6WjBYMkxnZ2t6bEctVk1SdlB3VXdnbXlLWlZnTkhmdzFrSEdhYkZRcTRXX0d4R1BiV2RXM0VYb2xrZjg5dG1tTHNFLVd6VE40WkUxdlB1Sk9SN2kya0dOVGp4TjB0Q3QzWDBoa2Rmb0xQQmNSOEU3ZUdqcExPYWlLWmVDanhEMHBtanZRZDR3LVBld3VJWk9ibjRNNUxq?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53alpGQ0laNFBRR2plYWhiS19SQ1ZkYU44NzYwNHdQOGZ0WDRzc3Brd3A0Z0pEUUJYRTBMdTAzcDlpMW9icnp2X3NmY3prNmFSazJqX3h1SHBNd2s?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T20:16-05:00"
+    },
     {
      "id": "366270fd3236",
      "title": "G20 Summit",
@@ -296,6 +319,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "4c40870b3335",
+     "title": "Trump administration cites national security in asking an appeals court to lift blocks on arch",
+     "desc": "",
+     "time": "2026-12-15T20:41:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa0F5b3dzeDZHd3BZUGZrM0R5a3VuT3VJMDBsZ1ljRE5IOE5CQzh1NnZNendzdUM1OE1MQVRCSllTcGNPcWRJQ21CNDlCLVFTR2RrNVRHUk02Z0ZoSkczT1V6dXhIOTNuMG5Benlua2dzX25FYVpVS1cxVjY4Uks0d0dIbVR5UDFQQUJ0aU1WaDktLVMyRWJzTl93?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUXBqem1uNzB1bmFBS2hlYnNDWDBXMXo2Njl6andOOHdvM1hNZGlCR3d2OXJOQV9WSnN2OWFKdGFjTTBvbk4zX0VvOWRvcEI2clVnaE1sUnAwS3EwZTFlOFVSZXg0aTJPakVUX0J6Ukc1eGpRUjIyMXNyQWxpbkV4S1VwWDZjbVFkVG0wX2tUTWRQMnlvOFlkY0JVNHRKM2VwVEx4ZjNqS3lIcHp6SVRTZ0twRWctOU04OFlmanM5SE1aLVVJVl9tb0FFUDJDQWhudGxRTTJMZHhDUDhkR0E?oc=5"
+      },
+      {
+       "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSnBGNzRrS2JHVmJPUnZLMEZneVl5a0dQVW1mSWxZVm5xanBNbDlRbWVFUEdjUG9QVmpxWDZYa0xfSV8tbzZPUlliVnZ2TGFpa1lBbUVGUTE4ZGRsS09FU2FNR1lmVWltZ2RYSWktdkhjUlN3RnlYOG5ka294U0lnbTd2eDZNOHBaZFYyNDFlbnRiOTlnUjBNSQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-15T20:16-05:00"
+    },
     {
      "id": "5774fc269ee5",
      "title": "House Speaker Johnson says he has no regrets as he prepares to pass the gavel",
