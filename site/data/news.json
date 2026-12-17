@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-16",
  "generated": "2026-12-16T06:35-05:00",
- "updated": "2026-12-16T20:55-05:00",
+ "updated": "2026-12-16T22:43-05:00",
  "sections": [
   {
    "id": "world",
@@ -273,6 +273,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "c276230e4e94",
+     "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident",
+     "desc": "",
+     "time": "2026-12-17T02:07:19+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWZKR1lSRnkyNU1mR3djSHVjQXlhckM3OXpQblNLczU2VnRSN0hiazk2WGNwcDlxR0VzUmw0YmtCWHBwLW85bXhBbkZ1dVRPanRTTGhHOFFsU2FZRkhxLXZuSlFUdHBTM01pNkt3T2pCNEFPcUQycUN3N013VkQyMVo1V0dOUGxlcm1YMVpqU1Nsb0NDZzdmWF9DcURyNUVpSDR4ZWFWUFh6NUdqTE9BOQ?oc=5"
+      },
+      {
+       "outlet": "NBC Bay Area",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNmotRVpPbXJwYTRORnFFdzF4eTBkd043WDVuVjZFWTYzdFh0amg0a1YwRUlnZkk0VnFvLUQ3UWlEVHBKdTl0d2ZySHNyOVBGVWotOU1ZSXFyVnFGUHc4T1paM0dScGhGNFBxRTFXVnhkY3AzZ1pPZkdZckxYVUF2dEVEMkFXTjVoOURXWEtNUEJOU2tWeTdLc252S2dXS1FDVmlvekFjbEF4d9IBsgFBVV95cUxPWE5yZjE2MHEwSGRrbWcxdE1DcGxqbXNxOGN6ZVVpbkxvUjV3MEMya2IyWVpLMnNvZzdJZTh6LUNsV3VMNi1iMFdNRkM2a3BTYUtFNlFfNlJXQVRsX1RScHZxMmZ2Y05fMV9iZUM3UU5wU0o0QTFHNFJWY1hEbkZVSERVMWxaY3dWMERYOTRpNWNuMjQ0cTU5MlRybWp5d2cxRTZpaHRlQ09zVy0tQnR3ekVR?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T22:43-05:00"
+    },
+    {
+     "id": "ba0d9df7e357",
+     "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
+     "desc": "",
+     "time": "2026-12-17T00:15:25+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmtYQnhiVzM3RHY0cmpZSzlycmJ3elR1aG85S2xFX2U3V3FCN21jOVFFek5SNkNCRU4wV3VQZmRrTmxydjVRbV9vSUZoMHZnOWJNajE3bmdxQlM3V194TC1ES1oyMGhiblBmemtmc3FHdDdsVU5kREs1dGt0YXFtdnBVR0xLZFlFYzRZdV9MbjdVMnhVZDd2TDZybEZFX2xCeWc?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTBlR2VQN2ljdFpPUmREajlMbFptQnZVdnZrMUI3U3JQLUJ4Q3M1LURnZnk2TGdENUg4c0M0b0QwUG56YWNOTVdwSTREOUJyOXZZVmFrV0FmTUpBWTJVUEZkS1ZPVUtYM09TM0J4dTBPdU55a1RyTmxxbVI2VTFOdHlrZ0dnamNoYk8wcFhUaHlSU1l5SFU5MlFQUldrN3dnVHJwOFRWdElQOWs?oc=5"
+      },
+      {
+       "outlet": "Atlantic Council",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjlmc2tjRG9sdjNlTGdoSlBoZWtaTnNZVHlqbnBsUmcwaFNia21nVnRpZHFzV0QteVI3LXB1UnQzcVJpWk5CdTY3YVdwX3hZQl92aW40NVdxdjE5TE0waHJFbThhQlF6REdGNE1iMU5tUFNKc0pxb2RwMHBjQTJEWEhGejU?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-16T22:43-05:00"
+    },
     {
      "id": "622ee79457ee",
      "title": "Cuba says no talks happening with US even as Trump administration ramps up pressure",
