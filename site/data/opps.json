@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-16",
- "generated": "2026-12-16T06:35-05:00",
+ "edition": "2026-12-17",
+ "generated": "2026-12-17T06:27-05:00",
  "sections": [
   {
    "id": "programs",
@@ -15,7 +15,7 @@
      "links": [
       {
        "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbDBpYnNUM0RNeHNzRG9jZW9iX2l5WXRPQ3MwV3VCelJYZUhYWWpJRnJYaVhUOGxSUUdab2pNSGh5OXkybWV5M05nQWotZ3U0OC1fNF8zSGZLUWQzNTRyUlJ5d0M5eE0yaWxXOGtFSVdDSC1QUV91aEs1emE1UXh5OUZOd3JnNkZvTHhnRFdRRHFKUzRMWUpFRTRXTm53SkZ2SmhSRWhsMVQ4S3pKV0l4NEFvVmk0bEdkbkVBc3F5emZUbGVTV0lqdmhWWk83QXRFdHdwOFExXzBva29IcmJBaHRlQUR2MEZvaXB0aHE3TjhCMG81LThRQWt3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ0NUdnk4UFFHTDlxVkFHXzZra0dRYUtfNjIzbTkyNXAtSnBjenZ1VENnTHhOa1k5RGlTdm44eERpQkRNMHVyc0VnNlZybHV2WkpDNlpCdkpxUGZfdlV4elNlbUp2WWtqanBDXzU1SmNSMWtZTDcyaWU1WkVnWEl3UjBmcDAxWUZKZ3ViNDBWQy0yZkMyWWFIV2RQNG5IT1JRcW01aDFTN2hNcTB3MXBvdHl3Xzc2S1huZEVvUER3ZkNVNzdZTHFNM3FBamRTdw?oc=5"
       }
      ],
      "deadline": null,
@@ -63,12 +63,12 @@
        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fQmVXS3ROR0pKcHpuSFN1M3VsM3VvRzlTMlpOV3JoX0pXOVc2N2Y2SHpzSmlMUXVjZHhVZVdremJhUHY2bnA4c0VXc0wzckcyNGQtLXdBZWlWQlN6cm4xYVFOQ0dqU2tVSWh2R0VVMA?oc=5"
       },
       {
-       "outlet": "PIX11",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXZycE5VeG1nREUtSDFKYWFzY1psQzBaU1M1UmstNnpNcGc0S0ZIMmxHUEo2TWxMeHY2OGxyOGVYaW91SnVtT19TWnRsNHJudXRDWFkxNlBaOTdtcmpzemVTNWVtUEFSOXNrdnplV0RGaVJQc0tOcXJUdDhkSEYyb2JQX0FOeVXSAYwBQVVfeXFMTjZVS242TmxKTl9uaEJKMkpLQTN5djM4Rzh2R0lleVJLcEZfb3RWbWpMNkc3UFZkYkZZaEN0eW9nT1B4NGNlZGE5TjF0TVhudE1VbjVIMmEzMHlodjRqRFlSdXAtNC1VdDJjUTBoa2xHQm1yQ1o1VGhmSDBvUzdtSERHdDU5OUNPcUNtbWM?oc=5"
-      },
-      {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVZ6T2kxVjZHQUpHMlFBWkZzRWVCM3FMc1pPVjN2SjhDRTd5WUlrNnNlRFpZWmEtaTNXeHJwNl8xVDhiM2N5WEFnLXRXQ2FVelRIMGlVeDhqTTdiVzkxZ24yZmFOOElVem5Zd1lUWHg4ZFJGUVlMRUE1WjFRWUFxYmoyZ2NPU0Y4ZHZEU0VHbUZ4eVVfNFBvanBWRjlKZFY1Y1Q5WFFuLUNNbXRWbFZFY2xmSVBvUFplZ3FPRjNaMk5CRmtPdURZeEZlVUYtS0tFdWFjX1lYMVhhZW9vUGY1aW13NGY4SWVyVzJoQ3czb2hKaFdZN0RKQVJodE10Mng0UmkwQm8xT1RMU05keTRVVEJXVjBfQXZKU0VfU01LeGE?oc=5"
+      },
+      {
+       "outlet": "AOL.co.uk",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlptdTd4eDNmRXQ4UkRaTlc1MEFwZ1ZiMllndi1vUkdNVXhTbHlNX2FjSllpVjdRQzAwM09KNjVtR3JtTnVnenJrU1dnd29iX2ZxU3VjbzVSQ1N1TURjaHN4eFVFc0pNQ0cxQlBWRVNYb0JNN3pOU2x4THZmM29WUkVFVEQ3SzZjd25hSHV1bDI?oc=5"
       }
      ],
      "deadline": null,
@@ -84,21 +84,6 @@
       {
        "outlet": "NJ.gov",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81M3VmQVZ0T05MbkhLb01PalllTHA0U2ZZbmZSeTFKdE1rZ0E2OFNxNHF1R25IWm90c2hwbnpzZVRNQ2o0eTllNTlLM3Z6UU5UWnc5R2N6dGtkcjZEU3BMLVNjYw?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "09141cc44706",
-     "title": "NJBIA launches website rating New Jersey legislation on affordability",
-     "desc": "",
-     "time": "2026-12-09T19:07:58+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "ROI-NJ",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUJ2dWNkc2FIVTFLTFlSNEl2Znlid3dtVUtJUjhpZWoyRXh1dktVb0Zvb1p2Sy1CS0V1V0JzbWdjLW1LRnZMaTd1SE9kMUp1R2Y0Z0pLMlRiXzNJRmVFSHhtSTZDM21fNElmTXBwNGFPSndxWi1HMnV2T1NvOTV4ekhMSmdwMFI5WXc?oc=5"
       }
      ],
      "deadline": null,
@@ -123,12 +108,12 @@
      "id": "fc392d56b5a0",
      "title": "NJ launches first state office to help veterans access benefits",
      "desc": "",
-     "time": "2026-12-08T20:31:42+00:00",
+     "time": "2026-12-08T08:00:00+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "AOL.com",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xV2x5Y3RuMkZSS215ZjJsRkIzVC1EeFJaY0F2VmVqY3FHRlo3SUFzWDJBcEExSFEtaHdWWk1QOUUtS0JVYWtRVF9QbS1qQ2V0Wmo4LUV4TmdjbXhiXzNxMHgzbk1scmxjTEVjdlVhVTkwWGhvTjRPaDdGSTRIS1k?oc=5"
+       "outlet": "AOL.ca",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sRTFCS2RXOF9DeWNvU0lpZlNkb1ZoNWx4ZEdTVDlCaTFwb0J2d20zUm1HTjhpaE40bXVlblBGZVNsN0pHTUc1NWViaHBDc2hCdlFJMW5OakVINERnLUNXOGpsMDRfUTJVT0d4YXNKY0trYjlJeVJITm5EZDJ0UQ?oc=5"
       }
      ],
      "deadline": null,
@@ -139,7 +124,46 @@
   {
    "id": "apprenticeships",
    "title": "Apprenticeships & job training",
-   "items": []
+   "items": [
+    {
+     "id": "09a09e99eb2f",
+     "title": "Sherrill creates workforce development council, seeks closer alignment with employers",
+     "desc": "",
+     "time": "2026-12-16T20:52:47+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "New Jersey Globe",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1Z1Znh4cS1KbVZ6d1BkWE5NX0YwU05ZeHRlU2U1a3ZWcUFnQ1hUNV9EYnNUQUZFSnA3eGxSMGIyenpxSWEtbkpPb1Njb25MeE9HNUdPeE94UV9sZkpuU0JaOWh6TC00ZWpvV2h4bHdaM0U5X2hfNHVHdmRRMzkyTmlhamQ1dE9DeG5GcG94R1lUZFQ0LTFPbDBkUGRfN2J3R24yd0VfY0Vua1Zrb0RyWGg1bDR1c28wSE4ybS1B?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "298f21fbff29",
+     "title": "Gov. Sherrill signs executive order to strengthen New Jersey’s workforce development, align job training with growing industries",
+     "desc": "",
+     "time": "2026-12-16T19:11:06+00:00",
+     "outlets": 3,
+     "links": [
+      {
+       "outlet": "WRNJ Radio",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLXR5dDJGeHlfNjUtNzVEQ1A2Q1FpLUhuSFFpaWoyS1hPOFFjNm5vVlRwcXN1LVpqcTU2V2EyQzVGNW1peHNqU292N0dBTjA3Y2pMUVY1RldzQjFHMFBpdEFSa000R0tERjhLN0JWaEdFS2JKNVBYMGRzeFdTOVFaY3NQdC1mYXFUaG1vY3NpTWdHekgtY2FEd0R6TktKSjJ2Y3Q1bXBjUnk5LUdYZjNIaWpKV0daLTBuWkI1d0NEaVExSWVvV2pESF80WDlWZjBCYk9lWnFGX3lxU045LV9Ic3FR?oc=5"
+      },
+      {
+       "outlet": "Insider NJ",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDRsMXJjQW5odVktOERIUXR2cjdLVUxmUS1zNjJRRnpKV1JNbkdBcUVCaEhaUHBUYjdZb3dpQkE5aDBDU3ZTOWxaZEdpYW5CYk1WTkpzTExycE5jNGIzVE5qb3c3Z1lBRXZQSUp6LVhETF9VNkFMMVlPVUxXaUJzSTFNemFmdw?oc=5"
+      },
+      {
+       "outlet": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOE5ULTk4UGwtLWpwdk5Mc2xZUm4zZWJuRTBOZXJTOFZiSnpVQkFwdWpxc0p6UjRHVFRHcVcweG5qRWE1TXdZanFlNzBCV0k0aC1DUEp3MDE4d3dVM0RhaGZMZ3BocEV1MnhTUWZnRFk0X3pRclBnZ2RQc1pqODRDTjE1WTJ2Y0xOc3JDOE1JVmwtZFdYYlVyQjdSUWR3aWNsS1UxaFlyS2pnZndoV1BZa0F1NW1vWHVTRVYtajdPTUFGejFBaWZTSWo2RWtYckV1dnJ4bW9ZU1EyUklCczB2U0NseE0wUnBsNEEtc3pIWmRvMGh4alZXSWdPb0N1RzR5?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    }
+   ]
   },
   {
    "id": "classes",
@@ -171,6 +195,21 @@
    "id": "events",
    "title": "Local events & networking",
    "items": [
+    {
+     "id": "600a964542f2",
+     "title": "Paterson Marks Bangladesh Victory Day With Flag Raising, Celebrates Heritage Across Generations",
+     "desc": "",
+     "time": "2026-12-16T19:16:50+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPenNfbENvTzlrY1VnWUxNMFBpSFltSUVqZG1zZlRKUVhwLVM4U3ZLdGdGRDktNEx0aVdpeXc3WVpUbC0zUi10SDAzZDJEeWtmM3h5MnJTSk5MUERCekNOR0N2OWJHd0dhWVdmTjlrNER6TUpnUkwzdVloVUJZUWx3bFl0ak9MQ1lwWmZFN3BLZjlLbS14NmpnQUQxcFRCSzIxQW5lWVZMVTVqNFFYVzB1cDJOMDF6ODY2Rk1nRUlaV3BJazdSTm16cmJtdFZKSHRta3I2X1V0dHJEMmJXeXJLZDJxWEpMMEJmR1BXbm9yaE13Tlg0X1JIRHAzaTBFaVZBU0xrOTU0cmtOUkxn?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "c916cd390067",
      "title": "Woodland Park Celebrates Hanukkah With Messages of Religious Freedom, Kindness and Unity",
@@ -226,21 +265,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm12WTFYUGlLR3RBbmRKMkJSQ25BdUtpaG0ya1FZUTZGOWhkUTZ3TTVOX1dIa3F5S21pa1Y1dUNGYzJyRFpQOENqdU1pZFphUHBBckZRaVNuSzd5VmNWbUJ6TmZXQWZWMFpTVEdQeGVqeGNVeTMwNF90OFV3VnNUcUpWY01QdG9XR05OamIxZnMwU2tZRnhWeDdPT2FrSHVxcmFmRFg0S3MzVUFocGhBdnJVRTktRDlvNmhZcXVB?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "43a564330fd8",
-     "title": "Menorah Lighting Ceremony Celebrated in Little Falls for Hanukkah",
-     "desc": "",
-     "time": "2026-12-11T17:17:47+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZWlVMktDS1JTNWc2ZFZpYk5NOGQ3aGJlaXBFMTl0RGRoNDl6TVVTeEo4S1M0QnpzeWF6VklzZkFMWmRjNlBScWhkREpvaE9TTFZ2dUZZZEswNGppWmMybVhvLW1Bc21NRGxNSnFwdzFwWExGWVgxVmwxTkdSOUVWUk5LbUFUVVdsSGtsekt6RVM3NHN3YVRBSEU2MjZRY1VtOXMycy1zc2ZSancxQzZ6OGg0TGktMmhlUXNKZ3VOa3BlRVBpek40VTNZMVlfMGNUWmp5cWdyTnN4WWRHazlMbA?oc=5"
       }
      ],
      "deadline": null,
