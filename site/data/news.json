@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-17",
  "generated": "2026-12-17T06:26-05:00",
- "updated": "2026-12-17T12:38-05:00",
+ "updated": "2026-12-17T14:43-05:00",
  "sections": [
   {
    "id": "world",
@@ -250,6 +250,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "38ec37f6cbfa",
+     "title": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
+     "desc": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti.",
+     "time": "2026-12-17T14:44:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZXWndMc0wybm80bHoydjg2TERZbDFkWmdfVE5UZ0xaTGFYZElWMEpnb2lnVHFCbUI1bHVudkJCekNsZktISmJHd3U4bndVNjRvcGt3Y0l3bjZKNWtFYXFmZEZHdWhJLXBfdGR5QkJ1cjdPNUU1RVVWNlZZT2EwNC1aOXd6aHhkYk41M0JBTzlDcF9QZVZTWGg2N0V6TFEyS1BUa2JaSWkwNFpa?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+      },
+      {
+       "outlet": "New Jersey Monitor",
+       "url": "https://newjerseymonitor.com/2026/12/15/repub/minnesota-charges-alex-pretti-killing/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T14:43-05:00"
+    },
+    {
+     "id": "c7baac1e9512",
+     "title": "US House votes to approve Chinese car ban, sends to Trump",
+     "desc": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
+     "time": "2026-12-17T19:35:58+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUZZT3Z5ZHBVbk5nR2JYQW1sN24xZkZSc1Z3RzlEeFc0Z0ZtYmlyY05RV0tXcFhUQXhuVVdXWjE3TnBCN2FrV0xaQ05GekJ5eHJwTHdJb3ZQUVNLWWlva09pZ25VOE5nNjhYbFMwbUgtMGljYkUtS3B0Q3BRSTEyVVRHd2I4bTJ5aTFMUWRXdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T14:43-05:00"
+    },
     {
      "id": "06e1d007f6f1",
      "title": "9-year-old girl dies after being found inside HVAC system at St. Louis elementary school, police say",
