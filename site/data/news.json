@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-17",
  "generated": "2026-12-17T06:26-05:00",
- "updated": "2026-12-17T06:26-05:00",
+ "updated": "2026-12-17T08:58-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "35e144adf498",
+     "title": "G7 nations concerned by reported military build-up along Sudan-Ethiopia border",
+     "desc": "",
+     "time": "2026-12-17T11:56:20+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWZ0elJxR2VjNmdDcFJtOHpqR1pva0Y2cEpSRUJJRk84MVJQUi1FX1BxLUpKb1c1LV9VOWR2RDd0Zll4SFlIeW4zYWtjY1JBNVk3WHB0UDJDUnpOSVBNTlRDSnA2al8zN0RYcU1vS3RQdmdRSmxieDh3V21vUWxJTXBpUklkT2FMa2Nza1dKRV9yTmsyU1JUZUcyQ05oR1hWNWlxOWlZN1g0dTdnbzBYbUkyUHdtR21rM0c1NXluaXRsSGtYWEhZTg?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTGd3SVEtNkdEMWRUd0NJRzJabzF4T0p0Tk56NU9oM3FpUmk3bVFncU1ldGFFckozUHZUeno2S2Vuc1ZnSlA2NVlDbnpNUG1ieWJPLW16NnRvRDBESjhpZF9YS25pQV91NlRyOE9Sejg3MFRtWWc5bEhyQVdCRjEwT1ZHMHhPYnJSa1NF0gGQAUFVX3lxTE5QbVJWdlNYRDRfZnpWNUxNeWtVajBRcmQzZmx0MXNZbFZxMzcwblA1YUZvajV6TDAxbExJaGVGWmJPc1FVQjdrUGVLLS1DNXdBUUc1bHBoNFFPMC1GSFlZVlRORy1GNmFjRzdKakhZcnlCeWVHbnFKVHd1T19rZGE3Z2pHejZxRnJzREJmZFVjbQ?oc=5"
+      },
+      {
+       "outlet": "APAnews - Agence de Presse Africaine",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFc0N3BPTEktamh4cnlyaWdLcXBoNDJSZVByZGhWR1VJNTZ1OFROZlFxXzJ0NkdxaWlxSFhpc28wZWhqaEpWODFXU0NUa1F5RXk4SnpsVnpMcTNLRVJEa3puZ0F5RVlESS1zTjQ2SFhISW5aWmw1aTE4RXFSRzdhN0VUdTB5dV83ZlQ1SQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T08:58-05:00"
+    },
+    {
+     "id": "0cb5c914cb7b",
+     "title": "To fight Ebola, pressure Rwanda, Uganda to end Congo war, Nobel laureate Mukwege says",
+     "desc": "",
+     "time": "2026-12-17T12:18:30+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMTI5YW5rS01rRWI0X044ZUowd29kZEVjakx5bURQV282c05ZbWFlWDFPZUpidXdycURVUmJoYlAzMlNKb0tUeTRsZHdCRHlBRDBuN1JZdVVOYnNfZjRTcGhIR3FSQm00VERMOHA2cm1Zb3NnNmhmVHB4S05Wck9GMkptMk96SUUzWjRtZm5yUmZBRW13TkMxUVlELVg5c2gtRTY1REpvbmR2cFYyTjFwU3BuSU5pZjlXZWhjT1h5dnB6X2c2alFUUGwwcGJsZHYzbjhlcXZwbzRoTU5ZWE82Z1dB?oc=5"
+      },
+      {
+       "outlet": "USA Today",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFZaODNPUWxsM2UtOTFjT1ZBYm5fMVpzZ2djdGZGQWkzZUV4TnVBNmQxUFduT3hESkprZEljRWZRcURDTk9FeDItQ2N2YzRfQlFtelpUMTNJMlVJYWw4eExkeFdzaEVzdEFzWUwtR0Rvc0lRdmhMaU9QWlFtSzd0LXdEYW81YWhxWU1EUjlHWkZlRFk2OWVXM3pJaFFjb1Y4TkJKakFmZzQ5bDV5X2pJWFp1UQ?oc=5"
+      },
+      {
+       "outlet": "ReliefWeb",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzZfYXh5cHBqbm90NE5kSU5hVkJONmNLTmxiRDI0T3RaR3R3YWRhZXhINnZVbG9oSFlwbERIa0t4Q2ZzSjFkdFNQNkNoS1RDd0lIYlNTaEV5ZGxwOVFkSEtJQndIbGdxQTRZQmg0ZEZ2OE9DUHcyYnpHR3RvRGo0djFQUzZaWVRaLUFzSUhnQzc3OWEydXQ5VWVraU9iSUQwb1dXQzZFUGpjZ3RMRWV1U1NwbHc0OG9ZbmppMHMwbTlKQ1BvRGc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T08:58-05:00"
+    },
     {
      "id": "dbf4df30236f",
      "title": "Philippines Vice President Sara Duterte convicted in impeachment trial and removed from office - as it happened",
