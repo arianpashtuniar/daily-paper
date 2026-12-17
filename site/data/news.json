@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-17",
  "generated": "2026-12-17T06:26-05:00",
- "updated": "2026-12-17T16:41-05:00",
+ "updated": "2026-12-17T18:35-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "81ce967a0f8e",
+     "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
+     "desc": "",
+     "time": "2026-12-17T22:09:22+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82MDQ2Q0FIQ2Zja0hpZk9KNmQ3em9yRlg4UkZmMUFaU016SV9wTVVjQ3d2cGNIMjVBSWJNY1J2eUpfNlo1djRGZk54eGgxMWd5NFJNcGptUFVxRTRkYjVPR2NMVUhvcEJIYVE?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHYTJIVnFHbGU3STU2TVB4ZW0zbmhLNzVCRXgtSHZ1M1Q3UHdiVHZBLWZJUVd4cWxlNVNITVZfbUJ3UWd4U09MVjBpLWlkd1JGMUIzYUxUVEtuVVk?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T18:35-05:00"
+    },
     {
      "id": "857ee447ef24",
      "title": "Spain's far-right Vox HQ raided in EU probe as it holds talks over coalition",
@@ -273,6 +296,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "52391291d338",
+     "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+     "desc": "The chief justice of the Arkansas Supreme Court was suspended Thursday, the latest fallout from a scandal involving the tampering with dozens of exams taken by aspiring lawyers.",
+     "time": "2026-12-17T22:58:07+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmM0cDAxNTM5aEZ4Sl9lN2gyVi1aRnFWV0ZJSWlqcUM4eFp1OXlzYnRiUjJsVUd3NWR0RzlBVDVGLU9CWUhvbGUtdExhZE1LSi1xSVhETEVwbjJ4TTBQVVdodFV2ZTZyelZsTm1pLXRhZEVyZVpGcnJmVDhtdEZlbHhzOTN5SFoybkl0NFhoVVM?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM2EtWWcySW5LRmNxVDIyMzFWQlp5Q3lJUW5jbG04WEJyMjQ0SGpqNGhoRldSZy1meFBzU2gxUTFWNVNpajk5dnA3Y3BuQURSRzYtekRzVU1fM0pxaGdKZVEwblVpcWgwR09tLS03N2FKMjd6eEk0cmZHZnR4SWwxb3kzaEdjWldMUUU5S3ZEeHNSWkdrZ3ktbVJ6c9IBoAFBVV95cUxQb19mb3Ixc0ZoZkQtQVVRcUx3bGNvTmhvTmZTTk5wVlRGUW1VU2lfLVc0cmh5MVVwUUppZUJkNnpoZWZlWWYwNGxvVktydVJmNkw1NnladU94VFB6aWlLaGMxWEFiWXowakRvbUd6eXhILWpqZ1duSTVGd0hjYm5mTUNOZDBTMzMxUFNHR1MyelB6a2ZyUmg5aGdRSE9OZ2FF?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T18:35-05:00"
+    },
     {
      "id": "ba46ebf0b7a9",
      "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
