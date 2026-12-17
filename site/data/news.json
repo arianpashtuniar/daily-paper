@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-17",
  "generated": "2026-12-17T06:26-05:00",
- "updated": "2026-12-17T14:43-05:00",
+ "updated": "2026-12-17T16:41-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "857ee447ef24",
+     "title": "Spain's far-right Vox HQ raided in EU probe as it holds talks over coalition",
+     "desc": "",
+     "time": "2026-12-17T13:29:51+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFFZSmg0ZXdDb2VzUEpMYlJtWDB4OUlpc0UwS21kV2d3YUVoS1RGUXhIWm5iWFJZS2Q0by1yU3RmTXlUR0pzMDhhYVo3Vm53UW9mOUttUWZUZmduV3B1ZmdSa1VSZXhvZTJXbGNzNEV2eTlQVkI3Nmg5T2Vxa2VubTRYR0NtVHRBcTAwb2Z1Q2pYOU5yQlBmSFk3TQ?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1Bmb2wzaHZ0aGZ2VHlNZ3lMTjVZaHBzdllnT0FObXcxY1c2RENKZ1RmU1F3NXZtbGdfcFpfTV9KSmV5V09YYU96NlQ1QXN2WkgtZGEtOHhJVmt6NTNWMHF4bEI0WTBpTWRVck1WUUhXanM3WEhySjZPNmpaWVJwN2R1aUZ2bVI1U2g1emxIT3R3MWRIa3JnTzJXaGNWZkYzQzlMYg?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUmVfbHpOeXJzcTRfSkx4c1F4T1lwRDZobV9GUVNSLXVNWGZKbFhyckJveEsyQkxHa04tTVZkR25DLV85dWRYeXBxOE9LM21EV3JPSlRvSF9sbG1pV2tpZkhkck5xZ2Q1STByT2RYNkVCTENFelljR09TRzBGUktYX0ZBNFR6aFhCbUVkOFNlWnpZNEZsUWpObUZweVl6TVMy?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T16:41-05:00"
+    },
     {
      "id": "04bfa5dba1e4",
      "title": "Envoys call on Israel to withdraw from Syria, UN-maintained buffer zone after deadly strike",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "ba46ebf0b7a9",
+     "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
+     "desc": "",
+     "time": "2026-12-17T18:08:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmFIMHJKb1BXVUdQTmt3dnFPc0JpR2ZuNlYzamhyVGNoZHExeDhUbDR3azdZTVZ5emdrMGwxYm55VjdoMGRxRTRFd2pSQmxBcnMzY25nRTlkWVRZR29zeGpSbVZ6VHpsdEhMV1ZXbHlfNzFLaEJTaDBhRmN2NW9RLTRuc2d2N01zUFgtZmdXckdHUVpQSlNnMEJvaUU4QnZJbHBTX1hB?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUZEeU5ZN2RxNUJXUmZfSHFzMFVXSk1yRmgtRjNZbGhzamZMb2ZWTG1XYlZPNUxIOTducU9MeFB0aS1Na1VKMHJWS3VIRXZmUG5rdUx3VTM1Mk5yeGJaRWNCRENXejl3NXVBQV9BcWlxYzJVU0tkWVk4YzBaSU84akY5OEF4ZTEwVDR6NExYU3JHbTZVUjZHQTFMNG9GTTgzNnZlaDByZ21oSkZFU1NnS3dqQ2ZQMGhT?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT3dwdWFEemNDLWFoQWVXZzl5emc1Q21NSWdISnJ6ZlJic0VsTXJyVDFzX0xnd243SUhOUWhORGU0LXlGWEpWX0VnMEhYWGVaZTNoSElkN3JmaTFwZzJPdkFnVDcwWnZieVpjVm12QlZfeENnRzBDQ0xxTHZIZFZQMzE4VkFnLUhmb21rSXQwUQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T16:41-05:00"
+    },
     {
      "id": "38ec37f6cbfa",
      "title": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
