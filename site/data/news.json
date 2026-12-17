@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-17",
  "generated": "2026-12-17T06:26-05:00",
- "updated": "2026-12-17T08:58-05:00",
+ "updated": "2026-12-17T10:42-05:00",
  "sections": [
   {
    "id": "world",
@@ -227,6 +227,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "451d99303f21",
+     "title": "Ex-Marine accused of training Chinese pilots extradited to US from Australia",
+     "desc": "",
+     "time": "2026-12-17T10:46:51+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzNITC15OV9haEVyNDgxWkNodGo2VG1aRFpEWlhia1JOLUJPbTV2Mi1JY0ktVDRXWFR5dHNVTjN0OEY3MGoyMXpfSkJfUGtEQnVfZXViOGFCdlZuZDhEbEZlSHlWXzQ1NUs2NVFlNEpraXVNTFVFelNPOGNtN2RqdDJKdDFQZXB1WHp2YnBlRTY4Q25CemhlVk14cFBwTmJRRC1pZE9JNnVTWTBkcFIxTWVnR2ZTdlI4OFJraQ?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMmpfVVNJVWlVUjB4LWY0Y0V1Zk9aOG5Dd3FjM0ZTcVk0SE8wQ29fRzZ2WWF6TE5IUzBEdDQzbE5xR3FaWWI0Q3Fkb1pOT0M5QlJCbUo3VTBOY2RjQlhXVGo2YVI3bmFmanZ0cm5xelNxODU0SHNDZWFkTG9GWV9taFAtbw?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2a2R3cUtWMXd0SVBNOTVUdzVUSEVOY1Zib2FjbTdfVjAzWmJWdHJrdlhIWExld09kTVc3V3lLekFUOUJKM1pqYlFhMU1iUWVQTnIyU2t2OHpCbXM?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T10:42-05:00"
+    },
+    {
+     "id": "5e4b4fdbdabb",
+     "title": "Oklahoma man who had 3 ‘last meals’ on death row is back in court and hopes to stay free",
+     "desc": "",
+     "time": "2026-12-17T11:00:25+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS21vUEhuZGV0YmNqUm5Mel81RWFyVVNJZF9jZFlSbTc3S0JfNFk4T2RuaFlMcFhlZHFVRGlLa2RpZi1uLU5JLWZ5SF9vMnVYay0yaE9PN2ZvZ0N4NXdVMXctRm5xc2IyQ0FrTzNmZjBlX05hbVl4UzlJS1ZUY1J2azlDY09ENHFLc1hqN0Zaaw?oc=5"
+      },
+      {
+       "outlet": "WRAL",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0dRLVJBRWNJS1FUTlZYZ3UzSm5uWEtmcm5ac3lvZW9XTGhfX1k1VlQ3UndTcUwtakhGdHZHdnlxQ3hMamRlc3ZKU3JxSC16X0xmMjhqX0JjNndfWHlsVXQ5d0hocnlYVFk2eUhIcXk4MUFLZktVanlDemlOMFcwVVprTDNqbkJGTzdqRFNxNHR0ZE1LN0FWa0tpZFB1ZkxKRERSLWpqODhpUkllUDlCc1d6ZFU1UFBta1BLVWJkZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T10:42-05:00"
+    },
     {
      "id": "2fa64a44f3a0",
      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
