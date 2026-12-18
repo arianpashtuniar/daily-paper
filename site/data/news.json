@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-17",
  "generated": "2026-12-17T06:26-05:00",
- "updated": "2026-12-17T18:35-05:00",
+ "updated": "2026-12-17T20:55-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "3b725df69bc7",
+     "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news",
+     "desc": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel has approved the construction of thousands of homes in the occupied West Bank and…",
+     "time": "2026-12-17T21:11:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmVKQWcxSE15aGFuLTFpTkpwRUtBMjdCeTBUY3A2YUdzRVdUNkpVNjVjaEtNRXcxdWtBUTRZcHlsekxlMHNmeVJBQUl0SlRXME1UVzZ0OGV1V1daOW0teGlYNEE2ZEEtaUNnX3ktOUVMS1BoOWl2bXFadmtEUWNsLTFzSkNreUZKRHRpMTc1UTdiYnlIWE1Kakg3VWhjSFdndG9sSC1hNzhWOFY1Uml5T3kxRW9SYWtVYmthWVpn?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wQ0NKYU5fZG9zSUtGcFBjanhYUTJ6dzNMYklWaG1CSHRFNGZLM0hvZFdQSHJic2FvMXpPVFh0RUdvTE1EUnctc3FwbmptRVJlR0wxMXQtZnpfVlE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T20:55-05:00"
+    },
     {
      "id": "81ce967a0f8e",
      "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
@@ -296,6 +319,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "32a9cc5e86fe",
+     "title": "Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity",
+     "desc": "",
+     "time": "2026-12-17T19:59:25+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGVtQ3hDdFhiand6ckxqMjhPN1ZYVTl2TFJ0MzlubzdMS3NHWDVDZUd3UzBjOTNqYUE5WDhkMDR1VlpsMm5NcGlRSXBHMlVrZDdTTGVWUkNCQmdkNThEZEFTa0h1UmM1QkxLTnl1UVV3d2REcDdVVmZ0MHp3YXFEa0RRU1lrRTF1dUo2X0dHUVhYd2cwbzZjLUpwbnd5Q0dXcTBaa1Nvaw?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnl4TjFncWttaXJOUG1uSzZuSGREeHVWT2FDLWV0MXQtNnhOd2Njc1FWMzJERjZYcWYzaTgtMGhvNzFSQUlWMU1KR3JTV3dBZkhEcENxQUFYU0p5WW5hR19HRGo3SEJ3amozTEFtUkVCVGxMMHFNM1d6dGEyVTA2V1k5RkUzNXRpSFQ2RFpSQk5sZ1FRWFk4em1VNkZQcG9DV3NjQXI5UHFwSmFRaERwUUlmMWhwUdIBuwFBVV95cUxPYTN1aWJScUJJSzlxb3hUTXhvb3pOcnJSRTEycmNudzJQYnczX2VNMjdrempYTnJqT2VLNVhHYTJHa2lVTW9jaE55OHZpSTgyMHBmb3J1bGVGczZ3T2EyYnZsYW4wZHVwOEFxQkdwZ0pGWTlsb3NDVU5FNExfQl9WSHZVOEdmbEI0YUExMEgyUGg3cFRjR0hrcjFQNmpxYXQtQmFPWVZHbWRaS1o4RFMxSFhNSzJqaTVjOE9R?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2EtcjBNSE1oQkRhNWpiZFVSaEllelN6Qld3dS05WHpGTkVpcURGQ2VYUjBNR1ZIbDFDT1Y1bjctSEt2dU5abDRmOGRlSVZwOWRkd0FMM1JrN2JKM3hPNHE1SkhlcXc4dXN5OXZIMnVVRkZ0MVVGWW5hMVhnQi0xdTNnTGZRNTlfVDdfLURvbl8yMzI0SWt1ZzBSYlJmaDlnYjd5UzlGb3JBUk9DQ2NMa2NvOEgzZmkyS3c?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T20:55-05:00"
+    },
     {
      "id": "52391291d338",
      "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
