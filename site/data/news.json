@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-18",
  "generated": "2026-12-18T06:28-05:00",
- "updated": "2026-12-18T10:41-05:00",
+ "updated": "2026-12-18T12:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "15e49132ca2a",
+     "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+     "desc": "",
+     "time": "2026-12-18T13:45:24+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFJRbTZSN0RmVEJzOV9PQ25La0R2enRkMGpZWEdIazU3SWpXaXNqd0ptaXJvdldvMTVNVl9BQTdQMGhDMF83bGpHbVRzZkFFczczZjRDYzFQZDZWZXBOSW5ZQTMtUDhhXzlXazhlYmcxMVk0aGcwWDNkek5QbFYwQjhCOXJiUC11NGI3X01YUmpIeFpVSlljRWlUUVlFbEdFRlJ4YWliLVk?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFBfT0hEMm1WZ3dOWTlsbktlOTZHZGt6LUVHZ0NLZXBnUXo0aXhxdzRSZTRLTWpDcHM0REg3OEg1VThPd2ZQWkNBNklEQzJxYnRBYXQzUmpJVEJDU09CTnBjNVUtZmtfdlNnSjJqVjBuSEppUUc2NzlhUUpyb3dUZlBzdjRZa3UzVlJLYU56UzdzTk1oRTU1bk1PWFhmNzlwd3B4U3BsRTBObGdSSy1SQUZoV19MSWZGSHA5aldHSVZ0dF9i?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T12:39-05:00"
+    },
     {
      "id": "8b6c6386479a",
      "title": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children",
@@ -246,6 +269,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "1dddcd867a3d",
+     "title": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
+     "desc": "",
+     "time": "2026-12-18T09:00:21+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFdYNGd5STllaVBhd19hQWd4aVNEb3VUZlJvUzFNQ0IyNlZWMm16VTM1Y0dIZmFBRUtDeEFINEtkMlVxNk9PRmVaNTZsWXk1UnBmOURtYzYwMlBlMVhwRXNlU3JvbGdURzd6a003WXhmVFY2ektMYzBXUHhsc0FWVGxlbDVtdGllTGpBNGVSa1U4aXNsZFQ5bUhibkZLSFVfLUhOa2N5S200dmZMZGZ4SXBMa3l3R0s1QTVzZ1FoZ9IBxAFBVV95cUxQTkVMRzRzVjQxSWFSaHcwZlg5a2I1cXcxMHh6RFgzMEtkSmNKc1NTSlZkOUlvcFRXRFVfYThTOHZDVXRVbF90V29NbVY1aHNMOGQxamJ4ZnQwRm1remVOcG96U2FZSExKV1FEdGVyVzBtS0hvb0VlV0k5TVpHSlI3YTF0UlZBN3ljd1V5WU14WHFKRnQ2Y3pUazQ2eU9Kek9CUHVldGsxeF9TMkxWMlpId2JXd0M2MC1sMi1fWC02VWlIaHNf?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRbTNiRDVqczVCSFE0OEFkM2ZfdHBUVkVpUU9iVWdqcjJ0QnllRUJPTmJjOUZsWjNDcHR5cEg4U2h2LXhRSERiRkVTa2N0dUgxNU4waGJkRW0waTBidHdBN1pTRURMSFB3MnpxUXRKeDBxN1ZYX185aDJYMF9pYTA?oc=5"
+      },
+      {
+       "outlet": "The Free Press",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XZ2t6azBCbkdkRXVsSE1YYXZOVV9lTVJpTWlyVVVDVGt3aEZLbDBKQjV1bTJaaUJZN0J4NTZyb2dJOHJqVGJreWdSRWVCNWxSX1ZUQXVhVEU0QzBKaGFRcjRNanhncTdYbW1wWTJfNEY3RWM?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T12:39-05:00"
+    },
     {
      "id": "6763a1a41279",
      "title": "US appeals court overturns $525 million patent verdict against Amazon",
