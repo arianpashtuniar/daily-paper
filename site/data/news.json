@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-18",
  "generated": "2026-12-18T06:28-05:00",
- "updated": "2026-12-18T08:55-05:00",
+ "updated": "2026-12-18T10:41-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "8b6c6386479a",
+     "title": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children",
+     "desc": "Eight of them were women and six were children.",
+     "time": "2026-12-18T11:57:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWpIa2NDbG4tMWVZdlNWbERhd25SVjRXR3YzbEpfR1ZnV2gzOG44cHJFaTVHTVFEZ0lRZFFzMnVHS09uNENQSDRJWnZuTWpqNjlocEhRRlhONUJCVXVCNHAyc2IzQVllRldMYml0TFQyS3RPS3BqLUVMRkFLRHEwbUtYMmg0WWV1QnlZazFuTVQwUTQ3MkEzNmJXVU9LcUdpZmo40gGoAUFVX3lxTFB4b0tJb09uZmF6Y2RBdy02emVNOFY1ME5mLVN0djRfdi14MXpCZE9iMklrTEZqWG1iYjB0ZlI4M0kyeUtPNEotUDJjYW55V01KdDZrREsyVjNuTHpOaEZKYU5lR1hNRmc1RTI0NXZMZEZhdFZkUmo2NkxQMFBwVGRVZEhnTUgzU3JLRDJ3UEk0SUVFRm9Mdy1EMnNxYkJNQjE5NFRldmw4Mw?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzhiYXYwdVRXQUtLdU9TcE9zTzYzclFYeWZSN09FcElVVTY2MDNpTzBwbE03ZXBVU2phV2xMY0p3My11ZjJsck1QUU8wMGpJNFVPdUVNLUFLU01Qc3dEejdWeFF1dUg4NFhHVGlqMXhPdDhXZklHcjc1YUlTY2tIQlVR?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T10:41-05:00"
+    },
     {
      "id": "9f819ade582a",
      "title": "Iran hits at least eight oil tankers in a day, sources say",
@@ -223,6 +246,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "6763a1a41279",
+     "title": "US appeals court overturns $525 million patent verdict against Amazon",
+     "desc": "",
+     "time": "2026-12-18T14:32:32+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTVJQaktUZ3haeVJhclVSOW91bmNBU0NLNHZ4T0Z1dHNMRUhPVkVfaDBDSmNfRWp6UjR6WnpTNkRVR3Nod0ZRMFBMQlRxS2dhUWowcmVnekgzRFZQNk9idmtCdVpwVjBOYXYyRzBZQmJNTEY2R2tNUDU1cUV0UlNuNnZ0VjNBeWxjdzNsRWI2S25TX0ZPMWhJQWppTDdkZw?oc=5"
+      },
+      {
+       "outlet": "Fox 59",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLVBCRlByU2tuMzJTUkdoVWl4alJDWnlTdVlDSnpqOWtmYTRZLVVmNm55RjI5MjFxUG50aVF5NlZvXzJ5LWxLUVoxLVEtajVzbWxodFozTWJPczFNSnFXamliSld6UXdUX2ZLdzh3MVFwcGdQWmJkamFEMF81M0FvLUZoRV9TeFJ2VlB2djBEUFpUcldyU0Jpc0FQVFQtRmtCWjd4TTVkOXhlZmk1bGR3d1l3eERoMEhLbnJNN3NvNFFJR1llcWZLQg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T10:41-05:00"
+    },
     {
      "id": "92530012c032",
      "title": "Lutnick's close friendship with Trump tested at contentious Senate hearing",
