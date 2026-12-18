@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-18",
  "generated": "2026-12-18T06:28-05:00",
- "updated": "2026-12-18T14:46-05:00",
+ "updated": "2026-12-18T16:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "a904a37dc910",
+     "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
+     "desc": "",
+     "time": "2026-12-18T18:10:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQck9YcUQyMmZaY28tT0RHd2FlYUdyMnZTQTU2OWdiaEtwZFdhaGZ6Q3hIMmYyaHJoM1FaTHdYa3BQOGxOMlBmQ2ROeDZvUlhlcDBNOS1WVXZKMTFGZ0tXZE0wRFhVaU4tNWllejVvMjZIeWNkaDVTU25TQXZmZ2ZLLUFBZnNjdWJjVURQLXFmUGhJbWNrVTU3TkVrbUppVGNOZnRYV1ZJSWRqOXo0YWx4cVRac9IBuAFBVV95cUxPckozZnd2emZ5VUdaUGNPaEQzWlBNSEw1UUVsenJwZnZlX3lZYTdLZHRTVEFhOG91RFhRczNqQkt2SkN2YWs2b1YyU2RnRGJpc0ZZNzhnUjVJV3E5ckp3d3hPZ3JYYk5odndzMkVQa1hKY2x2MnItZWRoNjR3MW1rcFlpTEFjYVFpMkdUUEhYQlY4YVN3bWpJeXAzWGR4SVZvZ0xxdU5aekpkTFJUMGZXTXpvRzBwdmds?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T16:39-05:00"
+    },
     {
      "id": "15e49132ca2a",
      "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
@@ -269,6 +292,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "085484f88290",
+     "title": "US judge strikes down Trump policy of holding migrants at Guantanamo Bay",
+     "desc": "A federal judge on Friday ruled that the Trump administration's effort to hold ICE detainees at the naval base in Guantanamo Bay, Cuba, is illegal.",
+     "time": "2026-12-18T19:05:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQm9yMHdBOGtieUgyQlZNNUNidDR0RVZ1Q2lBdHdOeXRWQ244WnJNWXk1VXF0dHFBakRzSjk3LUFWc3EwNnphaWk3aTFMWWc2QTg1UXYxd2UxZmFXMWhIdkpEQlVhcUxIdmVYYlRGcTlBTFZVQUtBcl9NT28zSHJ5T1dNQXJtMC1fcnNuT21mTTdCUkstZjB5Rkx1QmpwNnZEcnlpTm1GM1lZdkRxRmt0NnlUODNXWm9mb25Z?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/"
+      },
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTM3Y2VuZm9aODJKRzFITkd1bUoxSG1QZkhReWxYME9fYXNHV3pQQXNHVVVNVlY0RWtfaFJMZDlBQUhaQVMzN2pIY0E5ME9lWUt4QUlJbm5OZXhaWEEzSFRHdFFiYkdMQzhDUmZVb2l6V05zMG4zcEJkTVU0eU5OQnRhd0oybDBSN0dsLXVHaw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T16:39-05:00"
+    },
     {
      "id": "3d5f903c23f7",
      "title": "Trump’s defeat over the Epstein files may signal a weakening grip on his own party",
