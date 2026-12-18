@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-17",
  "generated": "2026-12-17T06:26-05:00",
- "updated": "2026-12-17T20:55-05:00",
+ "updated": "2026-12-17T22:48-05:00",
  "sections": [
   {
    "id": "world",
@@ -319,6 +319,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "91bd5c28dc10",
+     "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
+     "desc": "",
+     "time": "2026-12-18T02:30:34+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUktkU3lqS0xaTW03U00xNXdOZTQ4RWx6c2RNdEJUVTRnZWN6OXVaZTdrWGUwZXlVREw2MFBWN2p6aG4yZmdwSFdrWjEtRWhDdUNnNmpCdlF4T2F4NnpOMWVXeFJUbFRMSmFCbWZ4cU1KczRkTTc5Q0VGcDdlM1V4bWJNa2N5R3U0Z29IcGFoS0c4SlVWS29meURyeTlrWjBwTUlpZWt2dy1Cd2h3SUhYaF85YzE?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWVBKUDlDSVhGMl90UFVxU2JPYUZneER2YlhtcTNjUnpPZG1rMEt3UTRBUzlQdWQ2RG96T2w5d2ZBemRBd1VUeWh4Zlh5WmNyLTVDQVpJRk4xNi1QM2pYb2NENGZyQ2tULUNXMnNkeDlUWXpreVFCdW9Qb1BEUm9fTmF3RXllcWUySkUtU01QbG1SNEtyNVAxRVZhTzV2ZTFIVjRRYjROeGdmUjdSMmgxeVFTUzQ1eGMwR1JXTWp1MA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T22:48-05:00"
+    },
+    {
+     "id": "a14757d9a7ca",
+     "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
+     "desc": "",
+     "time": "2026-12-17T20:29:38+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGlZNG5OMlFyalV6QU5rb3kzcDlFVVVQcTBscmx2WDNJS2VFT1g0LTRSNkEtYjQxa3c1WEFCMnVwSURDLWp5X2ZjT1U5Zlczbk56UDFkaFR1TmZiXzNHN0o3UHlpT25WWkJVR0JYQ1RRUHJRVXVMakdBb3BFcGpQRk80OXo?oc=5"
+      },
+      {
+       "outlet": "FedScoop",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtUFRyTUxNN09kVWdhcEF3a21tUzV2eGY5OGczX09uUmViTkZ4RnRQSGFsdTE4ejlUU1hDckxteVhnRE5uOGpFbDdhZmQtelZwcVBWS2R5UllId0VVRm94LThpejNoYVQ1NGN4MUd0cnNXcEk?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-17T22:48-05:00"
+    },
     {
      "id": "32a9cc5e86fe",
      "title": "Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity",
