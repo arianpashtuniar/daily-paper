@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-18",
  "generated": "2026-12-18T06:28-05:00",
- "updated": "2026-12-18T16:39-05:00",
+ "updated": "2026-12-18T18:32-05:00",
  "sections": [
   {
    "id": "world",
@@ -292,6 +292,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "2691c151ec99",
+     "title": "The 5 things you need to know about the holiday week storm",
+     "desc": "A widespread storm system could bring heavy rain, strong winds, and travel delays to parts of the country just ahead of Christmas.",
+     "time": "2026-12-18T18:02:19+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnpZeTdLcmxVZ1FNMGFHbXRRUkxocFpmNDlwTWJvTzBZUUx2Q1pSd0g3elFqdVVURUZMdllaSFd0d3YtZUhCQ0xna1U2eUZlbUw5SGxSMVpidHJmRkc0a3JYZFFjMjR1RVRaN1h3MEZRbkM5YnV1MEdCclo3cGs3QVh5ajdyS3RYaWo2UHVWSGxmMFVNYnBrSHNxRQ?oc=5"
+      },
+      {
+       "outlet": "FOX Weather",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDZSMEJTU2MzRE1DWUpxN0FTakRlaTJyT3pVMXdRYUs0NjFTVFBJSEQzWTl6MlIzbHJKb3l2Mi1nbW50QmJSZnZTU0UxclRhbjdOdko3Q2lwVVNYNjhxV1Y0bUlQLU9GVkIzOUlueWFDa1hXc3Q1cm1nYkVBMFNxWEdHcFQzS0RDQTg0YWlPc1lYbFB4NDEzaG5RTVJYc3Fwd3FUR1FSc2xUS0VmM01wSjZB0gG3AUFVX3lxTE43LVlDMURVSmh5S2JNbEZrdXFBbHc5VngyRjhpcmJGM095bF9xYU5MS1FsdHdwNi1TeC1lS3B1eUZmVHJhQWRSTFBldUkyY1p0VHhEYUIzSUhpWXAwUXJqN2s0bnp5czA4eVUyZnVWTGlYeTA1bmFsaDFzdkNOSmFUMUd4b1RjclJsY05Ydm1wSU9xRlRJNjdtR21MUkY4LXdDZnVScDRHbjNYT2t0eGhoX1o3WThyZw?oc=5"
+      },
+      {
+       "outlet": "USA Today",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjZuMU0yZ1F5UzNBRDByaWQ5Q2RXaFB6RHJSaC1EQTVkNnJCX293XzI4Zm1RZ3ZiemdiWmx5MWtKUzItMDhNODFCelJMT0tFZ0d6Wm12VDVqOVAyTzRNdGxfcVVMWGdGSnJaTGppbW5JUG55TXR2VUxGcWowSDBSYmRZN0hubVhFcFVOTEN5RDFxWWg5LXZlUTE1M3RaWXl2U2Vv?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T18:32-05:00"
+    },
+    {
+     "id": "276984cc9c16",
+     "title": "US soldier convicted at trial over Polymarket bets on Maduro's ouster",
+     "desc": "",
+     "time": "2026-12-18T22:44:56+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2lUeFdvUFhBaWRTU0pWeVl3eFZMZHNjeHJOdk8tb0Q2bHFGWHMtUFBkZksyQk00UDJwSkNvZjhSeWJzc1B5djZCNDQ4YjhZdk5kdUtOZHVKSFdVcmlHbWJhc08zeXdTeXFUQm9Zc2NQd29mMmhIdFpRdDFUcDN6WkpxVEZRWnlMWERibEh2Q05OaGE0dUZ3bnlqdERYeE3SAaQBQVVfeXFMTjNINFpWcFJnRDN5QXRCdjE4bFJpYXhRbkktY2NBUUpMOUdxQUd3NGs3alhJRFA2NDlPUWdjaTdUX19CRTU5SmxtM3FzcTB1ckVja2U0aEtnSjNadUlEdnUtMEt3b2NRY0F3UjlrbGZrbjR3TGN2bXAtbm5mMDVxbWRocmduQm5kSU5DQzlzQ0xSZktXNmk2ODlQTlQ2ZTBScjJTdU4?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSE5vRWNtRTFXOFA1T3EyeEpnVFptb2dPVVFhS09tVmdocW1vYUo5QmhtejdiR1BIdUZtNWt6RElrTVMxUVhhUVNZVzJEWjJKLXJuU0pRMWxRcUxlRTdab1VtUnh0cUdrcFlKTmZLOVNuNEMtbTVyQjUwUlJuNlRqLXBMOWdmVkgtdVRSWWdSVHI2YzlPTzM1LXpVTVVibWdScUh4TmFNYXBlTXJ1dGRLSzYxLXFZbXBO?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T18:32-05:00"
+    },
     {
      "id": "085484f88290",
      "title": "US judge strikes down Trump policy of holding migrants at Guantanamo Bay",
