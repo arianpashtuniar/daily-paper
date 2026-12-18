@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-18",
  "generated": "2026-12-18T06:28-05:00",
- "updated": "2026-12-18T06:28-05:00",
+ "updated": "2026-12-18T08:55-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "9f819ade582a",
+     "title": "Iran hits at least eight oil tankers in a day, sources say",
+     "desc": "",
+     "time": "2026-12-18T09:36:24+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHlaQTRwMzBSR3pqaWhqRDV3VUtuWXVGTjR5clYxUmg5UnFSXzZMWk1DbHRRaWV5SllhTmZBaWNCcHNmc0JXZjRDYTVCaTRMVnVGajlZVUxhdWtnQU9WaVNPekNDN3RwQTI5aUFpQjNfUkh4M2ZOQzV3OE1JUW1JVHR4S00wdXB2TkhoOXhmZThmSXdXeE5RZnBKMGVLME01WmRnekpDSVBsLXM1TzZVQTJHYmpMbmphSGJWcGJmONIBxAFBVV95cUxQbTRCZHN1ck5xWWpac0pBSkxBb1cwdzlZdTVCWllLX0M0a0pLbmhQZ1dTVmVSQjlWME9aYXVZTFMwM1ozWWlDQnJsc2YtZmplQzZmR2xIQVV1d2NJU1EyMGU2UGJUdDJ1TTYwXzNjTi1WT0l3SGltQW1SelpON0FNMzZYY0ZxNi1uMHd5NXNsSnZDbzVIcWZWeEZrdTY1VjdsTkt3UjJ2cmphWHUtQlY3ZkF3cWR5NEMtTE1CRElseDF5UWVt?oc=5"
+      },
+      {
+       "outlet": "Euronews.com",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0xxajJyazI5OWllTVc1R2puTzVZc2VrOFdWa3A0MVVjVnlvSGFUS2RTN1RIY0Z1NVRNS1loSEpudmMxcnUwZ25PenVWU2g5bDEtcHBjajZqSlQzb2RhQ09nX0w1VzlPeGxaUmtVdTk2dXhCTzhYR2pUNTU0WDJSanJVVVlPRlpmMjdXTUowZkUyU2Q2X1V0eTFqWEJ3R2NscGtQLVN4UE1FOTBLcng2cQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T08:55-05:00"
+    },
+    {
+     "id": "88a19e71684d",
+     "title": "Departing UN chief Guterres blames big powers for war-ridden world",
+     "desc": "",
+     "time": "2026-12-18T11:00:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPczNIOS0xaEJNVWJDS1dYemdxV0FlQjU1clM0NU9hcjVFNXdCelpmdm5iRVUtTkgxOXVvWkFXVmY0VWtsaXlfYWZZNDNpTGNjVXVNR05vVEdkX3R1N3g5R0gxdnl1X1JnU0JaS1hpWnQ4bFAzMzkybFRURTE3YWZ4X3c5SGNsNmdwc2FpNjd1SmtacGFfd2h4a3B2WEpjRDVLbjJFcWVFSjFGbkJCYkY0NA?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmM5VG5CSC01ekxBZk1JMmVUWkxVQ2d3Q081UHdLMDlhd0hlWlVZMkN3VTMwT1RoUjVYeEFhWE5DOTBjX3YzV01td2ZqNzNZRE81akpZYjZMdjJjOE9xV3phbEdyelJndC1jTUlMMDZyTmRnQmhNdlR2M2NoR0FVQWQ4TVZYLW9CZVE?oc=5"
+      },
+      {
+       "outlet": "UN News",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80LUtQMGFoSnVaQ3FTWGFNNUhKcE5iV1J5RThoY0ZTNk1ybEY2ZHJSOWhwX2tVUjRRTE93WnpEMnFvTGpRbFhaQzcweHh2V2FJWVBfUU8xSQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T08:55-05:00"
+    },
     {
      "id": "c326e56c52c3",
      "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
