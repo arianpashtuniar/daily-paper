@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-19",
  "generated": "2026-12-19T06:21-05:00",
- "updated": "2026-12-19T12:33-05:00",
+ "updated": "2026-12-19T14:37-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "56c4bb9d796b",
+     "title": "Poland prepares for possible battle with Russia on NATO's eastern flank",
+     "desc": "Last month, three Russian cruise missiles crashed inside Poland, putting Polish forces on heightened alert.",
+     "time": "2026-12-19T14:12:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/show/poland-prepares-for-possible-battle-with-russia-on-natos-eastern-flank"
+      },
+      {
+       "outlet": "The Independent",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkVVTjFCa3FiQlJjVGJDbFI0Qmx3by0xTzVSSU1IS3NPUVkxUDh0ZDNTM2kySDFQOXdHbTVPVExJbmw0bXRaZ1V0a2NIY2JLaXJPM3FqZ083VENTMndvQklIeG9icno1MFY0eGNTQ1ZHcmt1Zi1SdThHbDJoTU1uR3BhbzktZGVVSFZYU2x5Q0RRd1VBakRaUl8xbUNNVlRXaVNyQg?oc=5"
+      },
+      {
+       "outlet": "The Christian Science Monitor",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbU1FbXBZT3lEZGd6akxrYm04cFRuZnc4QTRUaHpralJhU0hFZTBYUU45czZjeFFEUVJncFNxb0RFZ1drZk5TRnBxQkZVU0Z5RDV3dDBuVURsRjB3UmtJUEtPZ3hIVi1Qa3d4aFNwUTlCaHlnUUdpMmhRQTJCMTJVRVZDMFVVRlpRT2c?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T14:37-05:00"
+    },
+    {
+     "id": "2907a14841a0",
+     "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+     "desc": "",
+     "time": "2026-12-19T16:34:17+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5"
+      },
+      {
+       "outlet": "NDTV",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWxLekJtQl9BSkx4NElRYy1CRTM4RlNWSVZYaV9HbXJNUG1xOWJEXy12bkttMm5WNjltY3RSRUwwdS1ZVlVTSjJzZ3FSQmFWT3U0Z3VrZXY0LW1sX1lSREI2STNTLWhmWHNhYndmVjc5RnlxdXRodXVqZmc4Uk9VVFE1X295QUVtTmd2VzJVZVZLVmdDM0E1ZUlYZlUyRWtpZWQxQWJHVXpSZmx0c2xCWjBmcmJfbWNIbUluWdIBxAFBVV95cUxNVGJjMFVGVU1ma3lxal9ZRFByVFJUQjlmMW9BVmtwNm5vRC1na040Qm0ySDBoVDB3V0h4TkRsM1ZjR3h5UHdRaGIxTVZSajNELVY1cWEySzRYS1lRVTNEaVF4Nnlqakx4dGZtSUR0MjRuRVlQM2dTdDFYNEF3N25scHdSdW1MLUlqWXJuTlBaWTdGd3NnWTJyY2lkejFGZEF0NTJkQlpUUzlCOHR6UFdGeXpKOVl2eWxiMUZWdXVNR2k5SUN1?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T14:37-05:00"
+    },
     {
      "id": "50242ede75f6",
      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
