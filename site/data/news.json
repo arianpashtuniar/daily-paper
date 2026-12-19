@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-19",
  "generated": "2026-12-19T06:21-05:00",
- "updated": "2026-12-19T14:37-05:00",
+ "updated": "2026-12-19T16:32-05:00",
  "sections": [
   {
    "id": "world",
@@ -343,6 +343,29 @@
    "title": "U.S.",
    "items": [
     {
+     "id": "3cdc12bb794c",
+     "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+     "desc": "",
+     "time": "2026-12-19T20:37:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnd3RkpKSlBqNTBNNlVORFBhODFqZWc2QkdpSlpFbnZMdW55RHlrVkphYnBwUTVsTk1GRHNZSHZtRkVlMTA3RUJMUm1CVnJDMDJSaUx5WlF2OUtIeDhyckZ2Wm9pUm4zN3o4UzRPTVJoYmJNd203SWZPdVktQTZzTTA3VWVmWl92b2lFQm1QbWdsbEFVRllTNV9B?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbFRlelVjNFdJUGUyTlFnYTBfOA?oc=5"
+      },
+      {
+       "outlet": "FOX Weather",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T16:32-05:00"
+    },
+    {
      "id": "ef99931ca039",
      "title": "NEWSLETTER: Trump ends the year confronting limits of his power",
      "desc": "",
@@ -531,6 +554,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "00c8ed6efaac",
+     "title": "How to watch the New Jersey Devils vs. Boston Bruins for free today",
+     "desc": "",
+     "time": "2026-12-19T21:22:30+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWhiX0g4T0NndG94b3JzT3ozZ3BaN3N0SDA3c01IdGlTMF9TSXNvRUxFWGRlbmFqMk9qLTB5ajhEcEw2Q1J3cE9RSWxtb0NKT2ZpODVKSUVsUWYwNDhzOVdVU2ctcG9jcnhJUW5vYXkwams1VEFHN0M0Q3dnY3Z2QUU4akJZc1d0WFROZzJ5TGtfTmpibjZTdHBURmdvT3BjMGxYUTN30gG6AUFVX3lxTE5nWHRqMWZKTU9YVHU2Rk1jUHVfbE9zSXhwUDc5R1lzNFlmeXFiRGlRTUJ2dnVqS1RUaVE2blhxTDI4NXY1cTRLcm5MMnlTckh2cWRZY0MxcHlhR2Q5RjFXd05BbzhWV050N2x3S1RZa05EdzBaWU9nbXNscHQ2NTdpeHlsYjlXZWF2MmtCcUFaMDNpVGtLOWNmcHJtakZiRlZLMWdtS2lGNjk1dFc1RFdiZEZwQ1AtcHlZZw?oc=5"
+      },
+      {
+       "outlet": "ESPN",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYLU1FLUVKT2Q5ak0xY05XamV5MUptTXhHOEVQTUNhQnJSb0FBVTM4VkJwbXBzdWtIdXpyNWY3RWhJblJpSE1YTFVVMThia0g1cWdCaDNaSF9oZV9SbGwxNU9ERExKalo1TWFyVnpB?oc=5"
+      },
+      {
+       "outlet": "Boston Sports Journal",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTNranJGb1J5NXNyNEtTcVBpVXNsTUhNXzFyWG5KTlUzOWw5ZThwNy1UaF8wcmtiZzJrQTlVWHNhblNoUTlrSXVUUGJvUDF4dm9SWXAxTy00OXA2T2p3bkoxV3lrLU05RkF3WkhfUm5GZ0dHMHZESVBKVUJzV0g0bWliU09ERnA1R05KQncwaXBkcnZFTVFieFY3Q1NONDUxN0Z5eTVycEF5NU45NlpB?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T16:32-05:00"
+    },
     {
      "id": "b871500b1897",
      "title": "Grandfather indicted in Barnegat Bay boat crash that killed 2 grandchildren",
