@@ -1,11 +1,41 @@
 {
- "edition": "2026-12-18",
- "generated": "2026-12-18T06:29-05:00",
+ "edition": "2026-12-19",
+ "generated": "2026-12-19T06:22-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
+    {
+     "id": "0aaf6857da4a",
+     "title": "New program will combine solar energy with farmland in N.J.",
+     "desc": "",
+     "time": "2026-12-19T10:32:57+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "WHYY",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hc05TN19oMUxiLUo1ZFFNM3RIY05iZ0R0SlJzSTdFSXltclBNa1A0dzhHOG1HcGxnTTdjNDVGSmlabHY4bTVPLVNsSjFjYWN4cHJYRXZlM2xWS1M3elB1MWRTYS1NVElDRWs0QkVxSjk?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "2d7737be8cd3",
+     "title": "Optimum Announces $19 Million Fiber Investment in New Jersey, Launches Service in East Brunswick",
+     "desc": "",
+     "time": "2026-12-18T14:10:54+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "citybiz",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXBtZndOSFFqb1pmWXlfLUdZUjlkSlNxTV8yZW5PbHhBWXRjZ1o5YjM0bzV0WUJEY09hbHI2UjlsUXZMbUJYa1ZmZTJRYzc4aEpWdnhld1NIeWRfUDBVVEZpRnRhMGNQRVR2X1NJR1p5Y3ZoSGllX0tON3RfUGhkUl9wREs4U0NWeWlIZmZUWkRlVFA0cEdwV0VRUlVKUUFFb1R2ampLdnU0NEIzWER3ZllzM0RtVTlzUU5FcXB5WGRCdW9tdXVzU0dva2Mzdw?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "54d01176fdfe",
      "title": "New Jersey’s First Robotics Engineering Major Launches at NJIT in 2027",
@@ -31,36 +61,6 @@
       {
        "outlet": "NJ.gov",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1QjVuZGpZWUJUaDlpakFSV2RLcGJTazNYYUZNdjBNMk9ndnlhTUlWUHdSeXJjak84YUJwRzRSMWtMTGZXcFByb1BqMThlakVzYmRQTmN1ZUoxcUpnbnpSOHJORkItVXg1VWp6WFVoQmI?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "4051c9fb4d3a",
-     "title": "Wednesday: Paterson to Host Utility Assistance Day to Help Residents With Energy Bills",
-     "desc": "",
-     "time": "2026-12-16T00:02:27+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ0NUdnk4UFFHTDlxVkFHXzZra0dRYUtfNjIzbTkyNXAtSnBjenZ1VENnTHhOa1k5RGlTdm44eERpQkRNMHVyc0VnNlZybHV2WkpDNlpCdkpxUGZfdlV4elNlbUp2WWtqanBDXzU1SmNSMWtZTDcyaWU1WkVnWEl3UjBmcDAxWUZKZ3ViNDBWQy0yZkMyWWFIV2RQNG5IT1JRcW01aDFTN2hNcTB3MXBvdHl3Xzc2S1huZEVvUER3ZkNVNzdZTHFNM3FBamRTdw?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "77137681b211",
-     "title": "New Jersey Launches Holiday & Family Feel-Good Film Trail",
-     "desc": "",
-     "time": "2026-12-15T19:36:37+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "WDHA FM",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhZRlJOUkwxbTZUbkNualcyVlFBdV9FN1hKYmxLeXE5WnkxVC0tOGRPRmkzc3oyYkJwZjNsZ0djMEVJVzF1RVdGNE11Tk9KQ085ZG9nSndYQVQ0bmRYTjF0WndkWENCaUNaejA4RGs4MTRueDcxVGhXZmV2ZjhaX0k2aXBDRzNMUGtUaUdLaw?oc=5"
       }
      ],
      "deadline": null,
@@ -98,33 +98,33 @@
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     },
     {
-     "id": "920d1d886213",
-     "title": "ICYMI: Governor Sherrill Joins Department of Banking and Insurance to Highlight Get Covered New Jersey Open Enrollment During Roundtable Discussion at Visiting Nurse Association of Central Jersey Community Health Center",
+     "id": "2a1a82b14047",
+     "title": "Little Falls Home Energy Assistance",
      "desc": "",
-     "time": "2026-12-10T04:18:45+00:00",
+     "time": "2026-12-10T08:00:00+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81M3VmQVZ0T05MbkhLb01PalllTHA0U2ZZbmZSeTFKdE1rZ0E2OFNxNHF1R25IWm90c2hwbnpzZVRNQ2o0eTllNTlLM3Z6UU5UWnc5R2N6dGtkcjZEU3BMLVNjYw?oc=5"
+       "outlet": "Passaic County, NJ",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1ZtMnlhaXhoSnBKVFpmRno1dDd4aUt6NnVEX1BFcHVFWmdMQmNINkp2T3JDY3hmNlE1M3BmM3hObjE0M1VLZDJjREd0bWVXQWh2bXRqRUZPWWFTRFdjMHpKaHFicEk2d3V5SC1BLXlfWC1lUmtLc19pUEpzdUpTcS1tOFhpYWgxMU9iOWg2cG9ybW1sMkJGSF9xcWRMZUxTRm5YYXFVcDRXUFBR?oc=5"
       }
      ],
      "deadline": null,
      "new_week": false
     },
     {
-     "id": "97bd6d775e20",
-     "title": "Governor Sherrill Announces Allocation of Over $5 Million to Support NJ 211 and Code Blue Programs This Winter",
+     "id": "920d1d886213",
+     "title": "ICYMI: Governor Sherrill Joins Department of Banking and Insurance to Highlight Get Covered New Jersey Open Enrollment During Roundtable Discussion at Visiting Nurse Association of Central Jersey Community Health Center",
      "desc": "",
-     "time": "2026-12-08T08:00:00+00:00",
+     "time": "2026-12-09T08:00:00+00:00",
      "outlets": 1,
      "links": [
       {
        "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CX2JiWTFTQ3ZQRmdEOGpLZ3ZiQVlyZ1R1TjNpOTduVk1tdnNOQ1gtUWM2azdSd1g0ZDI4ejNZTTRRU0JfeGw0dVFEcWZJeTgyWFNOOXI5Y2F5eURMRjh2YUNPRQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81M3VmQVZ0T05MbkhLb01PalllTHA0U2ZZbmZSeTFKdE1rZ0E2OFNxNHF1R25IWm90c2hwbnpzZVRNQ2o0eTllNTlLM3Z6UU5UWnc5R2N6dGtkcjZEU3BMLVNjYw?oc=5"
       }
      ],
      "deadline": null,
@@ -260,7 +260,7 @@
      "links": [
       {
        "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGVWTDRUMzFva2dNb3dIaHFfTGlYYlNYbDVFTG8wU1QwREMwQkxkcWRLS0ZKRFg4NGVmeE5WbEJsbWlhOGM2SU42WThmc1FiSDBURWh0S2RQUlJiZE1SUHQ5c0N1N1F1N3VqcC00ejF1RTZSUWhCT0ZZa0dLUUlxVU1hMG5GbkI3R1Y3RW9fcGo5TGw5Y0hzQlVRN1A3TE5mczVRazdaSDh5Z3VKWW5QSXVrR3FDWDA?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeWZ3cXRocTFYUW10dExkQ1pKV0FzdGY0YUttMEM5SWdudW5YYTZ2bFVMMGxCWmJpOEo4T1B2UHpaRUlxMERLcGFOZjdTeEFmaHVWSXcwTFpJNFpGNU55UFhlRDBEalBTRU42WGp2eWMwWWhkejRabzE3bi1JVVdwTFlTNEQyTHZXc0J2U01WdFJYSEFEWEhXRmoyaUVuN1VQcDRNcjlTam9OUV84TXROTGdkWHRMOGhaYnNEd3c0MmdVOUhsMXZwN1owcGJGMnpQQlRv?oc=5"
       }
      ],
      "deadline": null,
@@ -275,7 +275,7 @@
      "links": [
       {
        "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm12WTFYUGlLR3RBbmRKMkJSQ25BdUtpaG0ya1FZUTZGOWhkUTZ3TTVOX1dIa3F5S21pa1Y1dUNGYzJyRFpQOENqdU1pZFphUHBBckZRaVNuSzd5VmNWbUJ6TmZXQWZWMFpTVEdQeGVqeGNVeTMwNF90OFV3VnNUcUpWY01QdG9XR05OamIxZnMwU2tZRnhWeDdPT2FrSHVxcmFmRFg0S3MzVUFocGhBdnJVRTktRDlvNmhZcXVB?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXhQU2dlc2hFWjNGbU5FUjdPX2tfZXByeFFNczFkbTgycm4tTkJDb2ZaeXJQLVBmSDhmeFFiTkl4WmN2RDNPS3puV3p1eWRKNjEzQi04bWQxSVM4UVF2eTQ4eVFXaDUyRTB4elJIc19HSUJmcFV1TjNmbF92ZnhDakdaMHh6YU1QRXg4cHNyYU0yWmNEUUN3N1h0UVd1dWo2V2daYnVuOHlBbWIwanlscklwdXlITEswV25kTmlNUl9iZTk3YUtnRnpJYU9odDJ2ck12TWVOMFRrQQ?oc=5"
       }
      ],
      "deadline": null,
