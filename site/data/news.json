@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-18",
  "generated": "2026-12-18T06:28-05:00",
- "updated": "2026-12-18T18:32-05:00",
+ "updated": "2026-12-18T20:55-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "e76a839f83ab",
+     "title": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
+     "desc": "The resolution enables the peacekeeping force, known as the U.N.",
+     "time": "2026-12-18T23:42:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXhDaWRLQ1Zqemo4ZTNUMlMtZm4zQ2tBMUtMNThDOWpCa2J1SVl0MzFDZk45SWNZZTI4eFgya3VDcThOeDlIV2dzXzRTVUx1LVo5NjUwbjJObWZ0azN6R2IwZGpHXzR0LUNQYXZQNUJ0SHM0UU9EWWZ2ZDZhOFdOa0lPR3R1Zk9xWXQySjF1Nl95ME02YUdsd0xFbkd2S1cwaEowLVdWYTRfZHdIRThoWEw5Z3puWFFLR2xB?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T20:55-05:00"
+    },
     {
      "id": "a904a37dc910",
      "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
@@ -292,6 +315,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "c74239a8e341",
+     "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+     "desc": "",
+     "time": "2026-12-19T00:52:41+00:00",
+     "outlets": 10,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T20:55-05:00"
+    },
     {
      "id": "2691c151ec99",
      "title": "The 5 things you need to know about the holiday week storm",
