@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-18",
  "generated": "2026-12-18T06:28-05:00",
- "updated": "2026-12-18T20:55-05:00",
+ "updated": "2026-12-18T22:42-05:00",
  "sections": [
   {
    "id": "world",
@@ -315,6 +315,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "839e06b38592",
+     "title": "US life expectancy hit another record high in 2025",
+     "desc": "",
+     "time": "2026-12-19T01:15:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTDh1WTRyd2t6cHlVTkxjaVNtQUJRdHdUWDY5VWhmV2JjX2xQOUZFdEMtYnkzMlNsYmhENjZHejcwRG0wb1VqWmRtZjBmbzFGeGtOZzY0OTR3QkNKMUJsWWkxR3c4VnFLWlNDMGlRSVdETW8zWE9PNHppMFZ6RGNkaExEZ3V1WFkzYzJv?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWtzNGc4V0pabnZuWW14NkFGNkc4UVpKUFQyaExrUnZfZXdTNmlJXzFBUEVaT19UOWpLWkktekdtOEJXVS0tV0k4c1drY3dmNFZhSHZsR0pHWnh1emQ4eDF4WGFxaGlxQmhMV2t4aHdIM3htUVhOLXNMd1JWTUZhWW5nOUxldjMzeGgwSFp4NGhkME1FdG5jMEh4OXLSAaIBQVVfeXFMTjM0MVJBSW4xaVlRV0Y3ZjNQVzlJbjhEbXVvWktLSXRoQkNQZDhmQ1BNVDBQRDBpQnZ6bG9pLUZwVlM2R2FrbG5SOW9BWktGS29VME1xS2JEWU8xTUdJLUF4dm9ZMmtKRHZtT1JEZ2VycWgwR1c5MFV6dHZIblZIX0g2MVQ5aXdEX2d0NTJFcHk5S1FuZURmRGQtSVJqOUV1a3p3?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1JXWUc0RUJBV1pzM1JlMzNFQUtaemVqNllQXzVCbVhwS1ZQRkZVbmFWV2NOWnFCYk9hVy0wX0R2ZFByOGQ3VndWMzlRWm5NR3Y0cUcwd0hIUV9qTjZpaUV1NE53NmZCc2I2aWR5aV9fU2IwZ0E5M0U3anVWWDJBZDNn0gGHAUFVX3lxTE1WdUJiNVg5SUtOTWx0YVRtZVhieFRGcWg2NXNpZ3hMeTFBdnhweFFsc0tuWFBMWUhMcWFkQjU2MV8wTTNBOXhjaVF0d2Y0RDVxNDNOSVdIUXZFbEZjNEhiODE5Z2EySDRNQ2JNdV8yRVdKV0RUb3V5d2ZxUDFIZThRaVdjSHJmcw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T22:42-05:00"
+    },
+    {
+     "id": "40d17c87a3cc",
+     "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects",
+     "desc": "",
+     "time": "2026-12-19T02:47:52+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHpBeUNvaHBVemljSnhuSnU4RVNQckpoYk9SekVHbzN3cXVEcGNmX1QzX0VXREVmSlhOUnFwQkFOdkQ5QzFHb0NaalU5em5COHpjOEtwNmNIREh5TUFKWmx3WC1ZbWJVbjdXV0s1UVE3RnBtUFAzZVNaWmdXQS1ZS0ptRDE0V3Yxdkd3cXNTUmE4UUlmSXNYcUE5MnEzWHAxU0E?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFhMQ0lfTjU0UmVFeHlhMzhjSGpVYnkxQzFxdHVZN0FEbjZNV0R6alBDYkJWYm5pVWRfZmg2R3NhQmVPcHZ1cDIzVTRsMTZNa2ZwRTNxaWExbmdNejJwcURHYTZidXpQT2dUa3dac1lYQ3RRZ05sMWMwUE94RFdPQ2VBSWVlZlFjNi1HMmUzeDZOX1d4aGpSY0owSGzSAaIBQVVfeXFMUFJvTFBxZkdDbGVyWF80VklOeGlId0hwSjhaM2I0ZFhfbWlqSEJ1REhjTHVOcHNwSjVhNHN5SVp4OE40S3hRbVFqNUV3eXVCR28zSVhjRDZtdXBTdnVncHhIVkRfT1VocHFORXFaYTlZZl9NcFRpbnlxWWV4TlY2bERNNDh5MER5bV9qOFE5TGxtVnRDc3lKRGNSdWtaUXlhaHVB?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUpmM3VzZjVBWnJFMUZDdmxMNXBPbWlsdUFsRVJHUGktNFhQeE44Z2JtZmcwUHF3NUJVWkp2TmJwQzdzQ3d3OTJLektqVkx1RTlsM05HOUFTVG1wckdzMDJmVFNLdXhVb1JWTUw5QmpkMFZaM0wzMmdHd2U5MVBIM1l0YzJNeXZMSHpKR1ZiaDVFc2gwZXk2RDAxbzVqSHp1UVY1MC1QbFBNUS1JbFRTbHZ5SzNfeGlGOVY0WFdDb3lObFpBcGZmbFZPNDhvZ0w5?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-18T22:42-05:00"
+    },
     {
      "id": "c74239a8e341",
      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
