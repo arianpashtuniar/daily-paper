@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-19",
  "generated": "2026-12-19T06:21-05:00",
- "updated": "2026-12-19T06:21-05:00",
+ "updated": "2026-12-19T08:42-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "abd6c196428c",
+     "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+     "desc": "",
+     "time": "2026-12-19T06:21:05+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmstbkg4NDJTOG1kcGNiUFVhRWVrZ1dva0NuUXgxRlZKNHVtcDZBcE5mVVpRSU84NFNMa09UdGkyQjBHbEVENjBHV2lBWnAtTFhuY2N1Y3QtZnlobXQzSmh4OEJqRm5xdTdjb2h5djZmRjVicFM2S0txaktCWUw1ZVk1d25IOHNHWHZ1bldFcDJEN3MyNUE5MzZDZGFsMEs2VUxnWldxS0dJUTlyX3VaYktBa0Uwd9IBuwFBVV95cUxNR0xvU2o2U0oxQWttTXZrOHcyRjFRd3RGUF9hNWZSalk0RGVzNWhqUzBpbWFNQmdkRlVGWF9vNkxoYlpucmRNTmdRZDBYNkNjZU1nUGVVUWxCYzBZMDNBeWZmTjJPbWw3ZUdicDFrODVEVmlCZjYwR212ZjNlRHBNd2UwZGRaV3lmVHBvSkxGVXhXVC1uTF9QQlhiT0doVEtQOUpaWFIzN2Q3dWxIc3g2cHEzbDFJLWp0ZGxV?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0IyeDhxT1ZiSkxoTXNhNXJUMEh3ejJJYlRvQlg0cUd5aUVTRG1sempUaE9ZR0oyV0p0NFdZblBDenpVUEUteVVqVHhXUzJhV3Npd2hVd2VJQmhxaTJfMlhzb1dMQzNhRXh2dm0wcFdoSERFbTNqY2dnVkZPX0FNRll3WGF3bTJRa2VDNVRvTW1oYlNjT1NobjQwMWEtUmgtOE9sWlhUQzZESGl2VS0yc21JbGhkZ0g0?oc=5"
+      },
+      {
+       "outlet": "The Connexion",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeXJMUzBqcGNoZFBkV3NjSVFDcGdZakhlTzJSZjNuSXkxUldzVXM4ZWd5dWdEQlFCYVU2VTFBYWlYLTcxdWdIX0swZVU3czRPbXlMNHBjbncwZXJ3WGdaMDZoOTR6MW1KSXEwVVlJTGRqeE41ZEhCY1I4U2lVUDhFY2lPZ2lJN1RzVTBXbnYxaUdzVXlDUHBLRUFUSEN2eWU4dGRncThnX0NaSS0tMTBuTmdiLVY2Wm9NMGtFV0R0MFYyZXBmOHc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T08:42-05:00"
+    },
+    {
+     "id": "f487d201d3d8",
+     "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+     "desc": "",
+     "time": "2026-12-19T10:59:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5"
+      },
+      {
+       "outlet": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTjJSNWtwX2duOHlnSnJ4LVZ5VlljRWE2MFhHNTdUWDhlOXhxdlUzekNtbW5kVzZQSjhZc2ViY21SYU9KNzJDNzQyc2VReURTUjlwTHJKTFJiTjVpQVdib1JBQUF1dFVRM0lkQkVZeHktM2NGbUJUNXIyS0dNeUV5UXRkOEZyUkFQSU5GY3ZGNTlpbUl4ZWZDeDJVM3NOTWZzM0hWYVhxbUlCWW5STHMtMWlDbGtOYV9EdmdCUGZvYlBENVotbVNnRlRGV3cwT3FZdFlvN19JR2J0cGp1dDRqLXlIUkh5RnRIa0N3RXBrdDV3bUZVU0FKaDEtdHRIRTU1eUVGZEdiWlcxbTE2Z2hjMA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T08:42-05:00"
+    },
     {
      "id": "b6d1c328b7e6",
      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
