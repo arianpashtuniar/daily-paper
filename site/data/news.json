@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-19",
  "generated": "2026-12-19T06:21-05:00",
- "updated": "2026-12-19T08:42-05:00",
+ "updated": "2026-12-19T10:36-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "1d503a3a7674",
+     "title": "Fire at Safran's aerospace plant in eastern France is under control, authorities say",
+     "desc": "",
+     "time": "2026-12-19T10:53:24+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelktamlkb292UnNCbDhHUnR0bzFPVXFJeDBZWW03dEdWWE5WYWpRclpFWWVZQktzbExTTlQwbVdGemRRdzBXVjUyMVloS3VRQnZxa3g4aXFaRnFKX2dHWFZCanhmZW5WTWNKWGl2bW8xbGQyODN3aVNzcXh1dmN0VUlxTGh3VlBmUG1NQ3I0c0VmdHlfNmpNaXJqb016UWx1aFl6NnZR?oc=5"
+      },
+      {
+       "outlet": "Kyiv Post",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xSjdoLUJFOEcwSVhLZlU4bkVmQk50QzE4eXU3SkFyQTUzUGU0aUQ2aFVTMWxOc3hlZ1UxWnNOM3lYdVpNX3hBdUdxQQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T10:36-05:00"
+    },
+    {
+     "id": "1ec09d0c4151",
+     "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
+     "desc": "",
+     "time": "2026-12-19T14:01:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WUzFGMDNrZFRCQlFUOWxzS0JycWM3U1JwN0JkTTV4cG9ybXFJMk9VRXIzU0ZrRTQ3NjlHeXEwdEVxRVZ4eXNJVFhVd25malhoUDB4eWIySE8zSGVuT3JlY3Z0bDQzSWo0dHFTNzRrQTFZM2VtenlnZQ?oc=5"
+      },
+      {
+       "outlet": "The Kyiv Independent",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUl5UVFybWktNlFmQ0FyTXRDdjBnQmp1d3U5LTF2SWFtUVpTNlhpbmFjanpTUTVxMGlzR1ZIRGYzVEhGb3QweVZvcGg1Q2RHZmRWM2hrNmJvZWNHSU1WZEotTFYyWGdDckdnVXNPRkxmX1g3UHRVSjFoU3M4M1Uxd3I4WHo2M2FTY1hSS1gxbEZrQ1hPaTFmZ0diTi1xTFVCVTFZTS1KWVpzYk41eG9BVkJ1bGxZVHBtQTBJOWZUdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T10:36-05:00"
+    },
     {
      "id": "abd6c196428c",
      "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
