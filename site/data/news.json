@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-19",
  "generated": "2026-12-19T06:21-05:00",
- "updated": "2026-12-19T10:36-05:00",
+ "updated": "2026-12-19T12:33-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "50242ede75f6",
+     "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+     "desc": "",
+     "time": "2026-12-19T14:04:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T12:33-05:00"
+    },
     {
      "id": "1d503a3a7674",
      "title": "Fire at Safran's aerospace plant in eastern France is under control, authorities say",
@@ -273,6 +296,25 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "ef99931ca039",
+     "title": "NEWSLETTER: Trump ends the year confronting limits of his power",
+     "desc": "",
+     "time": "2026-12-19T16:01:59+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeE1TUzBxMmNnYXVNUm5wTF9Ub0VqTjhPY2xDd0c3MEU4Y2k1Sk9qWXBFSDVWUWsxMUdjRmQyaUJXWUtWTFdXVVhacVBqc3RVZV9lZ1B6bUwwZHMxMl9GNDN3M0tzZ0o2VE9remtOM09QbEFkMzRRWmFJREhXZ0NoakRMdWFNajBrM29IX2ZEaUZkMzQ?oc=5"
+      },
+      {
+       "outlet": "The Globe and Mail",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGtLN3JYd2ZrdEpkRkw0eUEzNTV1dEVvVDJDM2ljVnQ4alQyQnd2TnBYRVJMM0ljdFBjZDkyOGFueDUtd2pTVEFGWkFzbjBTM256TG40dGFsYl80NjVrTC1iaGlCY1U3Tzc2YVdhLWM3Q2pXdlZpMzI3QlhDd21oOFlwd2tLaG9EcHBZZGppWS1CNXZLMFA5YWp2RzBicEN0bU1odTdKR0Nfb2N6b1phRnUxeDVEZUlkRFR5VXdEa0U?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T12:33-05:00"
+    },
     {
      "id": "67f0ee5dbabb",
      "title": "Rubio determines Somali refugees without permanent residence can be deported",
