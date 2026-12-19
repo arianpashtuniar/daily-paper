@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-19",
  "generated": "2026-12-19T06:21-05:00",
- "updated": "2026-12-19T16:32-05:00",
+ "updated": "2026-12-19T18:30-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "e9c9d49f8cbb",
+     "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
+     "desc": "Netanyahu, who led Israel's most nationalistic government ever, addressed the protest by livestream from a nearby location after originally saying he would attend in person.",
+     "time": "2026-12-19T22:05:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWVMcktHejdIZTJ0dDFmSTN5NlYweHhLSHA5eFVZZjl6cmRtbVpNaVlPSzIzQmZ3WGV6RjFSc3F0WElXUWFUNXNNYUFFa0xBN1dsYVJFRmJZRXpYSDRRQXRxZkdPbHZaQWxTZWtVaGR4SDM1NXRaN09JdFpFZ0VEb2xVWjdtbVBMM0ZCQl9LQkR3QQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T18:30-05:00"
+    },
     {
      "id": "56c4bb9d796b",
      "title": "Poland prepares for possible battle with Russia on NATO's eastern flank",
@@ -554,6 +577,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "83610568018e",
+     "title": "Devils storm back to top Bruins, maintain hot streak",
+     "desc": "",
+     "time": "2026-12-19T21:59:25+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeThrS1JpdTh1T1JXXy1Pckp4MG9vMWY5SlNiSGZ2UzY5NklkdW42UmJjVllUN2xBT090aDFEUUpVOXkwVU1zRnVfTDFYTGxLSkl5TWRHQjRwcnM5OXd3NF9qYmdYSVM3c2JkbDRGQkZtM1oySC05UlJudEFpdW5jY2tpQjhBWFVJQWZYdmhudnNNek1hV1lfelJGMjhlR2ZybXc?oc=5"
+      },
+      {
+       "outlet": "NHL.com",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXlybmhiOXl3YU5MZTgxeC1HR19tSm9LMlVJVVZPazZIWm41UzByTERFMFlhTmhybnVzaUh6WWlmTjlWcFZzbGIyNUo0UHA2MkJmZkh5TTVsRlROZlNKckZaaDAwOE83VGJjblBVV0R1NG1UNGhMUV81SXg0ekotZ2U3NFRIbHNVa1dzVF83VU9uYzQ1UkVVLVZURUtTZw?oc=5"
+      },
+      {
+       "outlet": "New Jersey Hockey Now",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GQ2JQdngtMFBJalZiT0RGWmFOQXF6NHRwV0w3c1kxMHpKSFQtLUtpM0lhRExZQUpzSV8tSnQxa0FaQ1FLWVFXUFBaNUFPSmMwSTIzVzUtU3NMczNNVXpIeGtxSGVuc040M2U1ag?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T18:30-05:00"
+    },
     {
      "id": "00c8ed6efaac",
      "title": "How to watch the New Jersey Devils vs. Boston Bruins for free today",
