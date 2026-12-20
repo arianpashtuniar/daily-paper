@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-20",
  "generated": "2026-12-20T06:20-05:00",
- "updated": "2026-12-20T14:42-05:00",
+ "updated": "2026-12-20T16:49-05:00",
  "sections": [
   {
    "id": "world",
@@ -227,6 +227,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "1bd1c16a1edf",
+     "title": "A new rule bans sexual relations between US senators and staff",
+     "desc": "Sen.",
+     "time": "2026-12-20T17:46:35+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0YyXzgzZ0w3WXhVLUJndUhBeTVGaXVHMm9tRTMyT253Q0hRM24yT0liSTVINTdVMU82bkc1am1jb2ZPdmpsZGRWNnFVVlJpU2pfMnZ0eElKOElmUjVuN1l4RFZPT0FrOFAtTF9WLXVPTWl3Tm1vNS1LdzhXdjR6cFhyNEdlSHluczQydWpQTk1vazU3?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T16:49-05:00"
+    },
+    {
+     "id": "494c86cc0940",
+     "title": "US Senate passes export-control legislation amid Nvidia concerns",
+     "desc": "",
+     "time": "2026-12-20T19:57:59+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5"
+      },
+      {
+       "outlet": "Quartz",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDdOZG5PWWVaQmN2amtQVG5hajhoZGF0bmZfRUUtX3JIb1FxZTZBRXBFNXNNaDVNOEFfUzBRY29PR005RGlzV1RfR0ozSi1ILWZLcFMzZVE0anpPSUtyem40ZzRURUJ3cjhuRGhwbWV3QjU5UkFHc0NPYWZaLThRWg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T16:49-05:00"
+    },
     {
      "id": "9b9ebcd1aa8b",
      "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
