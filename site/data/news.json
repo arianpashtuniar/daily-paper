@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-19",
  "generated": "2026-12-19T06:21-05:00",
- "updated": "2026-12-19T18:30-05:00",
+ "updated": "2026-12-19T20:48-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "01d85451cff4",
+     "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
+     "desc": "",
+     "time": "2026-12-19T20:04:12+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5"
+      },
+      {
+       "outlet": "Fortune",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWVwVnZpR2N4NlJkOXpPTGdLcEp0TFZRNnE4NzE3VC1jZ1k0NGtsV1M1Tnc5QUIzeWVHcU4waEhGYXFRbWNOUnRtV242bHN6MnE0OVp0MW9uaE1yT0VHaFA4NE1LRVlMa3Y5a1hCY0NNYmdHWjJQTm4yVkt4MGpGakNoU0xSVVJzRlB6b1NkcXFjeU95eWtucmVRYy1iZy14NkNqT3pMSzN5bVg0Z0QySGRiZXB0SG9WMFpfOE5RSWVlX3VWQ1pqZGt4TQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T20:48-05:00"
+    },
     {
      "id": "e9c9d49f8cbb",
      "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
@@ -365,6 +388,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "cd523e59a83f",
+     "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
+     "desc": "Sitting in his Oklahoma City apartment with his wife Friday, a day after a judge ruled he will remain free, Glossip could hardly believe that life was behind him.",
+     "time": "2026-12-19T16:52:21+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSll0X3ZxdHdhR0p4THpPUHFabEV4YmxROERYLWp1U2h0c21OSjEzY1V6REdOZ3JkWEZ1Z1JxMUtYbDg3UzFtNFdaODlnc1ZOTFJCa09URTdrak55ZlktTlZORm1FeUxSb29sZWtGVjBVOXVHcFlPUW4tUUNXZHBkY2NDenJ2TE9GWDNQOU5iZzhsdk1nWHoyRE51SkNQUmtXc2xZMU1Bdw?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oVk9pQkJESTg5WGRkZ1UwOEtkSlY4T1hhb1RmSkt2WVJlekZJMy0zT2c5bGNZaGFnVDVJS08yWXpMOWZUa1RKWHRLQWxJbXluTUt5OTg4QktoUzA?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWhDODUzRk5uZXFzcHlkdUIwTnhCOFBJdU5DSWpoTzM3c0xnOTUxM2RBR3hyMktocy1rakQ1ODBQdzVrREwxTmlBd0xSbjJ3ZGtqSXQ1OXltQ3VJZG9ZeFlkZFlKMmJ6bThqdnN5ZnNsbkJyakh1dmlFZ2k1bTN5NkFPMA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T20:48-05:00"
+    },
     {
      "id": "3cdc12bb794c",
      "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
