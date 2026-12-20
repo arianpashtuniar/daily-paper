@@ -1,77 +1,81 @@
 {
- "edition": "2026-12-19",
- "generated": "2026-12-19T06:21-05:00",
+ "edition": "2026-12-20",
+ "generated": "2026-12-20T06:20-05:00",
  "general": [
   {
-   "id": "ff3d0d61b93d",
-   "title": "Mortgage Rates Today, Friday, December 18: Solidly Above 7%",
-   "desc": "Mortgage interest rates are substantially higher this morning, having caught up to the markets.",
-   "time": "2026-12-18T13:42:46+00:00",
+   "id": "23555d743160",
+   "title": "Asked on Reddit: How Should I Prioritize Competing Savings Goals?",
+   "desc": "Managing multiple savings goals at once depends on organization, budgeting and perseverance.",
+   "time": "2026-12-17T15:00:32+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "NerdWallet",
-     "url": "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-18-2026"
+     "url": "https://www.nerdwallet.com/finance/news/prioritize-different-savings-goals"
     }
    ],
    "topic": "Money basics"
   },
   {
-   "id": "c6c8827fc3c7",
-   "title": "Moore’s school tax credit decision is a preview of potential 2028 dilemmas",
+   "id": "753d8469d2f4",
+   "title": "Expanding the Earned Income Tax Credit is worth exploring in the U.S. tax reform debate",
    "desc": "",
-   "time": "2026-12-19T10:30:00+00:00",
-   "outlets": 1,
+   "time": "2026-12-20T11:01:00+00:00",
+   "outlets": 4,
    "links": [
     {
-     "outlet": "The Baltimore Banner",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzhxWDktQW9kNGZBV3lMRDl0blVDWHVvNGxOQlRUS1kyR095X3lEdjh2RHVqTk9BOXNjYUtpcWp6UEt2R3I3Nko4X0NwQ1JRbV8xeGhIcDNaVXNxRHA4Q1dTUHNuc2RzRUdJLU40anNxVHgtOEFDS2EzMDZqcXZtcE0zWUlGazI4SVNoODZHd01hR290UEJ1NC1WSG5WTXNBY1d5alY2YWpfaUJjVkZxRm1ITQ?oc=5"
+     "outlet": "Equitable Growth",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd0NyaTlMNXVnX2ZwOEhVS2J6OVRnSXFpY05Jdklrb1Zzb1BFY0U0NE1ZcnVPblZuMDhPc3Y1eDhSbThuaWRROWhiQldCdGJMd2FTTGUzRGZDQmRzbG5ZRTVWbFF5Ty1LSGZyOExYbWhaQ2g4YTVtbzQ5aFhESHRJdFRlSl8zY0o5MHNXVk1XNzJmZlVKQ3Q0bjdXV3I1T1pJbktDTzhVRHRWZEJDcy16djNabDc2Tko1SmRwTVJMTjRGU2pzOFprQzRKTFJFeDlMeExmQQ?oc=5"
+    },
+    {
+     "outlet": "Legis1",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KakwydGRFUjJ4cHBXYVlRRkxsaTd6elZkS200b1BVUGQ4TVFkWHBhbThNaTV2cUtBQlB5UnFPZFNXNFlDd19OVHZzQ0VqdkE0cFgtRUZCZ3ZSaElsT0hNWnJhVm9RMXdRazNhb1ItcGFxYU5GV3VMZw?oc=5"
+    },
+    {
+     "outlet": "Milwaukee Journal Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSmpXWGo5amVMRWoxZ2NCMlUzWGR3SGQzdGxoRVViSEdYNWZBUlo1dDRJQ3daSnhTV2M5dFYzZlFNQkF5NUhvTGdCSmhsczV0aDVvNDVURC01bUdxV3gwemRfbzA1T3dVR2JqNzNJeXN6NkpKTXlwR0dlYVZhSFRlUkFpaXdTWjZXQldaSmRWdnBfd0xBdEVJQV9jVF9rWmMzU2JlOHRNSEJ0RWtJcThzdEN5WWctbnV5NngwUllEdVhaSFVtcEV2cC1iS05VZw?oc=5"
     }
    ],
    "topic": "Taxes"
   },
   {
-   "id": "6cf272340942",
-   "title": "Contact us",
+   "id": "8392d722f07c",
+   "title": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale",
    "desc": "",
-   "time": "2026-12-19T08:13:57+00:00",
-   "outlets": 2,
+   "time": "2026-12-19T09:45:51+00:00",
+   "outlets": 1,
    "links": [
     {
-     "outlet": "Consumer Financial Protection Bureau (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hSG0yQzlNYXNGdG9UMTJjd3FrTHlKTFZQQ1RRaGoxNGRQWmljVTJmcWtRWTlPNS1ITUwtX0FabHFMQ3FIRDFrQWNYM1VNaERMc3k2NjNLdnZrQ0JGMWNlcUp3?oc=5"
-    },
-    {
-     "outlet": "files.consumerfinance.gov",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGluVVVqY3RlSUJONzludzE1bVAxVnBUcm1GVHlJVkNBNmpKX05QZ1I1eTByTEU3TUdZYkg1a0RnWURZOUFuWXFWeE1TTUZsTk95MlRDbGNvT1BsZjdqQzBpSUh4aDJrLUljVDRsUzZIczVCRUNTZVd0VUtpNEFqcFo0Rmk1TnIwMkhDY1lYYmx5OWNwTFdiOWVGblItZw?oc=5"
+     "outlet": "WRNJ Radio",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3VUSjFadHo0VVBBMW5Kb1AyYzU4X2RDYk4xMFQ0c3BOTFcwU0ZFNE9MbjhDNFcwRGprQVBnb2pMeXJfc3RsZEhMRXJzNFBOMHVpbWhtMXVMNEJqT01taDBOSFBqdjc3cXBad0dsdFpOLVhxQ3FfUWZ6RERFWXdQdUVZYjZ5T2tNSW4tOUxZSHhZRUVJZ09sdWFVX244Njd3TjhBci1fQ2ZpQkU3bE5RTGxR?oc=5"
     }
    ],
    "topic": "Consumer rights"
   },
   {
-   "id": "f264bf01dffd",
-   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-   "desc": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-   "time": "2026-12-18T21:59:31+00:00",
+   "id": "aefff6df4b09",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "desc": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+   "time": "2026-12-18T17:59:32+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "Ars Technica AI",
-     "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+     "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
     }
    ],
    "topic": "AI developments"
   },
   {
-   "id": "d68371b43511",
-   "title": "New Jersey brokers win reprieve from independent contractor law",
+   "id": "4ad3168fb869",
+   "title": "New Jersey Cannabis Law Allows Dispensary Food",
    "desc": "",
-   "time": "2026-12-18T23:32:21+00:00",
+   "time": "2026-12-19T20:40:19+00:00",
    "outlets": 1,
    "links": [
     {
-     "outlet": "Financial Planning",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3RxVmg2Q3AwM1B0VVN5Y1FtUHZnY3JleGY5NDM4cHdvcVp0UGV3bEhFVTJEbkxrNG10cE9QSnBKWUpWRDVlUVJSZjBkZUNLNEVGZUQ2MWdHWFV3Z0gyX2dYR0Y4VTBiNVhPcURqbnVDd0J2YzdmVklZTGdiRUUtdm9iWDhXZTFoc2w3T1hGMkN2RjB0dVNhLVpnUkpSR19lMksyN0p3?oc=5"
+     "outlet": "On New Jersey",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rblV6UzF1SmtIX2FXbF9ZVTlITHpzcF8xSmtJT3lPcEEzb1Q3ZlFIQ1MyWU9YODFrbm94bVZCMldGV3g3SGNXd0wwa1NlM1FNZ1NCUmsybk5LYUo1UkJzaElZdktvUWF3YkZoVDZB?oc=5"
     }
    ],
    "topic": "NJ laws that affect you"
@@ -85,7 +89,7 @@
    "symbol": "XAU",
    "price": {
     "price": 3657.75,
-    "asof": "2026-12-19",
+    "asof": "2026-12-20",
     "source": "gold-api.com",
     "series": [
      [
@@ -147,10 +151,14 @@
      [
       "2026-12-19",
       3657.75
+     ],
+     [
+      "2026-12-20",
+      3657.75
      ]
     ],
-    "day": 6.4199,
-    "day_pct": 0.18,
+    "day": 0.0,
+    "day_pct": 0.0,
     "week": -73.6699,
     "week_pct": -1.97
    },
@@ -214,45 +222,36 @@
     [
      "2026-12-19",
      3657.75
+    ],
+    [
+     "2026-12-20",
+     3657.75
     ]
    ],
    "headlines": [
     {
-     "id": "477fda976623",
-     "title": "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report",
+     "id": "182554ea1e32",
+     "title": "Gold price slides to session low $3,630/oz after final Consumer Sentiment rises to 56.4, inflation expectations drop",
      "desc": "",
-     "time": "2026-12-18T22:36:19+00:00",
+     "time": "2026-12-18T15:00:44+00:00",
      "outlets": 1,
      "links": [
       {
        "outlet": "Kitco",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTVOVXhwbklPYmt4akg4eE15Q0R3bGk4amJyNVRibkJsVHExLXhwbWloRTk5aDBuVEEySldKb09Ya0s5aWQxcFo3VWNWN0RiMGttOS0zcEwza0VpN05FS0JSNXhrbHV0ay1zemU1cXRvVVpUMFd0NlhJVnhSbFN2eC1RS0loQTdHQWFlMDVGSnFtUkRRVmt0aFQ4VU1tSzhNblp3ekQ3bzhocE8zSXh3MlA5R2dkUzA?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0NLZTlrSFNkWWd0TS1CaFpIQmR5NkpZekVCekNfQnBSTkRKdXpNOGdqY0Z1T2ZKUkMxVnZDNHVVT0JPVHgyenBDMWNpaGx1dmtVOGFzNzktYXdTWUVuLUlmQ0Mwc3NpMFNpQjctYjZIRzlaQ0w3UXRLRzRidHFheHhQcHdka1RSOHA4OUhhZUM3NlIxMmJjT2dFYm8td0YzNTJJUUlka3AtS3BxZHhhbUNIbHVPZkhYNnhn?oc=5"
       }
      ]
     },
     {
-     "id": "8c5de93d2a48",
-     "title": "Gold’s resilience faces another test as U.S. dollar hits 21-month high",
+     "id": "b29c639310cb",
+     "title": "The price of gold today, Dec. 18, 2026 — and the best places to buy",
      "desc": "",
-     "time": "2026-12-18T21:23:05+00:00",
+     "time": "2026-12-18T16:46:55+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "Kitco",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGFJOVpFck5NU2VhWEZLTkxpRVVlTV9fZG5GZnRoYnM4cEh4Qk5qYzF2MENsVmlsZG9pRDZMT0ZWUC1jbU1EZjQtVFZYeUlDSzNPUWN3bnNZYkwtVy1nenFiZ3liajkyWHpRSjhCaUp0eEpRR1pZYkZOc1F3X3h2RXd0eGNZNjdGX0x4SjlaUW1yRWl2enl5cG9zRzlsUzlrYW9fNk5EcTQ3LVJMSHZ3?oc=5"
-      }
-     ]
-    },
-    {
-     "id": "dcee1457481d",
-     "title": "Gold could return to $5,000 in 2027 as pent-up demand is unleashed – EverBank’s Gaffney",
-     "desc": "",
-     "time": "2026-12-18T19:20:08+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Kitco",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXpDU2NweGM2T1Itc19TWmRjOXdzM0lPQ2t0a0d1TnRfNXVkeXNfU1JqMWJJUFZST09hQjByZnZveDFHOW85RHVUQ2k0UVFaS21McndyNWVrQ3U1c0ZmX1NfeDFfNmxSNG5NRk1jNXlRLW9TY282U3RfTTZWaTM4VUxiajFGVGtqaW90U3E1SG02Yks5WFI2dDhPY2pFTjQ4Qi1OeU5NeWtMUTFSZkJtVkw5RQ?oc=5"
+       "outlet": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtUWlPS0NmbW9XTW44Z1oyZ3RoWGVZeU4yRTZmblVha1pfNDZQRUE0QmtOQWh5Z2RLcVhVMGRLcXhhSEZCZXNWNGdjTkZzVENxeTNzMlVkV3F5WkN1a1pnZVhqcEhPa3JMMkdSajItdnV3QdIBd0FVX3lxTFA5RVk5VE8teGtLa19ybzNuZjVkLWh1c204V0szX29BWDVrWDZwQ1laMUNkMXg0S2JuVFU0UjdxNVpaY2piZFliVnhqeGwyVXgtSUZUZGxHSTBpSkRyUjlCVjlZamdkTjBiS293YlF3QkhGbC0wSEM4?oc=5"
       }
      ]
     }
@@ -265,7 +264,7 @@
    "symbol": "XAG",
    "price": {
     "price": 42.9065,
-    "asof": "2026-12-19",
+    "asof": "2026-12-20",
     "source": "gold-api.com",
     "series": [
      [
@@ -327,10 +326,14 @@
      [
       "2026-12-19",
       42.9065
+     ],
+     [
+      "2026-12-20",
+      42.9065
      ]
     ],
-    "day": 0.3185,
-    "day_pct": 0.75,
+    "day": 0.0,
+    "day_pct": 0.0,
     "week": -0.939,
     "week_pct": -2.14
    },
@@ -394,19 +397,23 @@
     [
      "2026-12-19",
      42.9065
+    ],
+    [
+     "2026-12-20",
+     42.9065
     ]
    ],
    "headlines": [
     {
-     "id": "6ec6d2aaa5e9",
-     "title": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
+     "id": "076a38c4c6ba",
+     "title": "Silver's last two major price spikes ended the same way. Will this one?",
      "desc": "",
-     "time": "2026-12-18T13:57:35+00:00",
+     "time": "2026-12-18T20:14:29+00:00",
      "outlets": 1,
      "links": [
       {
        "outlet": "Kitco",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT1pEYkVCNzhOTVNIUEJMQmw1ZktSOHBkN2h6WF9aYUt2al9PTDdWX2c1a1JfMHBpVWkwdTdONlVWSGFEajFBU2xBZFZkb1JMRnBvYlowVmhNX0huYnhwS01YQUgxTnZYNWtmMTBkcnY5U0ZNU0Y2ZkRPNjJUTUJsSzRHQTJpeC1odkVHZGpGZUk0VWJNa2Jtb3d0X1plSFl3Y0k5eXY5TkVvdnlWcmloaF8tcDZ3cDQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd3JRRU1TX0VwdVUwb2Uybmp3MXY0T0JyRm9wemh1b2dFT19iYTRHck1vNlYwUWJUd1FCSWhjTTZRTFR0OEx5XzJMQ3ZEakdKbGZBRzJ4b0lKT1J2bGlqN2VTS3VtemJoOExSdmM5bEs5SkdaY0ptbElmMjE3TUVUeDBOd3MwUEEtTXdZc3g4UlZSQXR0N2lVUGltN1BHQXEydEE?oc=5"
       }
      ]
     }
@@ -419,7 +426,7 @@
    "symbol": "XPT",
    "price": {
     "price": 1326.35,
-    "asof": "2026-12-19",
+    "asof": "2026-12-20",
     "source": "gold-api.com",
     "series": [
      [
@@ -481,10 +488,14 @@
      [
       "2026-12-19",
       1326.35
+     ],
+     [
+      "2026-12-20",
+      1326.35
      ]
     ],
-    "day": 19.38,
-    "day_pct": 1.48,
+    "day": 0.0,
+    "day_pct": 0.0,
     "week": 16.15,
     "week_pct": 1.23
    },
@@ -548,6 +559,10 @@
     [
      "2026-12-19",
      1326.35
+    ],
+    [
+     "2026-12-20",
+     1326.35
     ]
    ]
   },
@@ -558,7 +573,7 @@
    "symbol": "HG",
    "price": {
     "price": 5.3462,
-    "asof": "2026-12-19",
+    "asof": "2026-12-20",
     "source": "gold-api.com",
     "series": [
      [
@@ -620,10 +635,14 @@
      [
       "2026-12-19",
       5.3462
+     ],
+     [
+      "2026-12-20",
+      5.3462
      ]
     ],
-    "day": -0.0191,
-    "day_pct": -0.36,
+    "day": 0.0,
+    "day_pct": 0.0,
     "week": -0.1349,
     "week_pct": -2.46
    },
@@ -687,145 +706,149 @@
     [
      "2026-12-19",
      5.3462
+    ],
+    [
+     "2026-12-20",
+     5.3462
     ]
    ]
   }
  ],
  "other_metals_headlines": [
   {
-   "id": "f9946d958c7c",
-   "title": "Anglo American Faces Fine of Up to $13.8 Million as Copper Output and Costs Await Assessment",
+   "id": "258ca014a55c",
+   "title": "Citi sees copper prices climbing to $13,000/t in 2027",
    "desc": "",
-   "time": "2026-12-19T08:59:31+00:00",
-   "outlets": 2,
+   "time": "2026-12-18T15:30:00+00:00",
+   "outlets": 3,
    "links": [
     {
-     "outlet": "NAI500",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0xKaHA1MHFCbElEQUpEdUhVejd0R2hxTHRoRElqOG0xN3NiLWpYZFpaVGRWNmtRNG9SOV80WllRdlI2R3NOS3UxRkh4ZEJuWGk1MHd6T0NVSmZuSlBKc1I4OXl0Sm0xUG9LRXVucEtnSzFnM0l6TC10WWRneEJQQWxCaVp4SXl1R1UtQWlPYU9HbXpBS1lfYlNTSklfcXQ4d0pHWDdXQ0toNGhTby1JdzA1YlU2TkIzakdsVzFDNDN5Zw?oc=5"
+     "outlet": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUtTZ3JpOXgxU3hLZ3ItYjhZX01nbTRBZUpUaHRzSnN0dVM5ajZvRFJxV3d1b21CSXRnRUVEUjNpaDN5TzBBaFRvZjl5TWc5WEptMEpxNjhOQzgtdFdxUHk0RTJnRjl1UGM2c3BXYTIxOE8tLUg4NU5MSTAzX1kxN0FlTjdGeEE3dnlnTnczaFVwQm00QmVmSmpHb1NMLW5zZDdZQWZDUl83RkJtMnp0eUwyVjFsVnlBNTB5T0lwZw?oc=5"
     },
     {
-     "outlet": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWDE2akJzUWVjcnNSOGFDb1RsWXRoVXdfUzV1U25JOGg3VjBwM1FaSk5LMWE5ajRubWZielJPXy1QMGVfY3IyQXFTOEVNVXRienM2aWFrWTBVdkRiUTlXSG8tZzhoa2JDVTBOc3R1QU1wSGFTUmEwRjBwVkt3TlBFdGV0RHVvdjVaSS16ZXYxS0pOdWtuZ2NGSEkyaDNrM3BXZnZ5T2t1YURrWXVpU21FdVpPZjVBeXdGQUpoVGxVdnZHU3NOaHpzeENwbUctaXF5?oc=5"
+     "outlet": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnRDdktMSl9Gc2Vtc3ZOMURZdjNfM0xUUnByUFlFN3I3d1J1X1hHa1ZpR19CNEV6eXVpWXo4Uld5RC1kU0VXUmJlYUdNbDk2dkhHWDc1YTc5eHFoWXdlN2tIeUY2cXFzc1NpTGlyS1Q0MThsekNhRm1OX1MxQ1oyRmR3?oc=5"
+    },
+    {
+     "outlet": "Shanghai Metals Market",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaVFMRmtMUFZUdEp6YkJ5WTB0cmpUWXVacVlnMHhESkdGc1huaXZEbXdaNnpTTFdaQ1hZS2dyZlhwekZlbGpLTXNTdGV2eWp3cW9nanVQODF4TW1vcmZ6RTE2M3dvNVdleVdudzNveHpsOTJ3QzlncU1tZFVZcmJ6WHQwNWZrVEduX2NDblB5UEF3eVZVUVB4cnJzT0NCa0J0S3ppTmp6Z0lpcmswWVBWZnVFZmwtNWJNTHY1T1hLMkFGajVpdWlfUDJHNTRZZC1CYlFqRWhWSlZFTFNONVl5TzhOQlUwc1BuXzRjc2lZX0dwOUk?oc=5"
     }
    ]
   },
   {
-   "id": "7d812f2f8f89",
-   "title": "Friday’s Biggest Dividend Stock Calls From Wall Street: Citigroup, DT Midstream, Southern Copper, Wells Fargo and More",
+   "id": "3711a30f7b85",
+   "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
    "desc": "",
-   "time": "2026-12-19T02:48:45+00:00",
+   "time": "2026-12-19T22:01:59+00:00",
    "outlets": 2,
    "links": [
     {
-     "outlet": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNY25fTGF1Y1FBUjFnRXBLS3NwbnB3bl9EeHFjb0E0ZHkxZFI5Z2E2RmtLUUFIVGxnLVAwSkV3Q1dfelpDTWFYaS1DM2I0Tm1RY0s3QlhfdVNJaFVsUXBnTEhwMzBhcTd0cUE1bUFBSERMdFRwMmVQYjlnazk3Rlo4TmNXX2J5QmMwM1o4YmUxVW5FUHpkcWNnem9UZHRJSGNiZ3lCTXd0dnowOWU5bFJKTzlFd2Q4NGNCS1h1d3pfemR0djBTdDltNE9lMmZfb1FjblBGS2hMNXd6Ymp3Mm9ramhPS0VNRko4OWxxNHlfbzc0SnF2bEhYZWVoOFJ3ZGRkQXRfbnJ5YXhadU1od3FDQ3ZLU05OMzRuVC1HUUo3SlNsUzg?oc=5"
+     "outlet": "Crude Oil Prices Today | OilPrice.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdTVWSE9Gc3hFOWl6emZwTmNUM0dLbnlZRUh2TXNMY205cHI0MjVPQ3ZfSEpVMS1saU5XT0pFb0ZrN1FRWTUzWjRRaWZwZzc1QW1vZ0hnZ292Q0MtZzQtRzl2UkdreUlRVDV1RllqdVhpRnByY2JEYUV1WVlXUVg5a1pDemFRNFUzTGhLREEzeFQ5SXNOTUtadlBnQTJ0bTNPbVlWZWF5MTLSAa4BQVVfeXFMT0VsQktEREVadzR6a0tDWnJRbWZZbmpQRzl6ZXV5b3loMGZIaG1DekJRTjFDSUV5bW9NcmtjZ2tTTGVNMjhqQW91cWQ1NWE4TlUweXNncThhalY2TGF0dGlQeXpVOE5yNUl4UHpHUlBUYkpHOTcxSFZuN3hJMnZsRVBPV25SLVgtSG82RnVFZnA4NTFKb2prMHJWdWN3SUV5T3FPZmxfVWQza2JkT0Jn?oc=5"
     },
     {
-     "outlet": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc2FuaWNYNjJOUjh1LWNndHdNNkxZWjZWdk5HbzJZaFdBRkZiazFVOFpzdmoxRjdGLUhhOFZkVG51Y0R6T3pPTEdER1ptcU9PNUV1c2FZbk5VQV9RYkx0c09NSlEzXzladVc5QlJ4YUV0cEtzaGNSbnZWSVdwaGxZOGdIUkxjTjdyd3hlMVhSTzcya3FZSnlOUWdrYU9VZUdfSzUtZE9PYlFMUzdRdGdMUXVnaVhMUjM4dkliWjVGbHFzaDliSVJTMzdUTnVfcTNDOXkxWGlfTFE2bTVpZkZTZi1zOTFZT01nbEhZOHV3?oc=5"
+     "outlet": "PrimeXBT",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1ptcUt3bkpSalFwLWwxUFJfVlNKZjlQdDE1YU5oVkpsOFpERTRVTkx4YTZiX3MtTnktNlI4OGVJUEc1ZkxaVHpGR29GLTZvVE5XMXg2eHNsWDFveUdkVE5mT2o0bnF4dklMU0tabDY1dkJWc3hoejR0SkkyUkFCM3pjYTFqUU5xSG9hcTVDV09WVnJ1UHdDSWtwNEd4XzhVMHRmRDBRdjJPZw?oc=5"
     }
    ]
   },
   {
-   "id": "8439a137d89e",
-   "title": "Implats buys out Mimosa platinum mine for $220m",
+   "id": "74a2456ccf1a",
+   "title": "AI infrastructure demand driving copper price volatility",
    "desc": "",
-   "time": "2026-12-19T10:30:00+00:00",
+   "time": "2026-12-20T08:44:42+00:00",
    "outlets": 1,
    "links": [
     {
-     "outlet": "businessnewssouthafrica.co.za",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzZaX1FoMlNzems4YkMyUnU4SW1vM1VjdWFROFNjV1YweE9uRk1xTk0wSmpIU0piLXdkYUtYckcya3plUk1TS1pxUDE4cjY3VFdRY00wbFFxRENrVzZnVi1jZ21DSjFIcHpSV3dsY3JHZjB0YzVCTXc5TjV2Y084VC1xcGhwX0kxaVBvb1RJWnVndHBfT2Rhb05GaUMxVFBtMFJCTU1jTlNtMnNSQ0J1UG81V00yMmE2b0djTU1GZw?oc=5"
+     "outlet": "Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQME5RVnFkLWxpaEhsUlZtdTVONmV3Rl9KN2ZGZS02TlduWjdmVTZTSW82blNZcW9Salo1U1FQQWdUeHlVVkNaN01JcjZjcm4yTjJIYWttdUZUMFYtT0lOaHBUMlhUaXZ5MXhadVI2dURXSWFKd1dPdnBNTGYxUlBTeFFDZXNwM24tZ3RqUHMwdmlvdw?oc=5"
     }
    ]
   }
  ],
  "economy_headlines": [
   {
-   "id": "dd6686887b78",
-   "title": "Egypt central bank holds rates steady as inflation accelerates",
+   "id": "8055d2f53675",
+   "title": "Inflation and how consumers feel about the economy remain the big focus this week",
    "desc": "",
-   "time": "2026-12-17T20:16:10+00:00",
-   "outlets": 3,
+   "time": "2026-12-19T14:47:00+00:00",
+   "outlets": 1,
    "links": [
-    {
-     "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5"
-    },
     {
      "outlet": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5"
-    },
-    {
-     "outlet": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWREajBHZFdHS3ExWFdKZndmV0lZb0JHa0Z5cThXWmhaYzg3b2Y5aFpQczlYaHZDQ0dsYWhWRVh2VG5EUXJRLUZXNnZUeDdKanpRbWtuMmtoMHJneUxadElfemRkNVd3bVBSZ1RmeDdoUFBRV0xpU1pJY2hVcTRFUndlNkRJN3VKbndqQXRzOUhHQnl2RVJtQ0VWSDhxeGNWbldn?oc=5"
     }
    ]
   },
   {
-   "id": "272a38921a2a",
-   "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "id": "dba552d36faf",
+   "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC",
    "desc": "",
-   "time": "2026-12-19T02:21:46+00:00",
+   "time": "2026-12-18T16:22:40+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUVwSFRCbFF1T3dtZlliZG5IbFVQODl5YkIyOHQzV3pmbVFDb0IyUVBzTVlCeVRPZks4VXh1QmpLeV9TOW5MV1ZXZ2ZPOGhPbnVOaXZWQ09SWTZQaVpjQk12b0pCd3h4NzU3bmNnaGVSTllNQ3dqQmxXRGVtWVNzbEc4dEN0TEZHd1VaMXhLWHpYLTBiZzRJejdac1pYd2EtaDlXNmpKb19aTWd3Q2l5d3lTd0I2bl9USmprSXVQMzR1cFNHcnNPTi1R?oc=5"
     }
    ]
   },
   {
-   "id": "172f0ccc5c66",
-   "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+   "id": "e88f00b475da",
+   "title": "ECB policymakers sparred over higher inflation projections, sources say",
    "desc": "",
-   "time": "2026-12-18T22:54:46+00:00",
+   "time": "2026-12-18T16:15:02+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5"
     }
    ]
   },
   {
-   "id": "3b4ffb291e55",
-   "title": "US consumer sentiment improves in December, but inflation concerns remain",
+   "id": "2f92d25536b9",
+   "title": "India rate panel favoured forceful hike to anchor inflation expectations, minutes show",
    "desc": "",
-   "time": "2026-12-18T16:23:34+00:00",
+   "time": "2026-12-18T13:27:43+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlU1ZHQxdExLMkdmcmhpam5GZWYxU3hEZ0x4YWE0SFF3aTJ2VFBpOF9NazVHWU11N2N5TFJZYlNLcmFYS3Y1TWs5cEZxSUFJMlBXbkVHQUx0cGsyckl5NkxGbzFWaVlhWnRoWDRsTlZVeThHV2gwaEdxaEpkTjd6SVFmU2FUOUE2bmdWNQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzFxNXkwcExUcXRoVm9PQUozcEZQUnFFSjlweTF5QXJ1ZTV0SHExcFJOaDNyT2UycE5kN0xiMVltaVRkQWtCc09WOGFNMWNhSXZsU2hzTXVnSGcxRDFZejFXcFV1V3JRU1BCNUt0WE1KRU5SRjdReFZmWWVOeDhZQVV2SzV3Z0p2eUVCWTNvVlBpel94XzVScXh3X2tOQi1vZ2d2NUFtdWk3MmtHSGdwZTBqcVNNc1BfVWdvVS1BY213d2c?oc=5"
     }
    ]
   }
  ],
  "markets_headlines": [
   {
-   "id": "ab82b1a1ed58",
-   "title": "Latest news",
+   "id": "f523467c5f72",
+   "title": "Three people survive strike on drug boat in Pacific, US military says",
    "desc": "",
-   "time": "2026-12-19T07:46:24+00:00",
-   "outlets": 1,
+   "time": "2026-12-20T05:09:23+00:00",
+   "outlets": 2,
    "links": [
     {
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5"
+    },
+    {
      "outlet": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5"
     }
    ]
   },
   {
-   "id": "d659cbcaaadc",
-   "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
+   "id": "9bcc80a13f9d",
+   "title": "What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’",
    "desc": "",
-   "time": "2026-12-19T06:54:00+00:00",
+   "time": "2026-12-20T09:45:48+00:00",
    "outlets": 1,
    "links": [
     {
      "outlet": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3UxME5FLW5ZRUE2dmtNVXFMdXpXQnBJSkFfTnBVck9iZll6cjhsWF96aG9QVThOb0hZc2lkWGNaRk9Rb1QyN3RDTjRFSzR0ZXlsYlRaNnRBWmw4Z284ZTJmMktzcmlTdTdtU1lSR256T3FMNHp6bnJRN1pJZW9qT2NDM2NIUkk5UWhnTkdpSGFjN3NOU0lsaWEyM1RVWFV4Ylk0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzZhZ09JMHlFSUNOVTYwNExZR3BucmNMYmZNUEtiM3NoREhPOHpGNXA3TFgxSURkdm9pYzhsNGNKbHBOM08tQlZ6c3pzSmRmYk5qTEMzWjF0ZDdFbUtJNGIwNXNsLTJBd2U2YmttdDM3SV81THp3UlhZZGwtNGdaeVM1bURzZkVmaUttRjctbFZjQQ?oc=5"
     }
    ]
   }

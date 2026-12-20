@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-19",
- "generated": "2026-12-19T06:22-05:00",
+ "edition": "2026-12-20",
+ "generated": "2026-12-20T06:20-05:00",
  "sections": [
   {
    "id": "programs",
@@ -10,7 +10,7 @@
      "id": "0aaf6857da4a",
      "title": "New program will combine solar energy with farmland in N.J.",
      "desc": "",
-     "time": "2026-12-19T10:32:57+00:00",
+     "time": "2026-12-19T10:34:25+00:00",
      "outlets": 1,
      "links": [
       {
@@ -79,13 +79,13 @@
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     },
     {
      "id": "df30d2a7b4d2",
      "title": "ICYMI: New Jersey Department of Veterans Affairs Launches First State-Level Veterans Experience Office in the United States",
      "desc": "",
-     "time": "2026-12-11T14:00:00+00:00",
+     "time": "2026-12-11T08:00:00+00:00",
      "outlets": 2,
      "links": [
       {
@@ -152,16 +152,12 @@
      "new_week": true
     },
     {
-     "id": "298f21fbff29",
-     "title": "Gov. Sherrill signs executive order to strengthen New Jersey’s workforce development, align job training with growing industries",
+     "id": "46e7a620b5d8",
+     "title": "Sherrill Signs Workforce Development Executive Order",
      "desc": "",
-     "time": "2026-12-16T19:11:06+00:00",
-     "outlets": 3,
+     "time": "2026-12-16T19:01:03+00:00",
+     "outlets": 2,
      "links": [
-      {
-       "outlet": "WRNJ Radio",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLXR5dDJGeHlfNjUtNzVEQ1A2Q1FpLUhuSFFpaWoyS1hPOFFjNm5vVlRwcXN1LVpqcTU2V2EyQzVGNW1peHNqU292N0dBTjA3Y2pMUVY1RldzQjFHMFBpdEFSa000R0tERjhLN0JWaEdFS2JKNVBYMGRzeFdTOVFaY3NQdC1mYXFUaG1vY3NpTWdHekgtY2FEd0R6TktKSjJ2Y3Q1bXBjUnk5LUdYZjNIaWpKV0daLTBuWkI1d0NEaVExSWVvV2pESF80WDlWZjBCYk9lWnFGX3lxU045LV9Ic3FR?oc=5"
-      },
       {
        "outlet": "Insider NJ",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDRsMXJjQW5odVktOERIUXR2cjdLVUxmUS1zNjJRRnpKV1JNbkdBcUVCaEhaUHBUYjdZb3dpQkE5aDBDU3ZTOWxaZEdpYW5CYk1WTkpzTExycE5jNGIzVE5qb3c3Z1lBRXZQSUp6LVhETF9VNkFMMVlPVUxXaUJzSTFNemFmdw?oc=5"
