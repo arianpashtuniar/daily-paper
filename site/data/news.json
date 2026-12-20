@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-20",
  "generated": "2026-12-20T06:20-05:00",
- "updated": "2026-12-20T12:53-05:00",
+ "updated": "2026-12-20T14:42-05:00",
  "sections": [
   {
    "id": "world",
@@ -227,6 +227,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "9b9ebcd1aa8b",
+     "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
+     "desc": "",
+     "time": "2026-12-20T15:00:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5"
+      },
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkUzbklPOE5fMW91dER6cVdTak5Ic2JKb3ZhYUJHQ0E3OG9iejdWQ1AxclVlS3NNb2N0UXpZdlhvNnh1RHNiNzZ0V0VrYUpKOXJ0NnlwdExKNlFGZTFQUkU0XzU5VHdPMWh4MXBtRl9FUWtkb18yYmlWdFYxV1hCSkdhYXc3cklQekl6WENXbzlscWZ3TUpDdzhTdw?oc=5"
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU181Z3BmbmtCVmVxMC14OGlkSS1fRDZndlp3SDFHTDZqaklUdUYxRUUxZmpsaExKdVdrYkdIcDdJOEFwZ0J1RFRsMjQtZnVmRzUzcTFLOFZOT3hzSEhDZU9VSkVpWHV6dEkxa3VMNEJLM21SMERhVzJENFJGamNaclBqaDJ4R2FMZFJwLWxiX3NOT3RfOGJTTg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T14:42-05:00"
+    },
+    {
+     "id": "ee061ac70f5e",
+     "title": "Trump says report on election fraud, foreign interference submitted on time",
+     "desc": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted…",
+     "time": "2026-12-20T18:41:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference"
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3BFemhNMHhpMzRnUTBlY1Itb2JUSzR4aUtXNVVKTGJzTlV2eDlGdlg2aGJ1UHNROF9aemdYOTVmLWpOWUFtQllyYkpuZ2JrR3NQakUyUHpIQ0h6UHpObFY1eVhaazRpQTd4OGlsY2xScnNJU1hPcmV5eGlvTnFhcUhabGJrTHJCS0tuRWJJUjdreGJ5dkIwNXBzRHpEeGdhZjdpT2V6bUVjZzRRN3NrNWh30gG3AUFVX3lxTFA0T1p3ZldmbUpCdHhsb3RSZDZqWV9pb3dPUkgtZEJ4NVlROXZfcFFKTlZGZ2JVdUJSbXBwbkpneElwaFFFc2FjX2lZNVdxcVI4REdEcVF3SzlOQU5Rcl96V0pEN1BmdzJUVGl3Y1lQX2xXLTloQ1pYZWRidzVSTFFTeTZ4ZXRVYk1uWHd0a1M2SDJwZG9JSVhYdEtoenVnOC10bWlhWDJkUk5SX3RYa2Yyb2JFeXBWMA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T14:42-05:00"
+    },
     {
      "id": "42d78b98b749",
      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
