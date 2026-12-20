@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-19",
  "generated": "2026-12-19T06:21-05:00",
- "updated": "2026-12-19T20:48-05:00",
+ "updated": "2026-12-19T22:43-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "e002d7d6ba65",
+     "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania",
+     "desc": "",
+     "time": "2026-12-20T01:01:08+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5"
+      },
+      {
+       "outlet": "Kyiv Post",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xempiZ1o4NElFRUhwNlVTV1lNNFYxaV9IdW9YdHBZM043UUIyQ3dyS2k5Z0xzUjMwa1Y2cElGelNhMjZrMjN5eGotYw?oc=5"
+      },
+      {
+       "outlet": "DW.com",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUp5Nm9QV2ZOVHdhdUEzX2U4UDVVTEt2SEZabjdGeVFPUE9EVEJ5d2RScUEzUWI1ZWNsa3doYVlpZV9TZUNZODFSTmkwa1lqS3NkbTgzTnBJU1VPYUtuMWFSaXBEb2UtRTVSa2RCQ1JGYXk5UUpheHJSbnFfT01GOU9OOE5EcUx2ay04ZmppdGVNWkRkQXZyT29tTnPSAZwBQVVfeXFMTWNpTTljQWNpY2JEWHZxREVJMjBDSUxoVG5abnhudUp5WFpVQ1N2TXhaRDYtTGs0dEZTUmFnelBEbjAyWjZobU1OXzZqeVpnWlFzMGFkWmJ1M0RJM2hsSzZhYVBMVVg0TTI0XzJsdUN0RFpScm5tTWZhSEF2X3IxVXNiY2tfV1J1azEteGpySmFWTDhFaU5OQUQ2aHd1?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T22:43-05:00"
+    },
     {
      "id": "01d85451cff4",
      "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
@@ -388,6 +411,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "4d18fa17d613",
+     "title": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override",
+     "desc": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.",
+     "time": "2026-12-19T21:56:54+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdWNW82aHJWWjVPU3RPbG1SNkRHYWVyeDBkenhvOEctRUI3czVCaHlnTjlMaWdFWjctNjk0dVp4SmJtYWp1ckE1QWFwNmVLNzNuTkd3cTlQTzZkc3FmakZwS0RQSzVoSXFQYnRpTHQ0eE9TNWFIbkNrbUVqYllrbjRmZ1VMdFpMU2JFaGJBM0pBZ0hMUHFlTUlWZlloa0ZFMURoQW4ydFBXR3RzZUE?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-19T22:43-05:00"
+    },
     {
      "id": "cd523e59a83f",
      "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
