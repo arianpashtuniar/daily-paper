@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-20",
  "generated": "2026-12-20T06:20-05:00",
- "updated": "2026-12-20T16:49-05:00",
+ "updated": "2026-12-20T18:43-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "f4081aa1fc9a",
+     "title": "Yemen's Houthis hit Saudi gas company with drone",
+     "desc": "",
+     "time": "2026-12-20T18:20:37+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEVwVkFxalRMUmx0cUcxdFpRcFhtSzdYQXJ6eVAxMWRCdUJBeE1TamtPLU9RbWFabmRSemRkM0wxSGVTNjNqODlQbUlVR2dHTmZqbjhlWGk2UTFmbF9qMENFeHJOMy13OGYwcmczeklIby00c1g1M21PYWZWTUhqM3ZqYklTR3JGQ0l0T09mNnBvMjh3bC1kR01JSzNXYlU0UHRkSHdmZ0dHMzJyb3U3cW5MSQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T18:43-05:00"
+    },
     {
      "id": "77c5fc6e05b3",
      "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "72af4df48a92",
+     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "desc": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+     "time": "2026-12-20T14:00:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "outlet": "Rolling Stone",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSGdqNnE2UnpkT2N6UVY3Ung4cWxUbFFzeFRJdjZodFVpSWcyMWgzRHYyTTc0VnJkckI5NWU0R3lGa2phbzFFbTdRZm5BOTFwcUVvUXZJR3ZlX1JkdXQ3X1dvTTBRQmw2NEJRdndBLWdMcFZWWWRzOVFrMmFEbElxZ0ZiYWQxeWdBV2dad250MWZFUQ?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T18:43-05:00"
+    },
     {
      "id": "1bd1c16a1edf",
      "title": "A new rule bans sexual relations between US senators and staff",
