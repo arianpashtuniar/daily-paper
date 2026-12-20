@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-20",
  "generated": "2026-12-20T06:20-05:00",
- "updated": "2026-12-20T08:56-05:00",
+ "updated": "2026-12-20T10:40-05:00",
  "sections": [
   {
    "id": "world",
@@ -204,6 +204,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "e657ff2ce531",
+     "title": "Georgia man made up attack by Black assailant in elaborate graduation hoax, Alabama police say",
+     "desc": "An injury to his neck appeared to be self-inflicted, police said.",
+     "time": "2026-12-20T12:50:26+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakEwbkpzaUs3dlpRSTlQcElLSklLTV9vQUs3VGJZVGF0WjZnV1dPRjEwLVZyRjNSOTZwVkhWZ3ZHVmpoLTlCOWhFNGE1VUdIbEEyNFhzX2ZrSFpFQ1AweEluaTdCZUF0MGV5ZUxoM0ZyeUNES0xKZEU3cjV3R3IxMkN5VXJkUTdJRmVhNldaSHo1M1BCTmJ3OF9CTEMxTHhPc3Q3WTEtdEpOenFtS29RdkdB?oc=5"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/man-faked-stabbing-to-cover-up-lie-about-school-to-his-parents-police-say.html"
+      },
+      {
+       "outlet": "WSB-TV",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONThpNXdMUHQyS0V6dXVZejdaeUdsZFZmNmNpc2s3SlJzT0NnbGJZckdHMEJrMjByM2ZkbW5YdkZMa3J1WjN6WGMyOGpSdFZVaElmelpqX0ZqNkFDbmhEVDEwTnpKdDI2QWtzRTctYTYza3RGaDQ5dkgySWtJUV9XTVUtRGhWVnN2M1NRUXdUYU95eHB3cWw2d05mbUx5Tl9pbjZjWXlFYjU5ZENGSzFwT1UxcUpoRV9TQWFXazBZV1N4RFk4c0NWeExndGxOdWtMRWllSXBseWgtUEFMV0HSAfIBQVVfeXFMTlU2U0dHNExWT0NOU3NEakFIdXNVTWZQdXJWNmYwcTZOMU5HNXVId29rbTFFZHdheGFDRTRzbkRqaXdyVF80SzlBck94ZmlJdDRCR1ZnTjZselNiTmNtcm1YWEVMel9QVEphVnNESFhEN3JXV19QWTQzT0ZLYS1aTFVEZUJUbmlocW40ZEJSZHZ3bURUTG9BZkxPVnRxTzd2LVRVZDRMOFlOZXg0QnpwMURVYUZtMUJEcGNtTG95b1dRZDI5UVRTNUoycUhSbTdPTzlzODdFRF9mMUY2WUxWYy02cmVjcG91UjlCT0JiTW04UkE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T10:40-05:00"
+    },
+    {
+     "id": "038d7adf4a68",
+     "title": "US Senate fails to vote on Trump's EEOC pick",
+     "desc": "",
+     "time": "2026-12-20T14:54:14+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmxkNXg0UlZfMzEycWNiUUZsVXFybmR4THRTVjhReWR5bTR6TlBreTliX2JDWHMyQnJya0J2Tzl2R3Fqeno1aGdlMjd6bmFnMHdEMmRKN094YkJ2RFRwQnI5dTVqLVptNlgxemVZSHZnYVhKT1VRc2FidGU0TGlrR2MzWHpONmZRRG1JNTNwTk9faDlu?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkw1emRKOHpzc2toUWwzTFU1WTRfWnVGNHV1VWgzRHppX0RoN2I3RFJoMmYwRHdvMndFUFBaMmp1clBXU3dYUFlMR1JnQ2FxYW5KZHFGODBIRnBYYzVfeHlaQmFUSjNZWTRxRngwbGRoRXZnMXhCckdWV0h6S1N1QjJCTjhFanNtWko0eWlNc0htZHRMNWxUZG96NXJaeTZBcWQ4MGFCUEk?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUmhIelJoaFluaFdWcmtXbU4tRHJSQjJSSDI2d05yRXlwREdBR2pROHhzSEFrTmZaRmZiSmhSaHVQMl9Ud0MzN0drY2dyb1V6NFY5OVNGUkFweUppYW1SdnhESWdNdU1MbHZDSERTbVlSX2g3cnJ6MTh0U01RR0VnTV9uVUlISzR4QXfSAY8BQVVfeXFMUGRvY3U4SmNBekZ1WFc5bjhjZ2Z0TUZVNXU1R2kydGQtckh5amNtNkR6LTU4eWtnZkNhM1poZ3owT0dyZ2NtWURWY25RV2t2dnEwdm5yN2tKaUJQcW0tUmV1ak12Y0E1MVJ0dE9tZ3dDQ2xtTmxPRWdITVVPSVNRNGZOS0E0aFdJSVR4Z3dBNUk?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T10:40-05:00"
+    },
     {
      "id": "c053a1a21d0b",
      "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
