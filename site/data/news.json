@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-20",
  "generated": "2026-12-20T06:20-05:00",
- "updated": "2026-12-20T10:40-05:00",
+ "updated": "2026-12-20T12:53-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "77c5fc6e05b3",
+     "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+     "desc": "",
+     "time": "2026-12-20T16:11:40+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzVGV0Z0Ty1vazEyWHAxUEo1TGp6Y0I1cmhhcTRXWW44RElwM21HdDlPZ0FHTVZWU2lfSDI2R096VHdlaHJNbjNaWEZXOEFCdDRMNDR0STlKY2dpY3dBQUFSLVVvUTBpYUozV19QS2F6T1hhRHQzZjZnbTZGZlVvSXVUOE9ZcDBMOW80NU52b0REc3Z1RDZoMXVkcThBdw?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T12:53-05:00"
+    },
     {
      "id": "d91c176f9e74",
      "title": "Hezbollah stages largest anti-government rally yet in Beirut",
@@ -204,6 +227,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "42d78b98b749",
+     "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+     "desc": "In a lawsuit filed Friday, the governments argue the president lacked the authority to order the change, violated federal law and ignored a legal requirement to seek input from the public, tribal governments and Canada.",
+     "time": "2026-12-20T17:02:06+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0puMG5WWlp3SkZLeGYtakhENEFRUnNpVGpwdEVtRjRmSjNFZjRwM0JmRzlMNzVxS01HUzlYRUQzYVZCYzlPUEw2VjE4WmZiTm05ZlAyRUgzSmd3Vm5qZjZNZzFmWm13YlM5MDVwNXpXVGlTSEdxeWtvSUN1WmtTZzFhd0trcExNZ0QwbElldW8xalJSMlMwNnFB?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario"
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV2xNNl9FNjZIYzAxSXlwUFhJeUNUWUc4SDFVVkFCNXVFTVBxUkJ1aU0xeEdyV21BZUFYVFJYYU5GN1RSUE9hVEREaDc0OEdWUGxDbFF1UHVxZ1ZnQ3RUb1d3TkZ6VUszZ1hTRm1CRElQbXBTUklBRVhJTmNGbEU0eUtGdnVQZDBmemF6RGFjcGRSdENsQkHSAZsBQVVfeXFMTlhRcTZiRlJKT2hnYl9Ma1pxLVZGd211dFJPd25TNGI4RjBGTmVHRXY1NEVaby1VbjdKbU1WdzY3RGdTYzZBeDRtNElXWUxxUEIyN2NBMjlBTmU5aUN2Ml9ULXdfV0hfMzdfQXJ6OGZ2OGxPYVBWV3dzcDV4SnBXUURNeTJkOTQydUtTWnZLbTJMWDN2OWpWc3B4Umc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T12:53-05:00"
+    },
     {
      "id": "e657ff2ce531",
      "title": "Georgia man made up attack by Black assailant in elaborate graduation hoax, Alabama police say",
