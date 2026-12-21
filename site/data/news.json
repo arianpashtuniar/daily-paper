@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-21",
  "generated": "2026-12-21T06:38-05:00",
- "updated": "2026-12-21T16:43-05:00",
+ "updated": "2026-12-21T18:39-05:00",
  "sections": [
   {
    "id": "world",
@@ -273,6 +273,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "d8e341d7e8b8",
+     "title": "Child fatally struck by vehicle on Route 130 in Pennsauken, New Jersey, police say",
+     "desc": "",
+     "time": "2026-12-21T22:02:58+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkh2TE1JdXBfemliWnhrYlh2Q0IycEZwMDYtWGxVekhrTVBfaTl2Y0MzTnV5dnZEOXBKTEZhdHlOXzFMaDB3SGxqd0tFMlVJLXBHR2hXSGh2Z3J1eVd2QkRMVHhBdmNmc0JkdVlxYkJWbnFIVEFMZWZYMm1DRXk4aXhKSTJjRGdESzROSw?oc=5"
+      },
+      {
+       "outlet": "6abc Philadelphia",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa080ZVJzUlRxOHRvMWZVdFQtVFZDOVhfQklTLUhSMmREVHhpTHh5ZnpQeHVOQlFSR2pYWmpPWWdMa1JfTy04R3U3QzlwcEhlQTE5ZjJSV1JGS01fdXNoYmRNblJsYWlWSzlNb2hQTmJ4YXA4WHAtTjdjTW5SSHJ6Q1N2VDh4TFR5c0hSZlNzSExfdFFPR05TWEtxamU1QXZSMk1nWElFbFpZdUdWX2loU3MwSFpBNlRJ0gG-AUFVX3lxTFBLc2cwTXlEdlNoZWVEcXJTNTBtc0M0WUwybTNZZTNyZ0pLQWlKOGxxWGlkOHVJaEdnb0Z1aDhCbm9ZWHBEdjBOOWthUlpQc2s0ZXM4a1htcGVlR3dFekZWNFJ0RkUzSk1lSWlnQUI3aG9xYW1IbmNEaDU2aXMwRndJeUU2REkxUjBZTDRUZ0RKc0p2TWl4blVRMWtTeS1RWDR0OUpZcExCQWRubzAtTFhRWmxwUzdtVWdXNVZFNHc?oc=5"
+      },
+      {
+       "outlet": "NBC10 Philadelphia",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNazk2SjR3TWR2blBvbUMxaEJpanRFbk5rVTVaUjRRc1MtLWM4em02MkVja0tkYmZhV2d5X1E2dDRKY0JvdVBoNHlKUDRhZ1QxVmFJYWxwRkV6U3l0eG93Qm9FUG1MU01TcE5QRjhBM0VoUFczOGFUYXBXeEloQXZNQlRNU2JRT3NEdXNHNkNoR2JPVHhZOGRnTFRZeWZ3eEFCV0dfOG9mbllWRVB2VElBdHpYRURWblhqX1pB0gHDAUFVX3lxTE9Oa0MxekptWTlPTHlOVmlzc0RHN2g4RUpENTZYSWdnaXE5ekp4Z2pMWWhNVzkwZGUxQVNiVmhNclJOWVRNQUtLZ1BWeU5IT29qWjNIcmoyS0h1Q1VNc19IWmo3bFhxTktXYWQzOTRzWXBYSmRtVWRSa2g2dFIyejlCdi05bDlsOXNEZUc4MTg4QTV4amRWeEFfV3FsdlkzOFBtQUl2Mk15dVNzWEM3ZktsSzhZTVBKdDZGMUc3cUtMSUFSNA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-21T18:39-05:00"
+    },
+    {
+     "id": "b316e717cf80",
+     "title": "Memphis judge gets emotional in speech to a wrongfully convicted man who spent 16 years in prison",
+     "desc": "",
+     "time": "2026-12-21T18:31:37+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpneFFVeWxpTDR5dTRQaWk0cDdtLXYxYzI1bWs0LU1fUlQwbE13aUdfcEktS2MzcGxLODVqVGUwMThab1lnTHRuYVlla1kxQkctMk1sVzQySF9zN0NoWlg4QnZZa29UaC1jTmVTcUhvcGpWMGlKYlBUMnhYdXBid3dER0p0ejVjQy1wSGVVemZLampLcTJKRzdHMm5zLUFlbHNfb1h5YVJxUzktOFl2bV8wWnktYzFUV2hwNHhyLWNOZw?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPblJQbFhFcGFRMm5OV2c0WHJtVUk3S2JZSk1xTFozV2kycTBXUEctX3AxSERRV3Mxdy1XZTBYbkNPNTZaQzZJcTFEUEM5Mkg1Z0VIVEVUQkFPa3pySTRxLU00NnB3T0lMVVl6Y2thb1RrdVpIdTNEbUVSclVtSUxwMUxudXM3WUhHM3NXZEVsZ2tFNW9nTHpwN2ViMEhRTXk4ME9abA?oc=5"
+      },
+      {
+       "outlet": "ABC7 Los Angeles",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdGpESk1VbE5VSTdHaS1MU0pHTDFGQXhhbjJSdlk5eGlkUVZ5RUxYLTZXYVlPalQ4a1J5Y3Mwb3JWVUxVME5xSlgtTVR0cmsxUUtNVTRTcUJzWFlWVnJJeE9SVXVDc0RrM3ZNUzdkM3BSSDFrQS03dnhoMHEzb0JBVWdITHRTUWJNUWxyZGxlMXVWX0tYbEozUGxfZlBIVkpLYXhPcXBlemVRU3QyZmhNeVpXX2xIUVZ0V2x5bWNqTm5JN3BDX0J4R2xPVGZnUmtzdGJyZXZ6aDRmTU8ybzRXWVB30gHnAUFVX3lxTE01YW5KZ2VLajVRYTdYZDh5RWVORWVvYlpESEI3T29YaENOSW1vSmIxb3pDTHl4ZzdRWlR5ZGNkMlIySHczOWNsa19xLVQ2Z0Yydnc3dzlxUkIzdGZPejREZUQ0ckpCTXBoMGgtWVlMN0RhLVp2dGJzajRoLW95Y2xBUUk1RTFVU3BEWjRnNUpYVnVVWGpDTHQzdDh6S1BfcjdVUi1lX0xOandXdlRZcFNFSWF3cUVWaGZ1cVdOcHM5cldrSE9Rd2NVd29KSWFIQ0l2dktjWXdMNl8zRktIVjlueU5lZ0N3aw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-21T18:39-05:00"
+    },
     {
      "id": "ef3e1ca12cc8",
      "title": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage",
