@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-21",
  "generated": "2026-12-21T06:38-05:00",
- "updated": "2026-12-21T12:44-05:00",
+ "updated": "2026-12-21T14:47-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "924ed0a70bec",
+     "title": "UK man in Pelicot-type rape case sentenced to at least 24 years in jail",
+     "desc": "",
+     "time": "2026-12-21T18:45:22+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFNYZ3ZfMlBzdC1vSG1rYnMzWUxscTMtOV9BNThiOUVFbndPelJCaFhxenZQQ2ZZeVk1aUJOTnRKNXkzdmMwQ2N6LU1NdEU0aFJmTVhMMlhMTHhJNWdZcTNaMVlBcVZJQ2FIVU9qMkpzODBGUkJaN2pLWTRsXzMzUEJYSXVxamhYZ0NJRm9HZkFuakNTNTl4cGJ1QnNNRkVjbkNPQzZ2SGNSWGRtR1pVQ1dma1Ytd3Z0emxLdDB3SEF3T3J0S0ZN?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDRCVDV2MDVMVFVYMGpzd2cwM0N6U0h1ajZPWDNYaWhJV0F2YmdOd0JNdTRiREFkMVBvel9nUXBvRXY0bnN5ZE9CQ1BmQWJZallGeTBZdndjcnNoYTNRc091M1lUdWJXM3UwV1lOM2xDTlRDQnNVV2pmYkoySFJrVnNQRDZ4RHItQ0dmNTVUdS1pRmpNZ01oNzN3RHBQYzQ?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2JYQ01ONUljQUliOWtub2pnV0l4cVh6TjRwN1BnVDB0b1dFUFZrblVEQjQteW8teTBrY3hDSlM4RWhNaFNLQTRTTzl2T215TFNQazVnSktpR2RwM3JLMTJaWjczczNPQmpJZk03eE1xbHVlWjc3dmhhN3FYb1FjVlVocnZ2Ui1kWDRpbWNJbjIxM2NN?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-21T14:47-05:00"
+    },
     {
      "id": "26d99c21d050",
      "title": "Pope Leo XIV presses Vatican to show transparency and help abuse survivors heal",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "691411ef41c0",
+     "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
+     "desc": "",
+     "time": "2026-12-21T18:27:35+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTRWTTVlSHM2czJUTW1SUGFteDJsSm8wTFItSWhmZWJFVWtXZjN1VkhwSDZsd3BsSjN6UkRKa04zT0haeC1QSUNWaXV3bm9oUHZoSERPVjNvNU9FWXJKUW9DalVrQjVsbmgxRnRyOTMzUFdaSkMzN0xkZ2ZxQkRUeWJtRUNnQ1BhZlByOEJqUG5EeFhPMHJpTVBsMzg?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmVCX2NaVGg2bjI2TDNYT2FLRHppdThEdUVKdDVmUkRlMnNBTmtyeGdYUW1oUE44TjRHajdZT1lmZ0xSa2hFZHNNZG1DNUNoUTZ4dDBKT28yd3ZmWnJZa1FnaXJFN3V2bVYyVlNCdmFqRnlYSGNmT3dNYWRHLXpwam5uVUVWQ0ZTQ1RaRlBiZmZpR3JVT3VsY1FIaDE5X1FEMXBtSUJ6TDdyZGN6bjAxVW5n0gG3AUFVX3lxTE5kajQzYVMxTFhobXp5WlZoU3hrNGhlNWZ6TloxVlpWOUc5Tll5NXdFLUxSUnk0eU5OanhoY21pWTRSeUFYWG5JYlppSGw5Y1Jhdm1tS2J2SnVjQVV1dGtCSGpRWldaLURLLUJXYzUwblNvSGlDVGVlNXNIWlNsb1p1ZVoyWnpEMVZvWG5BVmYwUEVzN2llUnhKRElSRTVOWHlrMFEwTnlEcUJTdXN0bXdIWmQ3VWN6TQ?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRU5ZVUhYckJmZGRqTjctSUsyZjRZS19MRV8yalVOQlB0eWVGczdIN05laDZjdHFnZEFyNVh0eGk5ajBZUzFORUJMYjRMMzlMWGxsaS1aQmMzYTFtX3hFanU3cDQtNXlTVHdZVWJEV21hWFp2SVJ4d1I2OGg5cDNGQQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-21T14:47-05:00"
+    },
     {
      "id": "d847ad666964",
      "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
