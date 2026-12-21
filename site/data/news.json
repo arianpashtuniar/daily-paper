@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-20",
  "generated": "2026-12-20T06:20-05:00",
- "updated": "2026-12-20T20:28-05:00",
+ "updated": "2026-12-20T22:56-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "8f4b4df0d1ab",
+     "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+     "desc": "",
+     "time": "2026-12-21T00:35:48+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5"
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9SSDM4Znptc0NTb0p1MExJXzJoNXR4a29rQ1plZzZyMFhRWW5TX3hvdGtzRG5yQ1VYUldYSE11cjNKOHFDUE5oRExwaS03Q2RXWVNIbE5zTUhLUFRLbzVLaVAzek5QREJZcUh6UFh1c3BTLTdiR0RBZWN3WkJLN0U5ZGJtQ1ZnS2RSdUxvaGVoTTktenFUcXQ1bXg3RG0tMHFBUTlaUUhqNFYxQTBlY0lEMNIBuAFBVV95cUxPcC1vcVJGMTJYQmRVYzBpbFBERlBZSGR1SlI3dS1uUm9OVFpZMklwWU8wQ1hBdjNFMGVZV3E2bWJBMTlHd0NOVkxiOW9hUGtGWC1WX0lBaTNiOEw3bkpUdmU5ZmJlZmRJeWt2UFVjbm1BUk1Nelg4aXI1Sm5WejVEbGVuX2dFdkFCeVdBU001S0FOelFjNVBYQTVVRmp6d19CTlRId1VHMWpfUGZtQ1VqckFPdG0wNFlO?oc=5"
+      },
+      {
+       "outlet": "Crude Oil Prices Today | OilPrice.com",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVlgxWkpOWUJzdldpMXBPZ05IUDRrUFpHYkhDbG9wTWI0SXoxSF9qOTYyZWFCUkFyb2RBY2hJeUk2QWIyMGJmUlJWWVJDUDUtWGZQRHFpNHhWWXdYb1BfNXB0a19jMUtxRUxhNkJDZXZPR0VTdzR1eEJLZlY5Vk1Vak9pNWhnXzh6bldZS0hUOW5HSHpKZVYydTdR0gGfAUFVX3lxTE9vRXA0WVlMYVk4Nk1QVm1NN2h0eXI5dGRPWnZ5WkJsb0NkZ1phdWNfVmhPbmU0eFMwQVVEdFQwUHFYckxGei1PRlRzWkZVZDd3ZTVScFhReGFmeUFJTThhNERJbm5PNEt4Ty1DdTgwak9wRlRzRUhiMGNGS2VwcF9aejFJN0l4dk95OFVUM3F3eUVEM2FVZUNscDEzYVozVQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T22:56-05:00"
+    },
     {
      "id": "f4081aa1fc9a",
      "title": "Yemen's Houthis hit Saudi gas company with drone",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "fba0a74f2cc0",
+     "title": "New Jersey man arrested for fatal shooting in Glassboro parking lot, prosecutor says",
+     "desc": "",
+     "time": "2026-12-20T23:34:16+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjRyaWRUUk1PSERpcnpkZU9hcjY5ck1KUlc5XzJIWjd4UUctck1BU21XejNyY1l1VzJRZDRqM2hrTjhRQjZCSHQ5b0toeFNoOXNHZXN2YlJxQjdxdDk1cG5ZTDI5SmdIZjZfcVJ1bEpXUU5ZU2VkMDdwVE13T0UxNFpFWUYyVGEzTnp6akx0eW04QQ?oc=5"
+      },
+      {
+       "outlet": "6abc Philadelphia",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYlN0eHpZbGFtd1NrTlNYS0pyUS14dDJrSV8zYXN6WjVaaU9XUUItWWpWOHFPMjJWdDBTZ0hVYWhrUGFseWxnOGFzZi1FcTAwcDkwWl83VkRYdXZYZWhEWFFHRG5ZZ1lVeGFqdVFBV3NsTThZWk1IZFBLUkxQTWZYQy0zek9Vb25HaFZxSGpxNGtaSmx3ZFI1Q3UyTGdrT09ialpwd00xVW1iVGg2UnE3UkFkS03SAboBQVVfeXFMTUhoMTdVOExpWElkTHhWNlhWSnVKU3M5UGZfX0JXN00xc29mM3dlWFl6VjhodGlHVWF3LVo2MzJmVFRPLWtZSlRXRXVNSnkycmR5ZkFnYWFOTnRsZjhRX2R0ZmUtOWs0UHh6dHNEWlE1bHhRdWZDaWJlcmFLUmZUT0VpYVhfQVVsOGR6SE01ZGJXX18tWG5IRXBBOHFJWmRWQ2xocURzWGNlT2Y1c1RZNGNuVTJCZVlZay1R?oc=5"
+      },
+      {
+       "outlet": "NBC10 Philadelphia",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWm9yRnBDR0czMDdvT20yLXFCTWhtTVM1LXdDQWN3WWlfeGJhOVhqY1R1N2V3RXhQWTZxWi1CR2RLeTVjcWp0SFdkWHRUQWNyUnZHcTkyek82Q1JYNlNUOVFobXhZeXZXSHB1LVdLWnRpdGJDcTJBZWljQktzODdpUTVoaG02U1dGY2g4TlpfcjRRZ3BpVWk0R1lfQ256UWtzUnN6X3F6UjRZVG15cUEtVHRwTjBkd1g1RnNpRmdRM0Rqd0pV0gHMAUFVX3lxTE5nLXA4Xzl1aEczOGVyUllBc00ySHhYSzd0cjk5ODRseEZ2Yy1pWk9KU2pUclYxT2dCbDhuVV9sN2t0TTNfRlhzU29MVmpRckVad1p4QzNkSHVVM0VzYThYMEVCYlNyazdFUEw2Q3c0NjBqUVYwYml5cnY1RzNGSXpvTWZ4TjREc3NQUVhpSXNCb0Y5NHJrZU94MERQcjJab2s3dUhoRVBZa0JHWHdIbWFvZWdDY3FVTnJreW1pRjR1SG5TZUpNNnZOX1hEag?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T22:56-05:00"
+    },
     {
      "id": "76aa044d30c7",
      "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
