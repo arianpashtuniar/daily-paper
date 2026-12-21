@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-20",
  "generated": "2026-12-20T06:20-05:00",
- "updated": "2026-12-20T18:43-05:00",
+ "updated": "2026-12-20T20:28-05:00",
  "sections": [
   {
    "id": "world",
@@ -250,6 +250,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "76aa044d30c7",
+     "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+     "desc": "",
+     "time": "2026-12-20T20:44:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbG1VNk9Dc3lrVVVJM2NISzdJd01jbmNLU2NpVG5LcUFrVEhPTjY5QllndFZRbFdQTWFUdFp0ZTN6NEV4YjFhSzdPZW9UUk5zTnpfWW42VE5DMWRHdVR1SDNkZjgwLVB3VHhMeE9BVXcyRHQ4VldZUE03dmpvUU1YNWEwendESThHOGtfd09qbXB1Y3MtRExBN1ltbUNkQWdZM1pmeXJMVVlmSFRkTTJIQ1MwUTjSAboBQVVfeXFMTU1yUFhVQXo0R1JzOG43enhLdW9ZbXVrOXNqdGIxLUozVlZPa3k5T2cwOW10azhVUU1lcHVBVzFPbHJTbTRycTFha2RBS1BINVBqdjRWd1dUdkxKUUwzNzNUZ2xnYU1odjlBNnFKZ1NRODFqVDV1aFhhd05rRV9UdEtaOFRxN0pfd200QVhfaWI2RjVWdVpoN1V2bzdmTDQzMDhoN1ZHdFkzaDZuUW4zdUs5eTcxaldlOWl3?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZmtCQVlKNjB3eFI4RTJUeW93Y2d3VEpmeF9sR0tBTktaM1d4V2tzS3UtQkJQSlFTRTh6amJUWC1hRDR5TGdSUDd0NGY2YXo1eHE0al9YcW9zUzA4ZGlrdUxmcHdlWlJTTW5fUGdBMF9aejkxZ0RaRTZBQnJ0al9BOVhJLXdYVWIyc0xvLTBFN3NGdGZ4ZHN4WWpzOWdqRXVKeWhr0gGoAUFVX3lxTFBja1RtWW9kR2VGRjVHRzlPdm54VlQwZXRzdHNPeDlCQ0ZZb1diVUJfQUlka0l3cnFBbzR3b0FMYTBoNy1BZEVTdlJkbnBBQkxDTUY3cGJHdVVHT0R4b1lLVGtXN3gzSmdTRlRyT3FqY2dNYkFDSlhoZE10UXhSYnJkbUlNbERCRVRnYnROQktqbGs4Y3R0WGNHSFB0dS1ZdDF5MGpQMzV3MA?oc=5"
+      },
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkxjcDU1V1o0ZVJrY3oxN1VsdWpPNVpHRVZkQV9rekFNTTVELVFxV3RJNUQ0ODVLYkdpeFdGTUtjRmxkLXhGei1UUUtQSXROb2pNUF9aN2o2S04ySjBkSW5yUWswcGt0WVNYMG5DVkVaWmRtaUpWd01OR2dRNVVfQ29XQ0l6OEsxM3hIU3VhX2JhdlJ5VEZuTg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T20:28-05:00"
+    },
+    {
+     "id": "0560dd01378c",
+     "title": "Sherrill will opt New Jersey into Trump’s federal education scholarship program",
+     "desc": "",
+     "time": "2026-12-20T20:00:08+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "New Jersey Globe",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQTZkNkloQkFzWUV2S3NfV0ktR1I0SFFsWldqd1B2aVdJSUR5QVZqY1FHY3BoblJHWktuNTV1UUZJVmhHX29aNGRPblZiSnRud21UM2VHX2NBaWZTRlBXSzFVNFZfaUVqN2VGcEkzQkluNlI2YmxPYVJuYnFoTkNPd3R3eGtMSWw0R0lBUDhNYWRpYlp6T2pQT0taUWw2SU9PS3gxWWxIbTJucDVaM3o0NWtTMGprUQ?oc=5"
+      },
+      {
+       "outlet": "MS NOW",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2ljVTBYNm9sTWN5TUd5ZFhrdTBqZGlQYkNvYkVQaloyNGNxWE5sa29ucm0tcFZ0ejUxNHpxWlhSWGwxcFp5d3hVRERNcDVMdzdMV2s4Sk5nX082aVRPdHM2Wmhoc1BwSDN1bmFmUzFiNGNmWjNSVXhLT0ZQZkNGaG4wZVdFZUtz?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWVoQ1NXVjZkMFc5azdVU2dBSXZNcl9XdmlMZDdBOE9DbVJWYkw0Z3BzcTZDb293ZmFDa0RmN0JxR3hBR2JnSlNYSFBUYTdlV1NGYU0tdUdwdWpKVEdtQ1dTbHFtMGhicWwyN0NXZE8tVElHVFNVenZtMmpxc0twdTR3ek5nUUVabDBkWjFHLWhIaEp4U3ZkNzNLQUVKRXZJdGR2U1ZyV0U1Qm80emVV?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-20T20:28-05:00"
+    },
     {
      "id": "72af4df48a92",
      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
