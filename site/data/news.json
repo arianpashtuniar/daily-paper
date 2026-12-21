@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-21",
  "generated": "2026-12-21T06:38-05:00",
- "updated": "2026-12-21T10:52-05:00",
+ "updated": "2026-12-21T12:44-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "26d99c21d050",
+     "title": "Pope Leo XIV presses Vatican to show transparency and help abuse survivors heal",
+     "desc": "",
+     "time": "2026-12-21T14:31:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZG1RMmZZeWEwaVpBYW1jU0ZveTlDWE54NDNXellRXy1fbEZnSW0wMlVCRUhjQy11cy1SYXd0UGxNVnZlaHQ2c0QyZm9lcjFtaFNmTW5sX3kxTkRBOGE1Vzg0MFlVelJOWDJzRkFKME9oeTNEV3hDX1ItX01kck1GMDRud1RVR29uRXhmMnc0WkM4UQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcDBQR3RHNERQNWNBb2RmcFlfTDVlQzdKZ3kxRzc5NUhNSnNHUTV5c1haZVBENU14VVVlWW9rb2s1NWxXWTFMWTVPU0VWcTkzRlNfXzFBWWhfV25OZURWV1k0TFNnZUh1NXpkOWFHQ0Y5d1BsczFMR0NZOXFtbG44RnVjZk9ESTVfTU9SUU9udmluejAwdkZnN2Z2cTltOHAwR0d6ZktkS3Zob1RQcUoxeV9hR01ydzdyS3Uw?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalRERFZKRnNyS1RHdzRIMFdpUXg1bEh3ZEJMMEtoYXpWRFhJVll4b2RpeWhtZkhSeG5QVEJHLU52M194ODZ4ekdlRWtfWjZIeDZoODdWYmJEb1ZCaGhYS1NLd2h6Yk53bkxrWThuMDRFdGdmLXJ5bHRjRzJEU2Q3Qm1LM3FCNmZrYXg1TzBxX1ZMcXdBQklHOFhvZ3FMVzJJWFHSAacBQVVfeXFMTkJXV3VsV3dybTVLSm90a3FKdGZHYy12Vkk1V0pPRDlMcmIzNXFXMFhxR3JtVFNoRkVzSFN2bkY3T0FuRDdMbllKZ0tDOTlxY2huTU9DLW1BRzBPb21SM18tcFdpaklDREFIb184UHh1SlZCUHZTOXA3aHFmNWdWUE9WQkZmVGh1REJQMUxXNFRXTkdaM3kyWk9NNnVpRGctSDNpWm1lMnM?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-21T12:44-05:00"
+    },
     {
      "id": "2a80f75daa3a",
      "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
@@ -204,6 +227,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "d847ad666964",
+     "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
+     "desc": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China.",
+     "time": "2026-12-21T14:46:14+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE5OUFFJcy1EamdrU1YyOXJhUU4xZzlSQUVxTEVWOUFTM2pLS3FZSm9oWkJuVlR6eEZUQlR2ZmdvSERZUkxiT19CdXBPZEdoYnlhZHhlbUVOdVZvc2RZbmVReVIxM2NQZW12WGlaVkxtSHB0ZXpqVmJkQTNxSGpFVDNvWGh2VnFrbjA1LVQxTk0tTzFX?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-u-s-policy"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-21T12:44-05:00"
+    },
     {
      "id": "ccecd2514f05",
      "title": "Minnesota Gov. Amy Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in the Senate",
