@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-20",
- "generated": "2026-12-20T06:20-05:00",
+ "edition": "2026-12-21",
+ "generated": "2026-12-21T06:39-05:00",
  "sections": [
   {
    "id": "programs",
@@ -86,11 +86,15 @@
      "title": "ICYMI: New Jersey Department of Veterans Affairs Launches First State-Level Veterans Experience Office in the United States",
      "desc": "",
      "time": "2026-12-11T08:00:00+00:00",
-     "outlets": 2,
+     "outlets": 3,
      "links": [
       {
        "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fQmVXS3ROR0pKcHpuSFN1M3VsM3VvRzlTMlpOV3JoX0pXOVc2N2Y2SHpzSmlMUXVjZHhVZVdremJhUHY2bnA4c0VXc0wzckcyNGQtLXdBZWlWQlN6cm4xYVFOQ0dqU2tVSWh2R0VVMA?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wN0tjdmVUam1EaERsVDhCb2ViVXl4REdMaElqTzBMR09kUC1IMGdRWU4zQTkxa3dkVUdIR0I4ZTg0eUhJTFRUenh2endxcndYYVppaEZvUjZpaTZFNGhxOVBLYw?oc=5"
+      },
+      {
+       "outlet": "PIX11",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXZycE5VeG1nREUtSDFKYWFzY1psQzBaU1M1UmstNnpNcGc0S0ZIMmxHUEo2TWxMeHY2OGxyOGVYaW91SnVtT19TWnRsNHJudXRDWFkxNlBaOTdtcmpzemVTNWVtUEFSOXNrdnplV0RGaVJQc0tOcXJUdDhkSEYyb2JQX0FOeVXSAYwBQVVfeXFMTjZVS242TmxKTl9uaEJKMkpLQTN5djM4Rzh2R0lleVJLcEZfb3RWbWpMNkc3UFZkYkZZaEN0eW9nT1B4NGNlZGE5TjF0TVhudE1VbjVIMmEzMHlodjRqRFlSdXAtNC1VdDJjUTBoa2xHQm1yQ1o1VGhmSDBvUzdtSERHdDU5OUNPcUNtbWM?oc=5"
       },
       {
        "outlet": "TAPinto",
@@ -137,21 +141,6 @@
    "title": "Apprenticeships & job training",
    "items": [
     {
-     "id": "09a09e99eb2f",
-     "title": "Sherrill creates workforce development council, seeks closer alignment with employers",
-     "desc": "",
-     "time": "2026-12-16T20:52:47+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "New Jersey Globe",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1Z1Znh4cS1KbVZ6d1BkWE5NX0YwU05ZeHRlU2U1a3ZWcUFnQ1hUNV9EYnNUQUZFSnA3eGxSMGIyenpxSWEtbkpPb1Njb25MeE9HNUdPeE94UV9sZkpuU0JaOWh6TC00ZWpvV2h4bHdaM0U5X2hfNHVHdmRRMzkyTmlhamQ1dE9DeG5GcG94R1lUZFQ0LTFPbDBkUGRfN2J3R24yd0VfY0Vua1Zrb0RyWGg1bDR1c28wSE4ybS1B?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
      "id": "46e7a620b5d8",
      "title": "Sherrill Signs Workforce Development Executive Order",
      "desc": "",
@@ -175,23 +164,7 @@
   {
    "id": "classes",
    "title": "Free classes & workshops",
-   "items": [
-    {
-     "id": "691ca3329253",
-     "title": "Project Hope to Offer Free Firefighter Exam Preparation to 75 Paterson Residents",
-     "desc": "",
-     "time": "2026-11-30T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0FrZGxqOFd3UzF5QUhPbzFwOHdiMVZJMV96Tk9fejdkWkJMZ1JPT01aTDV5VlNuOUUxWG4xaHg2c3FLc3Z4SzM2S0ZMa3hiZHpTMnIzMmVoNVNCQmZxR0szQmxIWGNLS1QxbUpEVnp3SXZuNkZldVNHNFNPbUQ2eDc2aFR1LU8yWXFUNVhWV29icEU3bFhXY2JrakwtVnBPYU91dWllM2p0U0diQ2hneUtzQ2VWVnBPMkxQUWhKdlI2bWVITzJnQXRrQ2xUZkg0X2dKR1FjWk91SnZmSGprOWc1eVZXQlNj?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    }
-   ]
+   "items": []
   },
   {
    "id": "jobs",
@@ -202,6 +175,21 @@
    "id": "events",
    "title": "Local events & networking",
    "items": [
+    {
+     "id": "c2d4baf9ee8f",
+     "title": "Stuck elevator at Fair Street building, Paterson NJ",
+     "desc": "",
+     "time": "2026-12-20T21:20:05+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkFKSGxveG1FYU9XMzMxNVVzaFR5R2dLa2sxY0J3SU5jdnZTZ2ZPMDRjQ2ZWaFdBQks1QkRKQzM3Qzg0d3FQUUxGRk9IN0pDa3dCU0tSZEVJaFpCRE96NXVkbngwZGVIQzh6TGpNRzdNMTBFTWhOaDliS0QyRFRvZWpOcHRObHB0TVE2OWo0bUNqazF6YWt6UHQ4d2lnQm9DMkVoV0cyMHhlNVA0?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "600a964542f2",
      "title": "Paterson Marks Bangladesh Victory Day With Flag Raising, Celebrates Heritage Across Generations",
@@ -257,21 +245,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeWZ3cXRocTFYUW10dExkQ1pKV0FzdGY0YUttMEM5SWdudW5YYTZ2bFVMMGxCWmJpOEo4T1B2UHpaRUlxMERLcGFOZjdTeEFmaHVWSXcwTFpJNFpGNU55UFhlRDBEalBTRU42WGp2eWMwWWhkejRabzE3bi1JVVdwTFlTNEQyTHZXc0J2U01WdFJYSEFEWEhXRmoyaUVuN1VQcDRNcjlTam9OUV84TXROTGdkWHRMOGhaYnNEd3c0MmdVOUhsMXZwN1owcGJGMnpQQlRv?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "488417441f9d",
-     "title": "Annual Breakfast with Santa Event Held at Passaic Valley High School by PBA",
-     "desc": "",
-     "time": "2026-12-15T04:42:58+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXhQU2dlc2hFWjNGbU5FUjdPX2tfZXByeFFNczFkbTgycm4tTkJDb2ZaeXJQLVBmSDhmeFFiTkl4WmN2RDNPS3puV3p1eWRKNjEzQi04bWQxSVM4UVF2eTQ4eVFXaDUyRTB4elJIc19HSUJmcFV1TjNmbF92ZnhDakdaMHh6YU1QRXg4cHNyYU0yWmNEUUN3N1h0UVd1dWo2V2daYnVuOHlBbWIwanlscklwdXlITEswV25kTmlNUl9iZTk3YUtnRnpJYU9odDJ2ck12TWVOMFRrQQ?oc=5"
       }
      ],
      "deadline": null,
