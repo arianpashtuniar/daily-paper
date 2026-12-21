@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-21",
  "generated": "2026-12-21T06:38-05:00",
- "updated": "2026-12-21T06:38-05:00",
+ "updated": "2026-12-21T10:52-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "2a80f75daa3a",
+     "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+     "desc": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+     "time": "2026-12-21T15:38:54+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV09MTUpsalZSR1lPeWlqcE5laVdDdHppZHBxTGM2cmlqNllPSEJpWUtzTkEzSjlLbzZ0MmNVRi12eEJMR0dzQ18zdmNlcEJXTHA3amlqcVN2WEhNWEJOd0x3dldSOHJMOEdjSTVwOV9ZMVRvMERXajlEZlRTVm9iTURTZ0VFRjZmUkRvTDVlZUtfQmFrb2tLT3F6R3pldjJZNXc?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-21T10:52-05:00"
+    },
     {
      "id": "a0ed52f5bb79",
      "title": "Ukraine regains another 100 sq km on east front, senior commander says",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "ccecd2514f05",
+     "title": "Minnesota Gov. Amy Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in the Senate",
+     "desc": "The Minnesota senator, who will become governor of the state in January, made announcement on social media Amy Klobuchar on Monday appointed Kelly Morrison, a Democratic US representative, to replace her in Senate.",
+     "time": "2026-12-21T14:54:25+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTUlYRDlkYVEtRFJ1Szl6QWFfd2h0WmZHMFBOUl9kRWlwT2lpNmtlMFNrMjl4cUt6OGh6dHVVQzRka1NYX0V3Ulplc3E3b2c4TV9rVjdaRkkxT0dNbWZEdDd5S2pQTTB4QlRTSlE5SjkzYW50Sk1jb1hDbnVRS0lCTHN3WjhCaGthM0JsVHdHZUJycUhkMG9VcEZUSDhBelBOcUpLajVPcw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-21T10:52-05:00"
+    },
     {
      "id": "5d820949e6d6",
      "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
