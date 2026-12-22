@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-22",
  "generated": "2026-12-22T06:31-05:00",
- "updated": "2026-12-22T12:46-05:00",
+ "updated": "2026-12-22T14:52-05:00",
  "sections": [
   {
    "id": "world",
@@ -250,6 +250,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "40770243b883",
+     "title": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war",
+     "desc": "Thousands have been killed since Trump administration and Israel launched war on Iran in February US politics live – latest updates Pete Hegseth, the US defense secretary, is on a collision course with the forthcoming…",
+     "time": "2026-12-22T19:23:38+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFZUeFBsQ2gzX091eTB0MEFtLUpJVFBqRF9IMDVDWlB6Vm5fRUNYVGpWZlI2RlVXcFdFYWhnTVhFTHhWVjhuRG52ZGF5M1J1RE9fSFc3alBsN0ZHaGpGTnhPbUJNeFNGbkMwZG9CekF3UENpckd6Mm1TQXN0ODIwOExfb2dzSGJvYTFKN1NRcnlaSE9VRjNNRWpZSzE5TndxZmVZU0I0bw?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnhuWTBsdWNIZDc3OGIyaHNLVDZpcjZzSkx2aEdfbGRSS19ibjYwMGNLYlRSNmxsUUUwMnAzR0hCQlh4T1k2NjJWNHdxVFlCNXNuWmpEOEx1VnlSRGlmanpRdThlZjBTS3hnbUo3clJDbmw1ZUNJR19qaHNvZWlWZA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T14:52-05:00"
+    },
+    {
+     "id": "117dea105327",
+     "title": "DTE places 800 lineworkers on standby for potential power line repairs",
+     "desc": "",
+     "time": "2026-12-22T12:15:17+00:00",
+     "outlets": 10,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXhJVTVmNC1ZeWhPbGtmcE9pU2JTSDIwczl2MlJtNF9aVVhCcHdSNUozWndtcUdOS1NrVlJBbGdQWmxDZ1M1MHdwSEVqM0tlZGtWRjI0TF9HWDlCUUoydmo1cVpVU0ZoODNoS1Y5R3pXYWZndk52NVNieFNOcW5SNnVIQUFMY1BBMGoyTVQwSDZaZ3gxY2hfVE1fNHpVZU9ZVG5PUGlSeVFTRGs1?oc=5"
+      },
+      {
+       "outlet": "KXAN Austin",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1FyQzVqb0R1T2o0TUJwYlhkaGZCNGRSNE43Z2VtX1RWSTZkVXZ1N19HOEg2UVNSWXJWT3Zyd2NQQzRDS001SU9GRkxfb0YwYU51TS1xckMyeVVtRTlHTE1jd0NraVBqaGNZOEpTamNNMTdPTTNYcDU4c1dlYUlGM25oT1pVRWwyMkxId2lGZVl1SGc?oc=5"
+      },
+      {
+       "outlet": "KHOU",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3diNFNjeDhHMmFWc2tPUmZadWJGQm54aG5qQ0wwSF9yQjF2WlM2S0QyOWxFbEx4R0FSMEwwUXpMZVBHcG4yYVFMQVNUaDZQa1c0OTZlWTY3QXRPY0lOVk9HRkxqUENxR2VPZ0pJN3VNdHNjcEhOcUVsQ0wtLTdZcmxrRm10c2oxMkRVWXZaQjVNMnUzN3MtWWdwd1lLTVJmWGk4TzZZX0pVeGkyOEE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T14:52-05:00"
+    },
     {
      "id": "75de9bcecaa0",
      "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole",
