@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-22",
  "generated": "2026-12-22T06:31-05:00",
- "updated": "2026-12-22T14:52-05:00",
+ "updated": "2026-12-22T16:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "4f348c31e751",
+     "title": "Alexander the Great's ancient 'paradise garden' mosaic is unearthed",
+     "desc": "Archaeologists in northern Greece have uncovered a stunning mid-fourth-century B.C. mosaic at the site where Aristotle is believed to have taught Alexander the Great.",
+     "time": "2026-12-22T19:49:43+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3BQeTdVQl8yd0Q2WlM4YUdScGJ4UEVuM2Jrd1hJb3dCMVJWWnlIcjFfVURSRXBMVWV6TUctaXdwNTBwdldIUFYxakFjb0plcnlqTHQxQ2FTSndwdHFFMUw2U1ZaeUYzazJudmNRNmh2YmEzMTg2OE5PVlpsVnJsZml5UllBakNxUmVQRTVWUVM5aEpBdUdQQ1JiS3VUMW9CY2Z4M0w0WQ?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeG9ZdkJqdWlKWHMtNUozNkpocV9zQWRiZFBWVElDRkFwbDNaQmlmVFBseVJVRzVXeFdGelZvM0piVkZMQldkOGFWLVRGRlZwOWpIYm10ZXUwUUxERDlXazMwN2xDMEhTdzZ4UjZ1ek5wSXkzYjhBMlNZNXNxaW4ydHExZDc2Z1dHYm1nXzhDRElrSDRWbTBLYXVyQWk5eFBr?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFBSOTdfUHRuZnVpamtLaXlaTFNEQXFBa3B3LXEzcXgwSi1ENFJtMnowUUljUHpIRTRpUDk0aXl0QnB1d0ZWeGlfdldvNG9qZWNZYXRuTnF2dEVrcXk0WDVqS19KRkVlZVZHUTRzR3pGS0VEa0dIUVlaZ3Z6NElqV0FBUHAyR0xYVEY0SktBSXFKOFE2ZHhDdmo5WnlGQTlGUjJKLTJOWWx1UWlrVU54d2FER2NQY3Mxd0hzY3BwZnhyUQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T16:39-05:00"
+    },
     {
      "id": "0d1d50d3f9c0",
      "title": "Ukraine claims first successful FP-7 ballistic missile strike",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "2109bfd165d1",
+     "title": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
+     "desc": "",
+     "time": "2026-12-22T18:54:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2R4NG5CeVRoOXBxZTNFd0NPNDRfYUZxTDBnMENPTXZ5S0ZLNnpydlFTZWZOQ1J6NTZlUkdtZEZENFpnNkZKODYwazRMNm1heVdpUHo0ZU1ublJjYXVzTFFTTVdYUXlBbUNTOGRtU3M1MmJwQl9RQjlzUjE2RjVOS1hoek1QV3dnT19RMGdtQzRmaDJmcVdkdG9pcE94S2dDQnp6WTNfanc3WVJWd0pCZEVYNkxBUHRnZHplM3B6U1NKaVJndlE?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGhzQXV1WGFxTndwMVhPeXJneGxOVm4zdGxlblhLc1Z1ajI5bjZuV2ZtcGFmd1AyZ2RWRDBmVFVjb0haaTU1cTc1Q1N3cnMweHRoZXYyLXN1WmZyVi0wREhfcGxjTVV1U2VQcmIxMnctanZGQV9DMzMzbUFuYXh5X0wtUTAzTkVJeWZ5cDMzUjBxZUd1V2xqMVNPUkxMU0F3dHhxVmVoLVpWYTAtS1pHa3Y3dEViOGlobnMtZEh5RmJUNFl1bmZaZDFEbmljblpWWVQ3R29Ybw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T16:39-05:00"
+    },
     {
      "id": "40770243b883",
      "title": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war",
