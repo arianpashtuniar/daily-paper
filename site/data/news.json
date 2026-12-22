@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-22",
  "generated": "2026-12-22T06:31-05:00",
- "updated": "2026-12-22T16:39-05:00",
+ "updated": "2026-12-22T18:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "dbc7af0899fe",
+     "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+     "desc": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+     "time": "2026-12-22T22:45:46+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZElVVEtVdk9GRUZMRDZDbEt3RWhabmRsV0lvTEhoclFEb0djQXRieDFETmFfWjhmazE4SDk4cmR4c2FoRkRVbjRIcXE2LTRMWHBCTWpCVmpTX3hZNV95WXVTZnR6ZHZTVDFvQVdRWXZ5Z1gtSGxkYlRxRlFKY3BsUVBuczdaTWJ2MnprSHlIdjYxbUpjUlptaGpaMVdzQWZQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0V1bktUa21sZGRmbzNwZ29kaHo2VnBYS1Jfb0xvOXZ5aVlJUUZLSGdGb3JycGdqeEg4TWtsYUItV1otNnVBbFZyNGUyeW1IX3NKTFFjQ1ZHMHFqdkxkZC0xZTg1YWxJdkdhaEVJeFJoU1lHSmt4UHdQMjhqRHhYNzAwUlJudEZhQlJhQmJEb1JiY19CbHVVVDN5dGd5YVBOZE5SN0xFWEtsZ0RFVHg4MkIxU3JGSTd4ejF2VjJpZ3Rib3NBVVU3N3ln?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2M4S0tCNmZDZW1LdE0ybU8ybU9yekt5T2V1OUlNRUtjY1ItY2pOS0NPekhCUGk4bnNzZGZ5djB1Q2JELVZwdVNZZ3VXY1l0RVMzR2RzaWpTbWVGRG1XSWVkUjN1QUlrXy1EVHZnbjJJN2t4dU1SQnp6TjJPY3dTaHlEZ3BSTnJYQjA4TXZPeFB4SThnZGpXOElLVnRqckV6VHZjSll5SXFNbUdlRUxCbDhnS1RFTWlSdDZWYzd3?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T18:39-05:00"
+    },
     {
      "id": "4f348c31e751",
      "title": "Alexander the Great's ancient 'paradise garden' mosaic is unearthed",
@@ -273,6 +296,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "04bdf06a9a29",
+     "title": "Trump appoints Jarrod Agen as White House communications director",
+     "desc": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
+     "time": "2026-12-22T20:57:10+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWVd4ajlDTFBzbkdpbG4zMlUxSDFfckN3TTdZY0xxNU8tUHh0Zm82UmJQelpNTzRkaVREMVhfZlR3MDBCU0VMS1lvbVgzMTNmazBzaGVJbWVaRDJiRG1aeGlETEpUeDMzOWxkTGFfd3p1VEM3LVpqQWwyR0NOWENaSERNRUZMWjhEelR0dkVXWEZ5dmRwWUE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T18:39-05:00"
+    },
     {
      "id": "2109bfd165d1",
      "title": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
