@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-22",
  "generated": "2026-12-22T06:31-05:00",
- "updated": "2026-12-22T06:31-05:00",
+ "updated": "2026-12-22T10:51-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "4da63800088d",
+     "title": "Italy's opposition agrees common platform to challenge Meloni in 2027 election",
+     "desc": "",
+     "time": "2026-12-22T10:21:27+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeTNzVFZ4YlpNQ1JIVWVDRTNCajltZ1hhbHV6WTRiUTVIdzF1eUdyaWdST3dzOF9IZW16clZ0QllyY1hXYjBFLTBWV0JLSkYtbXFXRUlVeWhsTmxtS0RPVFFCcGVHVjA2enlvMTkxWXljdGlIZ1BUMmFxWnNmMXpHdkJtX0FiUEx2dV95OXpvUDVZZndBMlU1WDAzUFZxT3RNaG91SEJURDE3dXRGdkRvWE5uMnVvcGdBbDhPVg?oc=5"
+      },
+      {
+       "outlet": "la Repubblica",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNDBsNGVxRktEa1R3MTdwNEprRVpCbEVrQzhGV2dNMTAxc3l5ZEE5YXRlOXZhM292ZTNDSmNzaklORmZUc3lDb01ickZ3a2FCQmotckRYTEF3ZVBvNUN6X2VOZmNvejhmWm54SlFPbDFUZVBDLTg2dXFxcUJQcE93VWFKcHdMZ0JKTkduZXpLRVBqd09rTFlhQVpjR1lhRUM1ZGRDc0dQeG5uaU9sdjZZM3hlcC1KUk9sTVJCb2xRY3kwNHVjWVE5WkVzT1NyZWVMR1VNNHF3SGJaM3JtTXJtaHYtQVJaUVRwUHc?oc=5"
+      },
+      {
+       "outlet": "jiji press",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd2RLN0VwRTlZRGxHLS1MdU1YaVptYkdPWHk3Rzk3TWh3dVRoVnZia09nc2hnVE44UHNGOWE5MjdobXpzWXZxbE1fQVNlQ1JVUGlvNGpvalhNbVlVVWQ5REtXQzAyc0JyTk1uTTBSZGU0MmNzQ05mQlRKTVNZZzU0WktCLXY?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T10:51-05:00"
+    },
     {
      "id": "f362582dbf50",
      "title": "Nigeria shuts some Niger border crossings over refugee influx",
@@ -355,6 +378,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "a5ba65f29672",
+     "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+     "desc": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced.",
+     "time": "2026-12-22T13:25:56+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T10:51-05:00"
+    },
     {
      "id": "c1a5a0737617",
      "title": "Remembering Frankie Valli's life and iconic musical career",
