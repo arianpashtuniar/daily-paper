@@ -1,11 +1,64 @@
 {
- "edition": "2026-12-21",
- "generated": "2026-12-21T06:39-05:00",
+ "edition": "2026-12-22",
+ "generated": "2026-12-22T06:33-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
+    {
+     "id": "0059cd76ebd7",
+     "title": "Governor Sherrill Announces New Jersey to Participate in Federal Scholarship Tax Credit Program for 2027",
+     "desc": "",
+     "time": "2026-12-21T22:20:04+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "NJ.gov",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MZnpyUnZKdWsxTzRxckxxMkdUOE5WYXBic24zMk00V2RNc0pOdUFqd0lreGJUTnlMNHZ2T3YwSzF0d0JIRllianYwZTN1cTJIOU56cHYwV1Mtd1lwY0tzVng2cw?oc=5"
+      },
+      {
+       "outlet": "The Jewish Federations of North America",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGtnMWlwT2o0NHdKY1RHU2xISlpRYVVWZU0xWjBVcVpxNUFMZUFVSWhPdkl6RWxKZEh3VGRldWU3bjhOYTB2c3JIUHN5UGV3TjRsWlhvWEpMVmdCZmZQQWwwNzdYbDFYeW5nRjE2TkFqT2JfNmZmaEFSMVExRXo1MlplYkJVMFp6ZTcwcFRxenBxTmNJRzlDS3hhaFo0cHpJQm9sZnJCZHVDVWY2ZkZIV29BMXBKdnFTS3BV?oc=5"
+      },
+      {
+       "outlet": "Chalkbeat",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTFUeDNjdTdmTG50d0pVZFdZRlV3Q003OTA2S2NESm5KRjBxeTV3SGUtNUlDT29KR1JyUXVCTkdueUNQX0xxUjA4by03bHpQWk4zdzZ3OWF5dlJWS0NFUVozS0N0Y2lXOUZNVnNjcmtUWUtXYXFvS2ZsMTRYTnFwNTduMHNYRXJoUDMwVjlmLVNGeU1EUGcybzM0VWNDRzJ0MC1xS1JyMm82Rjh4WEFWWUdHdGJXS0xEb2c?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "101850370abc",
+     "title": "'Keep more of our tax dollars here at home': N.J. opts into federal school scholarship tax credit",
+     "desc": "",
+     "time": "2026-12-21T19:40:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "Tioga Publishing",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcDdaSlBHUnJ0QXpZbllEckU4VnBGODBkcTUyNTdOV1E4Qk9zNmljZXNNa3pwa2U0N3RwcHhVdjlBUWxYREVQVTlwSnk5aThPNXpIN1pnTS05S2U0MF9rZGoybzdSay1EQ1dEMk91SGJ2SDZYeUFKeXZOR2RSekNaVl9BSGNZMzJXaGxMN0x3c3phVHgtRVhvMnBBTzBrUkgzU1JjU1p3blFZOHVDNTZQZ2V3b0FOWF9RS2x2YUIyZ2o3Y2w3ZXJxNDZuR011cmpvMTVTVnpQVkJoTzQ0WVYwZDFaNTBzdkh5bVF3dkZkZTdSSVAxNnc?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "b646dad7fabe",
+     "title": "Pharmaceutical Manufacturer to Bring Operations to South Jersey with Support from NJEDA Next New Jersey Manufacturing Program",
+     "desc": "TRENTON, N.J. (December 21, 2026) – The New Jersey Economic Development Authority (NJEDA) Board recently approved a Next New Jersey Manufacturing Program award for Leiters Health, a pharmaceutical company based in…",
+     "time": "2026-12-21T15:10:27+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NJEDA",
+       "url": "https://www.njeda.gov/pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program/?utm_source=rss&utm_medium=rss&utm_campaign=pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "0aaf6857da4a",
      "title": "New program will combine solar energy with farmland in N.J.",
@@ -76,59 +129,6 @@
       {
        "outlet": "Courier-Post",
        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUp5T3NKN1FwcERfdVFYWUw3ZXYtb09JSzJvNEtaMFVORjN3LW9sODBFU0lkQmZHb2R4OGFOM29mbFltRHNjcGExWXFrN3ZjbHVrWnZXTWpaaUZyX0NienNId0NhemhUTWlWdFpFaEsydzUwZEJ1ak5mT2I4U2o3emdHSkY3RWNoX3BHWWNKRDBKbUV1V0Q0dW9vYmtQWDNMQm9UcWRVZE5hOWJDN19PUGp2LW5WbXBtX1lvcjA4eEI4Mzh4a1pIYTViZmVZaHhnaUVCTlJKckpwMDRkRzh5T2ZKNmNRVUIyMTNZ?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    },
-    {
-     "id": "df30d2a7b4d2",
-     "title": "ICYMI: New Jersey Department of Veterans Affairs Launches First State-Level Veterans Experience Office in the United States",
-     "desc": "",
-     "time": "2026-12-11T08:00:00+00:00",
-     "outlets": 3,
-     "links": [
-      {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wN0tjdmVUam1EaERsVDhCb2ViVXl4REdMaElqTzBMR09kUC1IMGdRWU4zQTkxa3dkVUdIR0I4ZTg0eUhJTFRUenh2endxcndYYVppaEZvUjZpaTZFNGhxOVBLYw?oc=5"
-      },
-      {
-       "outlet": "PIX11",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXZycE5VeG1nREUtSDFKYWFzY1psQzBaU1M1UmstNnpNcGc0S0ZIMmxHUEo2TWxMeHY2OGxyOGVYaW91SnVtT19TWnRsNHJudXRDWFkxNlBaOTdtcmpzemVTNWVtUEFSOXNrdnplV0RGaVJQc0tOcXJUdDhkSEYyb2JQX0FOeVXSAYwBQVVfeXFMTjZVS242TmxKTl9uaEJKMkpLQTN5djM4Rzh2R0lleVJLcEZfb3RWbWpMNkc3UFZkYkZZaEN0eW9nT1B4NGNlZGE5TjF0TVhudE1VbjVIMmEzMHlodjRqRFlSdXAtNC1VdDJjUTBoa2xHQm1yQ1o1VGhmSDBvUzdtSERHdDU5OUNPcUNtbWM?oc=5"
-      },
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVZ6T2kxVjZHQUpHMlFBWkZzRWVCM3FMc1pPVjN2SjhDRTd5WUlrNnNlRFpZWmEtaTNXeHJwNl8xVDhiM2N5WEFnLXRXQ2FVelRIMGlVeDhqTTdiVzkxZ24yZmFOOElVem5Zd1lUWHg4ZFJGUVlMRUE1WjFRWUFxYmoyZ2NPU0Y4ZHZEU0VHbUZ4eVVfNFBvanBWRjlKZFY1Y1Q5WFFuLUNNbXRWbFZFY2xmSVBvUFplZ3FPRjNaMk5CRmtPdURZeEZlVUYtS0tFdWFjX1lYMVhhZW9vUGY1aW13NGY4SWVyVzJoQ3czb2hKaFdZN0RKQVJodE10Mng0UmkwQm8xT1RMU05keTRVVEJXVjBfQXZKU0VfU01LeGE?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    },
-    {
-     "id": "2a1a82b14047",
-     "title": "Little Falls Home Energy Assistance",
-     "desc": "",
-     "time": "2026-12-10T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Passaic County, NJ",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1ZtMnlhaXhoSnBKVFpmRno1dDd4aUt6NnVEX1BFcHVFWmdMQmNINkp2T3JDY3hmNlE1M3BmM3hObjE0M1VLZDJjREd0bWVXQWh2bXRqRUZPWWFTRFdjMHpKaHFicEk2d3V5SC1BLXlfWC1lUmtLc19pUEpzdUpTcS1tOFhpYWgxMU9iOWg2cG9ybW1sMkJGSF9xcWRMZUxTRm5YYXFVcDRXUFBR?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    },
-    {
-     "id": "920d1d886213",
-     "title": "ICYMI: Governor Sherrill Joins Department of Banking and Insurance to Highlight Get Covered New Jersey Open Enrollment During Roundtable Discussion at Visiting Nurse Association of Central Jersey Community Health Center",
-     "desc": "",
-     "time": "2026-12-09T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81M3VmQVZ0T05MbkhLb01PalllTHA0U2ZZbmZSeTFKdE1rZ0E2OFNxNHF1R25IWm90c2hwbnpzZVRNQ2o0eTllNTlLM3Z6UU5UWnc5R2N6dGtkcjZEU3BMLVNjYw?oc=5"
       }
      ],
      "deadline": null,
