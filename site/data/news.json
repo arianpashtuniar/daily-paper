@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-23",
  "generated": "2026-12-23T06:32-05:00",
- "updated": "2026-12-23T12:47-05:00",
+ "updated": "2026-12-23T14:49-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "4c89f17524b3",
+     "title": "French government moves presidential election up 1 week after candidates complain",
+     "desc": "",
+     "time": "2026-12-23T15:13:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTzlOcGc2bDRlMVdjdlV0Ujk2dXRyd1poMENEWldLUlBnbFZZX2RjclZrdU50S3Y1ZS1lTUR6OExVYm5lQUxmeFFuLTBoVjJTWEZlcU93QkFKN2xmSm04RU5jUmxNZ1NJVkNaclVRMjh4bTdESnY0Z2hYdThXZnhKMXZtTlIyX3FjZ1A5SVB6ZVlyQUtaSFNzblVIRjlrVFJYQldj?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5"
+      },
+      {
+       "outlet": "POLITICO.eu",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1M1N1hZeW1rZkxpTnJ6STRyUlhwSnhGWlVrbk1NdUhrclJ0VXN6czB3WFNwUFF1eTNKR0RRUklTUXRxdjlheklxdWY1bUt3aURtRUxkcFNXd1dqZHRIT2lVZk1QZzB1cTAyZm9sRTk4WE4yREx1VjdicE9xVGlaOGtLN21Ldw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T14:49-05:00"
+    },
     {
      "id": "64a6aa1484a1",
      "title": "Hezbollah steps up anti-government protests in Lebanon",
@@ -223,6 +246,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "58e170803fec",
+     "title": "John McEntee used to carry Trump's bags. Can he ride a social media wave into a campaign of his own?",
+     "desc": "",
+     "time": "2026-12-23T18:08:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2p5ZkV4YlMyblpFLWFwTk55dkRUS1BjdGQ2alpUYmM0OWQxMmktZFN6Q0hwQzVVRnVYd0FnZ1BZVlNabktCTkppNVlkMnpxMGRjaTd5MTJYYm9iam5nVjlDLXJVVVZjUGpsdTlleTJWQ0JibUxnWUVjNkZyU0R1TFB1X2cwVUxkNjJoamVadGdXZ1E3cFdZSDVTWG03OF9QRllJQXhHVmVfWVE?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2Y5OFVyZmJMbXRvYXZRQmVsUXpwc2paazRfSmkwWkpwRGtJOEt3OGlrMTdmd21JQmpPc2xkVW45SzQ0VzJWTjZoV2Nvd1ZGVGFNdV9WNzZ6dllMMkFkbnNfd0NkdmF6eUUyTkw2QjlnYm1qanY0WUd1OUcxVG9INW5pdUI?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkZ1bVFnWEk3NWdPVTYtV09FTUFoUVp3aVFsM0w5Z1VGR3Q3cm1YeFI4eEl2ang0UE9aaDFtbkphTTNxTFhpQUk3dnI3eEtoQ044R29ObXplNmJCZFo0TVRTdTRHS2RhaUw3dmsxWWdwbTNpYmNOOGNNa0lweUs5VGE1VVFMQW9YVW1F?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T14:49-05:00"
+    },
     {
      "id": "040888041b16",
      "title": "ICE fires agent who fatally shot motorist in Maine traffic stop",
