@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-23",
  "generated": "2026-12-23T06:32-05:00",
- "updated": "2026-12-23T10:51-05:00",
+ "updated": "2026-12-23T12:47-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "64a6aa1484a1",
+     "title": "Hezbollah steps up anti-government protests in Lebanon",
+     "desc": "",
+     "time": "2026-12-23T14:46:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50NEd4RlFZODNpdTZocTE0c3lkTGtDNU1LaThNN3BwYUFubnJQaS10c19qRkJEWjRuOVlCdktKbV84WXYxRVVMdmdIbnRNTUltbzFZVmZnOUF1S1k?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T12:47-05:00"
+    },
     {
      "id": "70091a94ecf2",
      "title": "Finland fighter jet shoots down drone in latest security scare",
@@ -443,6 +466,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "89b53f6e1402",
+     "title": "Gov. Mikie Sherrill declares a state of emergency for New Jersey",
+     "desc": "",
+     "time": "2026-12-23T17:18:26+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "PIX11",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMGFFRGFDWXVxdGxVMjJULWdlZ2pjeE12Z2JWUDJwbEVERmw1OUdkQ1V1M1BrQ2lTdUplRUwyemd6dkxwbWpWVUxWbnpRMW85cDF0bGpScjBNRlFaQ3NrWUY1bF9qRjNmTWIyR1RrSmtSV3RoVlRsYWNTUjdrVkJsbG93ZWN2SnJySG9kMHhiRHJZeTZZS2QwN01qRktoUQ?oc=5"
+      },
+      {
+       "outlet": "FOX 5 New York",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80czRVUFBuMVVrZEhkNmdtR21VRV9IWXQ3SjRDVlptNEtnZzc3NWdWWEJSblpKQjJkSUVDcC1OUEVYV0RuMzVMek9NUkJZZ2VSdHh4Si02R0R6ZTNVYUHSAWNBVV95cUxNV0NHVVNJZEppTW1tNWVOYV81RXhsRmFiVmdYR0tkZWVMMllYVUJfTmtic21xZ2RvbURXX0U1MUgwT1lGdVY2QS1PT3J6dFBfc1ltdExrYWUyQ1RnalUwRTlLSjQ?oc=5"
+      },
+      {
+       "outlet": "The Local Girl",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ2QtLTRaRmhtUmgzZE1NUnhfUFRoeHo4VmEtZTI0QnVaLUE2eDZudmZBeElzN3pzOGhubzU0Yi1vbTVPd0k3QklOMi1FRUVhbmNJSzY3cGFOeXE0bXhlckNpaUh2eUluTmN1eF9tTzhNNUkyWWl0VFUtMzdUcG1KRnlpQWpEZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T12:47-05:00"
+    },
     {
      "id": "bdc083cee9c7",
      "title": "NYC and NJ travelers brace for another holiday of heavy rain and heavy traffic",
