@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-23",
  "generated": "2026-12-23T06:32-05:00",
- "updated": "2026-12-23T06:32-05:00",
+ "updated": "2026-12-23T09:01-05:00",
  "sections": [
   {
    "id": "world",
@@ -177,6 +177,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "7bbf7a4aef18",
+     "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
+     "desc": "",
+     "time": "2026-12-23T11:35:07+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3ZXU3pyZWxldlAyMHVJQ1F5Z0tGSW1Kby1jZFROeUJFRHZlSTlnWE1lS3VyMDJfeV9oY29jR1lodFl0U1R1cklDUjkzZHFDUGlpSW5waXF5R3FOS2lmbU1HenBfTEhfRTA3SS1yZkVDbjNnNjRfN0dQZXg5S1lZdDdsM3VnVWN3S3Q5RnliYjRheDZXS05CUEVKbFNqajhQblRGampocTVfNkd4dlVDUlhnZXU?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGxMZ1N1TDlVU0RMOWpXNUdIY3dWT3JfWVJpVGllXzI1VklLeU9hZGx6MENnU3JXck5oVEo4SDhfMWJaRkRFNHdyc2FXTmVHblQ3SHBkc25Tai1oMHhCZVY1eTJ1dzdsQ2NWSXRScFFYY2p3UnhoUkpkN2pRLUJ6Y2c2dXFQaVFicHR4ZGVqRld4ckVpMjFV0gGcAUFVX3lxTE4ycURMTl9LNjdTN1RlNXdPVjE0dFk4Tlcya3NORXV1S2NLOFFNY3gtWVBkUTh4SFkyNFV3cmY0bXhvWHV4LWx0T0pWSmtKSnV0R3hLWTNPQ0xhVTdFX0R1dE5ZMjFxNDNSaHFhNGt1UXRlMEo4bG1DVU9ZblZQcFVjSWI1S09RbnJ1WGxORU1pNmdzX2pfeUM1WWx4dA?oc=5"
+      },
+      {
+       "outlet": "The Weather Channel",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFFmOWxnRHRGSkN3RzJuckRpWk92V19pOGZlZGdja09hcy10S0c2VEx3dWltUGtoSWpYNUVxUzFVLUpKckZDamMtbm1xeURLendWMnJ1ZjktMklVQUxBZjN1elh4c3V5cDdqTUdCTGhqZEpONDE4WVN4aFJVRTgycEtONlJ4bVFjOHc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T09:01-05:00"
+    },
+    {
+     "id": "02a121bc8dd6",
+     "title": "Blizzard conditions snarl Midwest holiday travel while a Texas tornado leaves 1 person dead",
+     "desc": "",
+     "time": "2026-12-23T09:02:07+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDNURWdDWmJaaThuWlotZ3E3ZjBXMUdXeFFUOFU1X3lyZGpZZ1VlNWFqYWxaSHFFRUJxVWZJZ0J6ZkRZVXBTRUQ1eWFNYWZ4N2t1NUh6aE5VYjd3cWYxMktTWVkzUHkwNWRnRjlZZVdxUnFuXzdleGJXMC1UNUJmUmxEdmhGTHFvbFE?oc=5"
+      },
+      {
+       "outlet": "FOX Weather",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa3M4aVdtV1hJVnFrbTVYVE9TaXhKRzBia2FxMldrU0swMVlzTjZJeEowY1dzS0NPeXBpQjFLS1o3clpFN0pRU2YxaF9LX1pULVA2bFVhN094QWVlY3FSUjJCWGh4Y01IQ2VRWGZrZXRkVkdXdWlFcm1xLVhiSGs3TElnODBQMUFjdG1uOTlENzZKaWlwWE8yb0UxUjNzandFcDNDUkNvOEdtX3VFTUIxekxIbEdvNjdPZ1RrcFln0gHDAUFVX3lxTE9OaWVld1FzalNlOThraS0yaWFOUXhUalBDVjVXcWYzNUJ5UFdfWFk1Y2tnTlZrRFNfNDNLbElSVExYbmxyRUNONC11T1JtV1RuemxMbzVYR0pDak5ZOTB6OVZwc1dadWJzS0VKNmlRV0hQNTROVUhzdkY4NmRra0hGRjlwcXRxdG5iU3VXMFBLQ2xSOHJyaWlIdi12bkIwa2M5Z2R2X3lGakdoOVJYWWh5OTd0aU9xcEtFNHpUeTlnQVRoQQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T09:01-05:00"
+    },
     {
      "id": "ac53f5f44a26",
      "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
