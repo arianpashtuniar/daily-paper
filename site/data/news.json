@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-22",
  "generated": "2026-12-22T06:31-05:00",
- "updated": "2026-12-22T20:02-05:00",
+ "updated": "2026-12-22T22:52-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "9a405b0abec6",
+     "title": "Russia-Ukraine | Breaking News & Live Updates",
+     "desc": "",
+     "time": "2026-12-22T16:14:28+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5"
+      },
+      {
+       "outlet": "Washington Times",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTHFmajVjcEl6Uk9GbmdGc1o1amNEckE1djBxQnBoM3dSZ0Z4MjEtbE5NOVpsOHp1Q3JCMVFJX1dKcm1uTjNxVlZaTTFwUmZYa2xheUgyQ3FGUnJuazIxeFUyVHJUakJPUGJZX3dFNUVPQlg1WG1EQWFHRWpUaHdWT21KR1RQM2xkOGc?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T22:52-05:00"
+    },
     {
      "id": "92dfda323eac",
      "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
@@ -319,6 +342,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "b8eaf6950c92",
+     "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+     "desc": "Eastwood was the rare artist to leave indelible legacies on both sides of the camera.",
+     "time": "2026-12-23T03:37:38+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/arts/clint-eastwood-dirty-harry-actor-and-oscar-winning-director-of-unforgiven-has-died-at-96"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-22T22:52-05:00"
+    },
     {
      "id": "ff92cc4cffa9",
      "title": "Ohio legislative seat flips to a Democrat after recounts of overlooked ballots",
