@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-23",
  "generated": "2026-12-23T06:32-05:00",
- "updated": "2026-12-23T14:49-05:00",
+ "updated": "2026-12-23T16:41-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "564c8dd8f289",
+     "title": "Commuter train derails during Tokyo’s morning rush hour, injuring at least 5 passengers",
+     "desc": "",
+     "time": "2026-12-23T14:48:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZvNnZqeDlkRENLX0RwM29FRTJvdEJEWFEzZTB6U18wcGdCMFNybi1LZWUzemNxZFZFTjI0ZWhyYnZxT3BjbFVhQ0YtaUtzUHY1dFNNeXNYLVpTV2VhcFBxemMxemU2SW9YUjUyQVdIMmJIbUZ4bmM2MXNDc2k3U01Mc2lMN1RIUEJBb3g1OXRvdzdMN3lGQUxEYWpwQmptOFA5VXFsR2g0akJxWXfSAbMBQVVfeXFMTmQ1UDZIR0h6VkoyNG9oODY3dkp1OHFmWDhVVkpzQWJJcnRwMnBCRk92U3FCTUYyRFZjaEVZOEFHX1BMME5fLUxzbE81WlpPcWgwaVBoU1UtdktVd00ya1lOWGpyV0VlNkU0V0xoYmY1X0owMm1TUEVVVjZvUlV3QVhhbTVqbGRyYUw3MDV3R3JnNTFJVFBTMnZuRkdFSGxmMThYQ0EwOHdwLW5rSXN4clBkenc?oc=5"
+      },
+      {
+       "outlet": "NHKニュース",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0aXVBMFMyNnpYSkRDZDJXUzhIUGozYUhESk45VlpWWEFnVXdXY3d2S3pvMFllZWlMOHVIM2dYYnNkVFFLYXpiNkpuX1AwX0duZUgzcFJpczBLckd3M2VkN2tMdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T16:41-05:00"
+    },
     {
      "id": "4c89f17524b3",
      "title": "French government moves presidential election up 1 week after candidates complain",
@@ -246,6 +269,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "885f26f43af3",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+     "desc": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over…",
+     "time": "2026-12-23T20:57:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+      },
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdm1oX0RfSUNYOHZFZGZvU0QzV1d6bmZfMS14MjV5WDh3RGNJbEhpcDlDRGU5SUpnamxCd0I4QkN4TnAwajFHQ0c1aVRzemYyWEMxUjRuWFdxSHNZQjF1bm4zdXJ3V2ttOEhnclJKMEkyODNuNVFWVWV1eUlCSWNQdS13?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T16:41-05:00"
+    },
     {
      "id": "58e170803fec",
      "title": "John McEntee used to carry Trump's bags. Can he ride a social media wave into a campaign of his own?",
