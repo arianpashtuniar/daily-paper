@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-23",
  "generated": "2026-12-23T06:32-05:00",
- "updated": "2026-12-23T09:01-05:00",
+ "updated": "2026-12-23T10:51-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "70091a94ecf2",
+     "title": "Finland fighter jet shoots down drone in latest security scare",
+     "desc": "",
+     "time": "2026-12-23T14:40:26+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5"
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWNuZm82WTZzM29kbGhvUEpvMVVoTnVVbllYcFFLQVVPajZEQ3h4dlFRdUFWaXJ3WGs0VWRoRkNubXJNTkVmZ01oV2trTUJaM3RXQWVBang5NE1FUGhTRk9McS1MSExEb1JucTZaUVB5dDI1MXRUWkx2aXFheVh0REtRa2pPZVVKaHdWOG44MlRCQjFaVWc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T10:51-05:00"
+    },
     {
      "id": "fb247f06f676",
      "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
@@ -177,6 +200,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "040888041b16",
+     "title": "ICE fires agent who fatally shot motorist in Maine traffic stop",
+     "desc": "",
+     "time": "2026-12-23T04:18:36+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjZydHJBYWVNOWxUeU9ncUkyWlllODBiYWVESVBELTc1WHNQbGhJaFItblN2b1JYdUNqYnhwN3NfV2V6RE8wS1RVeFRacVUzdzg0MHlFbW12LXJMbHhrcG03ZTFPLUZXc3hGRGJ4RW5obUVmZmpSVUVFQkJUM3JGQ3Nad3BQWTlWVFJ6b0ZkLTBXWGJ1eUhmT04yNENkcTlJMlFGbGxHRklnRVM2bGVJZkZwUQ?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fVnB0SzVrUEpSNWphdGZ3dW1famtLUFh6MXd1M3FmWFNJTTVIMDQ1blZwa1FyV052X1Z6X0pTQ2wtSE1CMzJIY2tBR0FtT3MxVDdVdmNyTHBvanNpb2Q0NVZXQ2xlVnl1V0V0SFhyNHQ3SkpULUNF?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGQzSWR1aXhidFlraUI1QXFBaXlEalh6QWtFVUY4YTlNYkZYVEc0QTV1ZngxcTMwam5VSVl5Nk9CSmdES0ZVbTdTVXZwZzRKWmUwZk9kWkN1bE9McWJ5Tk94d2hRLW9wSy1KXzkyQUwtaXdSZ0VDN1VJdkhBVWZHNWZGaGltWXFWSnBxUEQyWVpVUdIBlwFBVV95cUxPaUp0d1BFcDBCdUhCclJFaG5RaWd4dnl0VWtPNTBLcjRZU2RIcnY4NG1uZHJHS25SeV9zZkpKYS1JZGN3MVRUa3NPeFpzV1A1S1BqVXBtYUFkWkV6NVR5TFlSOHhfVHY4OWpWVm02V1Zfd1l3bHZlY3BlLVBkQkpIRWxEX0l1WWVZcWZRZWhtWjFya0xMUjZB?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T10:51-05:00"
+    },
     {
      "id": "7bbf7a4aef18",
      "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
