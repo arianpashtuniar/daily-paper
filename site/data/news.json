@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-23",
  "generated": "2026-12-23T06:32-05:00",
- "updated": "2026-12-23T16:41-05:00",
+ "updated": "2026-12-23T18:40-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "13317f70d319",
+     "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
+     "desc": "The outbreak has been concentrated in Congo, where more than 13,000 people have been infected since May and about half have died, according to Congolese government data.",
+     "time": "2026-12-23T18:34:59+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGQzckF4N1NyaDM3bmpXUlRNUWFEcTUtcHIzSmRxU011ZG9XeGhaZE16dWJsVjQ2Z3VveEthaTc0aUx3d194WDc0ZlZhVllTVHEwQkZWZnJycWhtbDAwNWE4bkJuenZycDdIdlhvSEl2U2lEd2ZzdHRjY2EtS1hCN1JKZTRKNzlnMk1CVg?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMU5TejNfcUdNS09ZcFdEa0tha2JSMlNpUlh3X3E3VW9sMndRZGlGNklicVdfR3pwdEtoWnpoVmlyQ1FVb0lHYjRSZlpPYmFjTWxtaUR6S3lNdVRBaWsxR0RxWVJJck1sT05iWFotMFNPYXFhSVB1TXZvTDE4d3ZLcThqaWw1b0MzY19NRUpnYWpadjlCMGprd29rTldPUXdMR3BQR2pUcDZ2WUVhZ2tTNzhCTQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T18:40-05:00"
+    },
     {
      "id": "564c8dd8f289",
      "title": "Commuter train derails during Tokyo’s morning rush hour, injuring at least 5 passengers",
@@ -269,6 +292,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "626c7a3cd6aa",
+     "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+     "desc": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Donald Trump's inauguration to his second presidential term in January 2025.",
+     "time": "2026-12-23T21:00:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTU93MTBQR2NDSE5nTGtUU2tpbE8zMjFacHU5VVdvWThQYUhjR2FuRnpFTXlJQzF0d1NQcl9GRjdva2NvZS1BTGdDR3kzQWdVZWFFUW9SbFFJek1mQzdlR3V1cTM0dkJMc0pIVk43dlBpaXA3bW1nSnVNX2dTaVotNmRCR0IzWS1tWDNESUxIWC1GSS16d0JuUTNn?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-23T18:40-05:00"
+    },
     {
      "id": "885f26f43af3",
      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
