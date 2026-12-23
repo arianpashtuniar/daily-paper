@@ -1,29 +1,59 @@
 {
- "edition": "2026-12-22",
- "generated": "2026-12-22T06:33-05:00",
+ "edition": "2026-12-23",
+ "generated": "2026-12-23T06:32-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
     {
+     "id": "15d0dcf7f875",
+     "title": "Governor Sherrill Signs Casino PILOT Bill to Usher in a New Era for Atlantic City",
+     "desc": "",
+     "time": "2026-12-22T23:13:51+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NJ.gov",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tNExmdnUyNHVGUFRQdFF0anV5LUFmWXlaOEl6anlKQVZSNVR4S0E0eExzdFowVDQzeE5UY1Fvck9vTzhzallCWDl3RjNzVTdTR0pqa1pGWDNKajRCTDRrSkR6TQ?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "58e9764bd442",
+     "title": "New Jersey MLS NEXT Pro launches ‘name the club’ fan vote",
+     "desc": "",
+     "time": "2026-12-22T16:53:39+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "MLSNEXTPro.com",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0x0cE9USC1xcVU5VVl6SmQ4dlVYWF9kbUJ2dVRRNzgzb1JpcGtLVlFnWWFmTk1tT21yZTB3dE5qZzdyQVA1TGNJYUZmaUZobDR3YVJBelFoa1pDa1hGME9zck9KNnp2VEFkV2ZLNXh6a2hBSm1LUU9yZVJlN2ZhUjUyS0E4MUZhelZtanZqSWg?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
      "id": "0059cd76ebd7",
      "title": "Governor Sherrill Announces New Jersey to Participate in Federal Scholarship Tax Credit Program for 2027",
      "desc": "",
-     "time": "2026-12-21T22:20:04+00:00",
-     "outlets": 7,
+     "time": "2026-12-21T20:15:51+00:00",
+     "outlets": 6,
      "links": [
       {
        "outlet": "NJ.gov",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MZnpyUnZKdWsxTzRxckxxMkdUOE5WYXBic24zMk00V2RNc0pOdUFqd0lreGJUTnlMNHZ2T3YwSzF0d0JIRllianYwZTN1cTJIOU56cHYwV1Mtd1lwY0tzVng2cw?oc=5"
       },
       {
-       "outlet": "The Jewish Federations of North America",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGtnMWlwT2o0NHdKY1RHU2xISlpRYVVWZU0xWjBVcVpxNUFMZUFVSWhPdkl6RWxKZEh3VGRldWU3bjhOYTB2c3JIUHN5UGV3TjRsWlhvWEpMVmdCZmZQQWwwNzdYbDFYeW5nRjE2TkFqT2JfNmZmaEFSMVExRXo1MlplYkJVMFp6ZTcwcFRxenBxTmNJRzlDS3hhaFo0cHpJQm9sZnJCZHVDVWY2ZkZIV29BMXBKdnFTS3BV?oc=5"
-      },
-      {
        "outlet": "Chalkbeat",
        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTFUeDNjdTdmTG50d0pVZFdZRlV3Q003OTA2S2NESm5KRjBxeTV3SGUtNUlDT29KR1JyUXVCTkdueUNQX0xxUjA4by03bHpQWk4zdzZ3OWF5dlJWS0NFUVozS0N0Y2lXOUZNVnNjcmtUWUtXYXFvS2ZsMTRYTnFwNTduMHNYRXJoUDMwVjlmLVNGeU1EUGcybzM0VWNDRzJ0MC1xS1JyMm82Rjh4WEFWWUdHdGJXS0xEb2c?oc=5"
+      },
+      {
+       "outlet": "The Jewish Federations of North America",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm5tVUJKUkZIblB2WUNJSS16bS1Wc1h2cVl2UmNET1BabG50VmYwMTRiSTJ4TV9IbWY1S3drN1IxWWNuSlNPWmNhRWpKa2t0SEpnV0dIeFpqVGFVWWY2TmotX3JKQk10SmNGMlJ2ZnI1Qk9EcWJyN1JRMlhNUjBCT2ZTbkNjZzFmdEFiemR2c3pzVVcwT1lObmJIMlA0cjlFNlVlaF9LS3dxTkUwTU9iRjRCUjQ4VHNqN2dBb3RoR28?oc=5"
       }
      ],
      "deadline": null,
@@ -103,36 +133,6 @@
      ],
      "deadline": null,
      "new_week": true
-    },
-    {
-     "id": "adc4e9561360",
-     "title": "NJ Labor Department Announces $1.4 Million in Grant Funding to Help New Jersey Companies Hire Ph.D. Researchers",
-     "desc": "",
-     "time": "2026-12-16T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1QjVuZGpZWUJUaDlpakFSV2RLcGJTazNYYUZNdjBNMk9ndnlhTUlWUHdSeXJjak84YUJwRzRSMWtMTGZXcFByb1BqMThlakVzYmRQTmN1ZUoxcUpnbnpSOHJORkItVXg1VWp6WFVoQmI?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "efbe8c82a0c6",
-     "title": "NJ launches third annual youth competition against hate, bias",
-     "desc": "",
-     "time": "2026-12-12T14:58:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Courier-Post",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUp5T3NKN1FwcERfdVFYWUw3ZXYtb09JSzJvNEtaMFVORjN3LW9sODBFU0lkQmZHb2R4OGFOM29mbFltRHNjcGExWXFrN3ZjbHVrWnZXTWpaaUZyX0NienNId0NhemhUTWlWdFpFaEsydzUwZEJ1ak5mT2I4U2o3emdHSkY3RWNoX3BHWWNKRDBKbUV1V0Q0dW9vYmtQWDNMQm9UcWRVZE5hOWJDN19PUGp2LW5WbXBtX1lvcjA4eEI4Mzh4a1pIYTViZmVZaHhnaUVCTlJKckpwMDRkRzh5T2ZKNmNRVUIyMTNZ?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
     }
    ]
   },
@@ -176,21 +176,6 @@
    "title": "Local events & networking",
    "items": [
     {
-     "id": "c2d4baf9ee8f",
-     "title": "Stuck elevator at Fair Street building, Paterson NJ",
-     "desc": "",
-     "time": "2026-12-20T21:20:05+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NewsBreak: Local News & Alerts",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkFKSGxveG1FYU9XMzMxNVVzaFR5R2dLa2sxY0J3SU5jdnZTZ2ZPMDRjQ2ZWaFdBQks1QkRKQzM3Qzg0d3FQUUxGRk9IN0pDa3dCU0tSZEVJaFpCRE96NXVkbngwZGVIQzh6TGpNRzdNMTBFTWhOaDliS0QyRFRvZWpOcHRObHB0TVE2OWo0bUNqazF6YWt6UHQ4d2lnQm9DMkVoV0cyMHhlNVA0?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
      "id": "600a964542f2",
      "title": "Paterson Marks Bangladesh Victory Day With Flag Raising, Celebrates Heritage Across Generations",
      "desc": "",
@@ -200,51 +185,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPenNfbENvTzlrY1VnWUxNMFBpSFltSUVqZG1zZlRKUVhwLVM4U3ZLdGdGRDktNEx0aVdpeXc3WVpUbC0zUi10SDAzZDJEeWtmM3h5MnJTSk5MUERCekNOR0N2OWJHd0dhWVdmTjlrNER6TUpnUkwzdVloVUJZUWx3bFl0ak9MQ1lwWmZFN3BLZjlLbS14NmpnQUQxcFRCSzIxQW5lWVZMVTVqNFFYVzB1cDJOMDF6ODY2Rk1nRUlaV3BJazdSTm16cmJtdFZKSHRta3I2X1V0dHJEMmJXeXJLZDJxWEpMMEJmR1BXbm9yaE13Tlg0X1JIRHAzaTBFaVZBU0xrOTU0cmtOUkxn?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "c916cd390067",
-     "title": "Woodland Park Celebrates Hanukkah With Messages of Religious Freedom, Kindness and Unity",
-     "desc": "",
-     "time": "2026-12-15T18:07:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWFBKN2NNSVNIdzZ1VWtxaW5mVGhnTkxQNk9yTUl3Q2ZLazA2YjNCb2FQZUQyakh5LS1xblFVb1M1emVvM0ZEOGJ1VHlQdFpwSUZZSkxsdFFrbndkeVFlZFZDTnNjNm9UY2dWUXUzU0tJckhndDFGMTBoZXR6RWpJdVpjdWZHSXJvU2JiOURpUFlSTDk0c1l3Xy0wdFpCS2dFamJzM1VZQ3R4ejdMWFJObXJDbU40UU1LNmxFRGg2aEs1YktuX3NUT0FhQVNmZ0c2UmxqQXJhTWttYlBVaDAtQk8yTXhWbjRTZ05YZDFyQ2dQOG5jOUJUTm1zMEFnUQ?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "186ba921e51e",
-     "title": "More Than 1,000 Turn Out for Paterson’s Annual Holiday Toy Giveaway",
-     "desc": "",
-     "time": "2026-12-15T16:43:30+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVmgwSU9VdmE0QmhLMDNEekEzT0Rqcm5wT2ZHZ2QxdkRWdWZlbzNla1gtSjNoakhuOGd0dFpHa1BmVWJHeTlpaDZxM1hOUFIwTE9aS1VyOEY2REotdjVTTDBPMW8wcnM4UVp0c3Fod1F3dm5QSnVCbWl5cmJKbndkcG51OHFyZXZUNW5EbHRMbG96bG01bTJiWFdZRDkwUWUzNUxfWlViMFZZTUR3MmFxZHo0NEZ1XzJxRFVfV01DUjQzb0RrSUNacGdwZmd3WEtnYXc?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "1b6190fbf0df",
-     "title": "Paterson Police, Local Fraternity Bring Holiday Cheer to 260 Children",
-     "desc": "",
-     "time": "2026-12-15T12:41:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeWZ3cXRocTFYUW10dExkQ1pKV0FzdGY0YUttMEM5SWdudW5YYTZ2bFVMMGxCWmJpOEo4T1B2UHpaRUlxMERLcGFOZjdTeEFmaHVWSXcwTFpJNFpGNU55UFhlRDBEalBTRU42WGp2eWMwWWhkejRabzE3bi1JVVdwTFlTNEQyTHZXc0J2U01WdFJYSEFEWEhXRmoyaUVuN1VQcDRNcjlTam9OUV84TXROTGdkWHRMOGhaYnNEd3c0MmdVOUhsMXZwN1owcGJGMnpQQlRv?oc=5"
       }
      ],
      "deadline": null,
