@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-24",
  "generated": "2026-12-24T06:36-05:00",
- "updated": "2026-12-24T16:40-05:00",
+ "updated": "2026-12-24T18:40-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "3dd67b01629a",
+     "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
+     "desc": "",
+     "time": "2026-12-24T20:19:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5"
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXJpOGFIMFlIc2Z4ZXZMMnRKZGZXOFQzUUxTVWJmTkZrN2dKR0l5WDRKeUpEWHlCeGZUWV9Jb0RSSG5OcXduUzNSWnZtb2xOa3c3dUJ4SUgzQXpQVmV5MEJ0c0JtMWREUlV0dERrREFvTXh0bHFHdW4yLTc2WGJxc1dlVHpDVVpoZ2M0eU5sOGpHQVpXUTUydENVTzhzcHh6UGdJVnBzSk1DRnhoSERTeFZCNWPSAboBQVVfeXFMUHRGcHp4cElIZ3FNQThvZkoyMjRubXFFc0RrZjRvVEJ1VkdCQVJHd1ZObjMtdVFmdHNXdW50aGFra18ycXc0VWprUURsQnUtcUo3TlJZbVpWYVFxek1qQ2NSeXUtNG92M1NUTWNBaWE2UXdwSVNmNlJqYUN5OEVueUxoTTJieHI0UllkY1I2S1hiQjdZUEQzWGZSaU90LVRUQzBlSjFOSHlLVmtHZ0xsUTlSdGZYaVQ4OHZn?oc=5"
+      },
+      {
+       "outlet": "Naharnet",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYkFsUmlOQmlWSlo3N09vVXZQSHpoajlyeTdyTVFzaWpwQWNQR09BX2luMVVZVVBKb2hGbVVBdVdmdTBYZy1qVUxieWkyYTR3SWR3M0NEeUVZeUlKcjBtRlQ4eTNOMTE5REotLVlOLXB6LWQ1emZ0T0VnRU05RXlHb3gtQUdURUl5SW9HY18yRkJlZmY5T2M3cWZ5QlB6cVE0d2V1VGZHRVhISmUtLWpVdmV1RUZ2S2JINmc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-24T18:40-05:00"
+    },
+    {
+     "id": "8ab0f1d4a542",
+     "title": "Why I find little comfort in the Christmas truce in Ukraine",
+     "desc": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251…",
+     "time": "2026-12-24T16:21:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjNnRHpaanNUQXdRcWxwNmtyZk9JZkZzQmN6M2JXM0duenROM1NrcGQ5ZE0wdUdUWnJ1SEJnbi1FR1RyVDNsX0FLajh6Z21hMUUxNGVTMGg4RXJVRXMwNFVIUWk0MHl0aVNlVVhmZlNZUmJxY3ZLWjFyUndxSlN2TUVWTUNpSFFqaGdIMnUwUUE4eTk4aVlKOVVXZDdWY0VMYjdQcHhjcFTSAa4BQVVfeXFMT0VKX2FlNVhIVkk2bHlablN4TGZuR09EUEdWSFc5YktmSjFqdlBRc2NuSms1RDhfRnBZWV9fZWVFQmc5TmQ0RVNEY2E1bUtMYzk5Unl3Ui1EU1BwQThxWmY4YXpkalNYQ0Mya29BZ3Q2QWxTR2xPczRpSWw1VnR1T1I2MGlIMWZhNUphY2tTVnlucXFNRFMyem56RUR1YTJmV3NkZzF4dHhkdEhELVBR?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+      },
+      {
+       "outlet": "Українська правда",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyZzNEX2hKS2J3QzJKNDZ3TWxvVjlsVmU5RXBjVUVOX3R6MXpILXVjR25WWEc4WDhtN1Z0a0JEY0diUmpDZklUSnhNOTBKd1h6YmgyWThDSUpvTFVFN1VLRW5mdlnSAXBBVV95cUxPSlhpVWFIcjBrWlY2YVU2WHU5eHdiVTI3UGRKMG14LXpHS2tUM1V6NEJDTHpzbjJ6UjJDaDZvU3ZNTmd1WTZVQmJMNmQ1em85bUNJNWQ0RWVkUTNyQ1VrRVIwVXZ2aTZnWlp3RUtjSUtG?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-24T18:40-05:00"
+    },
     {
      "id": "8602b23ce64b",
      "title": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
