@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-24",
  "generated": "2026-12-24T06:36-05:00",
- "updated": "2026-12-24T10:50-05:00",
+ "updated": "2026-12-24T12:44-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "0efe8b9a1d1e",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "desc": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire.",
+     "time": "2026-12-24T16:45:08+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-24T12:44-05:00"
+    },
     {
      "id": "c607180750bb",
      "title": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "ccad0af5637f",
+     "title": "Christmas Eve storm could break all-time winter rain records. Here's the latest Boston weather forecast.",
+     "desc": "Flight delays also were expected to persist across the eastern U.S. after thousands of delays Wednesday.",
+     "time": "2026-12-24T15:51:20+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRFlSQWJyTlQ1dGwwRmpzb0RFQ05vQ2lqc2ZzVHRldkpsX0kxV09PRDFBVjV2alNSNGZzX1MxUlRpTU1Yc203enhjN1htQVZzQkdTSUtWMFJVQjBLaGcwZ1dqU0JxNWVBbHN4VlktWUZKUjRIT2JLZi00bUIwdDNiWDlkQVE?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/weather/2026/12/nj-weather-christmas-eve-storm-batters-state-with-fierce-winds-heavy-rain-flooding-latest-on-timing.html"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-24T12:44-05:00"
+    },
     {
      "id": "889591c84873",
      "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
