@@ -1,11 +1,26 @@
 {
- "edition": "2026-12-23",
- "generated": "2026-12-23T06:32-05:00",
+ "edition": "2026-12-24",
+ "generated": "2026-12-24T06:36-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
+    {
+     "id": "9350b0f3db17",
+     "title": "NJEDA’s Aspire Program to Open Final Round of Applications in Q1 2027",
+     "desc": "TRENTON, N.J. (December 23, 2026) – The New Jersey Economic Development Authority (NJEDA) will open a final round of Aspire applications next year with a strengthened scoring rubric.",
+     "time": "2026-12-23T21:36:20+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NJEDA",
+       "url": "https://www.njeda.gov/njedas-aspire-program-to-open-final-round-of-applications-in-q1-2027/?utm_source=rss&utm_medium=rss&utm_campaign=njedas-aspire-program-to-open-final-round-of-applications-in-q1-2027"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "15d0dcf7f875",
      "title": "Governor Sherrill Signs Casino PILOT Bill to Usher in a New Era for Atlantic City",
@@ -22,15 +37,15 @@
      "new_week": true
     },
     {
-     "id": "58e9764bd442",
-     "title": "New Jersey MLS NEXT Pro launches ‘name the club’ fan vote",
+     "id": "29d39b6549ce",
+     "title": "NJ Joins Federal Scholarship Program to Help Families With Educational Expenses",
      "desc": "",
-     "time": "2026-12-22T16:53:39+00:00",
+     "time": "2026-12-22T09:43:14+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "MLSNEXTPro.com",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0x0cE9USC1xcVU5VVl6SmQ4dlVYWF9kbUJ2dVRRNzgzb1JpcGtLVlFnWWFmTk1tT21yZTB3dE5qZzdyQVA1TGNJYUZmaUZobDR3YVJBelFoa1pDa1hGME9zck9KNnp2VEFkV2ZLNXh6a2hBSm1LUU9yZVJlN2ZhUjUyS0E4MUZhelZtanZqSWg?oc=5"
+       "outlet": "RLS Media",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CSER1X1lWUUt1dk5HRVlxZmZ1T1FGQjFzaXBneGJQVlp1Zm5jeXJ1anFRYnRrQ0pqSHZBdmZ3cjVGeDZ6ME55N3dCOA?oc=5"
       }
      ],
      "deadline": null,
@@ -40,8 +55,8 @@
      "id": "0059cd76ebd7",
      "title": "Governor Sherrill Announces New Jersey to Participate in Federal Scholarship Tax Credit Program for 2027",
      "desc": "",
-     "time": "2026-12-21T20:15:51+00:00",
-     "outlets": 6,
+     "time": "2026-12-21T22:20:04+00:00",
+     "outlets": 7,
      "links": [
       {
        "outlet": "NJ.gov",
@@ -54,6 +69,21 @@
       {
        "outlet": "The Jewish Federations of North America",
        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm5tVUJKUkZIblB2WUNJSS16bS1Wc1h2cVl2UmNET1BabG50VmYwMTRiSTJ4TV9IbWY1S3drN1IxWWNuSlNPWmNhRWpKa2t0SEpnV0dIeFpqVGFVWWY2TmotX3JKQk10SmNGMlJ2ZnI1Qk9EcWJyN1JRMlhNUjBCT2ZTbkNjZzFmdEFiemR2c3pzVVcwT1lObmJIMlA0cjlFNlVlaF9LS3dxTkUwTU9iRjRCUjQ4VHNqN2dBb3RoR28?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
+     "id": "545357bb9a80",
+     "title": "Gov. Sherrill opts N.J. into Trump-backed education tax credit program",
+     "desc": "",
+     "time": "2026-12-21T20:12:54+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "PhillyVoice",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQlJMX1ZiTTM5dTN3MWJ2QmhlMWJzNjZMa1ZmWEpOdFJETzRWdkROcTJYMV9tbV9GTWU1cXJabC1Qb0hFZmZydTVmUHJKakhQTDhXTGlVMFNyblhyMnkwdTBNMnlmalMxZVRCcy1kR0pjRkpRR0oxSXdvYV93ek1LTU80RmJmdmtzdGZj?oc=5"
       }
      ],
      "deadline": null,
@@ -103,36 +133,6 @@
      ],
      "deadline": null,
      "new_week": true
-    },
-    {
-     "id": "2d7737be8cd3",
-     "title": "Optimum Announces $19 Million Fiber Investment in New Jersey, Launches Service in East Brunswick",
-     "desc": "",
-     "time": "2026-12-18T14:10:54+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "citybiz",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXBtZndOSFFqb1pmWXlfLUdZUjlkSlNxTV8yZW5PbHhBWXRjZ1o5YjM0bzV0WUJEY09hbHI2UjlsUXZMbUJYa1ZmZTJRYzc4aEpWdnhld1NIeWRfUDBVVEZpRnRhMGNQRVR2X1NJR1p5Y3ZoSGllX0tON3RfUGhkUl9wREs4U0NWeWlIZmZUWkRlVFA0cEdwV0VRUlVKUUFFb1R2ampLdnU0NEIzWER3ZllzM0RtVTlzUU5FcXB5WGRCdW9tdXVzU0dva2Mzdw?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "54d01176fdfe",
-     "title": "New Jersey’s First Robotics Engineering Major Launches at NJIT in 2027",
-     "desc": "",
-     "time": "2026-12-17T16:33:34+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NJIT News",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRExhV1Q3cVIzMHNJZmplNWlCUC1sUGlncV9zNGdjRFlpcDFoN3I3OEVqNnBaVVVnaURXUzFhVkRLTmkyRlJWQlFzbjZqNmF4QUhveERrR3k2VERibDBnUFNOeGJwU2FjUFBwVmxnOU1mSUR1TGdNRmNQT2FKMkxUQXBZTlphOTUxejJvUkp3?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
     }
    ]
   },
@@ -144,20 +144,16 @@
      "id": "46e7a620b5d8",
      "title": "Sherrill Signs Workforce Development Executive Order",
      "desc": "",
-     "time": "2026-12-16T19:01:03+00:00",
-     "outlets": 2,
+     "time": "2026-12-16T15:51:00+00:00",
+     "outlets": 1,
      "links": [
       {
        "outlet": "Insider NJ",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDRsMXJjQW5odVktOERIUXR2cjdLVUxmUS1zNjJRRnpKV1JNbkdBcUVCaEhaUHBUYjdZb3dpQkE5aDBDU3ZTOWxaZEdpYW5CYk1WTkpzTExycE5jNGIzVE5qb3c3Z1lBRXZQSUp6LVhETF9VNkFMMVlPVUxXaUJzSTFNemFmdw?oc=5"
-      },
-      {
-       "outlet": "NewsBreak: Local News & Alerts",
-       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOE5ULTk4UGwtLWpwdk5Mc2xZUm4zZWJuRTBOZXJTOFZiSnpVQkFwdWpxc0p6UjRHVFRHcVcweG5qRWE1TXdZanFlNzBCV0k0aC1DUEp3MDE4d3dVM0RhaGZMZ3BocEV1MnhTUWZnRFk0X3pRclBnZ2RQc1pqODRDTjE1WTJ2Y0xOc3JDOE1JVmwtZFdYYlVyQjdSUWR3aWNsS1UxaFlyS2pnZndoV1BZa0F1NW1vWHVTRVYtajdPTUFGejFBaWZTSWo2RWtYckV1dnJ4bW9ZU1EyUklCczB2U0NseE0wUnBsNEEtc3pIWmRvMGh4alZXSWdPb0N1RzR5?oc=5"
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     }
    ]
   },
@@ -174,23 +170,7 @@
   {
    "id": "events",
    "title": "Local events & networking",
-   "items": [
-    {
-     "id": "600a964542f2",
-     "title": "Paterson Marks Bangladesh Victory Day With Flag Raising, Celebrates Heritage Across Generations",
-     "desc": "",
-     "time": "2026-12-16T19:16:50+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "TAPinto",
-       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPenNfbENvTzlrY1VnWUxNMFBpSFltSUVqZG1zZlRKUVhwLVM4U3ZLdGdGRDktNEx0aVdpeXc3WVpUbC0zUi10SDAzZDJEeWtmM3h5MnJTSk5MUERCekNOR0N2OWJHd0dhWVdmTjlrNER6TUpnUkwzdVloVUJZUWx3bFl0ak9MQ1lwWmZFN3BLZjlLbS14NmpnQUQxcFRCSzIxQW5lWVZMVTVqNFFYVzB1cDJOMDF6ODY2Rk1nRUlaV3BJazdSTm16cmJtdFZKSHRta3I2X1V0dHJEMmJXeXJLZDJxWEpMMEJmR1BXbm9yaE13Tlg0X1JIRHAzaTBFaVZBU0xrOTU0cmtOUkxn?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    }
-   ]
+   "items": []
   }
  ],
  "quick_links": [

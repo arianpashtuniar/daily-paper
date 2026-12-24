@@ -1,224 +1,224 @@
 {
- "edition": "2026-12-23",
- "generated": "2026-12-23T06:32-05:00",
+ "edition": "2026-12-24",
+ "generated": "2026-12-24T06:36-05:00",
  "has_key": true,
  "items": [
   {
-   "id": "yt-qVH20w4-Vyc",
+   "id": "yt-ZWUD-IhqrzQ",
    "type": "video",
-   "title": "The 12 Best Video Stories Of 2026 | Business Insider",
-   "desc": "In 2026, Business Insider covered a wide range of fascinating video stories.",
-   "time": "2026-12-22T16:21:15+00:00",
-   "duration": 6382,
-   "thumb": "https://i.ytimg.com/vi/qVH20w4-Vyc/mqdefault.jpg",
+   "title": "Millions hear #SalvationArmy #bells every #holiday season. But what goes into making them?",
+   "desc": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and the economy.",
+   "time": "2026-12-23T21:28:24+00:00",
+   "duration": 180,
+   "thumb": "https://i.ytimg.com/vi/ZWUD-IhqrzQ/mqdefault.jpg",
    "links": [
     {
      "outlet": "Insider Business",
-     "url": "https://www.youtube.com/watch?v=qVH20w4-Vyc"
+     "url": "https://www.youtube.com/watch?v=ZWUD-IhqrzQ"
     }
    ]
   },
   {
-   "id": "yt-AYJb2HVLPHY",
+   "id": "yt-hhLw2Il8z4E",
    "type": "video",
-   "title": "Doomsday: What Next, with Marvel Head Kevin Feige",
-   "desc": "Why Marvel really made Doomsday… Try Incogni with code CLEOABRAM for 60% off an annual plan at https://incogni.com/cleoabram Kevin Feige runs the Marvel Cinematic Universe.",
-   "time": "2026-12-22T14:16:22+00:00",
-   "duration": 3963,
-   "thumb": "https://i.ytimg.com/vi/AYJb2HVLPHY/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Cleo Abram",
-     "url": "https://www.youtube.com/watch?v=AYJb2HVLPHY"
-    }
-   ]
-  },
-  {
-   "id": "yt-x_x_PQ85_0k",
-   "type": "video",
-   "title": "How the World's Most Complicated Language Works",
-   "desc": "Subscribe to Nebula at https://go.nebula.tv/hai Get a Half as Interesting t-shirt: https://standard.tv/collections/half-as-interesting Suggest a video and get a free t-shirt if we…",
-   "time": "2021-05-25T15:46:30Z",
-   "duration": 389,
-   "thumb": "https://i.ytimg.com/vi/x_x_PQ85_0k/mqdefault.jpg",
+   "title": "How Singapore Solved Traffic",
+   "desc": "Click this link https://boot.dev/?promo=HALFASINTERESTING and use my code HALFASINTERESTING to get 25% off your first payment for boot.dev Suggest a video…",
+   "time": "2026-12-23T15:30:39+00:00",
+   "duration": 504,
+   "thumb": "https://i.ytimg.com/vi/hhLw2Il8z4E/mqdefault.jpg",
    "links": [
     {
      "outlet": "Half as Interesting",
-     "url": "https://www.youtube.com/watch?v=x_x_PQ85_0k"
+     "url": "https://www.youtube.com/watch?v=hhLw2Il8z4E"
     }
    ]
   },
   {
-   "id": "a-898305719221",
-   "type": "article",
-   "title": "Could Environmental DNA Help Identify People at Crime Scenes?",
-   "desc": "Scientists are testing whether genetic material in air and dust could provide forensic clues in crimes such as carjacking, robberies and more",
-   "time": "2026-12-22T12:58:47+00:00",
-   "links": [
-    {
-     "outlet": "Smithsonian Magazine",
-     "url": "https://www.smithsonianmag.com/innovation/could-environmental-dna-help-identify-people-at-crime-scenes-180990097/"
-    }
-   ]
-  },
-  {
-   "id": "yt-ancuYECRGN8",
+   "id": "yt-kbFMkXTMucA",
    "type": "video",
-   "title": "Every State in the US",
-   "desc": "Check out The Great Courses Plus and get a 30-day free trial: http://ow.ly/aw1Z3083BIJ Support Wendover Productions on Patreon: https://www.patreon.com/wendoverproductions Get a…",
-   "time": "2017-01-31T15:30:01Z",
-   "duration": 831,
-   "thumb": "https://i.ytimg.com/vi/ancuYECRGN8/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Wendover Productions",
-     "url": "https://www.youtube.com/watch?v=ancuYECRGN8"
-    }
-   ]
-  },
-  {
-   "id": "yt-PPJ6NJkmDAo",
-   "type": "video",
-   "title": "How easy is it to steal $10,000 from a locked phone?",
-   "desc": "How we hacked MKBHD!",
-   "time": "2026-04-15T16:40:38Z",
-   "duration": 1544,
-   "thumb": "https://i.ytimg.com/vi/PPJ6NJkmDAo/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Veritasium",
-     "url": "https://www.youtube.com/watch?v=PPJ6NJkmDAo"
-    }
-   ]
-  },
-  {
-   "id": "yt-V1YMPk3XhCc",
-   "type": "video",
-   "title": "The Little Plane War",
-   "desc": "Build your website for 10% off over at http://squarespace.com/wendover Subscribe to this new channel from Wendover Productions: https://www.youtube.com/halfasinteresting Check out…",
-   "time": "2017-11-07T15:30:01Z",
-   "duration": 575,
-   "thumb": "https://i.ytimg.com/vi/V1YMPk3XhCc/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Wendover Productions",
-     "url": "https://www.youtube.com/watch?v=V1YMPk3XhCc"
-    }
-   ]
-  },
-  {
-   "id": "a-ac0291b8eabe",
-   "type": "article",
-   "title": "Crashing the Bird Feeder Party",
-   "desc": "In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house (translated).",
-   "time": "2026-12-23T09:00:31+00:00",
-   "links": [
-    {
-     "outlet": "Hackaday",
-     "url": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/"
-    }
-   ]
-  },
-  {
-   "id": "yt-8VLovd9bS5U",
-   "type": "video",
-   "title": "The Age of Laser Warfare Has Begun",
-   "desc": "Get 6 months of Onshape Professional for free with this link: https://Onshape.pro/RealEngineering Watch this video ad free on Nebula…",
-   "time": "2025-10-25T14:03:52Z",
-   "duration": 1400,
-   "thumb": "https://i.ytimg.com/vi/8VLovd9bS5U/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Real Engineering",
-     "url": "https://www.youtube.com/watch?v=8VLovd9bS5U"
-    }
-   ]
-  },
-  {
-   "id": "yt-iGZsPFJuxc0",
-   "type": "video",
-   "title": "How We Could Reach Proxima Centauri B in 20 Years",
-   "desc": "Help us continue to turn down crappy sponsors: https://www.patreon.com/c/realengineering Thank you to my patreon supporters: Eric Lyness Claire Han C.",
-   "time": "2026-08-22T15:00:00+00:00",
-   "duration": 1075,
-   "thumb": "https://i.ytimg.com/vi/iGZsPFJuxc0/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Real Engineering",
-     "url": "https://www.youtube.com/watch?v=iGZsPFJuxc0"
-    }
-   ]
-  },
-  {
-   "id": "yt-vH7EMAimZ_g",
-   "type": "video",
-   "title": "How Astronauts Vote from Space",
-   "desc": "Learn new skills with a Skillshare free trial by being one of the first 1,000 to go here: https://skl.sh/halfasinteresting11201 Get a Half as Interesting t-shirt…",
-   "time": "2020-11-03T16:34:48Z",
-   "duration": 354,
-   "thumb": "https://i.ytimg.com/vi/vH7EMAimZ_g/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Half as Interesting",
-     "url": "https://www.youtube.com/watch?v=vH7EMAimZ_g"
-    }
-   ]
-  },
-  {
-   "id": "a-aecabffd7398",
-   "type": "article",
-   "title": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
-   "desc": "According to legend, this rock is where the Korean courtesan Nongae threw herself off, along with the Japanese general Keyamura Rokusuke in a revenge- and patriotism-laden drowning.",
-   "time": "2026-12-22T21:00:00+00:00",
-   "links": [
-    {
-     "outlet": "Atlas Obscura",
-     "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness"
-    }
-   ]
-  },
-  {
-   "id": "yt-JvQJiYIbe5E",
-   "type": "video",
-   "title": "What have we learnt from 2020?! Some positive points!",
-   "desc": "Happy new year my friends!!",
-   "time": "2020-12-31T17:01:49Z",
-   "duration": 1019,
-   "thumb": "https://i.ytimg.com/vi/JvQJiYIbe5E/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Mentour Pilot",
-     "url": "https://www.youtube.com/watch?v=JvQJiYIbe5E"
-    }
-   ]
-  },
-  {
-   "id": "yt-TR7dDLuWY7I",
-   "type": "video",
-   "title": "Southwest Pilot RANT on Radio | Mentour Reacts",
-   "desc": "Come join my Patreon Crew!",
-   "time": "2021-05-14T17:00:08Z",
-   "duration": 588,
-   "thumb": "https://i.ytimg.com/vi/TR7dDLuWY7I/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Mentour Pilot",
-     "url": "https://www.youtube.com/watch?v=TR7dDLuWY7I"
-    }
-   ]
-  },
-  {
-   "id": "yt-7bsuXsxX950",
-   "type": "video",
-   "title": "How to Plant 20 MILLION TREES - Smarter Every Day 227 #TeamTrees",
-   "desc": "Go to http://teamtrees.org and plant trees!",
-   "time": "2019-10-25T19:03:38Z",
-   "duration": 805,
-   "thumb": "https://i.ytimg.com/vi/7bsuXsxX950/mqdefault.jpg",
+   "title": "STRANGE but GENIUS Caterpillar Speed Trick - Smarter Every Day 93",
+   "desc": "Click to Tweet this craziness: http://bit.ly/15nCkHW Click to Post to Facebook: http://on.fb.me/11hKH79 ⇊ Click to Expand! ⇊ While in the Rainforest we discovered a \"Caterpillar…",
+   "time": "2013-06-01T12:08:18Z",
+   "duration": 304,
+   "thumb": "https://i.ytimg.com/vi/kbFMkXTMucA/mqdefault.jpg",
    "links": [
     {
      "outlet": "Smarter Every Day",
-     "url": "https://www.youtube.com/watch?v=7bsuXsxX950"
+     "url": "https://www.youtube.com/watch?v=kbFMkXTMucA"
+    }
+   ]
+  },
+  {
+   "id": "a-6cfd9fd0a310",
+   "type": "article",
+   "title": "Fixture Based 3D Printing for No Supports",
+   "desc": "One of the worst elements of traditional FDM 3D printing are the supports.",
+   "time": "2026-12-24T09:00:07+00:00",
+   "links": [
+    {
+     "outlet": "Hackaday",
+     "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/"
+    }
+   ]
+  },
+  {
+   "id": "yt-5dVBtQRtI08",
+   "type": "video",
+   "title": "The BEST Pilot Decisions EVER Made in an Emergency?!",
+   "desc": "Get an exclusive 15% discount on Saily eSIM data plans!",
+   "time": "2025-01-11T14:01:54Z",
+   "duration": 8355,
+   "thumb": "https://i.ytimg.com/vi/5dVBtQRtI08/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Mentour Pilot",
+     "url": "https://www.youtube.com/watch?v=5dVBtQRtI08"
+    }
+   ]
+  },
+  {
+   "id": "yt-JVKB9dNzGJc",
+   "type": "video",
+   "title": "Why It Takes 7+ Years to Shut Down a Nuclear Plant",
+   "desc": "Get Nebula using my link for 40% off an annual subscription: https://go.nebula.tv/halfasinteresting Half as Interesting’s Crime Spree: https://nebula.tv/haicrimespree Get a Half…",
+   "time": "2023-09-19T16:13:22Z",
+   "duration": 426,
+   "thumb": "https://i.ytimg.com/vi/JVKB9dNzGJc/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Half as Interesting",
+     "url": "https://www.youtube.com/watch?v=JVKB9dNzGJc"
+    }
+   ]
+  },
+  {
+   "id": "yt-9DWnjcSo9J0",
+   "type": "video",
+   "title": "Chernobyl - What It's Like Today",
+   "desc": "This is what a nuclear disaster area looks like.",
+   "time": "2015-06-29T15:00:00Z",
+   "duration": 495,
+   "thumb": "https://i.ytimg.com/vi/9DWnjcSo9J0/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Veritasium",
+     "url": "https://www.youtube.com/watch?v=9DWnjcSo9J0"
+    }
+   ]
+  },
+  {
+   "id": "a-07b56f0d943a",
+   "type": "article",
+   "title": "Balboa Island Ferry in Newport Beach, California",
+   "desc": "The Balboa Island Ferry has been providing passage between Balboa Peninsula and Balboa Island since 1919.",
+   "time": "2026-12-23T21:00:00+00:00",
+   "links": [
+    {
+     "outlet": "Atlas Obscura",
+     "url": "https://www.atlasobscura.com/places/balboa-island-ferry"
+    }
+   ]
+  },
+  {
+   "id": "yt-uzmeGS29nu8",
+   "type": "video",
+   "title": "Airbus A320 MISSED Airport by OVER 100 miles, WHY?! | Northwest Airlines Flight 188",
+   "desc": "Go to https://curiositystream.thld.co/mentourpilot_0322 and use the code MENTOURPILOT to save 25% off today, that’s only $14.99 a year.",
+   "time": "2022-03-19T14:59:17Z",
+   "duration": 1485,
+   "thumb": "https://i.ytimg.com/vi/uzmeGS29nu8/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Mentour Pilot",
+     "url": "https://www.youtube.com/watch?v=uzmeGS29nu8"
+    }
+   ]
+  },
+  {
+   "id": "yt-EPsG8td7C5k",
+   "type": "video",
+   "title": "Will This Go Faster Than Light?",
+   "desc": "Physics of contraptions meant to go faster than light.",
+   "time": "2014-01-23T15:30:01Z",
+   "duration": 400,
+   "thumb": "https://i.ytimg.com/vi/EPsG8td7C5k/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Veritasium",
+     "url": "https://www.youtube.com/watch?v=EPsG8td7C5k"
+    }
+   ]
+  },
+  {
+   "id": "yt-sH1PVVJuBtE",
+   "type": "video",
+   "title": "Which Power Plant Does My Electricity Come From?",
+   "desc": "Following the dollars from your bill through the grid The grid is not only mechanically and electrically complicated; it’s financially complicated, too.",
+   "time": "2024-11-19T14:01:01Z",
+   "duration": 1397,
+   "thumb": "https://i.ytimg.com/vi/sH1PVVJuBtE/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Practical Engineering",
+     "url": "https://www.youtube.com/watch?v=sH1PVVJuBtE"
+    }
+   ]
+  },
+  {
+   "id": "a-713ddaecef5e",
+   "type": "article",
+   "title": "Guarding the Planet from Solar Storms",
+   "desc": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms.",
+   "time": "2026-12-23T14:00:01+00:00",
+   "links": [
+    {
+     "outlet": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/guarding-from-solar-storms"
+    }
+   ]
+  },
+  {
+   "id": "yt-qmPXAra9sIY",
+   "type": "video",
+   "title": "Meet The Professional Mermaid Inspiring Adults To Play Again",
+   "desc": "Sponsored by 2026 Toyota RAV4 Redefining Adulthood spotlights people who've discovered that making time for the things they love doesn’t distract from adulthood; it enriches it.",
+   "time": "2026-08-04T15:45:05Z",
+   "duration": 453,
+   "thumb": "https://i.ytimg.com/vi/qmPXAra9sIY/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Insider Business",
+     "url": "https://www.youtube.com/watch?v=qmPXAra9sIY"
+    }
+   ]
+  },
+  {
+   "id": "yt-gMbUeO4iGhY",
+   "type": "video",
+   "title": "Why SpaceX Cares About Concrete",
+   "desc": "How does concrete stack up against rocket engines?",
+   "time": "2021-10-05T12:00:15Z",
+   "duration": 850,
+   "thumb": "https://i.ytimg.com/vi/gMbUeO4iGhY/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Practical Engineering",
+     "url": "https://www.youtube.com/watch?v=gMbUeO4iGhY"
+    }
+   ]
+  },
+  {
+   "id": "yt-_FlV6pgwlrk",
+   "type": "video",
+   "title": "\"YOU WON'T BELIEVE YOUR EYES!\" - Smarter Every Day 142",
+   "desc": "Want to tweet this?",
+   "time": "2015-10-01T04:59:28Z",
+   "duration": 571,
+   "thumb": "https://i.ytimg.com/vi/_FlV6pgwlrk/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Smarter Every Day",
+     "url": "https://www.youtube.com/watch?v=_FlV6pgwlrk"
     }
    ]
   }
