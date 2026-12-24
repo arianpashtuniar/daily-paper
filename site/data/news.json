@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-24",
  "generated": "2026-12-24T06:36-05:00",
- "updated": "2026-12-24T06:36-05:00",
+ "updated": "2026-12-24T10:50-05:00",
  "sections": [
   {
    "id": "world",
@@ -182,6 +182,29 @@
    "title": "U.S.",
    "items": [
     {
+     "id": "889591c84873",
+     "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+     "desc": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali…",
+     "time": "2026-12-24T05:25:09+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-24T10:50-05:00"
+    },
+    {
      "id": "c76f2f78b728",
      "title": "Iowa winter storm updates: Blizzard warning reduced, I-80 reopening",
      "desc": "",
@@ -355,6 +378,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "c76c5b11d4d0",
+     "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+     "desc": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+     "time": "2026-12-24T14:53:43+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3dMQ05lSTEyOG5tZDZpa0llQkppRmhNU3VIMEhHd1Z4VDFLRnRUaTZSWEY2N3V4U2c0RjdwWVVsTFV1ZlY0djhBNWxQR05iTksyaVU3Y2lQY1NBUkg5Z01nMDhUWjFVZ3RobkxpTGhLX3RKcGhVTS1YTmgwN01LOXlJYjFZdWZFZnlockM3WU9XcmdNNGIxNFFXamwzclowWk1MRk84STR4VG5nYm92cDVqcDRHVjZKeERBWA?oc=5"
+      },
+      {
+       "outlet": "New Jersey 101.5",
+       "url": "https://nj1015.com/worst-times-drive-nj/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-24T10:50-05:00"
+    },
     {
      "id": "0e4a21d17596",
      "title": "Storms, rain and hazardous surf expected for Christmas Day in south-east Australia",
