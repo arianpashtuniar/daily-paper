@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-25",
  "generated": "2026-12-25T06:30-05:00",
- "updated": "2026-12-25T10:44-05:00",
+ "updated": "2026-12-25T12:41-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "6a6cd6927f4f",
+     "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+     "desc": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and…",
+     "time": "2026-12-25T12:18:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+      },
+      {
+       "outlet": "Axios",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T12:41-05:00"
+    },
     {
      "id": "a7066f5e35fd",
      "title": "Limited traffic resumes on Crimea bridge, Russia says",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "5a3abacce910",
+     "title": "A Virginia zoo welcomes new baby pygmy hippo",
+     "desc": "The Metro Richmond Zoo in Virginia welcomed a male pygmy hippo calf just days before Christmas.",
+     "time": "2026-12-25T14:22:26+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaXUtMzh6ZGxJS3hIVW9nbThlSi0yWkpZdWhxM2hFNzM5SDF5dGJmNHZHRmVNUlJFQWVGak5VUmZiYWZLaTJTbkxJaTRiNkFkR2tRcGx4bktYRlNDWFNFXzlWMG1kdm95M2hRYktyUE1yd3YwdTJ5ZzlaeERaME5tODVKN2FsYVNaTmc5enFFeVp0V1YyR0Z2NHFReEU3WEtFeTlsaw?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaU9jSk94MXRqSmcyallCMlB6YlFmQzFfVXRDeVcxZ1YtTmhJODNoTE9YOEQ1dUlueHZXVDlTRTRDOWdDckd3VGpHRlB5dEt2SFROeDVNa1p0RkhpM3RfSXBNNzRUcGl4TzdFbG9LcnhkcFhWNUwxUEJYN0RwcmZIYVNNV1UyOG5xTDhPWGxiV1VDY0RFT2fSAZsBQVVfeXFMTVRYSDRsalJSLTVFVk5iLXhtb0xFejZMX2pjMXUwUHhJYzg3UUp6Z2Z6bFp2bTFYa1hqanF0al8yX3JscmxuNTBNd0xOblBPRHEyLXQ3YnlQanYyeTY4MUhXZk5sdHBVMGk3dkVSTXJFUGV2aXdmMTVfWUY5X1AtUmNDZ1lsZnBEcEZmWXoxYkx1amJnV0poVWVmUEk?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/video/adorable-pygmy-hippo-born-just-days-before-christmas-at-virginia-zoo/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T12:41-05:00"
+    },
     {
      "id": "2e6c4f365e3d",
      "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
