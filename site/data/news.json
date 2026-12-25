@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-25",
  "generated": "2026-12-25T06:30-05:00",
- "updated": "2026-12-25T14:45-05:00",
+ "updated": "2026-12-25T16:40-05:00",
  "sections": [
   {
    "id": "world",
@@ -319,6 +319,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "2fe50c4cebde",
+     "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+     "desc": "",
+     "time": "2026-12-25T19:49:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTFwQXhWRXZzZXRvUW5FaUlQRFlMWXBVbHhILTJ3c1NRbGg2UWo5WWlfZ2tHOFRyenpCREd3M0ZVUHZZOXF5MzNQM3l3aWlvUzNaT3g0UjRZUjRZSmthQVBnZGpZZ3RscVpGVlRkakpRNkJ5ZmNfVk5qRTFFWndUN0ZFWmF6RUVZMnlaNzFpZHVhOUNETU81QXl2cFdFNWJCa1R4ZlRBNGxPMHJx0gGyAUFVX3lxTFAteXpZM3Jld0tUQzhOZFJOUzdEWEw0bXZ2OFZHdzFNUkdIVmZvV0lWcC1ncG50WHR4SmRlUFRqYjE3eG1xUVBSLVJsUFc4eGdQLVpvdml1RTdnRGo2YlhQVUhSVURFWWo4ejlQRU9FSk9HVGYzWUpkNzI2WTRHR29sSTFQUjFjWFROblU2NVcxR0xPaDhLbC02NUhZai16TlVDYzlOR3lSMFA1X3F4VWVQd0E?oc=5"
+      },
+      {
+       "outlet": "Jamaica Gleaner",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR3dzaGljM2FjZGZ1ZlZfcjFUalNtV0wzVUNycEsycVlicC1fV3Bya3RER3kyVExqWm1pUVQ0Z05mMjhyVE9pQ05vN2wyS3d5aVl5em5oVTRtZUhDbkhqcUt6T1M4ZlI2MFRQZF9tYTNEV0Z0bkUzQlo5b3VYSE9wVDNJaGlqZWRfOGY0NEoyXzdxTGk4QlI0TG9wY2x1MzItaGtn?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T16:40-05:00"
+    },
+    {
+     "id": "49ec52d9de16",
+     "title": "Christmas Day tradition brings families together at South Jersey diner",
+     "desc": "",
+     "time": "2026-12-25T21:19:25+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaS1zdnZ3UkEyOXlrYzhOcFJxS3BleDhGVUNVbUw3cXhhdk9zY2FxM2VQRGJvVTQzZ2JzUDhGY3FjaXVoTk5JRENRSnpmaC1YdzF4Nk9VYlJhdDRIOUhHbDFLWXRrSjM4cVpGc3kyTndUeXdZdzQxajYwWkNndTdaSjcwd2gtWmlGQ3NKZXFldW02TjA?oc=5"
+      },
+      {
+       "outlet": "WPBF",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFNCZUxNdktNVnEwRVpYM0d0bDJlRTFLOVdwRjcxVVRYMUJyeFk2ZXQ1WFBmZHVFTTg3VGdkNjNhMHV4MC1Gc1BURmMwNUlJT0EwSUlZWkx2SENVcWI1SEw0QThsYUIzYVJ5SlM2TDUxMk9SMnFLNXJKYU5VYy1CTnVpZ0xYQjM0WHc?oc=5"
+      },
+      {
+       "outlet": "FOX 13 Tampa Bay",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdWV6TVlqRkJEeWlTMXF0RXU1VHd0RkE0cXJsQlBZaDExUDBZaGZkM3BqNEYtd0s0VFFvWUI1Y1g2RmlITEpfSTRMeHQ3cWpseTZidnVVRGFvcXlRelFNU1I4SmZLVVkzRTlQLWk0aTNmQzB5TXlHOEdoNlE4V2VUbGg3MGc3T28wUEpxUNIBkgFBVV95cUxNQXQzY180eHJxYUt3N1lFbW1SbGxseVdEdHhEbFN1M3hoSkVSM2ZTSmM1bXQxU0RvQ05QdkJDOGwyeHBCLUhjNUt4R1BETmtDdmY0T08teEhUM2NkUkVsWkxUM24yNENxN3oxM05kckhBajU3bDMwazI1WTVZcTNJbjZ0VUxpaDhCNUlXSzRrWXBnUQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T16:40-05:00"
+    },
     {
      "id": "5a3abacce910",
      "title": "A Virginia zoo welcomes new baby pygmy hippo",
