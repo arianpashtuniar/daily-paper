@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-25",
  "generated": "2026-12-25T06:30-05:00",
- "updated": "2026-12-25T16:40-05:00",
+ "updated": "2026-12-25T18:37-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "80fb16d781d4",
+     "title": "Japan defence minister faces scrutiny over death of soldier in suspected beating",
+     "desc": "",
+     "time": "2026-12-25T16:01:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2dHX1ZRZFd4N2YweE1VeVlUWnprb2xsSlRlR1g0dzdRSE1PbXpPYzZzRk9VVjljT0F4X1pQdWR0S3FlYnMzOGZDZk5hSV84LV9VUVNlVW1OSDFCYkZreHc5TEFMVFpCSmR5VmdZQWpKTWU1LXhrWjk3NGxTeVFrcnNMSmNTcVlQVmsxSTI4M2NVcG0zRVhzaHZUVFpCN2pXcU8wSm1yQ0xrWVhGZ1JBNHFFS0ZpbnM?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamZ5NTZ5R0FCNDkwR3JYRlZsYVdZaHRxcng1anF2cThqT1poWnFZNzFpMmRVc3ZwenV2a0ZKbTdFb3I3YnltRkdPODduM3lQWWRiRnN5eFFPUWpLeUlKRWtETVI2TlhpRmNLNGZRZU4zX0U1N2NsaTBWaXVPWkRpTW1tUUV3UW45ckU5dkZ2NGI5VTBBeXpuWDJUbVN4V1U4Znc?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnZSWW9kaFhrYTVhVTlVYjlZeW5yR3Iya3R1X1FSeDRPTHh4b2pYS1lHRjlvcXVrbi0wRk5neDNQMmlpYmpvbzhSN3huaUtLQUl3NEhhTEhjQndXcDhHNGNkYjdsS2xBOEhiWVZPek5Jbkw1c094cGFISm4xOGpBUm9OWWs4U3FWSE9sOFlOREdtWnVKZDJxai12Y29vNG5DVzhQZk42RlNZdDZBb0RiWVY5YlplUVVK0gG-AUFVX3lxTE1rOVFuVmRpM25lX1Q3SnpYQTVEemZ2Q0N0QldVVTlZWUtvaDl5S2hyVC16T1FtdDNlWjd4dVVYdjVhN2MtRmIxZGdsN1REcmhPb2ZhZFNVdzdhNzM2MzdvUlE1VmxqSHRGb2YyaVlNRGFYOUlWQmlZTU9QUHR3TlJHaDlZNkZMekhlUUtTMlpiYTg3Y3NfUmVadFA3ZzJJM3lXczZhLWRnTmFQMWVRODUzV0ZOUXNJYXBIamVCUUE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T18:37-05:00"
+    },
     {
      "id": "712101857f20",
      "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
@@ -319,6 +342,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "71a4c6fc60c7",
+     "title": "Jacky Liang’s family vows to continue fighting for justice in Christmas Eve message",
+     "desc": "The midafternoon fire destroyed a two-story home, and friends are rallying to help the adults and three young children who were displaced.",
+     "time": "2026-12-25T17:50:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdjg5b2swZ2drLVdCQVlTcVNHVVdGMDVoVkcycDlhRjdueWF3REFMZXhpVGVBZlVsRlVyc1FoTTNEZzAzXzFUNXVQNV9YNmJTVTBJbXRyMF9hb0pXSkQybWtueGRKVU9wdndSeENUVjNJeXg3TGVScWw1WXFybF9KYWIzX01QdkUzSmItNTZleVpiOWpnQWExbVdLNzVTVWc3M2w0NHRGWkRtbE1uc3RZM29PY0lKOEZiSTNRXzN3?oc=5"
+      },
+      {
+       "outlet": "New York Daily News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDJhbTlNSFVoOEtYM1l5Zzd6Um9wcG5NZW1FeVhaZ0IxVHFheUR0dHE0WC1tVVk0ZlIzYWNaTkFJNHhKTXNVVlp4aW8xZ1RLM0JGTWVXc3lrVlUxZ0tYd2tzSWpTdVF1STBVUkpYdXB2Q0RlaGRSSE9tZGYzbHZFcUdBUk5rNFMtQ2JkbFJpclkyNE0?oc=5"
+      },
+      {
+       "outlet": "Mother Jones",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLTI1WlprZmZkSElqSkVWLWFUNHIxRmlHUDNVeEZ2M1diVjUtNVJnbkFEajBWVk1Ubm1CZFpIWklpVXZGUlFOODhrWnZtSXJUQ2VXYkw1bEd1aXRPVWY5NUllZWdUNEg4R1F2SDhSd1pndXoySzlZSnkyMHJDT00zcndwRnhWQU43RllPWVBlUVR2RHJjMFlHUHVSMzh0V0xhWVB4VWtSTWpBWnNKdS1ZeUFlcFY4bVN2ZjVFSnJSMGpaSDJv?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T18:37-05:00"
+    },
     {
      "id": "2fe50c4cebde",
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
