@@ -1,11 +1,26 @@
 {
- "edition": "2026-12-24",
- "generated": "2026-12-24T06:36-05:00",
+ "edition": "2026-12-25",
+ "generated": "2026-12-25T06:32-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
+    {
+     "id": "04a3fb48dfe8",
+     "title": "Training Program Focuses on New Jersey’s New Palliative Care Medicaid Benefit",
+     "desc": "",
+     "time": "2026-12-24T01:30:18+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "HCI Innovation Group",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ1g5MU05dzhPM2hUM1JETzF2RG9zZURBTzhycFcxWHVscVdzM1JHZHBFQ3NZSzJBaE9uZEM3eTRfOE51THZYTW1BZlFfR2ZtQldBaFJtblR6RmFLZVNPeFVJVjFSdTVhY2Eycm52S1hYdGpTVE5taUg1TGgtQXFnZ1JtVmdfckdUdU9qQ25UTHNDcmxXUlN1NnZqNlAxb29Ga0hDTkZSUTI1WmFoWE1MdVNROXVVMXNJZDhQZzBOajFpQ2RDRm9VaDE5dXZWN202Q3RQZS1IRmwzeG4wNzZHN25OaUcweE9SVEZwREp5SnZwMDlTWFpjRHBn?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "9350b0f3db17",
      "title": "NJEDA’s Aspire Program to Open Final Round of Applications in Q1 2027",
@@ -84,21 +99,6 @@
       {
        "outlet": "PhillyVoice",
        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQlJMX1ZiTTM5dTN3MWJ2QmhlMWJzNjZMa1ZmWEpOdFJETzRWdkROcTJYMV9tbV9GTWU1cXJabC1Qb0hFZmZydTVmUHJKakhQTDhXTGlVMFNyblhyMnkwdTBNMnlmalMxZVRCcy1kR0pjRkpRR0oxSXdvYV93ek1LTU80RmJmdmtzdGZj?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "101850370abc",
-     "title": "'Keep more of our tax dollars here at home': N.J. opts into federal school scholarship tax credit",
-     "desc": "",
-     "time": "2026-12-21T19:40:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Tioga Publishing",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcDdaSlBHUnJ0QXpZbllEckU4VnBGODBkcTUyNTdOV1E4Qk9zNmljZXNNa3pwa2U0N3RwcHhVdjlBUWxYREVQVTlwSnk5aThPNXpIN1pnTS05S2U0MF9rZGoybzdSay1EQ1dEMk91SGJ2SDZYeUFKeXZOR2RSekNaVl9BSGNZMzJXaGxMN0x3c3phVHgtRVhvMnBBTzBrUkgzU1JjU1p3blFZOHVDNTZQZ2V3b0FOWF9RS2x2YUIyZ2o3Y2w3ZXJxNDZuR011cmpvMTVTVnpQVkJoTzQ0WVYwZDFaNTBzdkh5bVF3dkZkZTdSSVAxNnc?oc=5"
       }
      ],
      "deadline": null,
