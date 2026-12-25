@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-25",
  "generated": "2026-12-25T06:30-05:00",
- "updated": "2026-12-25T06:30-05:00",
+ "updated": "2026-12-25T08:55-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "7f720968da94",
+     "title": "UK royals arrive for Christmas service before King Charles' broadcast; queen is absent with the flu",
+     "desc": "",
+     "time": "2026-12-25T13:39:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05ZHpCNl9OUGhPamNFVHV0R1g2MklqOVhfSkFCM2x0WTNBWE0xMGNhWDdvOVVUY1p5R0dQSnA0WTlxUkRocldQWEtOeklsMDdUNXlpSDlqX2hmblE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T08:55-05:00"
+    },
+    {
+     "id": "5bcd9b8e7d83",
+     "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
+     "desc": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
+     "time": "2026-12-25T13:45:00+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T08:55-05:00"
+    },
     {
      "id": "bba17f4f694a",
      "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
