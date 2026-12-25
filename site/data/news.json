@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-25",
  "generated": "2026-12-25T06:30-05:00",
- "updated": "2026-12-25T12:41-05:00",
+ "updated": "2026-12-25T14:45-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "712101857f20",
+     "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
+     "desc": "",
+     "time": "2026-12-25T14:38:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5"
+      },
+      {
+       "outlet": "Fox Business",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejhBWDhnNkc0Y3FaQ3UwTVFoMXl6TGJjRHZ0MTVJMDB5MjBESHFndER5aW43TjY0cXZ1Y29HeDQ0Q2thbllFR0szb05ZTklFUy0tLUk1YkJIZVFFejI1WmZOS3NCckZ0RnFKQUw3SExldTY4ZzNPLV96ZEtySTNzaldqaEwwbUJDU3FSMFFYRDY0a2pCN3NvYjloNFFQWWQ3Skx6WFpWbmFDS3hPZFJmZ1JPTHJTTnZESU05aXZmSUvSAcYBQVVfeXFMTUtqT1VNcFQzbk94RWNWRC1fTEJCbEJZUmI2UE9MRHlneEcxb0lmUFZ0Zi1lWldha19INmEtQnNuRk5lVFRLM0k5WU5BUzFBZ0h3ZlpyaXVkUDNnNW53OUhkeGY4NTA2RVg0YXFjQ0NjUkJ4bkpBT2hUSWw3WFFZLWo0eUpSX3F2RVB5c1pTTW05THY2bVpVYlVaV2lhb0RTTlVfZW9EZTlwNVdjU2djb1o1S0hMU0hfWE5IVWhZMnlVSHRpOGl3?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnc0QmxlWjVFTlR2U21RNVlQRzlsYkJYY1RkNDZsb3V3RVh3YzBJLWFvY19rMmUxdHdGUTRkVFVKVkFHNjRFMGtIdm1Tc2hMQlNzR1p1Z3RkMDBCdkZxM3RxU2FNMjdLVjRxNnVpbnJtZkxfLUwxd2d2LXNKOE55OEM3ZW1PMGNR0gGOAUFVX3lxTFB1OVp0blFNdjIzdU1ZbXNVaFRCOVYzY2lqVWlUemc5M2R3TXJSQlVXeG9lOW5BWTl2Vng2WnJnQ01YSjJPbE5VUFZ1YzhXWnpTMWR6dE1aaUdYSEtmTFJ0bHdRdGhnbGl3YVh6aklvQnRjR2dLRTNwOWJvRW5yUy1PQktDTVo4eUg5NFZacHc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T14:45-05:00"
+    },
+    {
+     "id": "a021e77faa3d",
+     "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+     "desc": "",
+     "time": "2026-12-25T18:19:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1MzRzd5aEthYTRQMnlBQTFoU0FDLWQxdG1zRDdkeVJSelF2eVI1U2tZOHJyUVRVQl9tMVBKNnNGc0l0RDFpdUlWekFOS3NkbjZRSXFKbnNHVjdMbVJuNjBHRFVCbFc1dnk3YWJDVWxUZWo0S2stT0J2YThwZEhrcnZwWHZoSWUxblNuei1xUnZGSlpKcHZnaGNB0gGfAUFVX3lxTE9FZTBLcDRfczRtbDNfSXVEMnY3eFRwWi13bFcyRHlQb1cydXJSQms3SEhfckhCR2ZtOHIyYmJ1WllTWC1vTVVickpnMkRfM1VuY09ZVmhjT0ZoX095bGliZlJIaW1XLXlwVUowZTBFOExMRFluaDRDcGxTYjNwUTU4WjFVd0NGeUlRMW9WYy1ZTXZvSk91WjdlYXItWHZIdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T14:45-05:00"
+    },
     {
      "id": "6a6cd6927f4f",
      "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
