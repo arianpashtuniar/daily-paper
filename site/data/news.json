@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-24",
  "generated": "2026-12-24T06:36-05:00",
- "updated": "2026-12-24T18:40-05:00",
+ "updated": "2026-12-24T22:54-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "4d8f20148265",
+     "title": "UK's Burnham says he reassured palace over briefings on King Charles in House of Lords row",
+     "desc": "",
+     "time": "2026-12-25T01:55:59+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1phNVJIQmRkRUxtOGZ3MGFKSEFHTGVUNG9FUC0tSExYNnVPMkZ0VkdTN1l2TXhVQUxRWU81Nm9Ib3FBU0xDRXRtNVlNRVY0RlpxMU1SUDgySnBQTndnUGlzVk5scHdUVHpheGM5aklDMkRUZUZrQXdSTFM2STFRdy00MlBJRzM2NnlPb25jOEtwUlRTMVRzeUprX2VCX3NIUzRGaE5RMktCM1RTSlZJQ1ZHbDBCbmk1T3VUYzFtdGVHMEk?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTJIWC1yNzNzMDRid1Y4R1pVMjdtYnJKdU1MTzFpNng4U2YwZkI2bjdFYnV4SDNWZVpjdW9telgzTVp6UGVhWFNnbi1OdUpiTjNpQVFsVXBmeTlkcTVmVzljajZoMTYwZFdzenJCYmhEbG16R2tSNTZvOTBTaTdXSWpZYjIxQVh2NmE1TGlnWk1FbDIydktjLUZuU3V3Tmk2ZXh6RE54MkdJM3p3Uk1objJYbWlJblNHOGtCQVM1YU82bFo3MkEwVERaaw?oc=5"
+      },
+      {
+       "outlet": "NewsNation",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNUlnTENJcUtxc1ZXOU5KMnhiMWxaS01mX0x0a2ZaRkhJcjFkMW9xTHVPV29YaGY2UmZqdXBuYXlPbENNb3lvTk5xSFdjMVZldWJXQW9DX1FBbEF0VFBGdGpxUm4zdWo1dUwzSGh4bUZRaGhadTVVZlQxWFlCZFBIdEJR0gGHAUFVX3lxTFBlem9GS3daQ3dPLThRZFNQSzBxNWlucEFGYnA4dlFwNnhqQkpQVDhHOTVUT2kzUndKendFN0xEMVU1MmVuNEloSmJrUmxJRzZ0UFBMM2trZG9jcFBkRGNyNTYtUGVQUkVRSFdxa3F3OXdPSTRfdVZpUjNkMVN4eU5RRjFZSldyRQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-24T22:54-05:00"
+    },
     {
      "id": "3dd67b01629a",
      "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
@@ -342,6 +365,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "aea1972fb0c9",
+     "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+     "desc": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+     "time": "2026-12-25T01:17:12+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyNDkxZlZac3NtRTEzQXVuOWRacGNHOG9HMURMOC1WWE9CQWRNSmdfYlIzZEVaaVVqWmZkdGszbjkydlpGemZWUUxabFhqZ25PUTJKak5NNldZTFpK?oc=5"
+      },
+      {
+       "outlet": "WLWT",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSGRLbjQ5WVl3WS1WNlhObTVuSmFLeDdxRDdmc3pIRmFsWWE2Q0JZTDFYN2tYblkxTzVUaWNtZzloaHdYVnBLZVgtQzBpMFFHeENiRzRvSHowZ2swV25SVmV5LVhRMVVjTVBMcnJVOWpEX2VmWUpXM3I3QQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-24T22:54-05:00"
+    },
     {
      "id": "ccad0af5637f",
      "title": "Christmas Eve storm could break all-time winter rain records. Here's the latest Boston weather forecast.",
