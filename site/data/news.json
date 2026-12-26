@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-26",
  "generated": "2026-12-26T06:20-05:00",
- "updated": "2026-12-26T08:46-05:00",
+ "updated": "2026-12-26T10:37-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "b4d3997a3555",
+     "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+     "desc": "",
+     "time": "2026-12-26T10:01:56+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWZPM3l6SFhFZGJFc0FoRVFjUDM4c0hvMklxa2RReVRZbUNYU3lRS0F1VVNJVUlPNWh1aVNsLUhGQVc3MEYwYmpTTzBKWFJCc2lUZGd6Y212RlF0bi05aS1YZDU1S2N5Nml1ZUJSbGhqNVJrTWVKMHdtYW5uVnNyTU5JeXF6dXVIZllHbF9Vak5NYm5RSHM1VXV6MGtDU1hMN1VYMXctS2VXdmROTWRj0gG0AUFVX3lxTE1JZnBLWmxHc3dYZTd5LUtiOFVzZk9HU3FoVTJfM2pZZmlTdzNmd0k0M2VxMTl1Z0tTQlQ5T0pUUmdJWG5BTFVDRFBPSlJyODc0cFlqSG1CXzlKZ0pSOGRDOVcxSUw4MFZ3cndFSFpyR1NQMXdjT21VNjhUa2FvazNSQzNVR0h3b0IwUmVkdVNsZnpYZDRhUzEtSmo1c2J5c2FJaUotX3ltWGpRQXRWc3JIZjUyZg?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVh1TkUxZ09HRktzbWdBQllxbzVOTkY4bG9aQWltUjRrVHFLT05pa0lYNk1xRldOTTNjSmlfdlRoZ0JfTHFDS0daVVdQbGhaQTMzZnRjcDFGN0R6Qmg0UE9jbXNCMVdJX1RBTVg3RHpKRVF1NUxWRFVDOElSOVY3Sm9qVW1BaUswVXJJcGoxdmpVYkRDWEZwbi1DQTJqdzk2UHlXdzh0SG90UQ?oc=5"
+      },
+      {
+       "outlet": "CAIR",
+       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQnlpRnBfemdvOWlnM2ZfZHV5VmlEdzZDZ1hFTmQ4OXYzOXVieDRMWnNtX2NtTjVMTEl5MFVjbHliZkx0NTQtY2FPV212TzlJQ2ZITXQ1WGhad3FPZTJ0cV9TUlA0WVpvZXQwZ1dENERPOExDNDc0Uno0dThjbVgxV2hoMVhGNXpibHdZY1A0MlRDc21qZ2RHR2dzcTFqWlF4MUE2ZF9VdnZtWi1ESGwxQzZBY2lTWUVqa2JXNVlMSUdkS3ZQdXlwWGJMZzZUb2dkTzZ4Vks5QUhKOUhyZWxKWHRtcm9CWTdqeDlzVGRZbDNoNDhuUTRkSHlWdWt6RWEyME5HZ0FCOHFMN00?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T10:37-05:00"
+    },
+    {
+     "id": "6e09098d849f",
+     "title": "Russian strikes cause power cuts across Ukraine",
+     "desc": "",
+     "time": "2026-12-26T15:24:19+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb090SDVFYjlrWm9vUVp1TlNNQzdaUjlBS25FZ3Zsc3l5LXBzaFM1dDRWNFNySnhpU0JnRzVVcHlsMExPRWZqdHFJZ2F4d2Q2NGNTZ2w4bXhDbzk5OVg5dEpaM2ZpZDd4SU5GdHI2T1R1aVU0dFNGbHl6Z0RKc25tZEJMTy1TeXRXcW9WN0R3TjlmOTA?oc=5"
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDE2MGVlMEZLNENxdTZBbWdMNDZtajIzWmVBdXJHZzVrNnhoVUYxZDR6cmhRcHM3aEsxZ0ZLZzc1Yy1seFVMRktHem9za1FPRmlBMGp6LW9tOGpUNHdFaUVMV0V2cWJHTEJQeC1adjk4TTNXai1sN1JYTU9CWnVNZHo4c1VXT2J1NWlLVWtYX2lyUFJyYm1EcmZSTDV3TTNN?oc=5"
+      },
+      {
+       "outlet": "Ukrinform",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWNXX2xTLURyQTJZNEFqNHNyT3VyQ2VDY0NVdFI0Z0pSNHZqbTdFa25rVElHUGNGS2syQ2Z6WktBakY2WDk5ejl4bkJrc3RNdC1wcmlDUGxWS3lZZlBGTUlCcDdMaTl5ZjlZWU43UnFPNzFCMnR0UkVnVHlYWllJaDdJLWh3UkRMVVJGZHVpMmJRaHBnYTduakRBMUlNU2JjeDBsbWN1OFh4bnJMemE2TWlIQdIBuAFBVV95cUxOc241V05wZkxzVUs3R3IwUHM1c2RzSlU1Y2F6Mkh5Z2Z4UUoxSW1BSkJPeVFzTkpOTXJHMXhEeW52SzFmell0bmhNOXJQYkUwSC15bWVqTXVMUnY2NDJ3MjhOQmY4N0lTZmtMWXB2V1ZtSHdHNkVOQXhpXzRDS2pmV3B3blNrUkp2X2V1Uk93U2UwLXYwTUc3ZWpucUQ4SllWc2stNWJCalNqeFA4Z25IQlVQMDRST3lQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T10:37-05:00"
+    },
     {
      "id": "b75affbe7c09",
      "title": "Russians lost 350 troops in 12 hours in pre-Christmas assault they spent month preparing – Azov Corps",
