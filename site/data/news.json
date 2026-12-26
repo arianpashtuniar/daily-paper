@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-26",
  "generated": "2026-12-26T06:20-05:00",
- "updated": "2026-12-26T12:35-05:00",
+ "updated": "2026-12-26T14:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "fe5841f1d60a",
+     "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+     "desc": "",
+     "time": "2026-12-26T16:36:45+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy?oc=5"
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjRSLWk5S21yejZnUUpGbnZuTWg2Y0lwdER6M2tLd0c4WjFjbG1XcDZMbnVicFFuZzRONE1welR6cUs0NE1sQjN1ZlFWeks4TEEyRE9ISWFfOW0tckczZExUbUtibkxwazVmdU95UF9aclBuckxJaWYtS21qa09fZmp3QkNXemFNUnlqcnJxclBnYUd4WkJnNWQySlBsaFV5V3RNbGJDOFB1WFnSAbABQVVfeXFMTkpJZTZPU3pIeGZSVXFXQTVzeWgyYTVpZUl2V3BScEstZ1N6Q0tHOFZINEE4a1p1cGJzUmhnMWd5SU5TSVF0Q0RhV1YydmJsaHRIeEJSOVJSQ0RkOGxuRS1URm5YMHNLbU81NXZ1YlMwQTNpNUVpc2pLNUxRczFKOWwxVVFFUkhQcjBucERVQW1BakJ2OWMzdVZTbklCNFA0REFaSlhITThSR0RqZ254OC0?oc=5"
+      },
+      {
+       "outlet": "EWTN News",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3JrRnc0TWZLLW9qLXhRemg5S0hWbm0zdUh1WDV3SDFkb19YemFLck9rLWNtWEg0a2g1ODlqM1BHUGxaSEdJUXdiZWIxOVZYNUQyLVRQMk5VbDBFbUxMLWtobXgtcmVTUWNFSVNjR1g1ZElLWG9LMHFmSEtiS3o4Mmg5SXBDYWdxLUtTazBabEJ3V0kwRjYxQUw4ZGh1YmZvRGdtcjdoT3RfZ1FQS3o0?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T14:39-05:00"
+    },
     {
      "id": "ef585a5bcb9e",
      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
@@ -296,6 +319,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "c26f03b9afd0",
+     "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+     "desc": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+     "time": "2026-12-26T19:29:24+00:00",
+     "outlets": 11,
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1Rlby1iS1lJLVVmbTlpUkhjaUNOOGV6SjdzaEVrT0dhbmY0aWVGWkMwLWd0dkRTUDhxRVVVLWVwbEczTjBISHZtMlZPcW04cVdPWU4tTDh1V1p5ajMxNXJkeW8wWlBIOTIyZnItY3dvSnFvR2dLbjFsNTYzNWt3ejZOWXIwa0NWTDVmMzNmZGlHY3I4d2ZUbXNlYVREQ0U?oc=5"
+      },
+      {
+       "outlet": "Military Times",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU05rdkFkME0yLUhpVXk2MnI1M3VXektrT1J4S3N4Y1NHVFRCX3V2TG8yR2Nxek52YlJaMmpIRXNtM1VEMFlRaGs5elFnZWI4UUJ2UlAtUVMxdWVUa3VhdERqYjI4dG1rajBYYXRXVW16Rzg2b0FOc25BcmdleFZGanNnQlVSWVZxSnNjLTdUWkNsRkV3ZGVsbFlROGZfa3NhNk5fVFBsRGlVcDBJMGtudUVjS0lOZzNLakRwWlBaQlE2Zw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T14:39-05:00"
+    },
     {
      "id": "04e66e68edb0",
      "title": "Opinion | What Can Republicans Do on Affordability?",
