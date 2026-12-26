@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-25",
  "generated": "2026-12-25T06:30-05:00",
- "updated": "2026-12-25T20:58-05:00",
+ "updated": "2026-12-25T22:47-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "48b1d8b57b1b",
+     "title": "Brazil's Rio issues highest-level heat alert as temperatures soar",
+     "desc": "",
+     "time": "2026-12-25T23:15:48+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVJnSjNGMjhQOUw4MmZKZTAxN19UR2VoQWIxbk5nVXdCM2JILXBUWmJkRTRHZHluRjBVTkdOVUdJWlRBNWVkM2N4bmNpeHp1YUdZXzBHRlJGTF9EVWRFN1g1VGNIV1JDR3BIRE4xU1d6UnUzcF9CZ2g0clRKLXgtZmdvRmYyRENhaG41eGFzV0pheTNteXBISHZjWFYzbnlDbENtMHhmTDdibndyUmVwS21FeXJqZw?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkJWV3cwanc0bl9JQnVhN21BSlNpR0FZRy00ZWFWeTRQbTRDV0UxVVlDZVdVOHZRT2FJdm5DeElqMWlTN2JVcTFyeEw5czFNQ2xsa1NfY0g1a0VlejVHOTQwM0g2bGlWbDg0MnNkM19odVRZc1lGUTRIb05mTWw5VS0zNXRQdUtXVTBnRDRQall1dFZ6T1NEbHVBN0dkb2NqQ1JoTmN3RmFURlFFOXfSAbMBQVVfeXFMUDZmQzF0UGVtSThuWVgtM3I2Qk5BaDFKbEp0QS1FSWdiVXoyN3V4Zy05b3I4THZjNjVoMnJseWI0RGIzbFdJc2liQTVzbzZEMTl5aDJIQ0xHMzh6RnNVZWRIdnI3OWZYSWFwUFJ2RDFqUmR2aHZOWGpNa0RkRFlUN05JcnVxQjN0cmpWVzlQOW1aSndKYlhCTnpEUHNyS2Z1OUxNaFBUczRYX25ERlJsbjNNNmM?oc=5"
+      },
+      {
+       "outlet": "Euronews.com",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmw4dk5jd3ZNQ3NyQWp5NllhOWtkRUVFWjJiY0NhVkxXZmsyN2d3M21kcGUtZ2hReTJKNFpObklvdENtNm9pQm11dFQxUFczZFQ3N3hGaFgweUNiZTBDNlltdkFqOElKcXVwMGVVNk9hd01FVThVWjlNbTdZMDZ5VGZjUEZfT1lHMWRKU2pfUzAzZUx1WU8wVDVyeVN1Q05sXzByQWxQUThiUjRoQ3R0Nmdoc1RUTmc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T22:47-05:00"
+    },
     {
      "id": "80fb16d781d4",
      "title": "Japan defence minister faces scrutiny over death of soldier in suspected beating",
@@ -342,6 +365,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "0cada7b34906",
+     "title": "US warship spotted off Cuba as fears of military strike mount",
+     "desc": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
+     "time": "2026-12-26T02:46:40+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1dxUUE5QnRhTGNhNTBXMnREa2NOeFZTREZqdjN0ZW1zcm10eC00em9OZWZnbkxnTm44eEctMlB5aW1IaE9FZjJVczFzLVRBSXdicDlUcGU5b3RvU0pDb1FueTNFWkpoZzB3RFpGcF8xVlVGdzVrczd5UjNYcWlBbDJuTm1tZ0NzWm9F0gGQAUFVX3lxTE8zRm1DMkZycWV0aTEzX3VjRXZaYlp3aXhtb3ZvcmhSYkhYcXk5WXlLWDlMZ1hUQ2pUdGFZRkJrUzZrdVdfcGhYUTNyZTFOOXA4ZkJJQUVIb3EtNnpYS2dzMUdEZjV3aGhyNnJqdFg0Nk1vUHR2VVF2QkRpeEdqZmYwZWgtT0RxdWE0OG9IX3k0bA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-25T22:47-05:00"
+    },
     {
      "id": "8ce73779c79b",
      "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics",
