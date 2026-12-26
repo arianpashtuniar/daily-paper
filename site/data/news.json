@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-26",
  "generated": "2026-12-26T06:20-05:00",
- "updated": "2026-12-26T14:39-05:00",
+ "updated": "2026-12-26T16:36-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "0c3cbfe3fcb5",
+     "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
+     "desc": "",
+     "time": "2026-12-26T17:02:46+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0F1VmFPU3ZLUWRZQUFvdHQ0T2dHd3R4ekp6ZEhBTVN5NGZpbjA4ZTFIemNTbW5mNHU5OW5VSGZzYVRBUVo0MjE5Mjd2cUF5bUJacTR4Q2pHZ1RTYkVNYWdzdFR5U1RLZFpncHE4NGs1blRZN2ZKaHhfWVJBbFd5Vnl3elpsUFpaWDVHa2NITE83dVk?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GU1JCR2FnSkd1WHNZOUxEZjZyb1ptVUVhNl82S3g0QUw4dEduOXZHZ0U4aS1pZGhIY1o3ekJPbnJiSE96QkRBM1dUN2dZMnhxNnl1ZUJHZjZhVTQ?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWHRJWjRUNkRNNVN0Yk5Yc01hU3lqWld2Rkt4M043NzlOejVqUXlETVB6cjhmWFYyVnFxdUUzM3lmRlpscWxhRlVLT3BRQ1Z1cHlYY1hqNmVjR0FqNXh0TEhtT21TTzVIS0ZfbzgwZDc1M3NCTWNXaks2dWpyUDRkM0JJaXloLVBHSGxfaEVBQzQ5RFJBU0R5RHBfSWRSclVDa0daeUVjRTFmZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T16:36-05:00"
+    },
+    {
+     "id": "0c2aefe8e4df",
+     "title": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world, in photos",
+     "desc": "",
+     "time": "2026-12-26T19:32:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOEpvVlZac2tPOHJlTjUxcU5RSk41Ukd6S2tuSEtpYlAzYTZnMVFvR2Rpd2RRQkxMVXlXd1JlLUVFQTRzLXpaVU9VZzViTjNhT1hCVmhESkdxbDYzZ3Z0a3lzbE1UakRmcVVrQ083WDNZbkdqYzJ6bzAwSGpzdVBPOElwZlFLVUdURlNmNDV2TEpwQkVWQy1NeEl6LXZDQTNKWVpGN2pYR3RKMl83YTZacHFQaEhmMnVfMkZsQ0NDLXI0MGZxM1lnSEJHSXhSMWxJUUREbVZqQmpMOEI0UW5MbjN3VU03aktK?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWxRUjk2TE1tc3B3WkRzbTFtNEptb2RVSENTUGhpQXp2SzhhMTJHUnBMX3QxcHUyYjJjSE9YLUlCOHhZelB3b0lmTV9idXJTZFI4Y1ZiNHZPOXRzLTJvMGhyc1puaUkxX0VtajVxTXF4djM0S1FPVHlDTW9YcTNNblpQckxqVjhqZzA1V29GSXZaSDVOZFFnVlRPMDRKWU5qMWFtUkJ4bF9IZw?oc=5"
+      },
+      {
+       "outlet": "National Geographic",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ2hhTzRKY2ZzaXUtdE9XTEhZUGlJTWRyVlhSTnJpTWlPai1RcXI0QTNrV01xQ1ZuRW54NTJOdVdpbENhRVQ4aGJlQ0FqUDBTdFlrS09vdXJtWWYzdU1tZ19CMl8tU2QyV2Y3UlZUZjFDdUtPcTlGWGwwTHdoMzdjS21vZDJZVFVqakdUckRxN0dkOVhKNFZDbnN4aTFGLTNiaGc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T16:36-05:00"
+    },
     {
      "id": "fe5841f1d60a",
      "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
