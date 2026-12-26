@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-26",
  "generated": "2026-12-26T06:20-05:00",
- "updated": "2026-12-26T06:20-05:00",
+ "updated": "2026-12-26T08:46-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "b75affbe7c09",
+     "title": "Russians lost 350 troops in 12 hours in pre-Christmas assault they spent month preparing – Azov Corps",
+     "desc": "",
+     "time": "2026-12-26T10:03:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Українська правда",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RaW1kcjRyd3Rqb3FBWVJoUE1VcURFZTFHOTdBY3dtZEZ1SlJON1N4c3YyNl9ocWNoQWx5ZzVWN2g2bTZYSS05M0swVWdyM0M3QWRld1pZMGN3cXFoc3pwVmxJRnDSAXBBVV95cUxOcmxfU2x6cDRXdGVzMS04b183OE9ERVZqbU9Bb0V5cEFhLTY3YV9YMjlEVDRiVzJPNm5RbkE1RGROandvUV9lU1VZTFQtQmd1WnpZUEhRT1lqT3dYQ0haN3hGZEZHUU93OG5QR1ptblB4?oc=5"
+      },
+      {
+       "outlet": "UNITED24 Media",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLW5oVDRyWll2OUlSZGxybnBYb252NGZjNE1KRTlFLXFER0c1WlgzR0FmYWRkWW1YNEl3Um1XaHUybFhjZXpmSm0yYWd2aXZjaXM2Q1d0YXp0c05DLXJoTlZuUEZrdUFFdDhRMFZiU0tqYU5oeDdGRjZvd0swN3lubjdvQlFmT19vcURZdGZKUWlBdDA5eTM3dG8wbFBuYXp0ZVBjeGYwd21HMmQxX0xMaXpFVDhkbGFud05lQnNQQWV0WXF2?oc=5"
+      },
+      {
+       "outlet": "Ukrinform",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaWhJWjNsajBYcC1XWHQzbV9wdWJDdUZweTJLckl3ZG9Kb1Zkc3pBT1dhQVczX2Q3U2JwakZVaWlrTkt3anBSenktb2Z0ZlN0ZTgzUGhjSUJzMTNzYkMyaWtTVWRuZEc2RjZPSnBNdWc1aFNqTUpKOXRzVjR4Q2JPamwzQXRxSnBrSDdVYVlQTTZnUTFnLVlTZzRoOU1Cb3UxX2oxMUVHTlJkdHVtRTN2cGV5aDJfWGI3YmZQeHdVZjBaWi0tXy1hQnczYUJMc1RwZllv0gHYAUFVX3lxTE9XT0lDNHN5N3R3ME5qSVJLaGJ0Vmc5ZGV3LXVSSm1KM0lwX0dlSk1NdFdpdXlDZ1V3VjNqdHg1RnU3N24yYmQ4aXBYSzN0MkZOdmRQV3pFTWg0MjZPS2xTUTh3TmZxUjItdEQtaUFQSHdBVVFHOUZGcUR5M1Y5c0NxUEZEVmRESW1mVnNIbjR0dEV0ak1NWHUwcW9BZFVYYnpVempxQ3hidnpvS0gzc3hSM1RwbHBMT0d4cU1SQ1JEdUNTRjJOUzA0TUw1WDBEdUQtQk9vZ1A1cA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T08:46-05:00"
+    },
     {
      "id": "d739045d7843",
      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "04e66e68edb0",
+     "title": "Opinion | What Can Republicans Do on Affordability?",
+     "desc": "",
+     "time": "2026-12-26T10:01:28+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeUIxcUJpQmtEUVh0STJreTZNaTM5eFUwOUxpUHZBbG13WDVsVEw2bmItSVVJMTBXaG0wOWZjUkFQanQwOGppR1RMQjdEYVVaLXZyMXNYSTNpb0tqY2dqWTR0OGVqaUxwSnZYRm93UjZETFp1OC1lVWxTS0Y4YkxCalgxMA?oc=5"
+      },
+      {
+       "outlet": "Realtor.com",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVlHWnFxejR6TEYta1ZXMlNHTjNvSDkwN2ptZU5FNDlERHUwLWNRaW5XVUNHWFhYVGwzcTBpN2Rna1ZZajhPNlJMb1pnMFBlVWFWU21zQkhZdExTZy1zMmxQSGhEcWcwOGZaakd5SkhpQ0k4NDNBZng2NTduS1Z2cE9yUVJxbHRubDM0VGp0UmhvY09CMHRiNVRFTzBDSndTSkpmZmpwWDB1b1NiYUVGOVhSVmQ?oc=5"
+      },
+      {
+       "outlet": "Alternet",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HYnFhSi1KRHZ4dFdOUFR0TFVidC12STFfdFFram5YNUJXUmlMclVGWGFHcnZldzVPWHZpNktMakNzdkh1Rm5YQ2xhUmx3OFNfRzRINmd1VjU?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T08:46-05:00"
+    },
     {
      "id": "8307b3a89008",
      "title": "Virginia doctor shot in hospital parking lot by self-described ex-patient, police say",
