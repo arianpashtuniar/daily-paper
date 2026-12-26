@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-25",
- "generated": "2026-12-25T06:32-05:00",
+ "edition": "2026-12-26",
+ "generated": "2026-12-26T06:21-05:00",
  "sections": [
   {
    "id": "programs",
@@ -67,11 +67,26 @@
      "new_week": true
     },
     {
+     "id": "92951c9bd069",
+     "title": "📢 New NJ tax credit program to fund tutoring and school support",
+     "desc": "",
+     "time": "2026-12-22T04:10:24+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObWdpUk9keXZidlFNVjFRNEFaWkl4SkttcGVxOXMxV2lXQkZzcUVNM0RVY0Z4enY2eF9aYXZvVUh1TDVyZkdSUUFIemlBOUxvd0lqYUJoRGhFenlJaUdRZTZCRWtJZHVrOGlQSnozTUxBZGU0aHd1ZGI1U2puWkMyWVd0ZWlBUDNid0ZYSVhnVXJFNmVXWTU2bTlEczM5UzEwbU51YWstOHBsYkk1MkNtaEp4Qm9jYU9sSkxxUFNoS203Z2E3aEV5eWI1dWJ5MTA?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
+    {
      "id": "0059cd76ebd7",
      "title": "Governor Sherrill Announces New Jersey to Participate in Federal Scholarship Tax Credit Program for 2027",
      "desc": "",
      "time": "2026-12-21T22:20:04+00:00",
-     "outlets": 7,
+     "outlets": 6,
      "links": [
       {
        "outlet": "NJ.gov",
@@ -114,21 +129,6 @@
       {
        "outlet": "NJEDA",
        "url": "https://www.njeda.gov/pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program/?utm_source=rss&utm_medium=rss&utm_campaign=pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "0aaf6857da4a",
-     "title": "New program will combine solar energy with farmland in N.J.",
-     "desc": "",
-     "time": "2026-12-19T10:34:25+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "WHYY",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hc05TN19oMUxiLUo1ZFFNM3RIY05iZ0R0SlJzSTdFSXltclBNa1A0dzhHOG1HcGxnTTdjNDVGSmlabHY4bTVPLVNsSjFjYWN4cHJYRXZlM2xWS1M3elB1MWRTYS1NVElDRWs0QkVxSjk?oc=5"
       }
      ],
      "deadline": null,
