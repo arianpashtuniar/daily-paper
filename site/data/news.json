@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-27",
  "generated": "2026-12-27T06:29-05:00",
- "updated": "2026-12-27T14:40-05:00",
+ "updated": "2026-12-27T16:36-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "52c005cd3d1b",
+     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+     "desc": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+     "time": "2026-12-27T16:29:10+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTk5HbU5KMU1BVG12WXE3ZFVldVZqN09VVy1SN05oNVphMm12dWI0QzZqNzRnMENrRVNNdDNzdkQ2dVJwSm1HQW54bWFNUUdubWYtb21Ma3EwbXhSTS1ZZERLbnVSN2RDMHR4OVF0NXQybG1zY1lwcmxmOWYtNXE2UmJLeHRnYkUyZXAwRlZXaG1nejI4eTY4LWJEcmViTFM3NWl2dTRsS1dNQTBZcHhuNjJWXzhFTm45SUcwUDVfWlJfNGht?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T16:36-05:00"
+    },
+    {
+     "id": "ed610e60252c",
+     "title": "Congo says Ebola outbreak death toll tops 7,000",
+     "desc": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+     "time": "2026-12-27T19:08:05+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T16:36-05:00"
+    },
     {
      "id": "ebf3bee2d60f",
      "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
