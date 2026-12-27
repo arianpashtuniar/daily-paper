@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-26",
  "generated": "2026-12-26T06:20-05:00",
- "updated": "2026-12-26T20:58-05:00",
+ "updated": "2026-12-26T22:52-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "280a4241ff68",
+     "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
+     "desc": "",
+     "time": "2026-12-26T19:50:09+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T22:52-05:00"
+    },
     {
      "id": "b4ed3efbd5c5",
      "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
@@ -677,6 +700,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "0c5f5dacb091",
+     "title": "Shoppers flee, shelter in stores at American Dream mall after reports of gunshots",
+     "desc": "State police have not confirmed whether shots were fired or anyone was hurt.",
+     "time": "2026-12-27T02:42:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/shoppers-flee-shelter-in-stores-at-american-dream-mall-after-reports-of-gunshots.html"
+      },
+      {
+       "outlet": "NBC New York",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUUxZU8xZGJzVlB5QlJEcEJ3M200SVBhVnBtVEpPbXB0LVBwcnV4ZmhoeENYNjZwUTlZc1ZNTlBmeUdreXJHcThTSnpJM1VkTDcwNGM3TFpuRmhLcTlqZFFhWFFSQWFGQkZreG9RaU5zd0h2OGhPODBSd0EzYU92azhBa3lGaVNUV3lOWmd6R0stdTJGNTE1ZGx2X252Y1M0NUpMZ0xJbU3SAbABQVVfeXFMTks1V21Nd245THNwLUJsbDVDeDl3T3NqMVBHdm9tXzl1Z2x2U1dueHl2NDFjd1dzNUJxV292ZXd1SmRWamZHc09jQWtoSTRnTFdvVnNTUThxN2tKTFBtbk1WVVNfckJvdmJwUW96ZVhYdFh5b0VJQlpjWHlZSjVfSTc1dU5PckZkWVJseGxYV0F6b1psVFJKZW1aRkhrOE5rbldnR2p0SEIyTUV4NEYwVXE?oc=5"
+      },
+      {
+       "outlet": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTmNDeVVGdExzUVNXdXJ0ZFhzaVlxb1NIVk1qZktGT3JUaGRRdjItd1FDaGRGUnBIeTdpZU04dXBrSVBLWjloVnJsNW1sRzFrZGtFLVRlV3N4S3FoWHh0LWJrOHV2X0phOHBfYzMtQUJDWWRHZFhxNFk3SmdydGlaTklLWjVGdGNwc3drQUNydHY5Z2tiQlhRazNudDJ0ZkxYb0VnVVVvRjRXcFdXZG93?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T22:52-05:00"
+    },
     {
      "id": "b12c2605f03a",
      "title": "Connecticut storm recovery: Flood alerts, power outages linger on Christmas night",
