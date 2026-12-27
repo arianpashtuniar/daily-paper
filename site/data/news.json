@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-27",
  "generated": "2026-12-27T06:29-05:00",
- "updated": "2026-12-27T10:37-05:00",
+ "updated": "2026-12-27T12:34-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "f2b38053824c",
+     "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+     "desc": "",
+     "time": "2026-12-27T12:21:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5"
+      },
+      {
+       "outlet": "DW.com",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPckJybjZsZ1Zxc0h2aTh4TnBOV01fRGk4T2VxRkdCS0tEUlAxVjE2M3hLRlZfSWQzeTc4WmNJTjU4SnFjN3FXS2hEUXZrcUswVUxvdWx2N1JTeXBUOW1ubE5JbHktWUxaUjZBYy1mdXg4X2FvR2dKeTlBejZ0aTExOEw1UUJIQklUVXMw0gGLAUFVX3lxTFBtQ1hBNEM1LUpsNkVNblFpNm5ac2NxRjl0Y0t4Z0pueWNENExOdkE1clJ5c3Jyc2ZFekdRWnd1V0RMQVVEaDZvMkFERTYza2NRODVqUUdNbXcyNlk4N29qY1ZCWE9LRUNheHE2ckhqUEFpeTdGQlVuZEdmUl9KZVk2U3dja3FseWx4Rjg?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWUxXYnlRbmF4d3RlbFdyQW1ER3hPMG8yWGlkMjg4cC1YQlBUeU93Um4xMXJweFJQUk5FOWJ6eDJIR00tZVBHb3VPdk1SYmVMelc2N3lNRkZEbkNlYTVCckJqajJDTVdaTFVPRjVBWm5lRElyR05lMlVR?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T12:34-05:00"
+    },
+    {
+     "id": "151aad471fd3",
+     "title": "A helicopter crash on a Nepal mountain kills all 4 aboard",
+     "desc": "",
+     "time": "2026-12-27T16:29:10+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5"
+      },
+      {
+       "outlet": "NDTV",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVEtwX0dsTFJwQzBlXzlXRkZkQllNUU1XV0lYTk1xNGZ4ZHBHeFB1M1FxQVVibEdSVkFVeHFObEhPQnFTckVNMERHOV93QzAxZTlGZERJanNTWGpWNWhraFZsazlvNlhpN2hkYVB4NURXZVZkeUZMZHRGU2RDY0dFaVp3dDd5YmpIN01UYjM0SDBWRlJqVmVjYnN1UWd1MjRBOEZ1WVlUMUFfRU9SeXJhUFo1V211SUxBMUlQV0l3RkgtOE1BM3ZFMG1ISUZQai0zNGMwekx2VDNuWEVkc1NTdkFkaENqdTI1?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T12:34-05:00"
+    },
     {
      "id": "7b0e7e8045ee",
      "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
