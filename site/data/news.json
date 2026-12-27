@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-27",
  "generated": "2026-12-27T06:29-05:00",
- "updated": "2026-12-27T06:29-05:00",
+ "updated": "2026-12-27T08:48-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "95164d9879c5",
+     "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+     "desc": "",
+     "time": "2026-12-27T13:35:15+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd1Z3UlQ4Q3dmYndBWjI0bG5pOG9mZng0Q1RxVW1ZVXpjVjBKWW00c1h3eERhOWE1a24tX0RmX3Jtd2VPVTlrd09wZV9LZ1ozTUZEVEE1eXAxVXN2V1pPMlVic25tXzRoV1g5QldjcXFLS01CdE9FanhrTGdXa00xQ2J0Ylg0ODhqaU5JbU8yNTM3VXNwcjdYdXlZbDJwQ3UyZ0RkZtIBqgFBVV95cUxQV1VLVjAwTGNsMGlIazZyX1hKWTQ1VXZCSnpUWGhTQVlBNXl3cWZYU1JjSVh1aTEtTEwwdUpxcXVWNWRtQ2w3THk5cHBBQTZzUXV6MzBNV0ptV0hDQUFrSUJfbVNJU2NtVEhkc0k3MkJwcnJBRUlWZTJIbGx6cjdtMUtPbWk3LUtYSUJ1dHZkd0NIQW9WQkpzd0dOUzlVQUxhWUdfS1pxRHh3QQ?oc=5"
+      },
+      {
+       "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZUNGUWxZcl9MTmZnSjlnSHU3ZVpZNTlEZS1BWW9jcUJNY0dMWm84TDczQUlueTFZb0xNcVBpVzlscVBmX04xWHJOYnZYNFJMU24tYVBtUzdRaXNOZ1ZhWFc3RW5NMEpCcGVGVExkb2V3RkMxUXZvWjEwdXNycnFZOHlWbWdGU2Rfa2ZnVTdKYUZMaEc3VkNjaTZWRFA?oc=5"
+      },
+      {
+       "outlet": "Yeni Safak English",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb2JUbzJPWks0MlgzZHBmeGNLaS1HSFdSUWNGdWh5WTFoaEtUQ2ZGd1hFZTNnZ21hT1BtVjc1LVhjbGtqbEJaWGFlWWJGT3lPSFYtSUt0d194OXNKRDV2OV8xYWMyNHMtZ2h4SkFXVDdJZ3FqMXdOb0JETldSVWNsaE9NY3ozVmEwLTBvaE1HYlEtT2RyUkdPUjh1ZE1nNHp0cUI0?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T08:48-05:00"
+    },
+    {
+     "id": "44095666ced2",
+     "title": "Crush at rapper's concert in Cameroon results in 'some casualties', minister says",
+     "desc": "",
+     "time": "2026-12-27T12:23:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42VU9DT1pQc2Y2bkR5ZmplQVNMVG5lTzFpVk95REJMR3JwNUNZazd3RXBRV1dSU21FempmajBEWWN0TXhydlV3M255OHpMNFA2LXVvc2U0YS1DLUU?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T08:48-05:00"
+    },
     {
      "id": "09ca38937654",
      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
