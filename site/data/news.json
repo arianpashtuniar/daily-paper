@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-26",
  "generated": "2026-12-26T06:20-05:00",
- "updated": "2026-12-26T18:34-05:00",
+ "updated": "2026-12-26T20:58-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "b4ed3efbd5c5",
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
+     "desc": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+     "time": "2026-12-26T21:27:11+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T20:58-05:00"
+    },
     {
      "id": "99ef8904d197",
      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
@@ -411,6 +434,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "075859910448",
+     "title": "Mass. woman found 'unresponsive' after tree falls on car on Christmas Eve",
+     "desc": "",
+     "time": "2026-12-26T23:07:00+00:00",
+     "outlets": 10,
+     "links": [
+      {
+       "outlet": "WCVB",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBobWpMODhOSHBDWkdVSzBNQWVzZVZPR0tfWDdRdHdFcEJramlhYm1oR2wyNmt3LWlTTk16aDZxVENyV0lsZWNkQmlPMU14WXJfME9lUEpOdzZRVXc0WW91SXY2bXdVaUFfOV9iNXJDcFdrd1FCNGNycTNhTmwyUQ?oc=5"
+      },
+      {
+       "outlet": "Hopkinton Independent",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnlTWjV3cnZ2RHBRaGVsNkxLZGY4Q1lmeWlyakJqNWE1YjU4eHB4WFI3eEFDNFRuaTBnQ19udzhrSGxQaXFpUFR0a0lRU0VMY1ctUFlOejdaV3J6M0l0cS1yYUVOeXpUT3lYR0RjMVREUDlPcWlqS25ZMGhHZFJka2hNTkZqeUk4SFpPb0QyZDBkdWVZZFpUdFZMX0V5ZHRhWWJnS1haR0M2UQ?oc=5"
+      },
+      {
+       "outlet": "Patch",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd1liNmhFQzdibXNRNjJ6Mk5xQ3NWTDE5Z1RXX2QtMDFDSERndzNzOVRLSE92NkJPanlmTWNBcHlQWFJRSWVsZC1kZy1QeV9uZWNZd21mMUkzUGRzNkE3SEkzT0xUZXJBY0FaN2ZBXzVONnpqQnFEUjFsSWtyd3lpWXFKMkpQcXpfV3pWUWhaUUJfMXRFS0dySGk3c21HaGptTmtiRFdFWjRGTzdyeGxDd9IBxwFBVV95cUxObXNwQmZuZUpNdlQ3QUxLWVczRElodmt2MGd3RFFobDlJYlExeUVWMndsUXVfZkRsYk5HdEFaaHE2SkZITnhSQ3FxVUFhZmxNWkU4UzB6Q295QzNESDFURzFkUnA0YVlqc2thUVZYNVhKSHhuYnkxUUZpeHlNU1Z0eS0zWGVIdDVBT2luT09PYWZvMEtUbHVtazloOWZSQmdnOWlWWUtJQ21jczcwcW50MWNrWERqZ0dfMWQwdnF3ZTFlME9uRWRZ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-26T20:58-05:00"
+    },
     {
      "id": "c26f03b9afd0",
      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
