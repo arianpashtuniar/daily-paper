@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-27",
  "generated": "2026-12-27T06:29-05:00",
- "updated": "2026-12-27T08:48-05:00",
+ "updated": "2026-12-27T10:37-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "7b0e7e8045ee",
+     "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+     "desc": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+     "time": "2026-12-27T13:09:43+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaS1FZ2dCRVktYXctRTZ5VF9QNDJpMjJsdVpubDZZQ2tYUGFxdVFhTXZhS2NfUHhFcjg0OGlfUUsyY0VZR3pTT3RUNDVVWGRXYmxXeTczTEFxcWF5aEI3djJWQkdTMVc5Vk5lbm1Gb2pfLU5zRFhuNjBhb1BWeENzZHR6NTg2dThLTU5SLU5fTGpYdzNjSXh2Q25oUVF4ZU1SbkxYQzY3WTlISDlYa3d1NlRkT03SAboBQVVfeXFMT3lCUUprNWtMXzN5OThyZFUzdzBpbEhOTHVTZW1EWVlOR2tyM2VQd0QzVVBRcHVtNHNTS2VwQTVwMGR3ZmJGa3Y4OWE2Q3V4amhoNXpFem1JYWR2RE43djFhNjlXWlV5RGhvbUFSLWdNbXlLS2x4TXd4ek55eWIxOVc5Wno4ZTNMQll2X3J0aEF1NmRMcFI1TFZXMHgySUFqaWF3Y1pZSWdtXzNJNDZvYXp3V3pnMzZsNVl3?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1FQS3hEX2Q5VklPdzEyM2tJdnVJM2xuYkNxMndXMUxQN3JMQkFPXzB4MklyUGhKM1lzdEN5cEdfWjE1R05iUlo2YzA2UDU0WjJsNG1pcHZIQ3RaQXJDcUNZejJ3LVdQQnlsMkxJVV9adGstZHVSY0NOd0NMWDNpb05xUm5rU1hCZVUtVHRWekcxSG55UmZOWG55WlFsWUxxY0w2NkZYNWRKSldqNHdTZzd1SUNPR0M1VVNPX3VSdw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T10:37-05:00"
+    },
     {
      "id": "95164d9879c5",
      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "31488bf520d4",
+     "title": "5-year-old boy found dead after vanishing from NY home on Christmas",
+     "desc": "The boy had autism and didn't \"talk a lot,\" his family said.",
+     "time": "2026-12-27T11:02:18+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/5-year-old-boy-found-dead-after-vanishing-from-ny-home-on-christmas.html"
+      },
+      {
+       "outlet": "Syracuse.com",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMTNsSTI2UmM4ek1aR0hRTmROcnJPS0hGcUNsRG1nQVJxMEl4THQ3MEhtYXFOcDV4X0hUZjU4NjJ1QVRhNmNyaXFMeVJJY2RlbXpvRVZlMmtGb2REUmZPMXhPUUFQY1NYZS1MZTd6T1ZEQmhVU0g0VnBFeEJYZEcwaFVjcnctSzVSMjROMEJ3SDlHM29admhkbUJtaGJwTlZNUDdqeHVPSDFTVkhmQ2Q4QW1xTQ?oc=5"
+      },
+      {
+       "outlet": "NBC New York",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUJNQzduMnVWT2Y1T2ticnFYcWJibmpJN2tOVUJ5UnNMS3lCWVpVLTZISFU0NlE2Q2M0NjhpYmJDQUpwMG1GNHE2Ti1nZjRROUw5RG92aUtEX1dTY0Y1OHA0azQzNWo0MUF4RDZscjdaeVdWNDh5QmJRRFlOUTdaMXh1VGdMQWNacXNfZjg5UdIBlwFBVV95cUxQbDZQYlQzT1g3U2kwdzV4c08ybTl4OXVWZDVUamR5UGNhLUxoMzUxS1VtY0ozNkR2OVkzQXlDcm1uZFlvckN3amN6V19nbm82VG52bjNocEUzR2ZfVmtLcDV3RDhnZy1RWkVKamh2amN3VWZ2VUJkYlBldlhNWHZvNHFxbDlvQjdmc3JJVnlvSVZReTktZUQ4?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T10:37-05:00"
+    },
     {
      "id": "2388872b916f",
      "title": "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday",
