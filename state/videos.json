@@ -27300,6 +27300,20 @@
    "p": "2026-12-25T15:00:14+00:00",
    "x": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and the economy.",
    "d": 111
+  },
+  "xrdwAw8lbME": {
+   "t": "What happened to America's #bell industry? #manufacturing #smallbusiness",
+   "c": "Insider Business",
+   "p": "2026-12-26T17:00:09+00:00",
+   "x": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and the economy.",
+   "d": 82
+  },
+  "MQtHyEiCqoY": {
+   "t": "We’re About to Reach Mercury",
+   "c": "Cleo Abram",
+   "p": "2026-12-26T15:05:19+00:00",
+   "x": "We’re about to reach one of the hardest to get to planets in our solar system… because to stop there, you’ve got to fight the extreme pull of the sun… But these two spacecraft are…",
+   "d": 53
   }
  },
  "shown": {
@@ -27578,7 +27592,19 @@
   "E3jfvncofiA": "2026-12-26",
   "RN6vGxyMcVU": "2026-12-26",
   "DQ8JqQuKW_o": "2026-12-26",
-  "4M9t25koC4w": "2026-12-26"
+  "4M9t25koC4w": "2026-12-26",
+  "v_iaurPRhCs": "2026-12-27",
+  "N4dOCfWlgBw": "2026-12-27",
+  "tLMpdBjA2SU": "2026-12-27",
+  "PTFOc5Ltd5A": "2026-12-27",
+  "MjIk-4rJkqU": "2026-12-27",
+  "dknPLxB2aMQ": "2026-12-27",
+  "I1ixCSAc3bc": "2026-12-27",
+  "R2tgByRCLzM": "2026-12-27",
+  "dCXkaQa53QQ": "2026-12-27",
+  "wCu54XofcOs": "2026-12-27",
+  "zCE26J0cYWA": "2026-12-27",
+  "4vwETgqdiD0": "2026-12-27"
  },
  "articles_shown": {
   "https://www.atlasobscura.com/places/crypt-of-st-sophrony": "2026-12-04",
@@ -27649,7 +27675,10 @@
   "https://knowablemagazine.org/content/article/living-world/2026/bats-may-be-recovering-from-white-nose-syndrome": "2026-12-25",
   "https://spectrum.ieee.org/ieee-150-years-telephone": "2026-12-26",
   "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/": "2026-12-26",
-  "https://www.atlasobscura.com/places/the-cordero-coat-of-arms": "2026-12-26"
+  "https://www.atlasobscura.com/places/the-cordero-coat-of-arms": "2026-12-26",
+  "https://www.atlasobscura.com/places/revolution-tbilisi": "2026-12-27",
+  "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/": "2026-12-27",
+  "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling": "2026-12-27"
  },
  "channels": {
   "InsiderBusiness": {},
