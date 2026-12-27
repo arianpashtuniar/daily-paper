@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-27",
  "generated": "2026-12-27T06:29-05:00",
- "updated": "2026-12-27T16:36-05:00",
+ "updated": "2026-12-27T18:36-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "a3b9af8147df",
+     "title": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict",
+     "desc": "",
+     "time": "2026-12-27T20:48:45+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjNkeWJDSGtBZmplSXdjLVk2el9VOXFna0YxTXExNE5NR2ZRbjJST2hyYWIzTEZwN3hzYi1sVjlJY3JMZzVkZkRfYk5TSTM4NnhrRE1Cb2RNb0NwQV9MTEVYbnRERElyUmdROVFFUHF2VFdrQS1GLUhKeXpXTHpCVGVJc0tTTVFLdWNZMzdROEQ2WUZYQi1ISzI0X1YwZzFWUW1YZzdWemVXV1hMZEg4TUJn0gG3AUFVX3lxTE5Qa2pGaV95MXZyNjJWR043SlVsV1RuQ2UxR1FMZXc2ckl1T0FWdmxaMHBXaUpjRWI4ZFdHem1DOGMtaWNFREFhUkt1QUVTUlRMaGxLUUhMczBvNXZIZzZkMnZMeDNpejZoZ2ZRNGNFdzhuNnBPSWp1VklLUEVfMjhHSVhGU3VLYmFWVng0MWQ2MnVVRXBlTnRiVkF3Y19udDF2Yy1NdENHRTJXaVBVaHN0dFhrOTg3QQ?oc=5"
+      },
+      {
+       "outlet": "Sudan Tribune",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ldXN1b0xFd3h3dDZhN2lWekdlTm1RR3ViTnZsRy1Wd1NfOG15dGNEd3ZiaWg5MTl0VlVocm1PbFpkdlRPQnJ5YU4tZ01MdmVy?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T18:36-05:00"
+    },
     {
      "id": "52c005cd3d1b",
      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
@@ -585,6 +608,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "c1ab291587b5",
+     "title": "Gov. Sherrill declares state of emergency ahead of Monday nor’easter",
+     "desc": "The state of emergency starts at 12 a.m.",
+     "time": "2026-12-27T22:04:50+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/weather/2026/12/gov-sherrill-declares-state-of-emergency-ahead-of-monday-noreaster.html"
+      },
+      {
+       "outlet": "FOX 5 New York",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSkRzUGczVzdIZVhDZmdVLUhwVzVORmY4ekZibGNhVm9BZmpTSzFPckFiZW5BWWVPei1BOWJhU0F4QmJmWDlVRm11NGhzUjRYSnZRX1dsYUx5RXJnYWhzRHVjbGM4dHVEb2x3a0YwRjhqU18yWnRwZGZxVTluWGRnUmpPcGJLeXIwd1pGanVFeXJ0MU1pSW1J0gGcAUFVX3lxTE5hNmhYb3NMVjNrcGNaTWNKNGUzR29oNTl4MXd0a2ZrZHVlc25CR3piUm1xUDd1QTZOSlhKakJob01VZ2I5VU5rS3NOQ3U0OVBXbTY1bkdHUV9FMzlkM2xIWm9HdWhDWWltSEJCRlpCcGxPWHBxN2I2V0QzeDM3WUF2cXFoTW5vNzVXRm9oR3Y4akcwRFc0YnZEdl9ESQ?oc=5"
+      },
+      {
+       "outlet": "WRNJ Radio",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHg3OUNIMWVFNGpoblVkczdzQlBfSGo5T1BNR1FKT2thZHFTczJrTXVOZ3RWV2VzYlFNWDVkRWRhcFIxMlR5QVg4ZG5HamV2dE1USFpiWmtuTjk0VEtSVE1JdFhKNW9kSTV0cTlzV210VFhEOWpiN2JqanFWaXlKTmpGekJVUnZBUU5tZGNiWDlhdjlTM2dObDNUZlJjRTdKcm0yZDU0TE1aLUplOUVIaU1YaFZydDQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T18:36-05:00"
+    },
     {
      "id": "836490826951",
      "title": "New Jersey",
