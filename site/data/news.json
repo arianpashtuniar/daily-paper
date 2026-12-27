@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-27",
  "generated": "2026-12-27T06:29-05:00",
- "updated": "2026-12-27T12:34-05:00",
+ "updated": "2026-12-27T14:40-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "ebf3bee2d60f",
+     "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+     "desc": "",
+     "time": "2026-12-27T17:19:05+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdW92QThpV1VtRHFWbFZsZzdrQlQ3VjJRaVBNb2d0cnhGM1JrSU5Dd09aNVZFUzFGWmk1WEh1ZHQzbGZPRHFPSU1mNUExVloyZG9jcmpEUHFFRi1LemdYdXJrMks4dGl2NW9sVllha3lOR3VFaVltN3RwQlduZDZEUFZUeFFQM0lhdDNITzFsOEk5UWhVMk93NEhLd1FNdVJmdlV0T3hxM0xCVDhKTEtER01qd1dnYXRwMkFKQk5TWVBBc1U?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3NuZ3VpUm9oODBSb3U1eFVuYmxvc1RLRk9fbkFVWjBoRWQ2dmlNMWMwTmJ0RTlVa0RHZFNHR05NREhyOGNFeTNwdnVvLWRXWWNfVmUwbGlQdXRqWjJQaWtWbjIzZ25QTmFsOGJJOTB1Zjlla3diOTZlNjNBc1pqX1hGelV3VG56S3NCN0NhbjdieEQ5TmRfdnJVUGtCOUZESzlvNHZZd1IwMGZGQVBjZ1hR0gG3AUFVX3lxTE9OZXRzeUpCaDVoWGlwMWJXN3ppTkNpYmRZbklJN0NXZmF4Q2xhamthUi1sdTRGYUdJazdfZXVqejNRVzZZQ3gwWlFJNTJGVnlBVEV5YUNaQ19VOWFycjlkMEtVRk9Hd1gyQWlHT3Z6cUtBZHJBWnZ3YU52dDhYZFVxT3g2SVRab09HUTdHWV9pWHJVZ3NqT1gxVnREdjYtajZ3T0pRdEpIbVVTUDloRDQ1TXRSNnpXUQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T14:40-05:00"
+    },
+    {
+     "id": "33f9a4345d9a",
+     "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+     "desc": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+     "time": "2026-12-27T18:18:58+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXZPTGJ2TTNxSi12d05pQjNxUDlnWHhjbGlGejhnaFBzNEJpUmVYcGhQSnlGZGlyZGhRNXdsaXVlLTFoTm9PU0ZvTkdzSmhHS29mRGI3VGF3Unc1ME1wc1h6QnlIX0IwbmJGMmp4Vnl0VmZUeXhZY0dSUFQ3dTJJU21nTmdOSncxOXllQ1lsMUxwVHY2Tk5sQnpvVzVxYnlzS3QtN2F4SlF2MzVJbzFlanh1VUk4NlU?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T14:40-05:00"
+    },
     {
      "id": "f2b38053824c",
      "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
