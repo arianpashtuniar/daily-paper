@@ -1,224 +1,224 @@
 {
- "edition": "2026-12-27",
- "generated": "2026-12-27T06:29-05:00",
+ "edition": "2026-12-28",
+ "generated": "2026-12-28T06:37-05:00",
  "has_key": true,
  "items": [
   {
-   "id": "yt-v_iaurPRhCs",
+   "id": "yt-TRESqj6onwA",
    "type": "video",
-   "title": "TWL #2: Bir Tawil- The Land Without a Country",
-   "desc": "Pretty much every piece of land on earth is part of a Country, except, of course, Bir Tawil.",
-   "time": "2016-03-15T12:00:02Z",
-   "duration": 285,
-   "thumb": "https://i.ytimg.com/vi/v_iaurPRhCs/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Wendover Productions",
-     "url": "https://www.youtube.com/watch?v=v_iaurPRhCs"
-    }
-   ]
-  },
-  {
-   "id": "yt-N4dOCfWlgBw",
-   "type": "video",
-   "title": "The Insane Logistics of Shutting Down the Cruise Industry",
-   "desc": "Sign up for a CuriosityStream subscription and also get a free Nebula subscription (the streaming platform built by creators) here: http://CuriosityStream.com/wendover Watch our…",
-   "time": "2021-04-07T15:59:19Z",
-   "duration": 1001,
-   "thumb": "https://i.ytimg.com/vi/N4dOCfWlgBw/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Wendover Productions",
-     "url": "https://www.youtube.com/watch?v=N4dOCfWlgBw"
-    }
-   ]
-  },
-  {
-   "id": "yt-tLMpdBjA2SU",
-   "type": "video",
-   "title": "Anti-Gravity Wheel Explained",
-   "desc": "It's a little shaky but if you average out the oscillations I think the result is clear.",
-   "time": "2014-03-19T19:53:37Z",
-   "duration": 243,
-   "thumb": "https://i.ytimg.com/vi/tLMpdBjA2SU/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Veritasium",
-     "url": "https://www.youtube.com/watch?v=tLMpdBjA2SU"
-    }
-   ]
-  },
-  {
-   "id": "a-f79e25251605",
-   "type": "article",
-   "title": "Revolution in Tbilisi, Georgia",
-   "desc": "Inside Tbilisi’s Nikoloz Baratashvili Bridge, Revolution is a spacious music and art venue with a psychedelic, almost boudoir-like intimacy.",
-   "time": "2026-12-24T17:00:00+00:00",
-   "links": [
-    {
-     "outlet": "Atlas Obscura",
-     "url": "https://www.atlasobscura.com/places/revolution-tbilisi"
-    }
-   ]
-  },
-  {
-   "id": "yt-PTFOc5Ltd5A",
-   "type": "video",
-   "title": "I caught Dad a chicken - The Chicken Wrangler",
-   "desc": "Quote of the movie \"Go give 'at chicken to Mamma\" Dad used me as his entertainment when I was little.",
-   "time": "2007-12-07T21:37:37Z",
-   "duration": 259,
-   "thumb": "https://i.ytimg.com/vi/PTFOc5Ltd5A/mqdefault.jpg",
+   "title": "Peru Orphanage Update - Smarter Every Day 163",
+   "desc": "If you think this is a worthy cause, please consider supporting the orphanage on Patreon. https://www.patreon.com/notforgotten Direct Donation Link…",
+   "time": "2016-12-09T17:07:14Z",
+   "duration": 275,
+   "thumb": "https://i.ytimg.com/vi/TRESqj6onwA/mqdefault.jpg",
    "links": [
     {
      "outlet": "Smarter Every Day",
-     "url": "https://www.youtube.com/watch?v=PTFOc5Ltd5A"
+     "url": "https://www.youtube.com/watch?v=TRESqj6onwA"
     }
    ]
   },
   {
-   "id": "yt-MjIk-4rJkqU",
+   "id": "yt-5lCWqEFVzbY",
    "type": "video",
-   "title": "Why do Baseball Bats Break?",
-   "desc": "I turned a birthday gift for my brother this week, and decided to make a video about a relatively recent change in the MLB's rules governing wooden baseball bats.",
-   "time": "2016-03-28T03:44:53Z",
-   "duration": 338,
-   "thumb": "https://i.ytimg.com/vi/MjIk-4rJkqU/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Practical Engineering",
-     "url": "https://www.youtube.com/watch?v=MjIk-4rJkqU"
-    }
-   ]
-  },
-  {
-   "id": "yt-dknPLxB2aMQ",
-   "type": "video",
-   "title": "France Sent Their Dumbest Spies to Blow Up This Boat in NZ",
-   "desc": "Get Nebula using my link for 40% off an annual subscription: https://go.nebula.tv/hai Get a Half as Interesting t-shirt: https://standard.tv/collections/half-as-interesting…",
-   "time": "2025-09-29T20:59:45Z",
-   "duration": 503,
-   "thumb": "https://i.ytimg.com/vi/dknPLxB2aMQ/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Half as Interesting",
-     "url": "https://www.youtube.com/watch?v=dknPLxB2aMQ"
-    }
-   ]
-  },
-  {
-   "id": "a-95e0d9a13490",
-   "type": "article",
-   "title": "Emulating the Fairchild F8 processor with an AVR",
-   "desc": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, …read more",
-   "time": "2026-12-27T09:10:16+00:00",
-   "links": [
-    {
-     "outlet": "Hackaday",
-     "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/"
-    }
-   ]
-  },
-  {
-   "id": "yt-I1ixCSAc3bc",
-   "type": "video",
-   "title": "The Worst Oil Disaster Ever",
-   "desc": "Get Nebula for 50% off with my link: https://go.nebula.tv/realengineering Watch this video ad free on Nebula…",
-   "time": "2024-05-06T14:05:09Z",
-   "duration": 1037,
-   "thumb": "https://i.ytimg.com/vi/I1ixCSAc3bc/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Real Engineering",
-     "url": "https://www.youtube.com/watch?v=I1ixCSAc3bc"
-    }
-   ]
-  },
-  {
-   "id": "yt-R2tgByRCLzM",
-   "type": "video",
-   "title": "The Insane Engineering of the F-14 Tomcat",
-   "desc": "Get Nebula for 50% off with my link: https://go.nebula.tv/realengineering Watch this video ad-free on Nebula…",
-   "time": "2024-12-06T17:00:26Z",
-   "duration": 1755,
-   "thumb": "https://i.ytimg.com/vi/R2tgByRCLzM/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Real Engineering",
-     "url": "https://www.youtube.com/watch?v=R2tgByRCLzM"
-    }
-   ]
-  },
-  {
-   "id": "yt-dCXkaQa53QQ",
-   "type": "video",
-   "title": "Making Liquid Nitrogen From Scratch!",
-   "desc": "I used a nitrogen membrane and Stirling cryocooler to liquefy nitrogen out of the air.",
-   "time": "2019-08-16T17:06:32Z",
-   "duration": 823,
-   "thumb": "https://i.ytimg.com/vi/dCXkaQa53QQ/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Veritasium",
-     "url": "https://www.youtube.com/watch?v=dCXkaQa53QQ"
-    }
-   ]
-  },
-  {
-   "id": "a-b98f270bbebe",
-   "type": "article",
-   "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-   "desc": "This article is brought to you by The Lee Company .",
-   "time": "2026-12-23T12:17:45+00:00",
-   "links": [
-    {
-     "outlet": "IEEE Spectrum",
-     "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling"
-    }
-   ]
-  },
-  {
-   "id": "yt-wCu54XofcOs",
-   "type": "video",
-   "title": "Ingrown Toenail Surgery- WARNING GROSS with Pain-O-Meter",
-   "desc": "Ouch Yes, these are the ugliest hobbit toes in the world.",
-   "time": "2010-01-04T00:24:21Z",
-   "duration": 397,
-   "thumb": "https://i.ytimg.com/vi/wCu54XofcOs/mqdefault.jpg",
+   "title": "They Call it \"The Taco Turn\" and it's Genius - Smarter Every Day 315",
+   "desc": "A big thanks to Onshape for Sponsoring this Video!",
+   "time": "2026-05-31T14:20:12+00:00",
+   "duration": 2367,
+   "thumb": "https://i.ytimg.com/vi/5lCWqEFVzbY/mqdefault.jpg",
    "links": [
     {
      "outlet": "Smarter Every Day",
-     "url": "https://www.youtube.com/watch?v=wCu54XofcOs"
+     "url": "https://www.youtube.com/watch?v=5lCWqEFVzbY"
     }
    ]
   },
   {
-   "id": "yt-zCE26J0cYWA",
+   "id": "yt-31j_A2BC8kA",
    "type": "video",
-   "title": "What is Cavitation? (with AvE)",
-   "desc": "The basics of fluid cavitation, including demonstration from AvE.",
-   "time": "2018-06-26T11:00:09Z",
-   "duration": 505,
-   "thumb": "https://i.ytimg.com/vi/zCE26J0cYWA/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Practical Engineering",
-     "url": "https://www.youtube.com/watch?v=zCE26J0cYWA"
-    }
-   ]
-  },
-  {
-   "id": "yt-4vwETgqdiD0",
-   "type": "video",
-   "title": "LIVE with Mentour & MentourWIFE!",
-   "desc": "Lets all hang out and talk about Aviation for a while!",
-   "time": "2020-04-19T22:19:03Z",
-   "duration": 6030,
-   "thumb": "https://i.ytimg.com/vi/4vwETgqdiD0/mqdefault.jpg",
+   "title": "When Pilots STOP TRUSTING the Aircraft! | Royal Air Maroc 780S",
+   "desc": "Get 20% discount on the yearly subscription of Brilliant by using this code 👉🏻 https://brilliant.org/Mentourpilot/ This video will tell you the crazy story of Royal Air Maroc…",
+   "time": "2022-03-12T18:00:28Z",
+   "duration": 2213,
+   "thumb": "https://i.ytimg.com/vi/31j_A2BC8kA/mqdefault.jpg",
    "links": [
     {
      "outlet": "Mentour Pilot",
-     "url": "https://www.youtube.com/watch?v=4vwETgqdiD0"
+     "url": "https://www.youtube.com/watch?v=31j_A2BC8kA"
+    }
+   ]
+  },
+  {
+   "id": "a-12f57a43fe92",
+   "type": "article",
+   "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+   "desc": "Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and …read more",
+   "time": "2026-12-28T09:00:35+00:00",
+   "links": [
+    {
+     "outlet": "Hackaday",
+     "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/"
+    }
+   ]
+  },
+  {
+   "id": "yt-tcRxa6E1MUw",
+   "type": "video",
+   "title": "An Ultimate Sacrifice... | The Heartbreaking Story of BOAC flight 712",
+   "desc": "*Use the code \"pilot\" and this link 👉 https://incogni.com/pilot to get a whopping 60% off the Annual Incogni plan!* ----------------------------------------------------- In 1968…",
+   "time": "2025-11-08T16:00:13Z",
+   "duration": 2517,
+   "thumb": "https://i.ytimg.com/vi/tcRxa6E1MUw/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Mentour Pilot",
+     "url": "https://www.youtube.com/watch?v=tcRxa6E1MUw"
+    }
+   ]
+  },
+  {
+   "id": "yt-Ua2_IR2CkZU",
+   "type": "video",
+   "title": "Fastest Car vs. Fastest Helicopter - Which is Faster?",
+   "desc": "First 1,000 people to sign up receive their first 2 months for 99¢ using this link: http://skl.sh/realengineering8 Listen to our new podcast at: Showmakers YouTube channel at…",
+   "time": "2018-02-09T16:30:25Z",
+   "duration": 507,
+   "thumb": "https://i.ytimg.com/vi/Ua2_IR2CkZU/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Real Engineering",
+     "url": "https://www.youtube.com/watch?v=Ua2_IR2CkZU"
+    }
+   ]
+  },
+  {
+   "id": "yt-iWc3BcCvEW0",
+   "type": "video",
+   "title": "Resin Sphere Turning Experiment Failure",
+   "desc": "The turning subreddit started up their monthly challenges again.",
+   "time": "2015-02-12T03:30:00Z",
+   "duration": 510,
+   "thumb": "https://i.ytimg.com/vi/iWc3BcCvEW0/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Practical Engineering",
+     "url": "https://www.youtube.com/watch?v=iWc3BcCvEW0"
+    }
+   ]
+  },
+  {
+   "id": "a-49d76083c411",
+   "type": "article",
+   "title": "Monument to Human Rights in Paris, France",
+   "desc": "Across the Champ de Mars from the Eiffel Tower stands a tall, mysterious structure.",
+   "time": "2026-12-24T15:00:00+00:00",
+   "links": [
+    {
+     "outlet": "Atlas Obscura",
+     "url": "https://www.atlasobscura.com/places/monument-to-human-rights"
+    }
+   ]
+  },
+  {
+   "id": "yt-YMPzDiraNnA",
+   "type": "video",
+   "title": "What I Wish I Knew When I Was Younger",
+   "desc": "Learned helplessness can prevent people from achieving their goals, something I've experienced first hand.",
+   "time": "2015-04-27T16:38:02Z",
+   "duration": 531,
+   "thumb": "https://i.ytimg.com/vi/YMPzDiraNnA/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Veritasium",
+     "url": "https://www.youtube.com/watch?v=YMPzDiraNnA"
+    }
+   ]
+  },
+  {
+   "id": "yt-Nteyw40i9So",
+   "type": "video",
+   "title": "Why Are Rails Shaped Like That?",
+   "desc": "An overview of the wheel/rail interactions and part of the railway engineering series.",
+   "time": "2023-10-03T13:00:26Z",
+   "duration": 893,
+   "thumb": "https://i.ytimg.com/vi/Nteyw40i9So/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Practical Engineering",
+     "url": "https://www.youtube.com/watch?v=Nteyw40i9So"
+    }
+   ]
+  },
+  {
+   "id": "yt-zAYYajwANtM",
+   "type": "video",
+   "title": "How America’s Largest, Most Secure Embassy Works",
+   "desc": "Use code \"halfasinteresting\" to get an exclusive 60% off an annual Incogni plan: https://incogni.com/halfasinteresting Get a Half as Interesting t-shirt…",
+   "time": "2024-07-19T16:41:49Z",
+   "duration": 527,
+   "thumb": "https://i.ytimg.com/vi/zAYYajwANtM/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Half as Interesting",
+     "url": "https://www.youtube.com/watch?v=zAYYajwANtM"
+    }
+   ]
+  },
+  {
+   "id": "a-618dd4f1eb2f",
+   "type": "article",
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "desc": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models.",
+   "time": "2026-12-26T15:00:02+00:00",
+   "links": [
+    {
+     "outlet": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/analog-ai-chips"
+    }
+   ]
+  },
+  {
+   "id": "yt-JRyqd0Z6kZI",
+   "type": "video",
+   "title": "The Shoe So Good the Olympics Declared It Cheating",
+   "desc": "Subscribe to Nebula at https://go.nebula.tv/hai Get a Half as Interesting t-shirt: https://standard.tv/collections/half-as-interesting Suggest a video…",
+   "time": "2022-08-22T14:30:51Z",
+   "duration": 381,
+   "thumb": "https://i.ytimg.com/vi/JRyqd0Z6kZI/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Half as Interesting",
+     "url": "https://www.youtube.com/watch?v=JRyqd0Z6kZI"
+    }
+   ]
+  },
+  {
+   "id": "yt-EqWksuyry5w",
+   "type": "video",
+   "title": "Why Airlines Sell More Seats Than They Have",
+   "desc": "Get 15 free days of knowing your data is safe by using this link with Backblaze: http://backblaze.com/wendover I started a brand new podcast with Brian from Real Engineering.",
+   "time": "2017-04-11T13:14:03Z",
+   "duration": 297,
+   "thumb": "https://i.ytimg.com/vi/EqWksuyry5w/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Wendover Productions",
+     "url": "https://www.youtube.com/watch?v=EqWksuyry5w"
+    }
+   ]
+  },
+  {
+   "id": "yt-l-vHGf4j90Y",
+   "type": "video",
+   "title": "How Many Digits of Pi Do We Really Need?",
+   "desc": "Be one of the first 500 people to sign up with this link and get 20% off your subscription with Brilliant.org! https://brilliant.org/realengineering/ New vlog channel…",
+   "time": "2019-04-19T15:32:02Z",
+   "duration": 414,
+   "thumb": "https://i.ytimg.com/vi/l-vHGf4j90Y/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Real Engineering",
+     "url": "https://www.youtube.com/watch?v=l-vHGf4j90Y"
     }
    ]
   }

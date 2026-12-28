@@ -1,11 +1,26 @@
 {
- "edition": "2026-12-27",
- "generated": "2026-12-27T06:30-05:00",
+ "edition": "2026-12-28",
+ "generated": "2026-12-28T06:38-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
+    {
+     "id": "e2628bea7a6a",
+     "title": "U.S. Launches Military Strikes Against Cuba: What NJ Residents Should Know",
+     "desc": "",
+     "time": "2026-12-28T09:20:28+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "RLS Media",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UVUVkQkdtSXFUVVpKMXN5R3Y1MThXc2tqU3N2OGowRFVNeWZuTWNJU3pncnViVVJ2cU9sNnFsX1kwTGlLWi1OaksxWQ?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "04a3fb48dfe8",
      "title": "Training Program Focuses on New Jersey’s New Palliative Care Medicaid Benefit",
@@ -63,12 +78,12 @@
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MZnpyUnZKdWsxTzRxckxxMkdUOE5WYXBic24zMk00V2RNc0pOdUFqd0lreGJUTnlMNHZ2T3YwSzF0d0JIRllianYwZTN1cTJIOU56cHYwV1Mtd1lwY0tzVng2cw?oc=5"
       },
       {
-       "outlet": "Chalkbeat",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTFUeDNjdTdmTG50d0pVZFdZRlV3Q003OTA2S2NESm5KRjBxeTV3SGUtNUlDT29KR1JyUXVCTkdueUNQX0xxUjA4by03bHpQWk4zdzZ3OWF5dlJWS0NFUVozS0N0Y2lXOUZNVnNjcmtUWUtXYXFvS2ZsMTRYTnFwNTduMHNYRXJoUDMwVjlmLVNGeU1EUGcybzM0VWNDRzJ0MC1xS1JyMm82Rjh4WEFWWUdHdGJXS0xEb2c?oc=5"
-      },
-      {
        "outlet": "The Jewish Federations of North America",
        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm5tVUJKUkZIblB2WUNJSS16bS1Wc1h2cVl2UmNET1BabG50VmYwMTRiSTJ4TV9IbWY1S3drN1IxWWNuSlNPWmNhRWpKa2t0SEpnV0dIeFpqVGFVWWY2TmotX3JKQk10SmNGMlJ2ZnI1Qk9EcWJyN1JRMlhNUjBCT2ZTbkNjZzFmdEFiemR2c3pzVVcwT1lObmJIMlA0cjlFNlVlaF9LS3dxTkUwTU9iRjRCUjQ4VHNqN2dBb3RoR28?oc=5"
+      },
+      {
+       "outlet": "Catholic Star Herald",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd1JuUFBNSUw4VG5kQnd2YXdZNE9HaXlfUC1MQnlJa0xOUUhhNDY2WFMzbU1WXy1sM01pd1JMdEExQUVtMnBHYVd0OXNLNVl6YXB6bnp5cl95dnRIcGloeDQyeng1RnlqQzdLMlNVRTRWNVhwOC1sR1hzTUY3STVtV3E5bw?oc=5"
       }
      ],
      "deadline": null,
@@ -90,49 +105,34 @@
      "new_week": true
     },
     {
-     "id": "b646dad7fabe",
-     "title": "Pharmaceutical Manufacturer to Bring Operations to South Jersey with Support from NJEDA Next New Jersey Manufacturing Program",
-     "desc": "TRENTON, N.J. (December 21, 2026) – The New Jersey Economic Development Authority (NJEDA) Board recently approved a Next New Jersey Manufacturing Program award for Leiters Health, a pharmaceutical company based in…",
-     "time": "2026-12-21T15:10:27+00:00",
+     "id": "ecc932923b68",
+     "title": "New Jersey joins Trump’s controversial school choice tax credit program",
+     "desc": "",
+     "time": "2026-12-21T19:43:39+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "NJEDA",
-       "url": "https://www.njeda.gov/pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program/?utm_source=rss&utm_medium=rss&utm_campaign=pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program"
+       "outlet": "Accounting Today",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORFR5THpGMmFIMHcxV1NQQVlULW9wMVJtZnhtUWszNERrRXh6Z0Y2R0NwcmxvdWZRc1RZVXlPTXp4cTNDbnNpeG9IanJJaDExRW5QSnQxYzE5Qmd0UXhEV2ozN3h0OEVqNXBPVGJaU25IVk1hX1RjOVJTWENSWkYtR1N4SmctcDN5emw1VHY0N2drU1d5UmFRdFdYWWRkSTJRWG51UDdPbV80b2ZBZllla2R2V1o1TE56enc1cA?oc=5"
       }
      ],
      "deadline": null,
      "new_week": true
     },
     {
-     "id": "0aaf6857da4a",
-     "title": "New program will combine solar energy with farmland in N.J.",
+     "id": "101850370abc",
+     "title": "'Keep more of our tax dollars here at home': N.J. opts into federal school scholarship tax credit",
      "desc": "",
-     "time": "2026-12-19T10:34:25+00:00",
+     "time": "2026-12-21T19:40:00+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "WHYY",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hc05TN19oMUxiLUo1ZFFNM3RIY05iZ0R0SlJzSTdFSXltclBNa1A0dzhHOG1HcGxnTTdjNDVGSmlabHY4bTVPLVNsSjFjYWN4cHJYRXZlM2xWS1M3elB1MWRTYS1NVElDRWs0QkVxSjk?oc=5"
+       "outlet": "Tioga Publishing",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcDdaSlBHUnJ0QXpZbllEckU4VnBGODBkcTUyNTdOV1E4Qk9zNmljZXNNa3pwa2U0N3RwcHhVdjlBUWxYREVQVTlwSnk5aThPNXpIN1pnTS05S2U0MF9rZGoybzdSay1EQ1dEMk91SGJ2SDZYeUFKeXZOR2RSekNaVl9BSGNZMzJXaGxMN0x3c3phVHgtRVhvMnBBTzBrUkgzU1JjU1p3blFZOHVDNTZQZ2V3b0FOWF9RS2x2YUIyZ2o3Y2w3ZXJxNDZuR011cmpvMTVTVnpQVkJoTzQ0WVYwZDFaNTBzdkh5bVF3dkZkZTdSSVAxNnc?oc=5"
       }
      ],
      "deadline": null,
-     "new_week": false
-    },
-    {
-     "id": "54d01176fdfe",
-     "title": "New Jersey’s First Robotics Engineering Major Launches at NJIT in 2027",
-     "desc": "",
-     "time": "2026-12-17T16:33:34+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NJIT News",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRExhV1Q3cVIzMHNJZmplNWlCUC1sUGlncV9zNGdjRFlpcDFoN3I3OEVqNnBaVVVnaURXUzFhVkRLTmkyRlJWQlFzbjZqNmF4QUhveERrR3k2VERibDBnUFNOeGJwU2FjUFBwVmxnOU1mSUR1TGdNRmNQT2FKMkxUQXBZTlphOTUxejJvUkp3?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
+     "new_week": true
     }
    ]
   },
@@ -144,7 +144,7 @@
      "id": "46e7a620b5d8",
      "title": "Sherrill Signs Workforce Development Executive Order",
      "desc": "",
-     "time": "2026-12-16T15:51:00+00:00",
+     "time": "2026-12-16T08:00:00+00:00",
      "outlets": 1,
      "links": [
       {
@@ -187,6 +187,21 @@
    "id": "events",
    "title": "Local events & networking",
    "items": [
+    {
+     "id": "bc281d2d9ad5",
+     "title": "NJCDC Distributes 8,200 Toys to 2,100 Paterson Children During 33rd Annual Holiday Party",
+     "desc": "",
+     "time": "2026-12-27T15:17:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "TAPinto",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVjRzNWNxZ1Z4bjRhQldXMkJqV2FoRU9tR3R6cGVvQU0tM2dqVm9INHBycHh5MXd3aDg3ZkdlbElpYU5LZG0xZDNUaDhHbG5NbWRyQTk5czVFb3liWm4yWmxSWnE5eWJHc215XzRGZjUwZkVhcTFzTF90Y0RSWTdzNkg4M3JNRWpmaHQ2Q3VQbWtPUmZya2RmdVBIdHV3dm1VdzJBaTgwM05tanN2NkM2MG1rX1l0WE9vaEdNS2xlTmtjWmRGN2RydE1La25NLTlYVFlhRm9ENGRpNmF0U2JaRG5ScHdSbjN3Y2EtWWdR?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "e46d807b07c6",
      "title": "Broken water line damages Market St church building, Paterson NJ",
