@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-28",
  "generated": "2026-12-28T06:37-05:00",
- "updated": "2026-12-28T12:50-05:00",
+ "updated": "2026-12-28T14:51-05:00",
  "sections": [
   {
    "id": "world",
@@ -251,6 +251,29 @@
    "title": "U.S.",
    "items": [
     {
+     "id": "fbea52949932",
+     "title": "New York family killed in crash while driving son home from jail after his charges were dropped",
+     "desc": "",
+     "time": "2026-12-28T18:56:40+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGNmcWJ5ZUVnSTNMak9LUFRaWUhWNlhGVkg0SkRpWmhOOGZ6Wk9feVJudVZ6NWlrYVcwNEZEY1I3QWIwQ24ydnFWLXRWREpnVExvMEZaVmp4REVYU1lmOTZ1Ym5saXQ0NDBmZzNWZUlnZlh6TW01OE9sc282SzRad1MyNm9PSVEzWlA3bmJaNk1vYTFoQlBybmFmbTkzUVU?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0o4Ym5BbEJHLWtnbzhGanZsMHZMMXA1SHN1UHlGMm1takl5MHlMNXRWMTV5REhYTHplOXVTdS1HZTBfcHRGVE1GTTJ0bDJkajZhTTRQZzhXWHN6VV9jRUpkeXdWSTBTTWRyMzBFZjVuTE13RWR3VjlrTmNZYkhJRFZSblo0MnBWRXd1cEh0bw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T14:51-05:00"
+    },
+    {
      "id": "82287e5c06ab",
      "title": "Hundreds celebrate US strikes on Cuba in Miami’s Little Havana neighborhood",
      "desc": "Many of those celebrating effusively in the Miami streets expressed hope that this U.S. military intervention might mark the beginning of regime change on the island.",
@@ -447,6 +470,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "8548a6f46658",
+     "title": "Nora Muchanic, Trenton-based TV journalist, dies after illness",
+     "desc": "From ABC Action News: Longtime Action News reporter Nora Muchanic has passed away.",
+     "time": "2026-12-28T19:27:46+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmY4a0lNQVFsVDViUWZDMnE2ZkRuSnF0QjNsZTlQU3FzQlpfRHVsUVJiYXh6dEJqd1JGT1VjcmRlN2MzQlZXQnl4RHJvNkJEVG05ZTViYUxGMzg2S0tVNkhKbzlCTERKQTJwZGxGSjQ1bzlLUVFHZGt5QkZXNmdtWEY2NGZGcGF4YUJKTUdfTFBiakQ5cTR0anJnZFk?oc=5"
+      },
+      {
+       "outlet": "6abc Philadelphia",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTU14VnhORVQ5OWJQa015clF6QTYyc09hWTVIbjducnF3SXJ3V2NJRHJER2RLMXd3Y3Q5YWVuWDhHYlEtQ2RmZG1vWXI5RVdDQm9ZeUNkWFYySWxmNHdNMEZPT3plTWJ1Y2d1cUdSQ2lmdXpTRkpYT1JGWVJSblpZZjdxWUtTM1JOcEZsMzhnVnVJb3lpM00tYXcxLUXSAaIBQVVfeXFMTndtdDJNMGZEQjAxUnBmbzRocnZWYVk0dkd4bnpBRUNvUWZxYUNTREJ6S0xVclVsRlNYWXJkSU51NV9lbmhQbHNobkJlSUQwYXh6ZHF3N1h4blBCd3hyQXBSVUU0S0xZVE5ObVozTEx6M0pKUDBTc1p5NnNXZFdtZVE4Wm9neFhud3U5TzdFOWJtZGhmQ2N6R1N2VXQtU2EzcFlR?oc=5"
+      },
+      {
+       "outlet": "Insider NJ",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WRWMtNzFjQmVGcnlEbXFxakZ3TFcwNFkxc0FPYzNtR1oyOXg3d0UtSjU3VUxMM3FPbUMzbkU5MXZ2bEpwMXRrZ19nSGFoMW9NUUhkeTFOdUx2TWFWaFJKcjNXQjdscms2WVE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T14:51-05:00"
+    },
     {
      "id": "fae028cc0930",
      "title": "Man suffers life-threatening stab wounds at N.J. train station, 2 others injured",
