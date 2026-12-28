@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-27",
  "generated": "2026-12-27T06:29-05:00",
- "updated": "2026-12-27T20:06-05:00",
+ "updated": "2026-12-27T22:59-05:00",
  "sections": [
   {
    "id": "world",
@@ -411,6 +411,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "47386144c63e",
+     "title": "Multiple people injured in shooting at San Joaquin County Sikh temple, officials say",
+     "desc": "",
+     "time": "2026-12-28T02:17:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjR5RXZfZnB3cGcxWEVMeDc3VFc2UFk4VEhOZmlNUk5zZ2V1eUtidWwxUFhseEZuYU41Rm5Ub1M4WElab01pc1d4MGFMQ196QlhpZ1ZTREY2RW05VFprRlhKWFlnVVZZVVRjemliRGVFYXVlTFFaZ2lpamtOczljbzUxOE8tNEU?oc=5"
+      },
+      {
+       "outlet": "KCRA",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3B0MzdwVFdIUndRaGVHeklIakhqZVNrbjdrZEliazRsU2tzTFFEY0RvV0JKaWh1dzIxY3lETFBCYVpFY212TXJkcXREalhfZGhxb0F4UEZPM082ckduLWR1d1UzcTJQVUI0LWVyWkx2MThPMFpXU0RSbEt4Y05mcHdCTQ?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpNUNMWW5sZHFfaF8tMDdCb0ZHWWw2RmQyU0tUZkozejdkN3g1SkV4R3Jqc2pLUjhYbWNtQUNRRDRJRlVvQWU1X0duNV9NdjhtYmZIZ054WGpkOHhHdjJtRGNLWEwyX0ZRLTVDMmtKSzVsQUc3V3A1Zg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T22:59-05:00"
+    },
+    {
+     "id": "49811deeb3d3",
+     "title": "US court temporarily blocks border wall opposed by Native Americans",
+     "desc": "",
+     "time": "2026-12-28T03:24:12+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDhQaWU1TkJOSTVIc2NrYTJkbHMxRnhFeF9rbmFxUk14ajA2dVV1Uzc0ZGZhdjBENllxMWxMNnN0a1VfQzhvNVotUFI0R0IwNUxJbWRleFBSUGhiakxrY19IRzlOSmk5MmVnTjlSUldDTkRWYmNkUGJCQkRXejZBYVJMeWwyZzZYSk9SeUc0cWhjclhManVCTlpOSGpycWI4TndlS0huZUtrMHZBUHFVOUVRQWVpVGMyQTdIUA?oc=5"
+      },
+      {
+       "outlet": "Native News Online",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWTFGWW1kX0NqVlpFeEtzNU5jSEpuR1I3WC0zQV9aZUxMWTRvS2pOYmJrVThXUUxDNkJCWk5fTnF1RmlwWUpiWDNLUlJXRHpmS2twVzJYNzI1azdVV1pQUFhmTWYxb3M4eTFGdlpteUk0LU5DZFpleGJrS3F1NS1JVGt6VzczM1hXY2owTThpcm8wOElOb245UTRIa0lmbW8wRUJHWnVjQy0yZ0w4Z2RVLUFiM0lHc3ZoZk03blJQeGNxZTZmY2pZemVmRC1lUTM3TUZMY3JmR0JqT3cz?oc=5"
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVHFaN09YdzNRTll4OWgyUDMxWkVOZE5KaGVYSFViYnNSd0JVbGo5Ri1heWVvLXlhRGt5MTNCTDUwcEhQQklJb1c0cWlYWUk1LVdldkNWUjQ2aFROd1VZSjZpTm56WEptNlZYRTA4dnRlQ1dfVlNfSDg2dU9NVzBva1VLNW9OTmlnODhLTDJXY2VDUQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T22:59-05:00"
+    },
     {
      "id": "8fab2adb32a8",
      "title": "Potential nor'easter could cause another holiday travel headache",
