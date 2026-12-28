@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-28",
  "generated": "2026-12-28T06:37-05:00",
- "updated": "2026-12-28T10:52-05:00",
+ "updated": "2026-12-28T12:50-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "61bcf4c1e44f",
+     "title": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana",
+     "desc": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
+     "time": "2026-12-28T17:31:46+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T12:50-05:00"
+    },
+    {
+     "id": "63f40f8f465d",
+     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+     "desc": "",
+     "time": "2026-12-28T16:03:00+00:00",
+     "outlets": 13,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0xXT0hQS0NWNm92bW5ndl94MDM1MHZZT2lXN1BNYkI2NFNyNVdtdjN1WU9CRFUzM0hmaG5xcHVEcTFhUllGRnNwbENqZDYyNnJUOGlQb1FiTmFHR2lvWEg4anRFYkxxdUsyODU1Y0dHR29lRWlDNUhqamxIUFhnSk1ReTMzMXpabVp3X0lTMVNjR0FrRGJveFNtVWhMYzQ5LXc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T12:50-05:00"
+    },
     {
      "id": "0594918512c5",
      "title": "Japan executes 2 death row inmates including 2016 care home killer",
