@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-28",
  "generated": "2026-12-28T06:37-05:00",
- "updated": "2026-12-28T14:51-05:00",
+ "updated": "2026-12-28T16:42-05:00",
  "sections": [
   {
    "id": "world",
@@ -250,6 +250,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "65b2dce7b766",
+     "title": "Cops searching for gunman after American Dream mall shooting sent shoppers fleeing",
+     "desc": "Police response to shots fired at American Dream Sat., Dec. 26. 2026 (Kyle Mazza, UNF News)",
+     "time": "2026-12-28T19:25:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODBoNlJackpJYVlEay1ZMnRZc053U1hkRy1LNnVEWTZwYWFuc3NwNm1aSTNYcmJpQ01xUHJabEZwdENtMVZnSGlqdC11bXZnc3B0ZjJmeWlsU2Nac2NCSWx5b2lZWVlXNXRmRUcxU2tGaE1UY0hWQ3diTWlOVHVIRVkzMHUxQjlnVzVSeTlQaGliVTRJR0VEelBaQjdhNHZxZUhiWDFmZXFNdHQ4SkE?oc=5"
+      },
+      {
+       "outlet": "PIX11",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPczdKU1ExQ1RDZlBTeng5LVI2RXhRNUlMTzJzN3FHdnNRaXllWU9jRHhfSGZXVHVQUFYzbjRRVEdwNHZWMWpoMGpzQUpnRHlaX1ZJSnhUcXdUQllieEhLM3VmV1VsUGswd2QwajFSZWFaX3dBck9SSDI2RUQ5TkdLTlBuR1ZRa2dDQmVCdmRfdGnSAZYBQVVfeXFMTk5NWk1jcUxtQTU5ZGl3NGJoM2U4QVgxV2E0WUY3dzkwSVZpUUV4RXJxaFBTS3dGQlFwczJpc1FiMDBhb1B2Q29TTE42WUZGbjNCRWxNUFFELVVRQ2FFS1lUWXhQcWE3R0Uxbjh3VXhLTktPVWdFMTI5MEtkRWFtajhWQlhUZGRoRXI1dVpUVExIa0FUcXdR?oc=5"
+      },
+      {
+       "outlet": "WKRN News 2",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNG5MVXpRWnNTd2YzTnY1Vml0d3dzclQwLS1fZUsyV3kxbDZETFlCang1MjJpQ0hNdHpvNkRrTTRDbTJPNTV1eHFtOHFiQ2hIYURMSldTSUtxY1hPX0gwRGJDVWh2OGk1TE84aENpdkhDOTgyOEpXekpvQ0RPSFRyVHdCaHFXdTBjRGlWdFB1SnJCb0R0cU5WdzROMXNLblhDeElrTkIxYlp6aTVwVEZNYTc0Xzd5M0o4QzRiOVMwUdIBxAFBVV95cUxPemsxWUJTSVpEQUQ0a25CLTZHQ0UtdE5PalNZSmphVTlRcXBkeWVJMW5pQmxXeUE1UVlMdFUyNTZfNDE5N0NnUUdvSWl2UURORXB3ZVVybzhTNjU4V0FJSHR1SExERDFlT25xTjRnQ1FieklZbjVXTmdqTE1NNVJRZVk1c3Zxd2h2RWxTS3UzR3ZNR29PajRyR2kzTWI1dVhqTVE0MG5IcW41TDZPY2puQmQ2ZjJSV1ZnTzZkamtyMWZoM0tk?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T16:42-05:00"
+    },
+    {
+     "id": "ca21774437b7",
+     "title": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1",
+     "desc": "",
+     "time": "2026-12-28T15:43:12+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbU1VcjMyRnAxcGxKejBranl4RjRFdWdMOS1DZ01zMjVDOUFjQjA2bG80RzhPb2F5Y3FzLURMdW1DeDdCN0JtTGVkamJKZ1FnRzllWFgtSGlpZm5CcENENEwxUHAyRFlOQkxuMTF5MnZjTFZuMk85bS1iZFZPMmp4ZjZkd3Y3X1Q1emtLX0pCYmMza1RS?oc=5"
+      },
+      {
+       "outlet": "WGN-TV",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ0xpV1JZY2R6V0ZtQkhHeVktbVVoTkxzUVZTRDAwTFI4X0owYmtTeDBka0FCckkwV0pjUV8xV0tMMGNpRzVBODJBWVZTRWQxRTZDMVRFd2hPdWQ0QTduMWhDLWo1NjF1aE41d21MWTVGTFMyUmFKTVczOWE1TUZLbHNyc2NPSDM5N1djQ0M2cnV1TFJ3RXlv0gGcAUFVX3lxTE9JdnN3TXdTZy1uX2dFUERDQWc5WDJRb1R0Y3ctbEVQVTViYnpZMVpCVXhVU0J4WmpjUHE5TVBfRmcwT2d6eG4tR3hPUkh0eXpCYjIxWlNrRl9VUndNUXpvTFVzN0REZFp5MjNZeFRmcXRHZFptcWpVMTkxbDNuSnRJeUdKdkNWdFI3d3A2UFdpWTZEdkVJWkNYYzk1UA?oc=5"
+      },
+      {
+       "outlet": "ABC7 Chicago",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1JYMXd1YzNFZ0hidU5YY0NfSG1Fc3dRa0Nsb2R0RzA2MDhNMXVnSjhZOG5zX2lzUk85bzVMZ19wUDFzNFFET2UzUG11S2IyVWR0LTJ5MVpjOHdKYmxIajd1XzNmZnk5YTR4LTBJdWd5Uy1aWjVEdU5IYjJvMmRabDBnNHI0OXNTaWFra01iVnJNYVpTV3pwMzZleEN1N2RJeTRSRnNrY1lnOHh6dm9CMS130gG3AUFVX3lxTE1oOWtkcTBKMmFLakFMOVk0NzBiUTBCblBjdGFIVzBjWXpDaXFDU256ZXluZVBHcEFXVGpwMFpaZlFRZmNZclJURUJGRndnRDMtT3VlUy1tMFFOeXNMSUd5Q2xsa2ZYbEM4X1cyT0xpOXNpOGxsQUF1NFRBSExyajFSMVItTG5URUpyWF9GdkFkN3AtSWQ4dHl2d2I3T000OXVOV0FRbmdTaU0xOTdXRUJjUDMyZnpONA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T16:42-05:00"
+    },
     {
      "id": "fbea52949932",
      "title": "New York family killed in crash while driving son home from jail after his charges were dropped",
