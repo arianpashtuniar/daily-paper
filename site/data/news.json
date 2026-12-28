@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-28",
  "generated": "2026-12-28T06:37-05:00",
- "updated": "2026-12-28T16:42-05:00",
+ "updated": "2026-12-28T18:43-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "f0f101c5f793",
+     "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
+     "desc": "Russia's President Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident.",
+     "time": "2026-12-28T21:36:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmN5bkg3eEZ0S1B4cjRMeTcxTXZoTmRua3RMakQ3NWptU0VFRVhrQWs1YlJqcmRGZ21CeV9pdFRBdzBiYnFLanI5RWVDQlNybV90bUdzTDZRNjU1aEN3MWZzblJsbTJ2WkZLcm5lVHlWU0NidWIwR29CMGlaTmxhZkZKaGJqUXlSeWdUbWtKczRPbGF3dHRhcElCTEpTRkFPb0RlY1F6aFBsUF9QSm1uNzhhRTA4LU1xNEdZ0gHAAUFVX3lxTE1KZGV5NWNKNTNGLVJuY3FscFJPZkxIaHdLTnhwbFdZbWpCZkQ3eGYtdDl5OUE5WkZFaVV2VFQ5VjNIRDZ5N3dpMHppY3RjVDF6RlJwc0pBQ3p4WE5DdGJqTG5qQUx6NDNBOHM4YnVubUdna1JhX01XOWtuMjJLN0hiVEM5Yk4yQlQ4d2VxSUtzRkgxaUU3eFdaWHM1QlBHaUxGVDVtbHJiSXZyZHBPelRiYVMxT0J4ck82NmY2ejBwZQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T18:43-05:00"
+    },
     {
      "id": "61bcf4c1e44f",
      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "c1d1d91c72f7",
+     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+     "desc": "Democrats are pushing back on President Donald Trump's overnight strikes on Cuba just days before they take control of the House and Senate.",
+     "time": "2026-12-28T19:47:25+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3g5bXVYRVpia00zRWl5SUhuZ2xoaEMtbkdCZE5HLTFCeDBvRS1SV19faWFyei1MQWhxS2Fhb3JuQ1BvTURCTmFRQkxlZEFZNUVFckg5ZXlIZzIxQVhuS3JhUzJLSkV5OVFRSE01S3JaMXZfVGEwd1lRWUFCcWFpRFpieWd0VDlZR3B5OS1yZEo1THVOUnRmQw?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeHhBSnhxb0ZQdWxCdDFSd3c3ZUY0T2dPaDNESWRfQ3B5UkVUYm1UOGNkSjAyN01PSmU1bnVzcFVwWTg4WXN6SjZVRlVMWmI0aXNNSkhRTDVvTVdPbERXRjNRMUZkM010czFkWUxxVjFQOV9VN0laZzl3aVBZcHcxWXdkMkFycWFqS2ZOTG9GNXhrRnZVT0g3Y3FoU1JpVVplWUpFTGlRc3VQY2JRQTdndzRwWXgzYmd4NWxKcUgxUQ?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T18:43-05:00"
+    },
     {
      "id": "65b2dce7b766",
      "title": "Cops searching for gunman after American Dream mall shooting sent shoppers fleeing",
