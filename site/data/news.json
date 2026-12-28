@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-27",
  "generated": "2026-12-27T06:29-05:00",
- "updated": "2026-12-27T18:36-05:00",
+ "updated": "2026-12-27T20:06-05:00",
  "sections": [
   {
    "id": "world",
@@ -411,6 +411,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "8fab2adb32a8",
+     "title": "Potential nor'easter could cause another holiday travel headache",
+     "desc": "",
+     "time": "2026-12-28T00:14:03+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5"
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdElsd0R0SHJjOEF1SGFUcXU2ZGQ3RXQwbzdxSlR6WC1uWFFwc09wR2xISlk4aEV4VlFGajV5REFVNUJvUXpRVC1iWHYydDRMNVVXSUxBa1dGOTJMRVVjbHBuSmpwUy0zMEVPV1B0RDM2d3VmREljazdfYVVmLXBsS2JjelFhNU13WERkSTF2MHdOOE1kbTYyRERVVVBUU01UMDh2NndQbURtc0ZqUFFMOXZjS2JoQkJlVmpGRWpmbW55NW1aZWo4d3pwcTNGLTdsOWtQUkNqSUhSU2NYOEV2WExCaWpFdEprVnhqVmtPUQ?oc=5"
+      },
+      {
+       "outlet": "The Weather Channel",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU0ZJVHhVU3dfWEpwcDRpY3ZYSXBLZ2NUb09lQ3dfNjZQdnpKWUx2RGtMc0dsM2ZxTV9XaGUwZGJkdzlsdVJSY19KbXdtbllVckhrWUFROEd1VlN5UlZHcW1HNVpUQ2JmZ1ZtVjBYNHg4NEhCRjZocWpuLW8wS3o5VFZSU0s5QWZXZHhSZWJNM2lwVVJ5NlpzRi1QYUprWms1cXc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T20:06-05:00"
+    },
+    {
+     "id": "396fcca49b5c",
+     "title": "China completes US trade barrier probes, holds back findings",
+     "desc": "",
+     "time": "2026-12-27T13:33:26+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5"
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPakpVRmw0UGFhTVNtNjFKSDl0Z1FNal9FMHp0MEwySUNZd2tQa2FfdFdPWmNMR2sxVTBrRmpqX0YyaFRGTmR4dVBIald5U0hRSm5HRkRMZlNBM1pLRTNwVmgyd29qX1JpSWQxbDZNNDlyeThVNXJwTW4wMmo3c0p4RlZEYTRhT1NhMm9NN19n?oc=5"
+      },
+      {
+       "outlet": "NewsNation",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MNW52ejBBLTVTMF9iaXJ6cld2VzNoY1BxenYzN2Y4U2hTNm5wbm5lS2lzQm1RT3NTclRxXzdtaUcyVXk0LUNqNlJhRlVxT0YzWUs3dlJGdG5fYk5CZXVqMEk5ZWNOZ3kzbW5zc0VQWGRUYlNZal94SkdUS01oanfSAYQBQVVfeXFMTXNDVVNJM1EwWW5kRHlVREJGNVFILVl0ZjBfSHRtaVpvZGFCY3dKTXAxeXpMbmNLajhfY0FaX3QzM3JRb3BId0d1RjdSVHUwVk9ENkJZU0FmcExHRzdCaFRiTGdEcV9nUzd1RHc5XzdKT1FzZklYbWg3Uk01UWN6UkFVSTVO?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-27T20:06-05:00"
+    },
     {
      "id": "31488bf520d4",
      "title": "5-year-old boy found dead after vanishing from NY home on Christmas",
