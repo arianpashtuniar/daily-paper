@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-28",
  "generated": "2026-12-28T06:37-05:00",
- "updated": "2026-12-28T18:43-05:00",
+ "updated": "2026-12-28T20:49-05:00",
  "sections": [
   {
    "id": "world",
@@ -273,6 +273,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "4e01e3dd423b",
+     "title": "Teen accused of fatally stabbing father, injuring mother and sister on Christmas night in Miami-Dade",
+     "desc": "She's also accused of injuring her mother and younger sister.",
+     "time": "2026-12-28T17:06:05+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEZBdlRHZ24xdGhsTDNvR0ZwVWhjcjQxV2hRNFYydWlGVlBVT29Bb0JXQmx5YWVEVGxFWDlSRVotSHQ0Nk1QNndESE5rdDdLaFc4VGl0WnZGVFZVcmpZQzE2UmdGeUJSSExsUGhBLXpTWnJUdWVzaUtpSEF2anNHQlRoekRRcmxmRlVDRzdTbjgtQQ?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1N0M3Vtc2dnTDJ6UFg4c1oxZTJaT1g1aEEteWRsdHZpTDFKRE5Qb1p0UW1yQUxOa0p4eGZRWU9yT2lDalJVend1eVctdlM3TnlrdFRVZGVUQi12WkpGTWhDWllMUFl5a1JNOHlfR0tqdlRaZ2tJZ3UyTjg1QWM0Mmo2dUdkSDBENEhEOHFJQzNPekxJQXdDTWNR?oc=5"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/16-year-old-girl-fatally-stabs-father-on-christmas-in-argument-over-cell-phone-cops.html"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T20:49-05:00"
+    },
+    {
+     "id": "afd3749d3640",
+     "title": "Powerful US storms bring heavy rain and snow to the East and West coasts",
+     "desc": "A massive storm is battering the East Coast with damaging winds, flooding and snow as hundreds of thousands lose power.",
+     "time": "2026-12-28T23:25:29+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHAyY1BrYXZBSUZuRV9sRmk1Z2ZPVm5jbWptaW9yLW5FMW91NVVKZm00dXZIZVBJYUV3SUdxalYtX2NOcjMyMms5enlCdlAtRFRvdVhFa2dpbnVLQVFobVE5aWgzTnpHM0Ywbm9ZRWhuQkJDUEVSZVd3WG5mUGN5R3FrWmNOb2V0LUo0VWlFN2xPbnE1d280?oc=5"
+      },
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2026/12/nearly-half-a-million-without-power-as-massive-east-coast-storm-brings-hurricane-force-gusts.html"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-28T20:49-05:00"
+    },
     {
      "id": "c1d1d91c72f7",
      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
