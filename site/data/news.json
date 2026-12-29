@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-29",
  "generated": "2026-12-29T06:38-05:00",
- "updated": "2026-12-29T14:53-05:00",
+ "updated": "2026-12-29T16:43-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "a86a4f2f9a7e",
+     "title": "Australian Rules player Jarman Impey dies aged 31 after boating accident",
+     "desc": "",
+     "time": "2026-12-29T15:15:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVN5OHNIMTM0WTV4bnhoSHFjZVJLc2YwdUEtS2s4OUttWUJuUy1nQWNzRG8yZjBFRFlnQm81ZkJ0UGhNSmpocXZhMTZhcjhwel8yTlFVaGJwcXVvR2lPbVhwNDFHYnBvNV9NckR0WU4wRjkzUEJlT1JDdEphTUFQeWJ6M3Fpd3I1ODMtQnRGQng2YThrWVMyNVYzMA?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBocFN4b2lybTJEa19hY19ndUo4TEp2NXNYdTBMYVJKdkRpc2hnNU85c1d1Zm4wSFMtblJqazlJblZOOExzVjZ4bUdVNzBqWlNqOEpmWEFiQUt3eXVh?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTHpGdzJVc2psQmlQaUdRTXZwRDRyeFUzQTVkNTdBNE5CMmxMRUlBZTU2UTVSV2NZUFBxNzdOTVBSVmM5V2U2a25uem1EM2tCVUpFa21ZXzBqWVR6R3h2c0tWRnRMN08wMDFja1pPLVdyclgzUW03Q3dxRFlTVHY4NjZ2NTktb29EQXlHTlZ4dXB4dXFsX2J3RnZ1M0RjVjEyOURrdS1Ycw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T16:43-05:00"
+    },
+    {
+     "id": "6a9f3c918ac9",
+     "title": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
+     "desc": "The exchange is planned for Wednesday.",
+     "time": "2026-12-29T18:25:21+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnUzYkRneHduRm40RmFmbUNFazBqSjJUUUI5LVVBLUxqbEZNU0E2eU1tZHNlSmNmR2VZY2J0TU1KWTZTYkpFeFAxSDF6bU1OSmdoUmxHU3RDM2lYSVdtQzNOWndEai1vWU5ySXZjVjBNU3hfVHZUV042RWR6SVBDWDhDa0RONDVZa0U2T0VxdkVyT1FjR01uY291WkhHT0pfcGtndnRCUFZvdw?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTNOYmo5YnY3NXlDMVgyanJTMFFOTkxpMkM2TmpDWEo3bWNVR1Vtc1RsRzB2SEZGcWJ1VmNaT1I4cVNUZWFLZ0d0Si1DSE1uMVVoRkIyMGdaM2hqN0NRa2lScTFVOUlLcXk5SUV0eXdGeERId09ZdFpBUkM2S1F0VUNfcTc3dW03VHlISzd6WUQxTmVndlUwS1RLV045UUXSAaQBQVVfeXFMUGRwRzl0YzM0X1BCZnJNQVNxTURnYWtzMGFhOFlZODlmV3UxeEpyeDRheS1KZlpHbnpWdEpHLVRyaFM0dUxuZnFhakhPeUdra0tocjBoNktDX3Noa3lLNEh3U0JzQ0xkUS1ZNTFsc00tYThZc19WbmZ3VUxhWGlDYWxmT1JhQVhwLU1iaWl3RU1TTTJ5WnNKREdnMnQ2cDVzaURJM3k?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T16:43-05:00"
+    },
     {
      "id": "bf8d2f8a17b6",
      "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
