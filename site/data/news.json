@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-29",
  "generated": "2026-12-29T06:38-05:00",
- "updated": "2026-12-29T12:48-05:00",
+ "updated": "2026-12-29T14:53-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "bf8d2f8a17b6",
+     "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+     "desc": "",
+     "time": "2026-12-29T12:43:36+00:00",
+     "outlets": 10,
+     "links": [
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmZkN1pXZDR3dGEtSV9KdHliZ0NBUFVwdm1qZDRnVmpiV1VqUjFnbm5IdF9zN1Q1VGRrLWJEZWtqQzdKS2hYTV9hNEtsXzNHZTdBakxkMTg3STNqTlQ3T1k1dEQ5Z18wVndYcDV4MHFPUEY2Nml3ZFRyME1NZHVTT2RvVE5pY3dEaXh3Q2Z5MGJSMnZPVWh4STRkTnU3YktGdllr?oc=5"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkJrN1hEekdEWnM4Q2pRaTdDZDB5eVVVT1pMUHJOVGxheVFPUmc2cDBHdjZqQlpROE44RklkWVQ2aXRUWGM2Q2JvMk5OTmhETzkyUTJOeWd1d29sTUZ2QnBPMUo5OU02ZWxHSHdjeGpzVlJ5LXVjZnFvckh2MFlIcEFPVVV6VVHSAYwBQVVfeXFMUDJGWVBoaFlVTjN3SVl6REJCNWpoQlVvRzZjTV9DQ08wQWhfWS1tQ1NxSGlEVWVUcGQ5V2tzTFotdEx0OWtRYWtlV1BQQkdRRGtGdi1XQVJSdFVxNmg1VGhSZFFqenpOYTBCak5CeC12V3FGaHBDUHNsUHFyTWlvN1Z6NndrUUhxOFRmaDM?oc=5"
+      },
+      {
+       "outlet": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMU5TUWlXOUI0UTJPdlJHVDFfYmhKM0xCMDlqdzFVY1VZN2hBQ19xaHZpZTViZjZFYUNPbjY1TTVucmZhYUk5b2lKQWhGQVptalE5UmJwZm5rbWRXOFZmTVpwMHpVTERhT3ZkUEp0dDJPTS1sTlJaSWN3b3hXOFJRVmVCTXNqYzViSHRpODY0VlFma3pQazVONWpaM1d0RWR4NjRUaFdqVmVuazl0d0FFMHR4TXhMUk5WTHNOZjJsbjhBWWZnS3BOckFZUS1PbjRnR2c?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T14:53-05:00"
+    },
     {
      "id": "4b181e8e4c44",
      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "9297abdf3324",
+     "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
+     "desc": "",
+     "time": "2026-12-29T14:21:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1ptcnBuZTBUTThRSTRmMUZ3cjZ3WXBMdXBRbEdvSGJjLVpvOWZqRjhiaGl3RFRxbWc2V3o5U25oOEZnZFR5aUhOM0JYQUJTSzd6THZYT3pnWEdZOVJKRE9TVk11SVl0RXZWaFdyTUhySm4wN2lDVEJoSEJsV1A1QkVWZ005bE5sbGVRSHpLZzhhdkVRdjUzbVk5N3hqV1E?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdk00RE9vZlRqUU5POWdLazB6UkVjZ1J1VXBnZ1JQYmRnN3ZZVlVuaXF2QWxZanBvT0tZeUFDQURidHNWeGprek5UaThtcThGb0ZmdERuYWgzZzJETGRFc1ZJUGFkUW9VekVmOWRINl9DakhvZ0xad3U1VDNGMEdMODJJVGo1NHhpMUl2SGtQcmsyUQ?oc=5"
+      },
+      {
+       "outlet": "East Idaho News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNVZMNjl1UHNIdHJsNmJNdFNZN2hsVjhsNllLUE50YnM2Tlc2bXJXdHZ6RWxENU13NEpRTXQ2Qk5EWEQtZi1UMTFjZU8ydFFPeHE3RTlnenEyTWRsaFh4VXZTcW9WaUhUTGFxT1RlQ3hURG9hcE1Mc1duSUVLT1FOT19rU3I5ZGc3Vm1hMFFNOVV5dkxxbHFLUEpQU2tCWEVxbEFNeg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T14:53-05:00"
+    },
     {
      "id": "0fcb04a6f97c",
      "title": "Airlines suspend flights to Cuba following US military strikes",
