@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-29",
  "generated": "2026-12-29T06:38-05:00",
- "updated": "2026-12-29T10:51-05:00",
+ "updated": "2026-12-29T12:48-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "4b181e8e4c44",
+     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
+     "desc": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot…",
+     "time": "2026-12-29T15:59:09+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQanhub0dpRlprQzhFakU1ekVCRmZZMl82UU5OS0toMGp5TzJaOHNhamZGTFRXN3RNaGhkcnNUeFYzQ0N0NGNVb2lDcHBxUTN5cXdFMlNBZkduLUNvSWhzVDN4aWQzak90QVV0NHNpQkUyZE9uSDdNVDR0c1VyY1I1YjlmYjhkaUJsWE5vNGhYSFNBRmVFTWhTSEZuVWFBSU5PRjBVbVA4QWRqbjYxNnR1UQ?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TUXc1Nk1aY3I4dXVxdml6b0RFSnNxaWtEcDdsQ0dFRXhOanlyVUFwWXB5NHdsRkNoZDVDb1FXbjlvT2tOMVV5LXZUWU96NmwwdVBKZW5YWF9vcF9PckdUcG5uRktVdXNrdWRzODdzcDBsUU5jUlRtOGY5VGs?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T12:48-05:00"
+    },
+    {
+     "id": "b304e0ce1430",
+     "title": "Finland buys $85 million anti-drone radar system after airspace incursions",
+     "desc": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+     "time": "2026-12-29T16:44:33+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdV96WkppNjRlSlB2Zmx6V01GS1RTbEMyTDRhYVRYUVRUakw3QW9wYW9oSTF4TnJXd082TG4yTUdiS2ZJbVB4NU0yenVydGdBeUxFR2sxeGh6V2RTa2oxMlRhTjBFX3g4bkVRU2dXdjktQWJrZU1oZG1aUzkxOFF0b29iMXpRcXhzaklXcWQtS2NRYlExMUdHdjVXMWJqdUVudkx1b0NGeFotQ1JGUkR6QTd3?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDlSU05OZHZvU09LeUdfR3JfV0NLY056MUhmdVQtWDF4SUx6ZV9sZXlKeUhFbTN4WmhGdzJaREt6V0tCU2FpY0ZTYkxuS3k3YzJScjRsQTNfOXBJM0FYeGNvQnhWNklDT2xnaUtnc0FFYXlkcXVnZHBmNlpucXFILVphRWVEa2dvOEJQdmoxQnh1SW0zN2RZ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T12:48-05:00"
+    },
     {
      "id": "654dbf0c63c9",
      "title": "Greene says Trump has ‘blown it’ for future of GOP, calls him ‘complete narcissist’",
