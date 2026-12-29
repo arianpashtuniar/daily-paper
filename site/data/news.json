@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-29",
  "generated": "2026-12-29T06:38-05:00",
- "updated": "2026-12-29T16:43-05:00",
+ "updated": "2026-12-29T18:39-05:00",
  "sections": [
   {
    "id": "world",
@@ -296,6 +296,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "fb699315d63a",
+     "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+     "desc": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive…",
+     "time": "2026-12-29T22:11:48+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T18:39-05:00"
+    },
+    {
+     "id": "ccd126ad8431",
+     "title": "Wyoming governor declares state of emergency, deploys National Guard after string of cyberattacks",
+     "desc": "",
+     "time": "2026-12-29T21:32:38+00:00",
+     "outlets": 10,
+     "links": [
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT21QVkozeGFBRmJIZXU2MEVTUUpLYzd0TVItNFVzVy1CemNEUDF2b1BhVVVHVFlDaS1pamdRNVdsTTFfaTdwVWJIUkdwdnphZVFGYngwOUhETHZEN2tLamUwX2FWdzRsd08zRjRzTklHVTREdElaZThLdnVEQW5xWlBvMEJqM2hTdDBBZ3hmMWhXWUtkbFl6d0NLZGVzRDZSUnJhMGlOVE9tZ3kyaThmT29n0gG3AUFVX3lxTE9BWkZoMHo2MFpRdzdUTU9UZWd0SnFFVjAtU3Z2a1AwRGd2MWVxcDlqRS1CWUVCeEl1X0hiTTRRRzJZY1NPSEJzQzNhSGhqVGhVbDQ3SlAwbHl6QnRDZkV2aVdCcS1oNG1aSG9fR05jTXJtNjdrWmVJYldXUmFUazhPanBnaUxyZm0zWWNnRHZ2RkRGN3BaOHBvWEdXVU5KYmNGdWVSLTZrNnRHSU1iajlvbUZsZDVMNA?oc=5"
+      },
+      {
+       "outlet": "People.com",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmd6OE9UYkZQb0VTQy1leXBfV2ZBNnk3bmJWR0N4VlViQjRjRnRzeFdtcTlpT0djYUEwbGF2dGRXcGVCWkhqYmE3UV96STBxUW9fYWVWUUNTQUVZSExmaFNBcE9obWVLUDI2REtTcVNBeENNeUNzblNnMVp3OUJFR0RB?oc=5"
+      },
+      {
+       "outlet": "Wyoming Public Media",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGJ6MWkwSzRyTlBTWVZwT29CdENhbVZsb2ppWmdoV0F4RXhMSGV2Q3FNalpmczJJNy1YWHhtNXdtQm92X1dVa2lfTHdaWUppZThLdG5SaUQyN3Q3bmF6SVM3TE5Ga2xFZ0NmY2hrZFJucVRLcElGajYzNVd0dV84cTNMUjliWm9VclMybUM5ZjZLLUhpRDMxQ1J1dU9ydTNOZkZ5cXQ2M09zYzBjM1U5cXM1cWtKN1RlV2c?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T18:39-05:00"
+    },
     {
      "id": "9297abdf3324",
      "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
