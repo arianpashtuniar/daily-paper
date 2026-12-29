@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-29",
  "generated": "2026-12-29T06:38-05:00",
- "updated": "2026-12-29T09:00-05:00",
+ "updated": "2026-12-29T10:51-05:00",
  "sections": [
   {
    "id": "world",
@@ -181,6 +181,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "0fcb04a6f97c",
+     "title": "Airlines suspend flights to Cuba following US military strikes",
+     "desc": "",
+     "time": "2026-12-29T11:10:39+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlJyMzdRZERIOExSak1XOExyT0dvQUwwUDloSGw2SVphUVpITmRHMXF3Tm15VUZBY0F2aXg5QWw2R2UySm1zb1Q4Wmx5Z1REaHdwcVdNTlp3VG5OdjA5Z1NFdU5aaDROcFphLVZNSnpXWjYtZ2hzcnJYS0RTSk9LeTdWNGxwMkR1N09aeGRGS3ZVd3JKR2l0UzFOT0tuQUk3ZjltY2MwanpfTGZ4eTZr?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVRYd05DTEhjVWQtTE1oQnFTXzlPNGdhSkVpMVVoTC1DMWg3QVNRbklSY0o5WXVqVzRXRkxheVpneGg2V3dDSXVhWklSNlVaWEl2Um9UZ3pOZFgzcHZaclJpcTBBdkJxLVhZRkpzSEJxUGVQLU01ZVFseTZmLUltbElTSzh2SlBUZ0VOWW8ycnJPdw?oc=5"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VRGhPejNEYndkQWJZcFhLM3ZvdUFwbERkeGVTVG1jQjB4czlVTXVBSGFxd2VwTW5MNnVJUXo3YTBCd2FKQnJiWDlnQkptdl9GU0k2UFRBNzJDYVNnTjdlTktvT29CYnQ0VXBKZkxrcU8za2pXeUlMTzFFWUjSAYIBQVVfeXFMTzZybU9SYnE4a0pULUhLdWNQclZNZ2dvU3ZBS3YtdlZFTXI3ZUdwTTNFSjNCdXBwRE5KbWNvR2hqM3VIUnZXOFJQM1pqX3R3VUY2dWVOSDc4X2JWeDFudmhaZ2FuRnpkWl9fY01CTExPbnNVeGdJVFpnMHNEbXo1STN4dw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T10:51-05:00"
+    },
+    {
+     "id": "1f3622171a36",
+     "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+     "desc": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+     "time": "2026-12-29T11:20:54+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2hrd1dRSmM3bFBpaXJYLU9QR1BjTUZtUXhVOUs4bjRhNDh5eTBPVkhocU1oTGpSTUpnZzV6X1liSVVUZ3ZhREhYMGdqZzZtYW5YbTJ1Q1N3emFJeVUxQnhEamthUkxyLVFEVHpKUFJoLU1Qd2RFYWFYVmlMZldnWWFrbEdScXplUlI3OGFLNWtVc2w1dEg4clA0Z2pYdXFQU0pHM1lrdmp5WURJRldrQW1fYk1vQ2s?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wNnpwSWNaNHRkX05BakU3d3Juc3dqR19meE1WU3dZVXo2ZmlBOEk2OUhKY0NXMldCU2UwRmJ5M0ZUc0E3dWg0SkttU1pma1E5cUxGcHNwVDJMZjA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T10:51-05:00"
+    },
     {
      "id": "e8f1e2fcb004",
      "title": "Georgia Supreme Court pauses ruling flipping Democrat's midterm win",
