@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-29",
  "generated": "2026-12-29T06:38-05:00",
- "updated": "2026-12-29T06:38-05:00",
+ "updated": "2026-12-29T09:00-05:00",
  "sections": [
   {
    "id": "world",
@@ -182,6 +182,29 @@
    "title": "U.S.",
    "items": [
     {
+     "id": "e8f1e2fcb004",
+     "title": "Georgia Supreme Court pauses ruling flipping Democrat's midterm win",
+     "desc": "Last week, a judge ruled that Democrat David Dillie's House election win was invalid, flipping the election, but now the Georgia Supreme Court has temporarily stopped the ruling.",
+     "time": "2026-12-29T10:39:56+00:00",
+     "outlets": 11,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/david-dillie-georgia-house-district-161-election-flip-supreme-court-pause/"
+      },
+      {
+       "outlet": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMkNUbmcwN3MwUDdveTM3SlF3aFgxZGgtcFVJS3ZCWGM2blpfeWoyYk1GMFNuMWJ1WW9wRGxsdzNoM2ZkN1BMV085S0JsN0lJWWUwM200UjRlaGZQb2o5YUk2VGRwakI1YUhHOHVhTlZqWVl3al9ES2NGUVZpZzd5X0xPZGVjbmNoal91N2xQdWExQdIBlwFBVV95cUxPMHJoeUhIM2d2eEZtY0M3eGhON0dJdkZwOHFENGtlQ2RpOXp1dDdaVnVNOFpudUFoQk5DTnpRcVBIcFBuWVN0S1VPRXRYa0plYlU0d0dwY2ozLUxJd3R2cXFQSVA4QXgzQUNOcTFmdVpBWFNLYktSMUlzclY4QXZMUzY4b185bGRKdFpmS0VjOGg3RWZHWEdV?oc=5"
+      },
+      {
+       "outlet": "Democracy Docket",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd1J5N2JMSDlMdkd0QXZJVGZhZ010a203Y3lpR0h3RkZOeW02QkZvbTNBdHlJZUdrMzZJTzRSbVo1QS12V1FueGtNRFp4VGxCaUVDVE5ZNUF4bnZidUdDM1Nwc0J1VzU4STZ4d0lUVkJlYmltdTlOVktaS2N4Ny1qRElJZHB1amR3aVp0cy05eXpqZmhpbmk1U2pHS1FOQ2ZITWZsanQwQ2NNS3lNTVdqblVfRUpZaVhwNGhVMTRPRlBwMWxGX08tcThRNWc3QWo4OXNLcjdiNlg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T09:00-05:00"
+    },
+    {
      "id": "515ff54f156a",
      "title": "Polymarket bets placed before US strikes on Cuba, report says",
      "desc": "",
@@ -355,6 +378,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "4527d40e5574",
+     "title": "New Jersey's worst flood risk may come after the storm: Passaic River expected to crest Tuesday",
+     "desc": "",
+     "time": "2026-12-29T12:16:43+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "Latin Times",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzF6R0RRM3pSRFVEQUYtZkJFNlAzWDhBem05U2FUaDVjUjU4TWxreXhwSTVpX0tJenlablFiUnpsQ2lIRTVKTENVNWR1QUI2NU5wVy1Cc1NtYi00N3l2cFNaN1JkQ0lhVmJGT0RjN1pwR0c5dTBObEhtSTlucWdDV0hoVQ?oc=5"
+      },
+      {
+       "outlet": "ABC7 New York",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaN19Gdy1hRDN5cmlxalVBWTdrRmZKMEE2eTRmRktNblBUV3RsOXJDaUJ4aEhDc2F2aTE3NXA4c1k0QnJkYm5EaGRyaHA2RlE?oc=5"
+      },
+      {
+       "outlet": "International Business Times",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iTV9NU1ZIREtNRXo2SkEyZVZjMmtKaloxdmEwYkVyZWZMYS1adTJpRzlJLW1LaGIyMjZYRTQ0elcwZlkzdjFqOHFjRWxud3JYSm00YTlVcWNWd0U4RUNzRTJVd3c3U1p5eFdfZGlR?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T09:00-05:00"
+    },
     {
      "id": "ecca42ded74b",
      "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
