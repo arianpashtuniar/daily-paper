@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-28",
- "generated": "2026-12-28T06:38-05:00",
+ "edition": "2026-12-29",
+ "generated": "2026-12-29T06:39-05:00",
  "sections": [
   {
    "id": "programs",
@@ -71,7 +71,7 @@
      "title": "Governor Sherrill Announces New Jersey to Participate in Federal Scholarship Tax Credit Program for 2027",
      "desc": "",
      "time": "2026-12-21T22:20:04+00:00",
-     "outlets": 4,
+     "outlets": 3,
      "links": [
       {
        "outlet": "NJ.gov",
@@ -87,7 +87,7 @@
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     },
     {
      "id": "545357bb9a80",
@@ -102,60 +102,44 @@
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     },
     {
-     "id": "ecc932923b68",
-     "title": "New Jersey joins Trump’s controversial school choice tax credit program",
-     "desc": "",
-     "time": "2026-12-21T19:43:39+00:00",
+     "id": "b646dad7fabe",
+     "title": "Pharmaceutical Manufacturer to Bring Operations to South Jersey with Support from NJEDA Next New Jersey Manufacturing Program",
+     "desc": "TRENTON, N.J. (December 21, 2026) – The New Jersey Economic Development Authority (NJEDA) Board recently approved a Next New Jersey Manufacturing Program award for Leiters Health, a pharmaceutical company based in…",
+     "time": "2026-12-21T15:10:27+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "Accounting Today",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORFR5THpGMmFIMHcxV1NQQVlULW9wMVJtZnhtUWszNERrRXh6Z0Y2R0NwcmxvdWZRc1RZVXlPTXp4cTNDbnNpeG9IanJJaDExRW5QSnQxYzE5Qmd0UXhEV2ozN3h0OEVqNXBPVGJaU25IVk1hX1RjOVJTWENSWkYtR1N4SmctcDN5emw1VHY0N2drU1d5UmFRdFdYWWRkSTJRWG51UDdPbV80b2ZBZllla2R2V1o1TE56enc1cA?oc=5"
+       "outlet": "NJEDA",
+       "url": "https://www.njeda.gov/pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program/?utm_source=rss&utm_medium=rss&utm_campaign=pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program"
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     },
     {
-     "id": "101850370abc",
-     "title": "'Keep more of our tax dollars here at home': N.J. opts into federal school scholarship tax credit",
+     "id": "2d7737be8cd3",
+     "title": "Optimum Announces $19 Million Fiber Investment in New Jersey, Launches Service in East Brunswick",
      "desc": "",
-     "time": "2026-12-21T19:40:00+00:00",
+     "time": "2026-12-18T14:10:54+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "Tioga Publishing",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcDdaSlBHUnJ0QXpZbllEckU4VnBGODBkcTUyNTdOV1E4Qk9zNmljZXNNa3pwa2U0N3RwcHhVdjlBUWxYREVQVTlwSnk5aThPNXpIN1pnTS05S2U0MF9rZGoybzdSay1EQ1dEMk91SGJ2SDZYeUFKeXZOR2RSekNaVl9BSGNZMzJXaGxMN0x3c3phVHgtRVhvMnBBTzBrUkgzU1JjU1p3blFZOHVDNTZQZ2V3b0FOWF9RS2x2YUIyZ2o3Y2w3ZXJxNDZuR011cmpvMTVTVnpQVkJoTzQ0WVYwZDFaNTBzdkh5bVF3dkZkZTdSSVAxNnc?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    }
-   ]
-  },
-  {
-   "id": "apprenticeships",
-   "title": "Apprenticeships & job training",
-   "items": [
-    {
-     "id": "46e7a620b5d8",
-     "title": "Sherrill Signs Workforce Development Executive Order",
-     "desc": "",
-     "time": "2026-12-16T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "Insider NJ",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDRsMXJjQW5odVktOERIUXR2cjdLVUxmUS1zNjJRRnpKV1JNbkdBcUVCaEhaUHBUYjdZb3dpQkE5aDBDU3ZTOWxaZEdpYW5CYk1WTkpzTExycE5jNGIzVE5qb3c3Z1lBRXZQSUp6LVhETF9VNkFMMVlPVUxXaUJzSTFNemFmdw?oc=5"
+       "outlet": "citybiz",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXBtZndOSFFqb1pmWXlfLUdZUjlkSlNxTV8yZW5PbHhBWXRjZ1o5YjM0bzV0WUJEY09hbHI2UjlsUXZMbUJYa1ZmZTJRYzc4aEpWdnhld1NIeWRfUDBVVEZpRnRhMGNQRVR2X1NJR1p5Y3ZoSGllX0tON3RfUGhkUl9wREs4U0NWeWlIZmZUWkRlVFA0cEdwV0VRUlVKUUFFb1R2ampLdnU0NEIzWER3ZllzM0RtVTlzUU5FcXB5WGRCdW9tdXVzU0dva2Mzdw?oc=5"
       }
      ],
      "deadline": null,
      "new_week": false
     }
    ]
+  },
+  {
+   "id": "apprenticeships",
+   "title": "Apprenticeships & job training",
+   "items": []
   },
   {
    "id": "classes",
