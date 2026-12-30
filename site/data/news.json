@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-30",
  "generated": "2026-12-30T06:33-05:00",
- "updated": "2026-12-30T06:33-05:00",
+ "updated": "2026-12-30T12:47-05:00",
  "sections": [
   {
    "id": "world",
@@ -181,6 +181,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "71cafe0ee5f5",
+     "title": "Houseboat breaks from marina and floats near Boston's Logan Airport runways due to nor’easter winds",
+     "desc": "",
+     "time": "2026-12-30T14:34:37+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS0RGeWlFekdPbGl5dlNxaWQ4S2tlbmFmR0NRY1Rsc250ZXAwWVJfTmdlVXFLSUx1S3lTbW9jcThuOGhSYlptNHdtc3pGNEpLbmpvbnZvWllsY3o1UTJYYjBhd2V3U2EyZXlvT1N1UkkyTEZlNDVZQTJXVzZib0hpWUVQV3NjaVhEY3lVX0daaW5oMHp1UnBDNWJyNnhSQlpSSGtybEZMcHJVQWhaelhfMUxUalk4VGhZaDJQNzJXSi05SEZZRVN5U0RaSzk5cXNTR2xYOFdWd25OLVRtRVNMbDIxRlRTYTJtT1NB?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0VUMGFGYWpEdjVfRDdjMFNMUU1BemQwYWJ6Uzg2ems5ZGE4RjBWVUtnb2VPcTZRSENJeWNLM2xyQXNJOWE1Yk1DeUdjWVd4djBkUlJoWkU2bzN2bTZudVk5VUVBSHZhNVZ1ZWFZTU1CREFtaUtjNjhTNUg5NGhtR3d0Zw?oc=5"
+      },
+      {
+       "outlet": "NBC Boston",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMlJDSEtpWnVoUEpEZ3NqQ1QyWGRndkxjRUJBTFZTellsRzlNRUh4bFNnX1k3Z2FmbkppQzlzS3d5RU9PcU5XalNsbFZYRzhvaDMyZWNObXc5dWhvUS1pUXdybGdqZEdFYlpkV0VPakM3UnlTSXd1eU9vLV9mTHBMWWVseU1fMUtFMmJQMjdpbE00RHZG0gGcAUFVX3lxTE9VbkYyaXhUTWM4RG5OdnNGSFczNzJ4cVhQVDZSVzMyRlN3Sm1fUFJKT1F3b053ZjJ3aXRUT1RuNmdVT2tsdlh2bVJYeVljRVg5bW1VVFRzLXFqZldobVlwWGd4ZGFjNjdrRzdXSEc2LWIydVd3eXlLZEJlTC1tY1l3WUNGd2FSemVSd2llT3dxRW5Pb1lQb1cya2h1cQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-30T12:47-05:00"
+    },
+    {
+     "id": "b6875f144840",
+     "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+     "desc": "An annual Pentagon assessment says China's military increased its pace of operations around Taiwan and enhanced its combat ability in 2025.",
+     "time": "2026-12-30T14:45:41+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2thcmVLNmwtZTRPTTFzWFhEYlc3OWpNdjZSMVUweC1oYUJNM3FlaW83UmsyWWVjOXk4YzNlODhNTzVNdUZBSFdEUnozbFgwcTVXX3dPWW4xdmdlOTNtRUh2NU8zVWk3M1ExUThWcjdlS1BKdHpzcHIyRzhiT3FmUDJHeS1YNl83a1JYMmNMbXJWSF9aejJTYTBzcC0yYk9iTHBfaE9fQ2ZXS2M?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan"
+      },
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDVCVjVmYXdmbURzekhIQ3A3SXZVZFJnbzFDamhOTmRoQVhXR2hmd3N5Ymd0c1R2ZW9Fa2k1Y3QxNWpVQlpNMHV6Q2VMUWo4RkZXYlBVclpUQnJ0SUF6bXNfU2kxNXJ3UGp1ckZrS0VvckQ4UFBLb0VpbEs4T2ZfUUg4dUU1T3J4dHZqRGF5Rkl0Z1p4eE5ZSTFpYw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-30T12:47-05:00"
+    },
     {
      "id": "14365655fdfd",
      "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
