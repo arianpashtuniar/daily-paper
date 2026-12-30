@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-29",
- "generated": "2026-12-29T06:39-05:00",
+ "edition": "2026-12-30",
+ "generated": "2026-12-30T06:34-05:00",
  "sections": [
   {
    "id": "programs",
@@ -64,44 +64,6 @@
       }
      ],
      "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "0059cd76ebd7",
-     "title": "Governor Sherrill Announces New Jersey to Participate in Federal Scholarship Tax Credit Program for 2027",
-     "desc": "",
-     "time": "2026-12-21T22:20:04+00:00",
-     "outlets": 3,
-     "links": [
-      {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MZnpyUnZKdWsxTzRxckxxMkdUOE5WYXBic24zMk00V2RNc0pOdUFqd0lreGJUTnlMNHZ2T3YwSzF0d0JIRllianYwZTN1cTJIOU56cHYwV1Mtd1lwY0tzVng2cw?oc=5"
-      },
-      {
-       "outlet": "The Jewish Federations of North America",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm5tVUJKUkZIblB2WUNJSS16bS1Wc1h2cVl2UmNET1BabG50VmYwMTRiSTJ4TV9IbWY1S3drN1IxWWNuSlNPWmNhRWpKa2t0SEpnV0dIeFpqVGFVWWY2TmotX3JKQk10SmNGMlJ2ZnI1Qk9EcWJyN1JRMlhNUjBCT2ZTbkNjZzFmdEFiemR2c3pzVVcwT1lObmJIMlA0cjlFNlVlaF9LS3dxTkUwTU9iRjRCUjQ4VHNqN2dBb3RoR28?oc=5"
-      },
-      {
-       "outlet": "Catholic Star Herald",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd1JuUFBNSUw4VG5kQnd2YXdZNE9HaXlfUC1MQnlJa0xOUUhhNDY2WFMzbU1WXy1sM01pd1JMdEExQUVtMnBHYVd0OXNLNVl6YXB6bnp5cl95dnRIcGloeDQyeng1RnlqQzdLMlNVRTRWNVhwOC1sR1hzTUY3STVtV3E5bw?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    },
-    {
-     "id": "545357bb9a80",
-     "title": "Gov. Sherrill opts N.J. into Trump-backed education tax credit program",
-     "desc": "",
-     "time": "2026-12-21T20:12:54+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "PhillyVoice",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQlJMX1ZiTTM5dTN3MWJ2QmhlMWJzNjZMa1ZmWEpOdFJETzRWdkROcTJYMV9tbV9GTWU1cXJabC1Qb0hFZmZydTVmUHJKakhQTDhXTGlVMFNyblhyMnkwdTBNMnlmalMxZVRCcy1kR0pjRkpRR0oxSXdvYV93ek1LTU80RmJmdmtzdGZj?oc=5"
-      }
-     ],
-     "deadline": null,
      "new_week": false
     },
     {
@@ -120,15 +82,45 @@
      "new_week": false
     },
     {
-     "id": "2d7737be8cd3",
-     "title": "Optimum Announces $19 Million Fiber Investment in New Jersey, Launches Service in East Brunswick",
+     "id": "0059cd76ebd7",
+     "title": "Governor Sherrill Announces New Jersey to Participate in Federal Scholarship Tax Credit Program for 2027",
      "desc": "",
-     "time": "2026-12-18T14:10:54+00:00",
+     "time": "2026-12-21T08:00:00+00:00",
      "outlets": 1,
      "links": [
       {
-       "outlet": "citybiz",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXBtZndOSFFqb1pmWXlfLUdZUjlkSlNxTV8yZW5PbHhBWXRjZ1o5YjM0bzV0WUJEY09hbHI2UjlsUXZMbUJYa1ZmZTJRYzc4aEpWdnhld1NIeWRfUDBVVEZpRnRhMGNQRVR2X1NJR1p5Y3ZoSGllX0tON3RfUGhkUl9wREs4U0NWeWlIZmZUWkRlVFA0cEdwV0VRUlVKUUFFb1R2ampLdnU0NEIzWER3ZllzM0RtVTlzUU5FcXB5WGRCdW9tdXVzU0dva2Mzdw?oc=5"
+       "outlet": "NJ.gov",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MZnpyUnZKdWsxTzRxckxxMkdUOE5WYXBic24zMk00V2RNc0pOdUFqd0lreGJUTnlMNHZ2T3YwSzF0d0JIRllianYwZTN1cTJIOU56cHYwV1Mtd1lwY0tzVng2cw?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": false
+    },
+    {
+     "id": "54d01176fdfe",
+     "title": "New Jersey’s First Robotics Engineering Major Launches at NJIT in 2027",
+     "desc": "",
+     "time": "2026-12-17T16:33:34+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NJIT News",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRExhV1Q3cVIzMHNJZmplNWlCUC1sUGlncV9zNGdjRFlpcDFoN3I3OEVqNnBaVVVnaURXUzFhVkRLTmkyRlJWQlFzbjZqNmF4QUhveERrR3k2VERibDBnUFNOeGJwU2FjUFBwVmxnOU1mSUR1TGdNRmNQT2FKMkxUQXBZTlphOTUxejJvUkp3?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": false
+    },
+    {
+     "id": "adc4e9561360",
+     "title": "NJ Labor Department Announces $1.4 Million in Grant Funding to Help New Jersey Companies Hire Ph.D. Researchers",
+     "desc": "",
+     "time": "2026-12-16T08:00:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "NJ.gov",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1QjVuZGpZWUJUaDlpakFSV2RLcGJTazNYYUZNdjBNMk9ndnlhTUlWUHdSeXJjak84YUJwRzRSMWtMTGZXcFByb1BqMThlakVzYmRQTmN1ZUoxcUpnbnpSOHJORkItVXg1VWp6WFVoQmI?oc=5"
       }
      ],
      "deadline": null,
@@ -154,7 +146,7 @@
      "id": "b4f63b4d4170",
      "title": "🛒 Clifton, NJ Customer Service Jobs – Multiple Openings This Week",
      "desc": "",
-     "time": "2026-12-24T10:52:11+00:00",
+     "time": "2026-12-27T05:42:10+00:00",
      "outlets": 1,
      "links": [
       {
@@ -181,21 +173,6 @@
       {
        "outlet": "TAPinto",
        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVjRzNWNxZ1Z4bjRhQldXMkJqV2FoRU9tR3R6cGVvQU0tM2dqVm9INHBycHh5MXd3aDg3ZkdlbElpYU5LZG0xZDNUaDhHbG5NbWRyQTk5czVFb3liWm4yWmxSWnE5eWJHc215XzRGZjUwZkVhcTFzTF90Y0RSWTdzNkg4M3JNRWpmaHQ2Q3VQbWtPUmZya2RmdVBIdHV3dm1VdzJBaTgwM05tanN2NkM2MG1rX1l0WE9vaEdNS2xlTmtjWmRGN2RydE1La25NLTlYVFlhRm9ENGRpNmF0U2JaRG5ScHdSbjN3Y2EtWWdR?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": true
-    },
-    {
-     "id": "e46d807b07c6",
-     "title": "Broken water line damages Market St church building, Paterson NJ",
-     "desc": "",
-     "time": "2026-12-26T19:41:48+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NewsBreak: Local News & Alerts",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa0dsaTVSZ0o1SjhrNWpQSzdycmRGemFXREdYVnMtMHVSOENodk91TGhoS3JxVzU3OWh5em1Hd2VEdExoS1N4d0hxR3VucVB6OXhrd09TaGpSMHhHUTZvQUFha2pmNS0tSHpRYnhMMjYtSFpTSFA3UkdpbjVIdkp3YmtqTGFkejNLN3YwMVdjb1p5dmV1WXI3Wmk0dWphdnk1WV9qZDl4S0hfdmhrWE1lYnBYXzJaOE5FTm5KYw?oc=5"
       }
      ],
      "deadline": null,
