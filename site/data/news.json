@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-30",
  "generated": "2026-12-30T06:33-05:00",
- "updated": "2026-12-30T16:43-05:00",
+ "updated": "2026-12-30T18:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "aac795847cb0",
+     "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
+     "desc": "Worshippers gathered at the most revered sanctuary for Cuban Americans in Miami with mixed emotions, supporting U.S. airstrikes on a naval shipyard in Cuba's capital while bearing new worries for their relatives on the…",
+     "time": "2026-12-30T15:19:11+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmg3MVB5VTVtLVBMVWNNb1NCWlBJRi1EeVN5c1pVR3h3MnhRTzNKQWNkRm1wZVctVXNsbU9rYnpYYnN3VU10VldhTk5jWjV6SE9EV05raGJHZmRidmJrajhGa09qalBiR1BlcVNVdDBrd0ppaVZEMkpORnFSZWcxcWkwU19fVktQTmNQY2U2VkNBbWthak9YNEw2cUNhMUhfaXRyaWYtdDdqMXRP?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba"
+      },
+      {
+       "outlet": "National Catholic Reporter",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVV9vbnoyeXBlZ1IyUUZNMVcyN1VNdHd1U2VwSm1xU2lLQ29ISFNoSzhjUmNmVmdSRlRILVZKQi1UMDJwQUlkZDE3eHdzUUYzU0ZxazBoNm94cnZSTGJiSUZaaXRnekR2bmhZbEYtdENoaFkyTFRCdHVYRGpJUko2OFZmbVZsSHZyTkdsS0psWDZjdjlLUjQ3dg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-30T18:39-05:00"
+    },
+    {
+     "id": "40d98ffc253d",
+     "title": "Social media ban for children under 15 goes into effect in Greece on New Year’s Day",
+     "desc": "Children under 15 in Greece will no longer be able to hold social media accounts as of Jan. 1, with the country set to become the European Union's first to implement a nationwide social media ban for kids.",
+     "time": "2026-12-30T20:48:30+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcS0zd0dMNHEzU2Rsd1FqSV81ZV9lUXNTd3VZQ3J6cG40Nm94NFdRMHUwV3UyOERscVZ3Z0VDMUtiZzFfOUY1S2d0NndSQ3phUDZEeTBmWmVfMTZCcldVTmwwLURrOTQ4R3RRU2Z4a1oyZDQwNUZESlBEUXY1MHVuMk9meVlBOWF0V0VNTTJOOWs3LWNIWndmR09n?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWGhKYzFxajNzbVJ2OFQyWVB5a3kzbDdYTTYtV2tiX3hvZ191NHpGNV9FR2tobE1PZGlQVnZxTFh0Uno1TUV2aWdOdmhlaGtaanljQjhnbFZDcE5fMUhqSVdNaXlnLURkSHJKaWdtLWJKVWxzODZvaTRsNXBsM1NvTWdDQU4zeEJHSEdhZVBKN3VrTnpBbk5COW5TNkRrRHIwU29yd016RG7SAa4BQVVfeXFMTU1xc29Dc1lmc3RaZTB3Y1Roa1pnZ3pYRnFGd2toZzg2cWQ1NHJlUHdpZWtKSERMZjRiTFpqQWc1RFVTUmpxak8xSGxIQl9OSV9XbjVhUC1renR1SVZ5aFZINjlMY2NiRjJWdWw4dFlIY0trTURnQlBIQk5kOVRPcU8wSjNvaV9hYVAtNHhuQjkySDZOZlpVTWtvZjBUZ0RHenQwVFFBZlRNeEwycmJn?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-30T18:39-05:00"
+    },
     {
      "id": "3685cf87336c",
      "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine",
