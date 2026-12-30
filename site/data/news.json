@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-29",
  "generated": "2026-12-29T06:38-05:00",
- "updated": "2026-12-29T18:39-05:00",
+ "updated": "2026-12-29T21:00-05:00",
  "sections": [
   {
    "id": "world",
@@ -296,6 +296,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "43e767444b7c",
+     "title": "Two military jets catch fire after colliding on the ground at Tucson International Airport",
+     "desc": "",
+     "time": "2026-12-29T23:19:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQclFWZW14c05abHRVdFFWbF93VkdVTTEzMWs0VG9WdXV2VVUwR1Zza3ZUV2hZbUJkel9hMjRDcUV1cTNiVnV5RWo5N2tDb0RfVzNtX01RZ0pWdTdxaFA5Tm5tQVBsVUNoNXNCM1FRUmpHVi1wYVFuZU1nQXVXY0Y5UFZOUzhEa2c1SUcwdFlWQdIBlAFBVV95cUxPcnRELUx1NDlZdWFZdFlieERDQjVpb0o1SHNIblV3YkgycWFvTmFJRmFvOUVHX29kRmJkZ05FQmVRTlFSMzY1MV9JcURncjA3QWQtU2hfRVdBUTJ2YWxuMGdjc2ptNUJPV3lPY2V2T3pxb1RHLWR0b3pmZGo2aVpvaG82WmRSSHN3RjVCa3l4RlpSc1Bx?oc=5"
+      },
+      {
+       "outlet": "KVOA",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPa0gybkFDd1ZsNkpvODZfZ2ZhUVRMcEktUkxqalI2Qm9QT0dLSk9tTmRWUkVfZ2N6YUVPYlhpQVhGZzZqYWJOMktjZ3M0RzMxQkppVFY1RnVJV1hUTTB1S1p2MVV5cVNSV21mV25MSnp2cWF0MkIwZVVjOW1CbFVOVUtRcUNkaG54OGl2X3R0R1dKeC1XVmdKc0ROM2R3a3lSdTBEbXhTbkttUnJPNmplWUpTV3ZQSnpjTURuc0x2aUFwdEJ2bUl0SW1tcDh0ZXRDNmE1dWdDZ2wybDg3Vy1veDlmbThRYS01RXZaaFc4bGhDYXNmNHB6NQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T21:00-05:00"
+    },
+    {
+     "id": "da8c02ce7271",
+     "title": "Brush fire threatens homes and forces evacuations on Hawaii’s Big Island",
+     "desc": "An out-of-control brush fire that grew to at least 600 acres overnight on Hawaii's Big Island threatened dozens of homes Tuesday, leading to mandatory evacuation orders.",
+     "time": "2026-12-29T23:11:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzJDRDFxczNHWDljQ0lvWFo0WG5EQjFIWkNCRDRPbmp1R2g1RUxXbHQ0NmIxRDVWTldjMkRCU0tiSzdPSzl6SkwtQVhaRTlrdE1sQWtXTlNka1BvX0x3NEZtdTFsXzNkOXFDd2lJN1VTU0N0R3oyQTNqSUR6YXgycTJBdXMwTW5reVhnaDBxMFF3UQ?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations"
+      },
+      {
+       "outlet": "Honolulu Civil Beat",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlc2WEpwSndSYkR0QUJGbmxVU2xhUm5lYVNlRW1zNUhES2VrV1JBck5jVjd1ckMtdlRnXzZDWDd3QmlST0dfb0l1NmZqWEpscVRWY3B3eEttSnpBMTdKX3ZuTWJidmNmS3ZCRm1mRTk2d1VRejEzRHludElMazVhS2xIM05UTUlBejhtRDAyOWxhX0hxWWJGaTJidUpNRktNbHMtckVn?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T21:00-05:00"
+    },
     {
      "id": "fb699315d63a",
      "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
