@@ -1,12 +1,58 @@
 {
  "edition": "2026-12-29",
  "generated": "2026-12-29T06:38-05:00",
- "updated": "2026-12-29T21:00-05:00",
+ "updated": "2026-12-29T22:55-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "ae55fd51e236",
+     "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+     "desc": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+     "time": "2026-12-30T02:31:57+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb2YxU0lBV0JYT18ydUlWdHoyX0hNZEpXRmg3bUgwT2haT3Rib3RHV1RUZUM2SjhlQUowazhjZlY1NXFQQzlZQVJMSUQtYVNtTnFGUjhQRHVhZmQ0UW1KaTlFemZReHJQOUkzR1BIU2V2d2NlUnZDLUJzbC1zWFNRMEZBNjh3SVM0enA5c2x1YXpGSW5MdnpzenV6OXFZM1ZjUy1sbVRyUHVqRXBwVHdwTEV0Ul_SAboBQVVfeXFMTVFUM09mYTQ5ZkpqWEphVXI0eTRpNEhLTVhTVUgzU19ZOElPaGtBcjBRZWtQSG5SblhScTBaZElzdmJBdnJZLU43QXR5UVZWZlEzUGtabzVtdzJFZTJMLUlZSnJaZGV2Q254SjNMSXR4SHhGNEtIUU5MQjVkM3F2QlFGR29FNFRkMXVxN0VJcTgyU0d3bHJ4QjJqVWRhYUxJenowcG5SVXAyWThlQURXdHBZQUJROE1aRXdB?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T22:55-05:00"
+    },
+    {
+     "id": "d2b7d3da4177",
+     "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+     "desc": "",
+     "time": "2026-12-30T00:43:14+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5"
+      },
+      {
+       "outlet": "Kyiv Post",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OZUNmWWVNN05pR2kyTlJwcmEtUVpzaS12ZEdhSnE2TFFnVFpLOWRFeE9KSV90cTlFbVhrcWZfcXVteFpJME9WWkdzaw?oc=5"
+      },
+      {
+       "outlet": "Institute for the Study of War",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHhJdlV6eDFpZ0g4VzVLWmFGakxxQVFDMGVVUnBmREdlallpcm5lQTQ1WlRQX0xZdS1TLTNZVFRoMkhZWUF1dmRFZXV6RGVseGZsdjBkcUs0U2gzSkh5Q0locS1Gd2RDV1QxVVUzUTBMQVFEUlZfenpKMXlEV3VBVS1GNVR1eUNhQkZqRm4tOHowOTcyRVNWbWJCei1PSFpEamJ2SHV5S2VoRUJN?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-29T22:55-05:00"
+    },
     {
      "id": "a86a4f2f9a7e",
      "title": "Australian Rules player Jarman Impey dies aged 31 after boating accident",
