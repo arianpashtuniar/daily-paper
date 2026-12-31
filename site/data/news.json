@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-31",
  "generated": "2026-12-31T06:37-05:00",
- "updated": "2026-12-31T12:47-05:00",
+ "updated": "2026-12-31T14:45-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "f416ed981b03",
+     "title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+     "desc": "",
+     "time": "2026-12-31T14:23:43+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjlFdWVRTVlieEZvZXZ2bEwxUm55ZVN6S2lJZ0MwR0VXWXA3b2pVMmhKNHl2VnZLMW1DMk1YWWVhWElpV1BxbDcxckU5dTZTdkRuVzVSYnQ1WklVakI5SGpDSUNWR3N3eEo2WFo2UGV5TEEwa1pkaUN6dFM0bHNiaXJ0Y0gxSDdjUVE5eUJmNDNBZk5sYkptaUczN2FTYzEyUW56WkZ3aW83MHdiWTBmeUctYw?oc=5"
+      },
+      {
+       "outlet": "Newsweek",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWN6VldTX2lUWFA1QXRSbUZTZkY4MTh3UHRoU0pCaDFQLUR1TEdvZ2hpbTh3NmZGRmdMckJZaDJOc2lMLXdSR0hpbndHWGZobWs5LWJvcjNUQnAyXy1uam5PazhJcGlmTFBqZ0JUeWxlaFZfUWxZZGpKMFhudDhmc1NWOF92TEkweUdCRg?oc=5"
+      },
+      {
+       "outlet": "National Review",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSWVaZVBVZXZTMzNKMDhNbEJVNUtYUWw1Z3F3cWN3TTdyZjVXQm5rLVIzeEtrYnF4emgtOUM1ZlhXeHI5UEp2RlRzQ25uZkxfVGVGd2pwcExxVTZ1X2pwbmhUNnVlb01rNklNV3dWRHZvS1h5VHIyaEtrZ0Rma2U2cmRBRlhPTzliNjNkcVQ0bEMxbUIxeC1XY2dld08xeFRBMVNtXzcwNG5kZ2JxekRV?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T14:45-05:00"
+    },
     {
      "id": "a2f7cfc0b9ad",
      "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
@@ -204,6 +227,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "7affbe859e21",
+     "title": "US embassy says Americans in Cuba should consider departing the island",
+     "desc": "",
+     "time": "2026-12-31T12:59:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5"
+      },
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYk5NM1VDR2Y2dnUzczl5bGJJeWZKTDV0ZTJtZVp1eEhUMkFtVTNPNkNpbWgxVldaWnFpSXhwVFcyUVpCbU1aYU9VR1hTekhiVnBtWTFqcmRqNXZ2R3VVSk9naldjaHdTNXVtQXpfSlJPMHRfQ0RzZEtJazVCOTMyY3ZsM0U4UFJXVWJjbXRXQjZ2cWxPNGg3SkQ5Y2VWZExaVWc?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSVgxQzh4NHEtMUZva0VLLWdtQzRYd0J3c0o4QWZsdGhYd0gtYjFmMDZ2dTJqR3dza3pRWlpsNENwLW93Qkh6d0EybUVjc0lpb1hqOFlaT0FHSnNjUm1MeFR5Wm4zclRlQkJNWDNMdHF3Z04tNGZZRDZoRVR2N2owUnJOYXVvYy16RGJj?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T14:45-05:00"
+    },
     {
      "id": "de25822370f2",
      "title": "Trump's Washington makeover faces New Year's Eve showdown",
