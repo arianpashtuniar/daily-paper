@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-30",
  "generated": "2026-12-30T06:33-05:00",
- "updated": "2026-12-30T18:39-05:00",
+ "updated": "2026-12-30T21:00-05:00",
  "sections": [
   {
    "id": "world",
@@ -250,6 +250,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "b487173e9900",
+     "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+     "desc": "\"The welfare of the Cuban people must be at the center of all considerations and must guide every decision,\" Pope Leo XIV said.",
+     "time": "2026-12-31T00:01:35+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUdjWmx0TU51YWJZUjZOZ0hER3JqY2Ewa2ZhaGlPSmFWdHRGeC10aFpnY2lhZTJGb0twMDM4M2tFejBsNzBucXhsODJtVWxGbVFTeG9oOGIyTURzWUpkYWRQcjFRd3cxRFRERU1YZWZQWndaMHEzanpLQWFSaFhWZGFaZnBzT3JBSHpfQ0RDUTVDYXByV2J2aUdtNnFNSWYxZHpYa2NLM0w?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-30T21:00-05:00"
+    },
+    {
+     "id": "1b9835884a98",
+     "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+     "desc": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women…",
+     "time": "2026-12-31T01:09:30+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-30T21:00-05:00"
+    },
     {
      "id": "b45534399fa7",
      "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
