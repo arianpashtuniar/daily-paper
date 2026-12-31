@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-31",
  "generated": "2026-12-31T06:37-05:00",
- "updated": "2026-12-31T16:39-05:00",
+ "updated": "2026-12-31T18:38-05:00",
  "sections": [
   {
    "id": "world",
@@ -250,6 +250,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "7b93d07a29e6",
+     "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+     "desc": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
+     "time": "2026-12-31T23:29:39+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5"
+      },
+      {
+       "outlet": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmYzRm96R1V1QmpJaEQ1ZlNxSTJlbUhueEdtVjdQRS01cnZMaE9JYW9WY3UyWmJfZGkwcWo3LWtWX0JyLWFKNktmOGt4LU02SnZfWG9KNmVZSXBfYWVJa2RwdURFa1JLSTh4RFVrQ1JVQjctYWEwVmw5czdGQ3RwYWl6bmQ?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T18:38-05:00"
+    },
+    {
+     "id": "100d3ad3ec67",
+     "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
+     "desc": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will…",
+     "time": "2026-12-31T22:48:10+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T18:38-05:00"
+    },
     {
      "id": "d114212bfab1",
      "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
