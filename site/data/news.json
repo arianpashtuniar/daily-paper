@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-30",
  "generated": "2026-12-30T06:33-05:00",
- "updated": "2026-12-30T21:00-05:00",
+ "updated": "2026-12-30T22:54-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "4f80d74a523a",
+     "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+     "desc": "The United Nations rumbles into 2027 navigating unexplored waters, led by a caretaker secretary-general for the first time in 65 years because of the deadlock of major powers whose deepening divisions have raised…",
+     "time": "2026-12-30T23:49:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDVlR2JtTFdqSERpMlVLbkUwVjI2bDIyWEk0aWxlWGt6Mzd3T1h5QWFfLVVnQTdTaEtsUVV3N1A0bWpMV3ZYMW9KdjlCdl9Lam9HSzlrUndrSFM5YjFIX18xTTY1clI5QkNHSThZMXR2RzlHWUF6ZmhQQ2VjcHpOaTRRWEFPV1lRNmt1UWw3MkxkSzBHNHJ1eWVtbkdZZy1OWVB4dVZVWjN6SFc5ZjBlVEExQUE?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers"
+      },
+      {
+       "outlet": "Guyana Chronicle",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmVOQXU0QlczbUhZSTJ6d05PbFhsSGhna2Q1ZEppbTczZC1ZZWxDZThmRWQ5SWliT0RsYTNzNjA4aWY4WG9NeWxJQmN6OXhFZF9TRXFDN0dUUUhyblgtNWpEUXNZUm5pYWFfT2xkZDliRHFGMzJPTmN1M1pCeU1pdHVmNXl6dVVUY0ZiMHVLdkFYNGtZbU53ZGNUeWpJTjRzZGZTZWw2R0xpZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-30T22:54-05:00"
+    },
     {
      "id": "aac795847cb0",
      "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
@@ -250,6 +273,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "97c39c824d63",
+     "title": "NYC to deploy thousands of officers in preparation for New Year's Eve celebration",
+     "desc": "One of the world's largest and most complex security operations is underway, underground, ahead of New Year's Eve in Times Square.",
+     "time": "2026-12-31T00:33:00+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjJvUWNxNzVhRjRLYWR3d2J6ZDJRX0JpWnhsSjBTeWIxcEJ1dlZHUEE5R1h5OUJHVy1mYk1kazVXS0J6Y1VJdW9PRkMzY1k4eDdmQ211YjNLSF9rQ2JVbnB2SEc3Ri1aajhuV1pNMndRNjJLSHBBMW5USEVTOWQ5UWF6MTlMSkUtbmJrZlN0dC1aSUxVcEhPUnJQekdpd9IBowFBVV95cUxONXFzbnp1bTZoVXdHRi1oaThSSGY1QjFRbEd5VHQyTllMcHdKQVMwVmdzMmo2aWRQbmdKQlJnNThFWXRwNGNDSVdWSDVKRlB5MEJPWHhEUmFYbktUNHJaZEZTRWYyY1RKWHJ3SUxPbzg3NVk1Q2pwcU52T2NDcXlrVWs5OEJ3TWZuZUlOMmtRVlBnMzNuNFRxNGx3eGdNYmFpdkhN?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/video/nyc-officials-high-alert-before-new-years-eve-times-square/"
+      },
+      {
+       "outlet": "ABC7 New York",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUFZScEJ4WmRVY3VSZWpQejYzTUJycVNicnJnNDdpNWoxLWlUZVVXdEZTcnEzZjN0UGFfMU9rYmxwbXp4QTNHX1dZRGg3RGFMTXY0NXpVcVJNUXFCdG8zU1VJaEhRQlFtT0F1YkduNDFPNnV4SU9IN291VTQzLVNQRFhZWXlfWkxlNy1HeTBfOTVuZndidEZfVGY4WF9NNkgycGFyQ2Q0MFlpb3dMck1yT1ZhZU0xUDJxcHE2WG5jVTQ1QlnSAcgBQVVfeXFMUE85aFM1MHhzSHRIdXpMQUdaNm5CdXByR1Ywb3pvUHE3d0l5cmdFTlNrVFJCMGxGd05sYndSai1Dd2NBRHU0ZFRVdWY4d25qb1BmUngzMlkxd3loV3JXUFdkYzRrTHlNM2gteHVVZkJYMGhWeEduc0JxOXVucGs2VHNFdFhtME13bjNuZU5tUWdJU1pIaFlZNzU5MF9DYmU4OHpUTFRvWW5XeV9JcFFkRzVUT01vbDJmSWJLN2pKa0tzam9ncTVKSzI?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-30T22:54-05:00"
+    },
     {
      "id": "b487173e9900",
      "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
