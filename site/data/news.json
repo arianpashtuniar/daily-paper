@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-31",
  "generated": "2026-12-31T06:37-05:00",
- "updated": "2026-12-31T14:45-05:00",
+ "updated": "2026-12-31T16:39-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "930dc9d8b7ef",
+     "title": "World welcomes 2027 with fireworks and hopes for peace",
+     "desc": "",
+     "time": "2026-12-31T17:22:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaEFybmhWNDB0X0RkU1FieVRFYXBNcGJvWG5KVUZmeEVWQXl2dVFQRldhY3JxdHFPMlZyTENaYnNGSDJqZ0pHM19peGZhc3owODJ2TnI4QUZiVUhTZW00VDhyTEZ2THF4eWh1SVROMGJlZUtuZl9WajhHWXJiYlplcFhBM1FNWVRLbHB4eUtkWmVNUTA?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T16:39-05:00"
+    },
     {
      "id": "f416ed981b03",
      "title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
@@ -227,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "d114212bfab1",
+     "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
+     "desc": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week.",
+     "time": "2026-12-31T19:33:54+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPalAyb0RSM2w3RUlBMWtQb2ZzY0oycmYzWDl6bXRhZ1RoVlI5WlIyX1Utd2YzRl85OTRfY29iSEdFWkZaeDVoZzc0SENqZnlWVkNHcWQzeWlpNDJ2TTFDODYwZVRjS2dlTUJFdGVMdngtRERYY3hRVldNdGcxNmFod3VKRGYxM3dBdHhST1dyMG9rNnlGa3psb1g5ODJjTTZFNXlsSFVfWHVZc1Jw?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T16:39-05:00"
+    },
     {
      "id": "7affbe859e21",
      "title": "US embassy says Americans in Cuba should consider departing the island",
