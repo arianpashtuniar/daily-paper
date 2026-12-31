@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-31",
  "generated": "2026-12-31T06:37-05:00",
- "updated": "2026-12-31T10:50-05:00",
+ "updated": "2026-12-31T12:47-05:00",
  "sections": [
   {
    "id": "world",
@@ -204,6 +204,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "de25822370f2",
+     "title": "Trump's Washington makeover faces New Year's Eve showdown",
+     "desc": "",
+     "time": "2026-12-31T16:32:27+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSUxBazN0a3NWemYzVXlhZDZxNUdUTmJJQWZ3WHF6dDdjZnZUOU5MTnJpb3NsQW5pcVRoOUFiSS0xLXI0UHdWcWZYeURkcmtRRDZJZ2Naa3UtOFU1V0tlbTM5bjAwRFFaQnpYLTRuMmpoMS1ZeGRqR05hSGctbHItNnM4RDNvRlJKcHRRcFhhV2VnZlk5bFZBa3BhckVhRG11akw1dlJhZzllVG1RdzJnWmdrOXl6TmVVSWZIMkphWEQyaHBxRmxKSl9ubw?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMkRTcWlkQVNIQ20xazVTN2x2enZ3TmFrMm9IeTJiYms2OEdYdWFoQWNWVlhuUUFhMVdnc2lQTW1GNVR2aDNTenMzSU5iUk0xU20xQThPMHR3N1JicFNZT1pSOXI5elFEamZZNUdmSVFJSHZLTEtLM29UQVpzeTdORm1RODF5TWFpN0I3YWF3QjlmV2toWUVZZw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T12:47-05:00"
+    },
+    {
+     "id": "3c215383ec9e",
+     "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
+     "desc": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36…",
+     "time": "2026-12-31T16:54:00+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T12:47-05:00"
+    },
     {
      "id": "3c45e2f26486",
      "title": "Oil prices up over 5% after report that US is weighing new Iran strikes",
