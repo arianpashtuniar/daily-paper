@@ -1,12 +1,35 @@
 {
  "edition": "2026-12-31",
  "generated": "2026-12-31T06:37-05:00",
- "updated": "2026-12-31T06:37-05:00",
+ "updated": "2026-12-31T10:50-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "a2f7cfc0b9ad",
+     "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+     "desc": "",
+     "time": "2026-12-31T12:45:23+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0kwTGpOdXFlVElLOHZtUHdrd0RWREFER2hEWXkzZG93TTYtRy0tOGdWenlkV1FwS0dNcnZkRkVnNkJpZkVIblc3RHVwY3gwSnUzUzdKWXNwTS1iTEE3ZWNQUEQwYUIxc0psUU9EQWlEQThaakhMUFlqai1yUUNmTHJibnRqRGY5T3c3aDZIbXdkb0I1M3BXSUo0T3F4R24zNHZ2UQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlBadDJmNGItTlJGbmdBTjRPTHBUMDFseGhYVGp3cFVRQW5NZ2E1S0Utajk3QmRNalhxX044ckpRU2Jja1p6REJmSE1qUWZTSVlJX09nTDJqblJVN1Y5N3BlY2Z6REpzc1ZnY2RqOTl0MHN0Vi05SXhzMnRBZmR3dTIzZ3F3R3BzSHUyVHY3MGxBUTY2ZmdxMTI3SnVYYk4tRUgzRWRycUtpeEZUaDZodGl30gG3AUFVX3lxTFBMbmdTQmo2UzBOMXR3NC1BU3R1RmlrSXZobENSN0JuUU14U2kzLTFKQ3dUSEs3YTNnaC1RNHJOXy1RdGtxSEJBTXJhbTF3MjFMcmxUeXdtWk5UYm1lT0F3RDMxdER5NU9RTXMzRjVGcUVvbTRVb0ZZT1pvT2QwT2FoT2JtUEhHZmZySE1YLVVWWmFIU0FKQkhuVUFKaHM0ZEV1TW9LMkhfSVJlam9HOU1HSDdhRjgtWQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T10:50-05:00"
+    },
     {
      "id": "7fd345e44e56",
      "title": "A ‘Wallace & Gromit’ triumph: Nick Park knighted in UK New Year honors",
@@ -181,6 +204,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "3c45e2f26486",
+     "title": "Oil prices up over 5% after report that US is weighing new Iran strikes",
+     "desc": "",
+     "time": "2026-12-31T14:29:46+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa2dTem1EeENRT0JwSzdaelU5THUzUFRjTHVnbmtUNnplVnFuX2kzWmtXRndlQk5qNHFZZnNPU0M5TVhMNHN1di0xSHg0OGJFUl9JVndRSVNtRUNQcWdNU2E0bnhXemRRRDk2djhNLTg1MURxeVVQRUZyNXBrcFREd3dOZ0NoMXFwWHRNR0VYQ3RIdW00SlVJYk0zTHljbnEyOHZOTS13RjRxakhyc1FGRTlRV2tCRWJua2lpS3pfRUhUbFN0azFtM3dUOFBfc0o1UlIw?oc=5"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T10:50-05:00"
+    },
     {
      "id": "1445438928a4",
      "title": "Georgia's Ocmulgee Mounds is the country's newest national park",
