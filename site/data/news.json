@@ -1,12 +1,58 @@
 {
  "edition": "2027-01-01",
  "generated": "2027-01-01T06:35-05:00",
- "updated": "2027-01-01T06:35-05:00",
+ "updated": "2027-01-01T08:58-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "75eaeda40214",
+     "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+     "desc": "",
+     "time": "2027-01-01T10:00:05+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5"
+      },
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjE2YmpnZFBNNVdjX3dtYjU2SVJUUjF0WFJjbHZGMl9LNTEwZkJQMkNkcEFwNUlTSXlXcEhOOU1GWnljMTBFLTV5blhfVGhXd3ptWjJGS3h2bE9vTEV3S2o0NzhpcEdmTVNPUEtMQ3lJM2tsdjBpam9HemNrQlRoVlVIdThqQlZZaUxDTWFVdUd5ZG1PMG5yOURxV0Q2SDQ?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFR6Y2VCOE9Zci0wUklKMjBpLUJpZkZ0ZmRPT0JFcmprWUtEMkZhM2JPa2VoUkkzdWR3akVQbTNsWlVFZUVWTnNyWXdKQ2ZzWGlWbkpYend3ZTNwYTVWTHdnYzBSTWlSTWR3ZXZ5QjVSb0hKTXhfbENjdG9fTzNJQlRHUGxaeTFHcFN0b2dNQ0Q1dmRTSmx1ajZkLVlxNlFsVVV5Znp6RTkySmw4UG44NlB30gG3AUFVX3lxTE9wcVNnMEMyczN1TExZYjRQRVFIaXQ1THc1LTZyRHpOR01ySjdFY3pIaVpWYzRSaEhCc0VRNGtsLU1nRzlfYTMzam12dmJtcGpHcUxsWFBWOFNtOFNlM1BoWFdXdTBTTml5T0lGZkEwLVVtTUNVdGJxLTVhWkdOb09nMlBrUVp6SlplOWR5LVdwZFhqNnd1TVU0TUpWUkg2dk1pRXV1bzlWZWprTjY4TWxkVmlWWTBkbw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T08:58-05:00"
+    },
+    {
+     "id": "bd2033da1976",
+     "title": "Pope warns against 'worship of power' in New Year homily",
+     "desc": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
+     "time": "2027-01-01T13:25:57+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss"
+      },
+      {
+       "outlet": "Newsweek",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1waFl3ZlZRc2hRYVBxdXBobTYxOFpHT2NOdlkybW9FaHdTbnM3OV9iODlxTXJoakZvVFhTX0oyNks3TTU0ZGlRdk9EMFh1bUdUSS01Rml6eGlJRUxGMDdBNndRaTktVDhWaHVKSVl5aUdjeGtZbnlfNUIxSTBidw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T08:58-05:00"
+    },
     {
      "id": "f9feefc0944b",
      "title": "Macron says in his farewell New Year's Eve address that 'history will judge' his 10 years in power",
