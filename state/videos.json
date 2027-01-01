@@ -27344,7 +27344,7 @@
    "d": 1267
   },
   "mcLOZrgNmsw": {
-   "t": "The Shipwreck No One Could Find",
+   "t": "They Found Something on the Ocean Floor",
    "c": "Cleo Abram",
    "p": "2026-12-28T12:45:14+00:00",
    "x": "They just found something… Hidden somewhere deep on the ocean floor, there’s a famous shipwreck.",
@@ -27407,7 +27407,7 @@
    "d": 394
   },
   "_lvztttSpS8": {
-   "t": "The Deadliest Radiation Problem No One Knows About",
+   "t": "Radon is a bigger problem than we thought",
    "c": "Veritasium",
    "p": "2026-12-31T02:23:14+00:00",
    "x": "Radon gas is a deadly source of radiation that builds up in homes.",
@@ -27419,6 +27419,27 @@
    "p": "2026-12-30T15:27:48+00:00",
    "x": "How big were dinosaurs, really?",
    "d": 38
+  },
+  "vZIm-501wC8": {
+   "t": "First Trade Market Awards: These are 2026's five biggest #market stories. #stocks #ipos",
+   "c": "Insider Business",
+   "p": "2027-01-01T00:14:09+00:00",
+   "x": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and the economy.",
+   "d": 96
+  },
+  "fl9DPUOt0vo": {
+   "t": "These are the five workplace personalities the #RTO policy has created. Which one are you?",
+   "c": "Insider Business",
+   "p": "2026-12-31T21:00:59+00:00",
+   "x": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and the economy.",
+   "d": 72
+  },
+  "nm0D6WP7MGk": {
+   "t": "Here's what it's really like to be neighbors with a data center. #AI #datacenter #viewfromabove",
+   "c": "Insider Business",
+   "p": "2026-12-31T20:00:37+00:00",
+   "x": "------------------------------------------------------ Business Insider is a global newsroom covering business, technology, innovation, and the economy.",
+   "d": 122
   }
  },
  "shown": {
@@ -27757,7 +27778,19 @@
   "Pm9CQn07OjU": "2026-12-31",
   "mxqOPdEUNTs": "2026-12-31",
   "KU90Hoq3qCU": "2026-12-31",
-  "xnHeRUC4GDY": "2026-12-31"
+  "xnHeRUC4GDY": "2026-12-31",
+  "jwznSIeiY0E": "2027-01-01",
+  "GzbKb59my3U": "2027-01-01",
+  "I_PBehkjoJI": "2027-01-01",
+  "aRhkQTQxm4w": "2027-01-01",
+  "3fb70X3AB8g": "2027-01-01",
+  "XfGEMCb6BQU": "2027-01-01",
+  "vQpUV--2Jao": "2027-01-01",
+  "lfo8XHGFAIQ": "2027-01-01",
+  "B08iDMXYtR8": "2027-01-01",
+  "491t1JrvY2M": "2027-01-01",
+  "I8yJkIuvPvM": "2027-01-01",
+  "kkNGdzo_3EA": "2027-01-01"
  },
  "articles_shown": {
   "https://www.atlasobscura.com/places/crypt-of-st-sophrony": "2026-12-04",
@@ -27843,7 +27876,10 @@
   "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/": "2026-12-30",
   "https://spectrum.ieee.org/engineering-milestones-in-2027": "2026-12-31",
   "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/": "2026-12-31",
-  "https://www.atlasobscura.com/places/celestial-ceiling-mural": "2026-12-31"
+  "https://www.atlasobscura.com/places/celestial-ceiling-mural": "2026-12-31",
+  "https://www.smithsonianmag.com/innovation/six-scientific-discoveries-from-2026-that-could-lead-to-new-inventions-180990103/": "2027-01-01",
+  "https://www.atlasobscura.com/places/the-silo-house": "2027-01-01",
+  "https://spectrum.ieee.org/computer-science-board-game": "2027-01-01"
  },
  "channels": {
   "InsiderBusiness": {},

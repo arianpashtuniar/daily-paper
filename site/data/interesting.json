@@ -1,224 +1,224 @@
 {
- "edition": "2026-12-31",
- "generated": "2026-12-31T06:37-05:00",
+ "edition": "2027-01-01",
+ "generated": "2027-01-01T06:35-05:00",
  "has_key": true,
  "items": [
   {
-   "id": "yt-_lvztttSpS8",
+   "id": "yt-jwznSIeiY0E",
    "type": "video",
-   "title": "The Deadliest Radiation Problem No One Knows About",
-   "desc": "Radon gas is a deadly source of radiation that builds up in homes.",
-   "time": "2026-12-31T02:23:14+00:00",
-   "duration": 2483,
-   "thumb": "https://i.ytimg.com/vi/_lvztttSpS8/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Veritasium",
-     "url": "https://www.youtube.com/watch?v=_lvztttSpS8"
-    }
-   ]
-  },
-  {
-   "id": "yt-7tVjZnI-Dr4",
-   "type": "video",
-   "title": "The Weird, One Way To Get Freight Trains to Long Island",
-   "desc": "Get 50% off an annual Nebula subscription by signing up at http://go.nebula.tv/hai Suggest a video: http://halfasinteresting.com/suggest Follow Sam from Half as Interesting on…",
-   "time": "2026-12-30T15:30:30+00:00",
-   "duration": 394,
-   "thumb": "https://i.ytimg.com/vi/7tVjZnI-Dr4/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Half as Interesting",
-     "url": "https://www.youtube.com/watch?v=7tVjZnI-Dr4"
-    }
-   ]
-  },
-  {
-   "id": "yt-EodxubsO8EI",
-   "type": "video",
-   "title": "How Fighting Wildfires Works",
-   "desc": "Build your website with Squarespace for 10% off by going to http://squarespace.com/Wendover Get the Wendover Productions t-shirt…",
-   "time": "2018-09-11T15:15:52Z",
-   "duration": 629,
-   "thumb": "https://i.ytimg.com/vi/EodxubsO8EI/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Wendover Productions",
-     "url": "https://www.youtube.com/watch?v=EodxubsO8EI"
-    }
-   ]
-  },
-  {
-   "id": "a-1d9594aaa21e",
-   "type": "article",
-   "title": "11 Engineering Milestones to Expect in 2027",
-   "desc": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades.",
-   "time": "2026-12-30T15:00:03+00:00",
-   "links": [
-    {
-     "outlet": "IEEE Spectrum",
-     "url": "https://spectrum.ieee.org/engineering-milestones-in-2027"
-    }
-   ]
-  },
-  {
-   "id": "yt-ElO9tbIdfEQ",
-   "type": "video",
-   "title": "WHY are the Iconic aircraft disappearing?!",
-   "desc": "There is light at the horizon now my friends!",
-   "time": "2020-05-19T19:04:48Z",
-   "duration": 916,
-   "thumb": "https://i.ytimg.com/vi/ElO9tbIdfEQ/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Mentour Pilot",
-     "url": "https://www.youtube.com/watch?v=ElO9tbIdfEQ"
-    }
-   ]
-  },
-  {
-   "id": "yt-lW4Uq_2VPhE",
-   "type": "video",
-   "title": "How Lasers Work (in practice) - Smarter Every Day 33",
-   "desc": "Click to see the Minute Physics take on Lasers: http://bit.ly/t3APdt Click to post this video to your FB http://on.fb.me/HowLasersWork Johan has a website!",
-   "time": "2011-12-04T18:30:00Z",
-   "duration": 234,
-   "thumb": "https://i.ytimg.com/vi/lW4Uq_2VPhE/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Smarter Every Day",
-     "url": "https://www.youtube.com/watch?v=lW4Uq_2VPhE"
-    }
-   ]
-  },
-  {
-   "id": "yt-g51BBzU9rWc",
-   "type": "video",
-   "title": "The Website Where You Can Order The Bubonic Plague",
-   "desc": "Use code HAI50 to get 50% off your first Factor box at https://bit.ly/3kGB8QT Get a Half as Interesting t-shirt: https://standard.tv/collections/half-as-interesting Suggest a…",
-   "time": "2023-05-26T17:18:10Z",
-   "duration": 402,
-   "thumb": "https://i.ytimg.com/vi/g51BBzU9rWc/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Half as Interesting",
-     "url": "https://www.youtube.com/watch?v=g51BBzU9rWc"
-    }
-   ]
-  },
-  {
-   "id": "a-4c1b9fa60dce",
-   "type": "article",
-   "title": "The Morris Worm Source Code Surfaces",
-   "desc": "These days, a malicious piece of software isn’t earth-shattering news.",
-   "time": "2026-12-31T09:00:12+00:00",
-   "links": [
-    {
-     "outlet": "Hackaday",
-     "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/"
-    }
-   ]
-  },
-  {
-   "id": "yt-voozHXadYYE",
-   "type": "video",
-   "title": "The Gene Patent Question",
-   "desc": "Learn what you want to learn with Skillshare for free for two months at http://skl.sh/wendover2 Subscribe to Half as Interesting (The other channel from Wendover Productions)…",
-   "time": "2017-12-19T15:30:01Z",
-   "duration": 643,
-   "thumb": "https://i.ytimg.com/vi/voozHXadYYE/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Wendover Productions",
-     "url": "https://www.youtube.com/watch?v=voozHXadYYE"
-    }
-   ]
-  },
-  {
-   "id": "yt-s-HAsxt9pV4",
-   "type": "video",
-   "title": "How do you make a Virtual Reality Glove? - Smarter Every Day 191",
-   "desc": "Click here to subscribe: http://bit.ly/Subscribe2SED ⇊ Click below for more links! ⇊ There are tons of things I had never considered about how difficult it is to fool your brain…",
-   "time": "2018-03-19T16:46:36Z",
-   "duration": 1041,
-   "thumb": "https://i.ytimg.com/vi/s-HAsxt9pV4/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Smarter Every Day",
-     "url": "https://www.youtube.com/watch?v=s-HAsxt9pV4"
-    }
-   ]
-  },
-  {
-   "id": "yt-Pm9CQn07OjU",
-   "type": "video",
-   "title": "Why New Years Resolutions Fail & How To Succeed",
-   "desc": "Common pitfalls of New Year's resolutions and how I plan to avoid them.",
-   "time": "2019-12-28T18:07:19Z",
-   "duration": 620,
-   "thumb": "https://i.ytimg.com/vi/Pm9CQn07OjU/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Veritasium",
-     "url": "https://www.youtube.com/watch?v=Pm9CQn07OjU"
-    }
-   ]
-  },
-  {
-   "id": "a-42a5e4b3e300",
-   "type": "article",
-   "title": "Celestial Ceiling Mural in Glasgow, Scotland",
-   "desc": "At the intersection of Byres Road and Great Western Road, one will find a 19th-century church that has been reconfigured into a drinking and entertainment complex.",
-   "time": "2026-12-30T21:46:00+00:00",
-   "links": [
-    {
-     "outlet": "Atlas Obscura",
-     "url": "https://www.atlasobscura.com/places/celestial-ceiling-mural"
-    }
-   ]
-  },
-  {
-   "id": "yt-mxqOPdEUNTs",
-   "type": "video",
-   "title": "Why Is Desalination So Difficult?",
-   "desc": "An overview of seawater desalination: removing salt to make drinkable water from the ocean.",
-   "time": "2023-07-05T13:00:38Z",
-   "duration": 1232,
-   "thumb": "https://i.ytimg.com/vi/mxqOPdEUNTs/mqdefault.jpg",
-   "links": [
-    {
-     "outlet": "Practical Engineering",
-     "url": "https://www.youtube.com/watch?v=mxqOPdEUNTs"
-    }
-   ]
-  },
-  {
-   "id": "yt-KU90Hoq3qCU",
-   "type": "video",
-   "title": "The Hardest Things Humans Have Ever Tried | Pushing Limits",
-   "desc": "Whether it's bringing back supersonic passenger travel or living in space, \"Pushing Limits\" explores the biggest challenges engineers, scientists, and athletes are racing to…",
-   "time": "2026-07-11T13:00:08Z",
-   "duration": 13105,
-   "thumb": "https://i.ytimg.com/vi/KU90Hoq3qCU/mqdefault.jpg",
+   "title": "Inside The Army’s Most Sacred Mission | Boot Camp",
+   "desc": "Mounted soldiers in the US Army Caisson Detachment support one of the military’s most sacred missions: transporting fallen service members to their final resting places inside…",
+   "time": "2026-06-10T13:00:18Z",
+   "duration": 1227,
+   "thumb": "https://i.ytimg.com/vi/jwznSIeiY0E/mqdefault.jpg",
    "links": [
     {
      "outlet": "Insider Business",
-     "url": "https://www.youtube.com/watch?v=KU90Hoq3qCU"
+     "url": "https://www.youtube.com/watch?v=jwznSIeiY0E"
     }
    ]
   },
   {
-   "id": "yt-xnHeRUC4GDY",
+   "id": "yt-GzbKb59my3U",
    "type": "video",
-   "title": "How are Jet-engines attached to the wings?!",
-   "desc": "Get 20% discount on the yearly subscription of Brilliant by using this code 👉🏻 https://www.brilliant.org/mentourpilot/ Why are jet engines fitted outside the wings and not…",
-   "time": "2020-05-22T19:03:59Z",
-   "duration": 1029,
-   "thumb": "https://i.ytimg.com/vi/xnHeRUC4GDY/mqdefault.jpg",
+   "title": "Single Photon Interference",
+   "desc": "What happens when single photons of light pass through a double slit and are detected by a photomultiplier tube?",
+   "time": "2013-03-13T14:01:06Z",
+   "duration": 360,
+   "thumb": "https://i.ytimg.com/vi/GzbKb59my3U/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Veritasium",
+     "url": "https://www.youtube.com/watch?v=GzbKb59my3U"
+    }
+   ]
+  },
+  {
+   "id": "yt-I_PBehkjoJI",
+   "type": "video",
+   "title": "Why Blue in Japan Looks Like Green to Americans",
+   "desc": "Go to http://Audible.com/hai or text 'hai' to 500-500 get your free 30 day trial Get a Half as Interesting t-shirt: https://standard.tv/collections/half-as-interesting Suggest a…",
+   "time": "2021-01-22T16:15:03Z",
+   "duration": 402,
+   "thumb": "https://i.ytimg.com/vi/I_PBehkjoJI/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Half as Interesting",
+     "url": "https://www.youtube.com/watch?v=I_PBehkjoJI"
+    }
+   ]
+  },
+  {
+   "id": "a-cb157996fb5d",
+   "type": "article",
+   "title": "Six Scientific Discoveries From 2026 That Could Lead to New Inventions",
+   "desc": "When researchers learn about the natural world, they often find blueprints to innovations with the potential to make us healthier and our lives easier",
+   "time": "2026-12-30T13:00:00+00:00",
+   "links": [
+    {
+     "outlet": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/innovation/six-scientific-discoveries-from-2026-that-could-lead-to-new-inventions-180990103/"
+    }
+   ]
+  },
+  {
+   "id": "yt-aRhkQTQxm4w",
+   "type": "video",
+   "title": "Misconceptions About Falling Objects",
+   "desc": "Yes, I have made a similar vid before.",
+   "time": "2012-10-01T21:28:25Z",
+   "duration": 180,
+   "thumb": "https://i.ytimg.com/vi/aRhkQTQxm4w/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Veritasium",
+     "url": "https://www.youtube.com/watch?v=aRhkQTQxm4w"
+    }
+   ]
+  },
+  {
+   "id": "yt-3fb70X3AB8g",
+   "type": "video",
+   "title": "The Fake Countries the US Fights Fake Wars Against",
+   "desc": "Raise money for the humane league for free at https://tabforanimals.org/hai4 Get a Half as Interesting t-shirt: https://standard.tv/collections/half-as-interesting Suggest a…",
+   "time": "2025-08-11T19:53:47Z",
+   "duration": 518,
+   "thumb": "https://i.ytimg.com/vi/3fb70X3AB8g/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Half as Interesting",
+     "url": "https://www.youtube.com/watch?v=3fb70X3AB8g"
+    }
+   ]
+  },
+  {
+   "id": "yt-XfGEMCb6BQU",
+   "type": "video",
+   "title": "What's Hidden Under Antarctica?",
+   "desc": "Something's hiding below the ice in Antarctica….",
+   "time": "2026-05-09T13:04:27Z",
+   "duration": 1129,
+   "thumb": "https://i.ytimg.com/vi/XfGEMCb6BQU/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Cleo Abram",
+     "url": "https://www.youtube.com/watch?v=XfGEMCb6BQU"
+    }
+   ]
+  },
+  {
+   "id": "a-1b59a26b5e3e",
+   "type": "article",
+   "title": "The Silo House in Berlin, Germany",
+   "desc": "The Moabiter Stadtgarten opened in 2012.",
+   "time": "2026-12-31T17:00:00+00:00",
+   "links": [
+    {
+     "outlet": "Atlas Obscura",
+     "url": "https://www.atlasobscura.com/places/the-silo-house"
+    }
+   ]
+  },
+  {
+   "id": "yt-vQpUV--2Jao",
+   "type": "video",
+   "title": "How Dollar Stores Quietly Consumed America",
+   "desc": "To try everything Brilliant has to offer—free—for a full 30 days, visit http://brilliant.org/wendover The first 200 of you will get 20% off Brilliant's annual premium subscription.",
+   "time": "2023-09-07T14:45:41Z",
+   "duration": 1188,
+   "thumb": "https://i.ytimg.com/vi/vQpUV--2Jao/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Wendover Productions",
+     "url": "https://www.youtube.com/watch?v=vQpUV--2Jao"
+    }
+   ]
+  },
+  {
+   "id": "yt-lfo8XHGFAIQ",
+   "type": "video",
+   "title": "Can We Terraform the Sahara to Stop Climate Change?",
+   "desc": "Be one of the first 73 people to sign up with this link and get 20% off your subscription with Brilliant.org! https://brilliant.org/realengineering/ New vlog channel…",
+   "time": "2018-09-14T13:30:01Z",
+   "duration": 768,
+   "thumb": "https://i.ytimg.com/vi/lfo8XHGFAIQ/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Real Engineering",
+     "url": "https://www.youtube.com/watch?v=lfo8XHGFAIQ"
+    }
+   ]
+  },
+  {
+   "id": "yt-B08iDMXYtR8",
+   "type": "video",
+   "title": "How Coastal Erosion Works",
+   "desc": "Explaining the basics of coastal erosion with a homemade wave generator!",
+   "time": "2021-02-02T13:12:07Z",
+   "duration": 584,
+   "thumb": "https://i.ytimg.com/vi/B08iDMXYtR8/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Practical Engineering",
+     "url": "https://www.youtube.com/watch?v=B08iDMXYtR8"
+    }
+   ]
+  },
+  {
+   "id": "a-5835376434a0",
+   "type": "article",
+   "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+   "desc": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared .",
+   "time": "2026-12-31T19:00:02+00:00",
+   "links": [
+    {
+     "outlet": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/computer-science-board-game"
+    }
+   ]
+  },
+  {
+   "id": "yt-491t1JrvY2M",
+   "type": "video",
+   "title": "Cargo Pilot vs Passenger Pilot! Can you REALLY fly a B747 in Pyjamas?",
+   "desc": "Get the FREE Mentour Aviation app 📲https://www.mentourpilot.com/apps/ Do you need any special license in order for a passenger pilot to fly cargo?",
+   "time": "2020-04-21T18:03:02Z",
+   "duration": 1345,
+   "thumb": "https://i.ytimg.com/vi/491t1JrvY2M/mqdefault.jpg",
    "links": [
     {
      "outlet": "Mentour Pilot",
-     "url": "https://www.youtube.com/watch?v=xnHeRUC4GDY"
+     "url": "https://www.youtube.com/watch?v=491t1JrvY2M"
+    }
+   ]
+  },
+  {
+   "id": "yt-I8yJkIuvPvM",
+   "type": "video",
+   "title": "Milking the WORLD'S MOST VENOMOUS FISH! - Smarter Every Day 117",
+   "desc": "The Stonefish is the World's most venomous fish.",
+   "time": "2014-06-26T15:18:12Z",
+   "duration": 384,
+   "thumb": "https://i.ytimg.com/vi/I8yJkIuvPvM/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Smarter Every Day",
+     "url": "https://www.youtube.com/watch?v=I8yJkIuvPvM"
+    }
+   ]
+  },
+  {
+   "id": "yt-kkNGdzo_3EA",
+   "type": "video",
+   "title": "The World's Oldest Construction Project | Sagrada Familia",
+   "desc": "Be one of the first 500 people to sign up with this link and get 20% off your subscription with Brilliant.org! https://brilliant.org/realengineering/ New streaming platform…",
+   "time": "2019-11-23T14:30:01Z",
+   "duration": 1098,
+   "thumb": "https://i.ytimg.com/vi/kkNGdzo_3EA/mqdefault.jpg",
+   "links": [
+    {
+     "outlet": "Real Engineering",
+     "url": "https://www.youtube.com/watch?v=kkNGdzo_3EA"
     }
    ]
   }

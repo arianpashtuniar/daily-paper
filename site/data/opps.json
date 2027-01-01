@@ -1,11 +1,26 @@
 {
- "edition": "2026-12-31",
- "generated": "2026-12-31T06:38-05:00",
+ "edition": "2027-01-01",
+ "generated": "2027-01-01T06:36-05:00",
  "sections": [
   {
    "id": "programs",
    "title": "New programs — NJ & Passaic County",
    "items": [
+    {
+     "id": "c9fd1234bfc6",
+     "title": "New Jersey Families Claim $6.6 Million in Child Tax Credits Through Free SimpleFile Tool",
+     "desc": "",
+     "time": "2026-12-31T21:29:40+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "On New Jersey",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95dV9ReE9KWUV1dVU4clpOa0k2QzlYNXJzUEpDNGROc0wtRmkwX2QyZ3RMWkczWktkZUN5X1ZqZ1RUV0Q0aHV4b3k4azh1NU9qSkhCRjJ3d3pIcU81a3EzeUJ0WWVxejhB?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": true
+    },
     {
      "id": "e2628bea7a6a",
      "title": "U.S. Launches Military Strikes Against Cuba: What NJ Residents Should Know",
@@ -34,7 +49,7 @@
       }
      ],
      "deadline": null,
-     "new_week": true
+     "new_week": false
     },
     {
      "id": "9350b0f3db17",
@@ -61,6 +76,21 @@
       {
        "outlet": "NJ.gov",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tNExmdnUyNHVGUFRQdFF0anV5LUFmWXlaOEl6anlKQVZSNVR4S0E0eExzdFowVDQzeE5UY1Fvck9vTzhzallCWDl3RjNzVTdTR0pqa1pGWDNKajRCTDRrSkR6TQ?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": false
+    },
+    {
+     "id": "545357bb9a80",
+     "title": "Gov. Sherrill opts N.J. into Trump-backed education tax credit program",
+     "desc": "",
+     "time": "2026-12-21T20:12:54+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "PhillyVoice",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQlJMX1ZiTTM5dTN3MWJ2QmhlMWJzNjZMa1ZmWEpOdFJETzRWdkROcTJYMV9tbV9GTWU1cXJabC1Qb0hFZmZydTVmUHJKakhQTDhXTGlVMFNyblhyMnkwdTBNMnlmalMxZVRCcy1kR0pjRkpRR0oxSXdvYV93ek1LTU80RmJmdmtzdGZj?oc=5"
       }
      ],
      "deadline": null,
@@ -99,36 +129,6 @@
      ],
      "deadline": null,
      "new_week": false
-    },
-    {
-     "id": "54d01176fdfe",
-     "title": "New Jersey’s First Robotics Engineering Major Launches at NJIT in 2027",
-     "desc": "",
-     "time": "2026-12-17T16:33:34+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NJIT News",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRExhV1Q3cVIzMHNJZmplNWlCUC1sUGlncV9zNGdjRFlpcDFoN3I3OEVqNnBaVVVnaURXUzFhVkRLTmkyRlJWQlFzbjZqNmF4QUhveERrR3k2VERibDBnUFNOeGJwU2FjUFBwVmxnOU1mSUR1TGdNRmNQT2FKMkxUQXBZTlphOTUxejJvUkp3?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    },
-    {
-     "id": "adc4e9561360",
-     "title": "NJ Labor Department Announces $1.4 Million in Grant Funding to Help New Jersey Companies Hire Ph.D. Researchers",
-     "desc": "",
-     "time": "2026-12-16T08:00:00+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "NJ.gov",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1QjVuZGpZWUJUaDlpakFSV2RLcGJTazNYYUZNdjBNMk9ndnlhTUlWUHdSeXJjak84YUJwRzRSMWtMTGZXcFByb1BqMThlakVzYmRQTmN1ZUoxcUpnbnpSOHJORkItVXg1VWp6WFVoQmI?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
     }
    ]
   },
@@ -136,6 +136,21 @@
    "id": "apprenticeships",
    "title": "Apprenticeships & job training",
    "items": [
+    {
+     "id": "09a09e99eb2f",
+     "title": "Sherrill creates workforce development council, seeks closer alignment with employers",
+     "desc": "",
+     "time": "2026-12-16T20:52:47+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "New Jersey Globe",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1Z1Znh4cS1KbVZ6d1BkWE5NX0YwU05ZeHRlU2U1a3ZWcUFnQ1hUNV9EYnNUQUZFSnA3eGxSMGIyenpxSWEtbkpPb1Njb25MeE9HNUdPeE94UV9sZkpuU0JaOWh6TC00ZWpvV2h4bHdaM0U5X2hfNHVHdmRRMzkyTmlhamQ1dE9DeG5GcG94R1lUZFQ0LTFPbDBkUGRfN2J3R24yd0VfY0Vua1Zrb0RyWGg1bDR1c28wSE4ybS1B?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": false
+    },
     {
      "id": "87f632585fb6",
      "title": "ABC-NJ Applauds Governor Sherrill’s Executive Order to Strengthen Workforce Development",
