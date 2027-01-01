@@ -1,7 +1,7 @@
 {
  "edition": "2027-01-01",
  "generated": "2027-01-01T06:35-05:00",
- "updated": "2027-01-01T12:38-05:00",
+ "updated": "2027-01-01T14:46-05:00",
  "sections": [
   {
    "id": "world",
@@ -227,6 +227,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "e0f6d197f158",
+     "title": "First babies of 2027: N.J. hospitals welcome newborns on New Year’s",
+     "desc": "Hospitals across the Garden State welcomed the newborns just minutes into the new year.",
+     "time": "2027-01-01T18:24:51+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/news/2027/01/first-babies-of-2027-nj-hospitals-welcome-newborns-on-new-years.html"
+      },
+      {
+       "outlet": "WTAE",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUZBLWtnQTliak53OURvNlRFcmJEWlVyN3hNanVYQUFhdHJCc1RWZ0RVeTdGbmVFcE9CaUtZcmJ2aF9kdnRHSVp6RGhNVkxUYzJfanVwT0hsQzNQbTlza3ppSy1vTGZMNkIwZ1hxaXo4VnQ0UFA2NXlheGEtMHZFZXFFOA?oc=5"
+      },
+      {
+       "outlet": "6abc Philadelphia",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRF9qOXB3eHJvbThoWUVBVlIzWGh1ck5mOGtuVE95cFgxQkNhU3g1ZE5iUjNPY1ByaEdIRFBGRDBlYXRHa1dPNHZpT09SYmliQjNNZTd3TnU2U2gzX0ZVMTZscTFpVGNKZzlsZHMyRlFLLTc0UXJxbzVaX1FQRzA0TE5RamZ3eUHSAYwBQVVfeXFMTXBXQnl3ZVdUelI3Y2FDT1lHV1lRblNDLU4xZVcwdHE4YnhNeFZZQVZ4VnNkZWhEUWo4NkczRzZ3RDhMNl9jMy1EdTdwOEVmLTNOMzBDd21hMzdRRWE1MDJFd1FMMWRPaXlsMGZhRGoxYU1hbVU0RGh6S2pzb01id1BwZGVRekdjSVkybFI?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T14:46-05:00"
+    },
+    {
+     "id": "97324a8f1724",
+     "title": "'Making a Murderer' subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+     "desc": "Advocates have clamored for years to free Dassey, but he ran out of options in the courts after the U.S.",
+     "time": "2027-01-01T19:42:03+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/wisconsin-governor-shortens-prison-sentence-of-making-a-murderer-subject-brendan-dassey"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/making-a-murderer-brendan-dassey-life-prison-sentence-commuted/"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T14:46-05:00"
+    },
     {
      "id": "61ed3659923a",
      "title": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more",
