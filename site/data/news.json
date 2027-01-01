@@ -1,12 +1,35 @@
 {
  "edition": "2027-01-01",
  "generated": "2027-01-01T06:35-05:00",
- "updated": "2027-01-01T16:38-05:00",
+ "updated": "2027-01-01T18:37-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "904c3db35e03",
+     "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+     "desc": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time.",
+     "time": "2027-01-01T18:26:00+00:00",
+     "outlets": 10,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbW8tQ2RUbzFwaXRWVUs1cTd0Wk5NOWpzSDNkYi1SMGgySXd4OHlRNUtaWFZKUktGLWNtTk1KcjlYUG5USUVrcnFzNW0wclgzX3hveERlLVFjcERPNGtvTnB5aUtXZ3preFhOaWQ4aTd4YkJzaFdyUFh6c0VVY3RMdE1MRmZvbWhweXQtT1NNQk5rZDdwVzFqbUhUZFlmWExYUE9KTkptbHFlWU5JYjNpdWR6eW9EeTA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T18:37-05:00"
+    },
     {
      "id": "5126f57e0fef",
      "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
@@ -273,6 +296,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "34c620100a10",
+     "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
+     "desc": "",
+     "time": "2027-01-01T18:42:30+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHNZNHU1M2oyZWsyNGcyY1Nmc2V3dFBtUlhmYURWYjBoX2FVVGR1eUx0anJuSUYyY0tsZnBxTzA0el9YYWNqdTRtSDlyLUNBZTVtYnpFVDBrOFlJRHo2T29ueEdudjZ5OU1VNklFRlhJUHNhNHNCd2hFQjUwWU9iZHh5TTFPNHBaVFlxYXVkVUh4STFxUW5rMUc5SWJEeXMzV3liSGhSMUFJTjg2RHo40gG0AUFVX3lxTFAtSGY1T2htX0Y0UFp5aHVrWndTeG04bTJxYUZYWHowMXFpbmFiZnhSY1JVem5COVBtdEc2cmd5VU5lLXIyb2VxZ1BMSS1kQ1JrUm5Va0FGNzlIbEhyNDFiYkRVRGpyYWxzd0diaFg3OTFoRDVZdmtNQ3dHamNvYTB0RDdZZzFrQ0dYZlc2OWhXU3FDbUtrZ09pN0VRRHlTWGNudnF0aDk2cGFGTWZvWjhuRE5KRw?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfQTBjSk5WQU5RTUE1X25XdjBSRi14SHotWFFhZzV1a2h3bnBGSTBoX1hRSm1FTk50eEdjdHptclVaVDhzOUhOWlU3dHlmM2pGYUJrUHRXUjhRTVhfeU91OWRLOXVkcEZkLWVvbDg4QQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T18:37-05:00"
+    },
     {
      "id": "e0f6d197f158",
      "title": "First babies of 2027: N.J. hospitals welcome newborns on New Year’s",
