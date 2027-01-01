@@ -1,7 +1,7 @@
 {
  "edition": "2027-01-01",
  "generated": "2027-01-01T06:35-05:00",
- "updated": "2027-01-01T08:58-05:00",
+ "updated": "2027-01-01T10:49-05:00",
  "sections": [
   {
    "id": "world",
@@ -227,6 +227,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "b103cde52a35",
+     "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+     "desc": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
+     "time": "2027-01-01T12:10:10+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+      },
+      {
+       "outlet": "Axios",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T10:49-05:00"
+    },
+    {
+     "id": "aa1253242031",
+     "title": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest",
+     "desc": "Amanda Kohberger recalled the family's concerns when she spoke with FBI agents shortly after Kohberger was arrested on Dec. 30, 2022.",
+     "time": "2027-01-01T13:19:51+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemk4UDVMV09zS1U1d1lmRl9VNVZJQlotcFhPWDQyRUM2U3g0VUZsQW1hZ004TGxxbDdwVUJWMFQwanZqSkJhRXowNTVIeENKeVN6NktoZmRyVkRpMnVZR1Y3OHRwUlMycDBCZThheEVCOFVpUTJPSWlsSnZ3YkxGMEowS29WWkFlaEpnSjI4Y0h5aElVbVVvTDNQV3Ridm15dnhzOUFB?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/bryan-kohberger-idaho-murders-behavior-before-arrest-sister-fbi/"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbGhYSmxWdnY5cUFRN1hGVnlSUkZpTS1tUzZBZHdRX3NTemtOQWZXeDdvdWhzWVRab1NHcFg0cTVZUTd6LVJuaHIwMWdHd1JqeEhZQnlnLUpPOTA5cWVGSGJtZ0w4NjN2R0ZSQzAxUmtxcHFUbWxabm1n?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T10:49-05:00"
+    },
     {
      "id": "3da9edba0e26",
      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
