@@ -1,7 +1,7 @@
 {
  "edition": "2026-12-31",
  "generated": "2026-12-31T06:37-05:00",
- "updated": "2026-12-31T18:38-05:00",
+ "updated": "2026-12-31T22:57-05:00",
  "sections": [
   {
    "id": "world",
@@ -250,6 +250,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "89c059b2f2da",
+     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "desc": "The decision deals a blow to Gov.",
+     "time": "2027-01-01T03:50:41+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZYcUhzZk40dkpIUFktcEdXQkZza1RISE1UTnJKVjRXNGExYnE0ZlVMWmJEcVZtUHExOTE2eVJqZnhUS0lLMF9zRWdoQjVlbmNTZkVVY0dRLWYxNkZsTW5pSnFOMVR1bFlMSzRXN1NPRUQ5Nlg2eGZHTlpTU0VMcnlFRGdlVjBaSWwyUTBOVHl0WHdRdGhJbUpUblZ2MGh5NnlF?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGhxeDZzRjdzeVdBeGdmdjVOYUtxMDNiZloydG9GN055M2JnMzNNLXZDdW55NzgzZG8tSzN5cDJ0SXlSdHJ6ZDN5NG8wbjZLT3pnaUwxSnF0OVFLUXFWaENhazIwUHRWZUphWVljVVFrNTBfd2lDOE92VTdEWlRhUkNhS2tybHQwSEYzaG1aSnNoTGpuMkh5eThUVUF1NnJYbndIdm5PMlU2bjdwMWdfeFJPWU4?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T22:57-05:00"
+    },
     {
      "id": "7b93d07a29e6",
      "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
@@ -585,6 +608,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "38b7c9d61d98",
+     "title": "Teen arrested after gunfire erupts inside American Dream mall day after Christmas",
+     "desc": "The teen was arrested on Dec. 30 in Newark.",
+     "time": "2027-01-01T03:21:27+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "NJ.com",
+       "url": "https://www.nj.com/bergen/2026/12/teen-arrested-after-gunfire-erupts-inside-njs-american-dream-mall-day-after-christmas.html"
+      },
+      {
+       "outlet": "New Jersey 101.5",
+       "url": "https://nj1015.com/american-dream-shooting-arrest/"
+      },
+      {
+       "outlet": "ABC7 New York",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzFkSjlpTHVvWXdZcVF2TEFqZWxZSkhiTmtBcWtiRmF4bzdVMlRCWnNoeG0wVGZIM3pPRHljWUdBNnVGeG84V080bkR4UWFkQlNXejFpd19ialY2cVdnRVJxSzFuSUs2LWRTc3F1UlZwaEplV1dyU1hRZkUzaTdXUElZMnlQaTRldDAxMGdiVjVWTWVZUVVib1Z30gGfAUFVX3lxTE40UWoxbFhoR3hQalRJVlhWTGpvb2Q1R1ZLXzVBV2RwODh0X3Vmd2ltaXlFMENYX0FxaHdjSXhsUG0wMHZJZkFmaW9YUDhOOUFVdEtBbUlNWHItdkE5NDFpanB6YVVaaTh4ZFNKX3ZXRmhVT2Z4Q3FleU9kd1NQZThzNTlab1dGcS1ZQ2VVNjdzSzFOZDByckV3LUxQZWVONA?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2026-12-31T22:57-05:00"
+    },
     {
      "id": "a595179f2c66",
      "title": "Congress overrides Trump veto of Epstein transparency bill in bipartisan rebuke",
