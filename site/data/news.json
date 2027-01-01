@@ -1,7 +1,7 @@
 {
  "edition": "2027-01-01",
  "generated": "2027-01-01T06:35-05:00",
- "updated": "2027-01-01T10:49-05:00",
+ "updated": "2027-01-01T12:38-05:00",
  "sections": [
   {
    "id": "world",
@@ -227,6 +227,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "61ed3659923a",
+     "title": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more",
+     "desc": "",
+     "time": "2027-01-01T14:59:47+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tQmpfQld0MGhHMjcyMHk0ZEo3Q0dzWWpqcjh0UVB6M2NfaUZtc1lfcDVkbVNvZmpfaXhDX09TeGFOblg4WnFaZEROUXRHUm9TVzZua3ZLbnM2bEVyakFWWHRzUW5zMlE?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSjJ5elJYLWt1aWFUY0RKZ1Q5TlpKdF91Ums0T2VTeGxqSzE4VzRaQXpma0JENGp3akZJaUJLcU5NLVgwb2M3aGpoSVhqWkk4Sk4wSmFPQmI1VVA3ellFdGFEeHE4c0dsRWVhazZHZDFMa2E5aTJjRlZqZklCODg1T2ROeDdyZHRYQ0pJUGwwWW1KZEFQWVNYamxnWm5tMTdZbjVhcDcweTRWR185WXJDU1lNdUdyWGc?oc=5"
+      },
+      {
+       "outlet": "NewsNation",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2t5VzFpdlBlMmpJandXaFJQR0ZPZDBYX2dLandVOUEtUzdfN20tWlItZUZ1RzRsdDc5RUhFeUJpczVyWXdNSTRZTWFOcTRWS1VsMDBwV0JBQVEzSFlVMTlTWTVPWVgtNGx4aWxvRmNmcXBIdjJGaFV2M05lUzZra192WdIBiAFBVV95cUxNakVCSTFxTU1yWGNnaDBfRTUtcHI4UVozMlh2Y29yQ0hTdDBqbzRtWjkyZ3FzbUtFX3pOY0RYTFF6RGJhdmFlQlRvSHl0Z1VQNjhnX0VBdl9ja1lWLVBWRm1fVkwwLS1MTF93TjZnWFdibFEyTndZTjE1a3VvdVNyM2Q1SnNFdXBu?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T12:38-05:00"
+    },
+    {
+     "id": "353f0b93f8e7",
+     "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies",
+     "desc": "",
+     "time": "2027-01-01T15:05:00+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTByQ0tDOGV2NmhGMDd2UHZrZTVXUnpMYy11UDdqZkFJemkyY3NsdUQxYjc5YUwzbmExMjRycnFSVHQyRkwzZkhMVVl5U1VtYzFvcWw1RE83dHd3dmpkVzM4alRaODVSWmV2SlVXdjhUS2JHdXRzZWdBQVNBb2M0ZEt2OTlTWDYxeUc0UDBfR29jT0Vhc083NnAyNkxrTE13VUE?oc=5"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fX0p6dHFWcElGSzhCTkM3MENzMHpnb24xNjlfZHR2cnJscndIQUdHRXZ0aEN6YnNSZE9kWC1TM1h2N2E4Q3l5ekxRRkp4WlVQcU1oallJVWtCaEUxN3U3c1JSd0lwMVBhckhWTldGcDNLdEFUcjFZMw?oc=5"
+      },
+      {
+       "outlet": "MassLive.com",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUFOb3lBTU1icmFWS0xoelZPUzdYelZhQ1p5X2V6WXNJNVhYWEFWOFF3cmRJcjQxNnRDVUZac01rWEJlMEE5U3pGLVl0OEN4ZzJxRnYxUDRnX05CemQteXBIdHlaLUVWcl8tTkdNLXY3ZGx5eVJ5X0xRblBxZmI3bWFRUTMySTgwSkNVdldRa2Q2clkyb2ZyUEJiV1plVkw1S2pQUVN2anVJY1hFbEJhcl8wS3pfM1Rham1XVk5n0gHSAUFVX3lxTFA5dC1VVGZjbEVRdHlTUzVtYWI1N3dJU3BPRnhvM2hUZkkyemdXMkVVMU1ra2E0bEJWU3FHUXA0Mi1jMUlqLWdJdmxHQkpJRVY2YWhpa3NjeHpheHI2QXFvUEZoTk1WQkJSQVdPU2ZUb2NhMkFQOGR0NmY1XzFOSFFSQVE2OWs3a2hTQWRVVERkMlV4RGtsOTRmWFRod1B4aWpXay1jZVZnQy13dnRJWWs1a09nZnpFM1FyUlV1MFFqYUVCQVV6NzVhUlRDeDB2QWN5dw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T12:38-05:00"
+    },
     {
      "id": "b103cde52a35",
      "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
