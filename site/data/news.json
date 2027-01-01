@@ -1,12 +1,58 @@
 {
  "edition": "2027-01-01",
  "generated": "2027-01-01T06:35-05:00",
- "updated": "2027-01-01T14:46-05:00",
+ "updated": "2027-01-01T16:38-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "5126f57e0fef",
+     "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
+     "desc": "",
+     "time": "2027-01-01T15:08:29+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc?oc=5"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbC1VVnVJdkc3Sk9YYk9NWjBaTUQ2Zlp3Y09oWmlsRjNYMVFXdDNqdzR5enRyWEVQWGh6U0EyRDMtb3Q4d3ZQcU5KM3BnbS1aUFBxLWRNbmlwdmtxV3h5TkVNQ2xQSF9XYkFLWG9lVUNUVzh5NlBBVkM5d2IxSms1eFF1ekE3aXpTcXc?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RR2lQVTNOYzJaUEhubFRvdHlhM2hEMUJNYXdlRGNRYzhzcEJXTHA4dGd5X2dDSEphNWNQcms1bjR4RGhWLTZxZVdsS2cwMjZmNm9Qc2o3dkY3amc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T16:38-05:00"
+    },
+    {
+     "id": "66993892afab",
+     "title": "Here’s where things stand as US-Iran tensions rise again",
+     "desc": "The new, Democrat-controlled U.S.",
+     "time": "2027-01-01T20:15:39+00:00",
+     "outlets": 6,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTjNJdUktRHVYc2Frel9EZjMyby1fdTNubDRVb0taQndlQjdFdmVYM09ZQTdtNVFGcnBnRkVyVXA5VVFsa2VadXljVzUwVF9KMlItSE1seWxsMFJ2WmRLakppYXpQWTE3RDBpM1BNdTF2bU1K0gF6QVVfeXFMUENpa21PdDNrVzBzdF9PdmxCNWJkVXhOXzVEOWZoY29uVW53SDJ5Z0ZYNXM3UC1fRHJPN2lxVzlSWlFkVnZNOEtMLWUzWXc0dDZTWkpBMU1ldWphWEVJY3pXTWRjOTJaVzdidEVUSDFBQzR6dlQ5U25sM3c?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T16:38-05:00"
+    },
     {
      "id": "75eaeda40214",
      "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
