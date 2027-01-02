@@ -1,12 +1,35 @@
 {
  "edition": "2027-01-02",
  "generated": "2027-01-02T06:23-05:00",
- "updated": "2027-01-02T08:47-05:00",
+ "updated": "2027-01-02T10:37-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "02c14235a44f",
+     "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+     "desc": "Israeli Prime Minister Gadi Eisenkot says the joint US-Israeli military campaign against Iran was planned.",
+     "time": "2027-01-02T14:48:19+00:00",
+     "outlets": 7,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss"
+      },
+      {
+       "outlet": "USA Today",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNblNVUVp0MHNXY01SUEVOSGRGS05fTTJoYWo0ZGNma3YyTExMQjBiYkstM2ppZFhOWEttb19NNWF6eDlYQThhRlBuLUtha0VqRWExWDJMeU83aWFjQ0FRT0dPaFV4RDNHQTk3MGRvUVRFQzhJcXp4TGpROTNoSmFQMUkxblNvdDZhcVV4SzFJNHlLUzhQeHNUc01yZG44TlZaX3c?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-02T10:37-05:00"
+    },
     {
      "id": "366353502cad",
      "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
@@ -200,6 +223,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "4e5d81496919",
+     "title": "Mike Johnson says he thinks history will be kind to Trump",
+     "desc": "",
+     "time": "2027-01-02T12:00:00+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlN1WS02S0w2Z3pJN2tiLV94aVJWem54OENoNnpoaVhiUmkyLUsySmU4a3RDNlpLS1pteE5uTWFfWENPOVJ4bTNpNHNFdFhaN1FwNEgxMTFrOHI2LThBb2JzeEozUkltc21FeGxxYXVBb1NmNHZ6bVBZRmtfS3dSbDM5d2lZc3NMcmEyLWNGekpUdXR4?oc=5"
+      },
+      {
+       "outlet": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ0l1NjlDRDU0M2pyMHhERWRKVTlja194Wk5rSy1zR2p3X0RBelRscEJ5VFNva1Q1bjJCYzZkbXM5RVFGZ3h4LXE2QWRYMV9xRklNOTNjRVJJZVI2OWwxU28yOXVOYmVYNW5McUhnUkh2a3JBRk8yWF8tbnp0eXFVRFYzQTE2alRT?oc=5"
+      },
+      {
+       "outlet": "Christian Post",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY3F2TDl5S2JJNDhvbHI2NGRSOWpLUzlSY0d6V1k0T2pMTVA0aWVKdTF3SFlQY282X3pKUWNfMlJxX3NYNlg3cnV2TGlGZmZVUGxHLUZPM2NTSWtUQV9acUJYRm95WWNyVXIwTGlUVGx1M3JEYi1nVTBmWVhBN1RMeGZvMUJZMEE?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-02T10:37-05:00"
+    },
     {
      "id": "13c359cfac6b",
      "title": "The new Texas A.G. reversed course in a longtime DACA challenge — a sign of the new era in Texas",
