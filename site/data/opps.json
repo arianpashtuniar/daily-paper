@@ -1,6 +1,6 @@
 {
- "edition": "2027-01-01",
- "generated": "2027-01-01T06:36-05:00",
+ "edition": "2027-01-02",
+ "generated": "2027-01-02T06:23-05:00",
  "sections": [
   {
    "id": "programs",
@@ -82,21 +82,6 @@
      "new_week": false
     },
     {
-     "id": "545357bb9a80",
-     "title": "Gov. Sherrill opts N.J. into Trump-backed education tax credit program",
-     "desc": "",
-     "time": "2026-12-21T20:12:54+00:00",
-     "outlets": 1,
-     "links": [
-      {
-       "outlet": "PhillyVoice",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQlJMX1ZiTTM5dTN3MWJ2QmhlMWJzNjZMa1ZmWEpOdFJETzRWdkROcTJYMV9tbV9GTWU1cXJabC1Qb0hFZmZydTVmUHJKakhQTDhXTGlVMFNyblhyMnkwdTBNMnlmalMxZVRCcy1kR0pjRkpRR0oxSXdvYV93ek1LTU80RmJmdmtzdGZj?oc=5"
-      }
-     ],
-     "deadline": null,
-     "new_week": false
-    },
-    {
      "id": "b646dad7fabe",
      "title": "Pharmaceutical Manufacturer to Bring Operations to South Jersey with Support from NJEDA Next New Jersey Manufacturing Program",
      "desc": "TRENTON, N.J. (December 21, 2026) – The New Jersey Economic Development Authority (NJEDA) Board recently approved a Next New Jersey Manufacturing Program award for Leiters Health, a pharmaceutical company based in…",
@@ -125,6 +110,21 @@
       {
        "outlet": "Catholic Star Herald",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd1JuUFBNSUw4VG5kQnd2YXdZNE9HaXlfUC1MQnlJa0xOUUhhNDY2WFMzbU1WXy1sM01pd1JMdEExQUVtMnBHYVd0OXNLNVl6YXB6bnp5cl95dnRIcGloeDQyeng1RnlqQzdLMlNVRTRWNVhwOC1sR1hzTUY3STVtV3E5bw?oc=5"
+      }
+     ],
+     "deadline": null,
+     "new_week": false
+    },
+    {
+     "id": "545357bb9a80",
+     "title": "Gov. Sherrill opts N.J. into Trump-backed education tax credit program",
+     "desc": "",
+     "time": "2026-12-21T08:00:00+00:00",
+     "outlets": 1,
+     "links": [
+      {
+       "outlet": "PhillyVoice",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQlJMX1ZiTTM5dTN3MWJ2QmhlMWJzNjZMa1ZmWEpOdFJETzRWdkROcTJYMV9tbV9GTWU1cXJabC1Qb0hFZmZydTVmUHJKakhQTDhXTGlVMFNyblhyMnkwdTBNMnlmalMxZVRCcy1kR0pjRkpRR0oxSXdvYV93ek1LTU80RmJmdmtzdGZj?oc=5"
       }
      ],
      "deadline": null,
@@ -178,15 +178,15 @@
    "title": "Jobs & job fairs",
    "items": [
     {
-     "id": "bf545f731e0f",
-     "title": "🏥 Clifton, NJ Healthcare Jobs With Multiple Openings",
+     "id": "0898f03beae7",
+     "title": "💻 Clifton, NJ IT Jobs: Multiple $90K–$225K+ Roles Now Hiring",
      "desc": "",
-     "time": "2026-12-27T05:42:10+00:00",
+     "time": "2026-12-28T13:14:22+00:00",
      "outlets": 1,
      "links": [
       {
        "outlet": "NewsBreak: Local News & Alerts",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUctQW8xVDZuMmxxNUhFSi13MlBOWGRmNHFTV2loZ0tUTkhmd1RtOTdmbHFNRk5tZWc4TUFZbWQwV1cwRlY5TzQzcWQxcEg1R0QxTUJSYUdZaXRsWkE3aVVPNmhzNnZFSm1rZ2tlSkl0aWVCa3E1R0xLUlNac0g5cU9PV2VwTW96dDctdlp6ZWxkRUlKcHA2aGdhbDNuYlNqOEhiQ0NaVnhRcXZoS19IVzlDMFhmREFiYXFfcUdvcw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVUNOb29xQTZ5WlFtV1hQVHBBekNqQ0lEbU9oVXg1UHZqSDhCRloxWTJlcl9UYUtFdVlCUTBMSjJWdU9qckdqWFRZTU5IcmN6dnNzMUpKWXFoOTIyZ2t1MGlOZlpnU3FrV3gwdVhyWHVmN2dmT3c0RGNoTV9CVm5zMEY0Sm51Vm5KbGZ6QTJDdUxjaDNDYUVabWJqS25WT1l1cmFZOVFxUmRFbEp5VGN1clhGNmFlT2YwYUFaTFhmOEJHUTJf?oc=5"
       }
      ],
      "deadline": null,
