@@ -1,7 +1,7 @@
 {
  "edition": "2027-01-01",
  "generated": "2027-01-01T06:35-05:00",
- "updated": "2027-01-01T20:57-05:00",
+ "updated": "2027-01-01T22:47-05:00",
  "sections": [
   {
    "id": "world",
@@ -343,6 +343,29 @@
    "title": "U.S.",
    "items": [
     {
+     "id": "08f63a62b5f3",
+     "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
+     "desc": "The Rose Bowl Game has been postponed for the first time, with organizers moving the game from Friday to Saturday due to the powerful rainstorm raging across Southern California.",
+     "time": "2027-01-02T03:16:00+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5"
+      },
+      {
+       "outlet": "PBS",
+       "url": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T22:47-05:00"
+    },
+    {
      "id": "34c620100a10",
      "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
      "desc": "",
@@ -677,6 +700,29 @@
    "id": "nj",
    "title": "New Jersey",
    "items": [
+    {
+     "id": "17d254a1caec",
+     "title": "My most-read New Jersey stories of 2026, counted down",
+     "desc": "Counting down hits is my day job.",
+     "time": "2027-01-01T17:23:01+00:00",
+     "outlets": 8,
+     "links": [
+      {
+       "outlet": "New Jersey 101.5",
+       "url": "https://nj1015.com/new-jersey-2026-top-stories/"
+      },
+      {
+       "outlet": "kcentv.com",
+       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdGdoWXdQaEwya1NkbThmOEJNSUdLVWc0RGtsV2JkYUtOckZTU2xmT2ViZ1U1dDJoc0JTckZNYW1XejNUQ1VNX3dhUzVEM1VFa0pHTU9mWkFQdTZKcEVGZ0FYSEY1U25qN2ZqazJzMEdBQjhUT0g1a2JMYlRFV0s0NWhNQXExUzdRRVB2S0ZwbEZscUFvd3NBbGNKMXZ1OHRwWmZsUkF6ZVhVc2ZlZG9WLVJ6cm8zQ1pscVpmRl9NMm1zaGxLSUtHbkZFSnZXWEZpWUlUcU5YM0Fhd0EwTU9ScEljLXYzTFpITllXd3N1b2pZbnpQa0Fjb21adGh2cGVoTGhVMkZkUjlxNTg5?oc=5"
+      },
+      {
+       "outlet": "WQAD",
+       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVGV0ZlpuaGFBc3ctdHQwcEZ2X3hxaXMxRjJyd2cxcVI0TmFENUd0b29wY21sZ3FPOXpBU3Vwb0U0UEJZOWJIOVNYaVFmVkYycjVFZFJEU01ORV9aMFFIQzdLMm84bnpsMHdmbURObm5tM3F5ZVRvSElPWlNFLTBweFp0MlQzRkUxd1RKSXhwOXc1ZS1hbWRUVEQ2bHR5MmFfZndrTkJUempHY2ZRaTFtM1JsNGdUa3VZU0lqNEYxcS1WU3R4RGU2V2xHRHpHblJQWkpvRmpyeW8zUDVrVnFsMjROUjRRd3g0Y192dGdTRkY1R3BpamU5SS1KeWg1UEhZTTZzM1M0VzE0Zw?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T22:47-05:00"
+    },
     {
      "id": "f458134bda3d",
      "title": "What’s open and closed on New Year’s Day: Most retailers open, but hours may change",
