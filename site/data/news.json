@@ -1,12 +1,58 @@
 {
  "edition": "2027-01-01",
  "generated": "2027-01-01T06:35-05:00",
- "updated": "2027-01-01T18:37-05:00",
+ "updated": "2027-01-01T20:57-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "035b8e67a5ba",
+     "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
+     "desc": "",
+     "time": "2027-01-02T01:40:08+00:00",
+     "outlets": 9,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW42U1U3S2p3UnJHWFlEUll5REpwcE1BRXhjRDM3NlZqMzA4MWhNVE4wclVyV01KazdSQjBGNW5BTlZtbE0wcUpuQW15RjZxcGVpTzRZOXJYaU5OUk1vMU1jV2lGdDNMTzB6WVNOa1pLSEptSVU1NEp1WlAtb0hHcXV4cFRxTEJvZnF3VlNraEhpU3ZVeWtjZVl3a2lWcW5hRVppTkw2b9IBrAFBVV95cUxPZTQ5VVFybFpndUM5YzVaYzFIdW82SXh4STBuLUlrZThmVzRVWV9qcUpmaS1qbDRYRFJvV1dELThObHNraS1hS3QyaVlFOWtVSlBPSjVwSkxxdjRQTl9nUW9YS01TUTVmOWtndzVTbnZVNXBzRnl4OFd5YkxqZ25yMHY1ZTlvY2hZUFZjTVl1RFRxeDlvbmVFWEgwMTdPanREOV9XYTYzdW83QnhH?oc=5"
+      },
+      {
+       "outlet": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tdjgyWVBKbktuYXQxaUlWOWdHbm8tMm8yVnpiVy02ZEVhTTliaXRZVHF0RmVQVTFyY183ZXBMV1hLWlpTZ1p3WXAyaEJHbWNWTmJlblFfc0ljbmc?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T20:57-05:00"
+    },
+    {
+     "id": "91e6f0aaecf8",
+     "title": "Trump says Iran ‘misbehaving’, comments on Cuba and Canada tariffs",
+     "desc": "As the year ends, President Trump is focused on multiple foreign policy challenges.",
+     "time": "2027-01-02T00:28:00+00:00",
+     "outlets": 12,
+     "links": [
+      {
+       "outlet": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQU1FMnctM1FNS3I1bkRBYVBPYkJmclpVNWdFOXNQblJsbFM0dVpheml5azRvczRieF9nRzJ6RjZnbnhsb3lLVzMtSWFOZzl2TTBKNTFiRHNJdzdldlhkUXp6MmFZcXZyWE1aLXFBcFR4RVNuTl93bmR6MTFHS1N2U0dra3Zxc1huRkhpenBhby0wVFJURk1ERGllc2tZS0RJeWd5Y3NPNWdaVnoxZUdUdkZYQUZ2aHlGR2tWWkZn?oc=5"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0ZVSTJZRkJqcVJaOXNWOThVbDNNa0IxSjBMeEllXzVtRmc0dmdpbHR6X1RfVXZkR2ZCTzMxWlVGQ1RGaXdhSTlTQlBrYTBCRDhrZGtCRWhwMWxObUl5QVl4WGRVc1dEbUU2QzEzb29KODdLVTFoc050cm5mNWhWdUs1X3RSeGYyemQ2ODhseTVVTlhvOWFXRWpjZ0R4OFBjTEZndlhHRnRNSk4tdjF2Z0VuQTg0elJNZU5sTlZVMHYtYjhpWGpYbTNzWVpjblU?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-01T20:57-05:00"
+    },
     {
      "id": "904c3db35e03",
      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
