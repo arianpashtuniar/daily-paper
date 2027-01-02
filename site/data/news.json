@@ -1,7 +1,7 @@
 {
  "edition": "2027-01-02",
  "generated": "2027-01-02T06:23-05:00",
- "updated": "2027-01-02T10:37-05:00",
+ "updated": "2027-01-02T12:35-05:00",
  "sections": [
   {
    "id": "world",
@@ -223,6 +223,52 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "d716700b774d",
+     "title": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+     "desc": "Trump's party increasingly divided over renewed strikes as Democrats pledge to challenge president's military campaign.",
+     "time": "2027-01-02T16:47:11+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss"
+      },
+      {
+       "outlet": "Axios",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWVLdTU0aE9fcTYzWkhRMEJYM2JmMHdtYTVEOHZVN3RhN2hvVWNMcW5CbFJrQmxYQ0VmRlFEQWI4ZmdhMS1MMDFHT09INVNacXE5RkxtbUw1X3I5bkNaWEFWeExfQWk5YkVLNHFjY1FYbUxBS21wajNSUXlzVXQyaUdRUWVWT1pI?oc=5"
+      },
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWEowaHhTT0JlSVQxdXp2UkNybl9zLVo1VWFMOWlFQmFZT2JYNG9SeHhlakJ1MTRYWXRjTlZjcW9EY05mdWhDZ3lYWk9OV1JKMzRjbnZCYXYxSFZ5NU51UFdwNVdaXzRac0x0Y1B6NHQyT25lU0dvMTZTN2hvcmFvLWhGU29fUy1DalBr?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-02T12:35-05:00"
+    },
+    {
+     "id": "d2a23d83b3a4",
+     "title": "Iran's Rezaei's rise to top began on Iran-Iraq war battlefield",
+     "desc": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said.",
+     "time": "2027-01-02T16:28:14+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2ViRUgyYWlpeXU5cXcwaDJkRUlDX3gtMGd4S05vTjlVVW5EM0d0b0tRZ0dRYXNVUzlhbDlKR0UtNVJzZ3N6LXo2bnBSSjZfcmFxX2pyM3hvZ3JOSjJia2pTbks5Qnd3M1pnVkdFRVQ1R0VJcjRJcVBack9vTHQ0VWNYOFFkcm9zcktjOTFfUDVOWjBFRm8tX1FneFZIWjM0dnJkNV9RZmxpZVFD?oc=5"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss"
+      },
+      {
+       "outlet": "Iran International",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ekpxdjVCeGlZcEZ0bmZWTThjYnJNX0czcG1BQUJjVGRUT2JPNThkMGZPVVMtaGNMMVdWZVNoRTNJeTRVcG5HUUlEc3hsZFFRU2c?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-02T12:35-05:00"
+    },
     {
      "id": "4e5d81496919",
      "title": "Mike Johnson says he thinks history will be kind to Trump",
