@@ -1,12 +1,35 @@
 {
  "edition": "2027-01-02",
  "generated": "2027-01-02T06:23-05:00",
- "updated": "2027-01-02T06:23-05:00",
+ "updated": "2027-01-02T08:47-05:00",
  "sections": [
   {
    "id": "world",
    "title": "World",
    "items": [
+    {
+     "id": "366353502cad",
+     "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
+     "desc": "",
+     "time": "2027-01-02T09:12:07+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5"
+      },
+      {
+       "outlet": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0hJdnV2X0U4SzNPLVlPZ05GMlFWbHpIc0R2S0ZVWEpUa1B3eTdLOVN4NDZWRjRGMlJUcUlTUGFZQUpWYVVJS25uNkZwcHZCekd1TGtNRG9SbWx1a0plOEJha2gzLW9YREc1anFmVEhISUQ2WjVnWUtxNjI5TFB2QmMyN1g0WHZ5SjV4YjhicmEzT2FrNy1Vd0E5TFVMUXhFRURJU3lkRy11S0FoWXY0Wg?oc=5"
+      },
+      {
+       "outlet": "NewsNation",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrMXJPb3hUdWNXdWNvQUlCUmxjOHNSR1oza2hHUktuTDczd1NXUm9HN0JMM0FmLWxSOEhDX3d3cExhNmwxUmxOSGxBTlNNUFgzaVBLZTFLS0s5OUItSHdDMHBZN2JBbzJvM1JEenkxcXdmakNkckhNUk96XzI2UGvSAYQBQVVfeXFMTzhUczV5TW5HanBvTjRabXNDbG5oOFBrRTVYMEw2SmNkY2N0NllfYzlscld6RGdsbXczeWNqeTdJRWRRWjhlZFlJTFB0b3NSVlZzYjhWRFRJTWZpR0x0WTlmNlBQbF90bmVCeEJlb3h3YUh0NFNOTUtXVWZpaGVwV3EwbFF1?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-02T08:47-05:00"
+    },
     {
      "id": "605d754aeec2",
      "title": "US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war",
@@ -177,6 +200,29 @@
    "id": "us",
    "title": "U.S.",
    "items": [
+    {
+     "id": "13c359cfac6b",
+     "title": "The new Texas A.G. reversed course in a longtime DACA challenge — a sign of the new era in Texas",
+     "desc": "",
+     "time": "2027-01-02T02:48:12+00:00",
+     "outlets": 5,
+     "links": [
+      {
+       "outlet": "Law Dork | Chris Geidner",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52Zm1Cb0F2N3BZaHVueVBqOE1sNmRTXzJUTmUxNkUwV2N2NzFISEhXekJ6SmxjSm0wRzRzaHF4YzdRYnBpQmhLUnJxYUZjc18wMG9Ld3BNWGk0eXRDQXE3RnJOWXdTWXYxcWc?oc=5"
+      },
+      {
+       "outlet": "Houston Chronicle",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOXlUY2VpMmYtUFNHTHBOR0V5bGFrVElQcG1mQndrQjV2Yl9aQk9tb0VkemZ4TWdoNW9xTmNWTzFnenJtaXNYcTJndTNWdVdIX29tODNrMUJmUllOWDlJZ0FZcDhMMmx5WnE2ZlFWUmJEMVFqbTYwWWM2ekVodUctaEJHaWhqOXZYLWVoaS03a0ZCVmJJbWxHVEpENmdEZ21ZYnc?oc=5"
+      },
+      {
+       "outlet": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMGI0SzNsdmV0b04tdnBkc2JsM1lFLWl6WlBXNkhlczZlWWpwLV9TcVJZUVNuYWMwNXhjRElOc3lfNloySVZZZEYybTJNS2d0WDVHUUtWaVZkOF84ZTA1QzdZM2VqbmVoUGx5dW1nRlA1T0FCbnJtYW1FMlRNbHlnWmcxMnBEc2Z0UDJrM3N1TmY5VjVOSnVIWTF5OGlPbGg2NkFjZXR2WnladG11Nm5zSHdScGVWZ1Z3TnZLUkFxRU9Pb2I2THc0eXJLT0RLcFQwV09MdVRiQ29ZZm4yQ01aWnlENTFGczdrSWpXUER4SklvZzN0SnBWbGczRVpqUQ?oc=5"
+      }
+     ],
+     "new": true,
+     "added": "2027-01-02T08:47-05:00"
+    },
     {
      "id": "dec2eb2763c0",
      "title": "Roads flooded as massive winter storm drenches Southern California",
